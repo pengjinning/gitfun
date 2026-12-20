@@ -48,6 +48,9 @@ export interface ApiResult {
   code: number
   message: string
   data: unknown
+  /** Raw HTTP status. The server usually answers business errors as HTTP 200 + code≠200,
+   * but an expired/revoked token comes back as a real HTTP 401. */
+  status: number
 }
 
 export type SyncValueType = 'LIST' | 'JSON' | 'STRING'
@@ -112,6 +115,7 @@ async function requestJson(path: string, init: RequestInit = {}, accessToken?: s
       code: typeof body.code === 'number' ? body.code : -1,
       message: `${body.message ?? ''}`,
       data: body.data,
+      status: res.status,
     }
   } finally {
     clearTimeout(timer)
@@ -189,7 +193,7 @@ export async function loginMobile(mobile: string, code: string, captchaUid: stri
   })
   if (result.code !== 200) return { result, auth: null }
   const auth = parseAuth(result.data)
-  if (!auth) return { result: { code: -1, message: '登录响应无效', data: null }, auth: null }
+  if (!auth) return { result: { code: -1, message: '登录响应无效', data: null, status: 200 }, auth: null }
   return { result, auth }
 }
 
@@ -234,18 +238,31 @@ export function clearAuth(): void {
 
 // ===== 数据同步 =====
 
-/** 拉取云端快照。未登录 / 401 返回空数组。 */
+/**
+ * 401 means the token expired (web sessions last 30 days) or was revoked.
+ * Clear the local session and notify the UI rather than silently retrying forever.
+ */
+function handleUnauthorized(status: number): void {
+  if (status !== 401) return
+  clearAuth()
+  window.dispatchEvent(new Event('gitfun:auth'))
+}
+
+/** 拉取云端快照。未登录 / 401 返回空数组（401 会清除本地登录态）。 */
 export async function syncQuery(accessToken: string): Promise<SyncRemoteItem[]> {
   const result = await requestJson('/api/liangshibao/v1/sync/query', { method: 'GET' }, accessToken)
+  handleUnauthorized(result.status)
   if (result.code !== 200 || !Array.isArray(result.data)) return []
   return (result.data as SyncRemoteItem[]).filter((i) => i && typeof i.key === 'string' && typeof i.value === 'string')
 }
 
-/** 上传同步快照（服务端按 key 覆盖，幂等）。 */
+/** 上传同步快照（服务端按 key 覆盖，幂等）。401 会清除本地登录态。 */
 export async function syncUpload(accessToken: string, items: SyncItem[]): Promise<ApiResult> {
-  return requestJson(
+  const result = await requestJson(
     '/api/liangshibao/v1/sync/upload',
     { method: 'POST', body: JSON.stringify({ items }) },
     accessToken,
   )
+  handleUnauthorized(result.status)
+  return result
 }

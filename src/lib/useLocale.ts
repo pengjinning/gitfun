@@ -24,8 +24,12 @@ export function writeLocale(next: Locale): void {
 }
 
 export function useLocale(): [Locale, (l: Locale) => void] {
-  const [locale, setLocale] = useState<Locale>(readLocale);
+  // Start at DEFAULT_LOCALE so the first render matches the server HTML
+  // (there is no localStorage during SSR); read the real value in an effect.
+  // Otherwise React flags a hydration text mismatch for every string.
+  const [locale, setLocale] = useState<Locale>(DEFAULT_LOCALE);
   useEffect(() => {
+    setLocale(readLocale());
     const onChange = (e: Event) => setLocale((e as CustomEvent<Locale>).detail);
     window.addEventListener(LOCALE_EVENT, onChange);
     return () => window.removeEventListener(LOCALE_EVENT, onChange);

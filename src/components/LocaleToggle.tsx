@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { t, type Locale } from "../lib/i18n";
+import { DEFAULT_LOCALE, t, type Locale } from "../lib/i18n";
 import { readLocale, writeLocale } from "../lib/useLocale";
 
 /**
@@ -10,7 +10,13 @@ import { readLocale, writeLocale } from "../lib/useLocale";
  * archive headings) without needing a second set of pages.
  */
 export default function LocaleToggle() {
-  const [locale, setLocale] = useState<Locale>(readLocale);
+  // First render uses DEFAULT_LOCALE to match the server HTML; the stored
+  // preference is applied in the effect below (otherwise: hydration mismatch).
+  const [locale, setLocale] = useState<Locale>(DEFAULT_LOCALE);
+
+  useEffect(() => {
+    setLocale(readLocale());
+  }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale === "zh" ? "zh-CN" : "en";

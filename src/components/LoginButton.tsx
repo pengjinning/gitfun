@@ -23,7 +23,10 @@ export function readAuth(): AuthData | null {
 
 /** Hook for other islands (favorite buttons) that need to know if a user is signed in. */
 export function useAuth(): AuthData | null {
-  const [auth, setAuth] = useState<AuthData | null>(readAuth);
+  // Start as signed-out so the first render matches the server HTML (no
+  // localStorage there); read the real session in an effect. Otherwise React
+  // warns about hydration text mismatch ("登录" vs a masked phone number).
+  const [auth, setAuth] = useState<AuthData | null>(null)
   useEffect(() => {
     const onChange = () => setAuth(getStoredAuth());
     window.addEventListener(AUTH_EVENT, onChange);
@@ -50,7 +53,10 @@ const validPhone = (p: string) => /^1\d{10}$/.test(p);
  */
 export default function LoginButton() {
   const [locale] = useLocale();
-  const [auth, setAuth] = useState<AuthData | null>(readAuth);
+  // Start as signed-out so the first render matches the server HTML (no
+  // localStorage there); read the real session in an effect. Otherwise React
+  // warns about hydration text mismatch ("登录" vs a masked phone number).
+  const [auth, setAuth] = useState<AuthData | null>(null)
   const [open, setOpen] = useState(false);
   const [phone, setPhone] = useState("");
   const [smsCode, setSmsCode] = useState("");
