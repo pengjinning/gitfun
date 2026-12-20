@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { t, type Locale } from "../lib/i18n";
-import { clearRecentSearches, getRecentSearches, removeRecentSearch, type RecentSearch } from "../lib/recentSearches";
+import { clearRecentSearches, getRecentSearches, removeRecentSearch, RECENT_EVENT, type RecentSearch } from "../lib/recentSearches";
 
 interface Props {
   locale: Locale;
@@ -19,8 +19,15 @@ export function RecentSearches({ locale, onPick }: Props) {
   useEffect(() => {
     const load = () => setItems(getRecentSearches());
     load();
+    // RECENT_EVENT: a search just recorded in this tab (this component stays
+    // mounted while the right column is idle, so mount-only reading misses it).
+    // storage: another tab changed the list.
+    window.addEventListener(RECENT_EVENT, load);
     window.addEventListener("storage", load);
-    return () => window.removeEventListener("storage", load);
+    return () => {
+      window.removeEventListener(RECENT_EVENT, load);
+      window.removeEventListener("storage", load);
+    };
   }, []);
 
   if (items.length === 0) return null;

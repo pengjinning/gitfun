@@ -17,6 +17,8 @@ export interface RecentSearch {
 
 const KEY = "gitfun_recent_searches";
 const MAX = 12;
+/** Fired on `window` whenever the list changes so mounted views refresh. */
+export const RECENT_EVENT = "gitfun:recent";
 
 function read(): RecentSearch[] {
   try {
@@ -38,6 +40,7 @@ function write(items: RecentSearch[]): void {
   } catch {
     /* quota — best effort */
   }
+  window.dispatchEvent(new Event(RECENT_EVENT));
 }
 
 const same = (a: RecentSearch, b: RecentSearch) => a.kind === b.kind && a.value === b.value;
