@@ -93,8 +93,13 @@ export default function LoginButton() {
     }
   };
 
+  // Restore the stored session after mount (first render is null to match SSR).
   useEffect(() => {
-    if (getStoredAuth()) void syncNow().catch(() => {});
+    const stored = getStoredAuth();
+    if (stored) {
+      setAuth(stored);
+      void syncNow().catch(() => {});
+    }
     return () => {
       if (toastTimer.current) clearTimeout(toastTimer.current);
     };
