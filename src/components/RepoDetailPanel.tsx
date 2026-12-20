@@ -9,6 +9,9 @@ interface Props {
   repo: RepoItem;
   periodLabel: string;
   locale: Locale;
+  /** Topic whose results are currently shown in the right column, if any. */
+  activeTopic?: string | null;
+  onTopicClick?: (topic: string) => void;
   onBack: () => void;
 }
 
@@ -35,7 +38,7 @@ function formatDate(iso: string | null): string | null {
  * Centre column when a repo is selected. Renders in place of the list;
  * "back" returns to the list (Escape works too).
  */
-export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
+export function RepoDetailPanel({ repo, periodLabel, locale, activeTopic = null, onTopicClick, onBack }: Props) {
   // Opening the detail counts as a view (local history only).
   useEffect(() => {
     recordView(repo.fullName);
@@ -109,12 +112,28 @@ export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
       </div>
 
       {d && d.topics.length > 0 && (
-        <div className="mt-4 flex flex-wrap gap-1.5">
-          {d.topics.map((t) => (
-            <span key={t} className="rounded-full bg-zinc-100 px-2 py-0.5 text-[11px] text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-              {t}
-            </span>
-          ))}
+        <div className="mt-4">
+          <p className="mb-1.5 text-[11px] text-zinc-400">{t("topic.clickHint", locale)}</p>
+          <div className="flex flex-wrap gap-1.5">
+            {d.topics.map((topic) => {
+              const active = topic === activeTopic;
+              return (
+                <button
+                  key={topic}
+                  type="button"
+                  onClick={() => onTopicClick?.(topic)}
+                  aria-pressed={active}
+                  className={
+                    active
+                      ? "rounded-full bg-zinc-900 px-2.5 py-0.5 text-[11px] text-white dark:bg-zinc-100 dark:text-zinc-900"
+                      : "rounded-full bg-zinc-100 px-2.5 py-0.5 text-[11px] text-zinc-700 hover:bg-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:hover:bg-zinc-700"
+                  }
+                >
+                  {topic}
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 

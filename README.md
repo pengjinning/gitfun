@@ -8,6 +8,7 @@
 
 - **三栏浏览**：顶部导航下方一行全宽搜索框；下方左侧是时间窗（今天 / 本周 / 本月）、语言和 topics 快速过滤，中间是列表（顶部排序 + 计数）或项目详情，右侧显示同语言、同 topics 的同类项目
 - **项目详情**：topics、README 摘要、许可、issues、主页、最近更新时间（抓取时从 GitHub API 补充）
+- **按 topic 探索**：详情页点任意 topic，右栏实时切换为 GitHub 上带该 topic 的仓库（Search API `topic:xxx`，按 stars 排序）
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
 - 站内搜索 + 按 stars / 涨幅排序，全在客户端完成，页面依然是纯静态
@@ -58,6 +59,8 @@ GitHub Actions (cron 每 6 小时)
 - 浏览记录仅本地（`gitfun_web_history`，最多 100 条），不占服务端单 key 64KB 配额。
 - `/favorites/` 和 `/history/` 通过构建时生成的 `/repo-index.json`（419 个仓库，gzip 55KB）把 ID 解析成卡片，不进 sitemap。
 
+**topic 搜索**在浏览器里直接匿名调 `api.github.com/search/repositories?q=topic:xxx`，匿名限额 10 次/分钟；结果在 localStorage 缓存 24 小时（最多 60 个 topic），限流时读 `Retry-After` 显示剩余秒数。
+
 **同类项目**在浏览器里实时计算：同语言 +2 分，每个共享 topic +3 分，再按 topics 的 Jaccard 相似度加权；topics 缺失时退回到描述文本的词重叠。同一 owner 的项目会被轻微降权，避免一个组织霸占整列。
 
 ### 目录结构
@@ -71,6 +74,7 @@ src/lib/
   translatePass.ts          # 翻译结果写回 details 缓存（增量）
   i18n.ts                   # UI 文案字典（zh / en），Astro 与 React 共用
   useLocale.ts              # 客户端 locale 状态：localStorage + 跨 island 事件
+  githubTopic.ts            # 浏览器端 GitHub topic 搜索（匿名、缓存、限流处理）
   auth.ts                   # 登录（图形验证码 → 短信 → JWT）+ KV 同步 API 客户端
   userData.ts               # 收藏（LWW 合并 + 云同步）、浏览记录（本地）、变更订阅
   similar.ts                # 「同类项目」打分（纯函数，构建/客户端共用）

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { t } from "../lib/i18n";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { findSimilar } from "../lib/similar";
+import { RateLimitedError, searchByTopic, type TopicResult } from "../lib/githubTopic";
 import { useLocale } from "../lib/useLocale";
 import type { SortKey } from "./explorer-types";
 import { RepoDetailPanel } from "./RepoDetailPanel";
@@ -35,6 +36,11 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
   const [topic, setTopic] = useState<string | null>(null);
   const [sort, setSort] = useState<SortKey>("rank");
   const [selected, setSelected] = useState<string | null>(null);
+  /** Topic the user clicked in the detail panel; drives the right column. */
+  const [activeTopic, setActiveTopic] = useState<string | null>(null);
+  const [topicResult, setTopicResult] = useState<TopicResult | null>(null);
+  const [topicError, setTopicError] = useState<string | null>(null);
+  const [topicLoading, setTopicLoading] = useState(false);
 
   // Languages/topics available in *this* snapshot, for the filter column.
   const { languages, topics } = useMemo(() => {
@@ -91,14 +97,52 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     );
   }, [current, repos]);
 
-  // Keyboard: Escape closes the detail panel.
+  // Fetch GitHub repos for the clicked topic. Cancelled/ignored if the topic
+  // changes mid-flight or the detail panel closes.
+  useEffect(() => {
+    if (!activeTopic || !selected) return;
+    let cancelled = false;
+    setTopicLoading(true);
+    setTopicError(null);
+    setTopicResult(null);
+    searchByTopic(activeTopic)
+      .then((r) => {
+        if (!cancelled) setTopicResult(r);
+      })
+      .catch((e: unknown) => {
+        if (cancelled) return;
+        setTopicError(
+          e instanceof RateLimitedError
+            ? t("topic.rateLimited", locale, { n: e.retryAfterSec })
+            : t("topic.error", locale, { msg: e instanceof Error ? e.message : String(e) }),
+        );
+      })
+      .finally(() => {
+        if (!cancelled) setTopicLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [activeTopic, selected, locale]);
+
+  // Selecting a different repo clears the topic view (it belongs to that repo's tags).
+  useEffect(() => {
+    setActiveTopic(null);
+    setTopicResult(null);
+    setTopicError(null);
+  }, [selected]);
+
+  // Keyboard: Escape closes the topic view first, then the detail panel.
+  // `activeTopic` must be a dependency so the handler sees the current value.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setSelected(null);
+      if (e.key !== "Escape") return;
+      if (activeTopic) setActiveTopic(null);
+      else setSelected(null);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [activeTopic]);
 
   const clearAll = () => {
     setQuery("");
@@ -150,6 +194,8 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
               repo={current}
               periodLabel={effectivePeriodLabel}
               locale={locale}
+              activeTopic={activeTopic}
+              onTopicClick={(topic) => setActiveTopic(topic === activeTopic ? null : topic)}
               onBack={() => setSelected(null)}
             />
           ) : (
@@ -199,7 +245,17 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
       </section>
 
       <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start" aria-label="同类项目">
-        <SimilarPanel current={current} similar={similar} locale={locale} onSelect={setSelected} />
+        <SimilarPanel
+          current={current}
+          similar={similar}
+          locale={locale}
+          onSelect={setSelected}
+          activeTopic={activeTopic}
+          topicResult={topicResult}
+          topicLoading={topicLoading}
+          topicError={topicError}
+          onClearTopic={() => setActiveTopic(null)}
+        />
       </aside>
       </div>
     </div>

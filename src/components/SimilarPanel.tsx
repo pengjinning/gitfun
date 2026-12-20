@@ -1,4 +1,5 @@
 import { t, type Locale } from "../lib/i18n";
+import type { TopicResult } from "../lib/githubTopic";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { pickDescription } from "./RepoListRow";
 
@@ -7,6 +8,12 @@ interface Props {
   similar: SimilarItem[];
   locale: Locale;
   onSelect: (fullName: string) => void;
+  /** When set, the panel shows GitHub search results for this topic instead of "similar". */
+  activeTopic?: string | null;
+  topicResult?: TopicResult | null;
+  topicLoading?: boolean;
+  topicError?: string | null;
+  onClearTopic?: () => void;
 }
 
 /**
@@ -14,7 +21,74 @@ interface Props {
  * its language and topics, with the shared topics shown under each one so the
  * "why is this here" is obvious.
  */
-export function SimilarPanel({ current, similar, locale, onSelect }: Props) {
+export function SimilarPanel({
+  current,
+  similar,
+  locale,
+  onSelect,
+  activeTopic = null,
+  topicResult = null,
+  topicLoading = false,
+  topicError = null,
+  onClearTopic,
+}: Props) {
+  // --- Topic mode: results from GitHub, replacing the in-snapshot list ---
+  if (activeTopic && current) {
+    return (
+      <div>
+        <button
+          type="button"
+          onClick={onClearTopic}
+          className="mb-2 text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-white"
+        >
+          {t("topic.back", locale)}
+        </button>
+        <h3 className="text-xs font-semibold tracking-wide text-zinc-500 dark:text-zinc-400">
+          {t("topic.title", locale, { name: activeTopic })}
+        </h3>
+        <p className="mb-2 text-[11px] text-zinc-400">
+          {topicResult ? t("topic.total", locale, { n: topicResult.total.toLocaleString() }) : ""}
+        </p>
+        {topicLoading && <p className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">{t("topic.loading", locale)}</p>}
+        {topicError && (
+          <p className="rounded-lg border border-dashed border-amber-300 p-3 text-xs text-amber-800 dark:border-amber-700 dark:text-amber-300" role="alert">
+            {topicError}
+          </p>
+        )}
+        {topicResult && topicResult.repos.length === 0 && (
+          <p className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">{t("topic.empty", locale)}</p>
+        )}
+        {topicResult && topicResult.repos.length > 0 && (
+          <ul className="space-y-2">
+            {topicResult.repos.map((r) => (
+              <li key={r.fullName}>
+                <a
+                  href={r.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-lg border border-zinc-200 p-3 transition-colors hover:border-zinc-400 hover:bg-zinc-50 dark:border-zinc-800 dark:hover:border-zinc-600 dark:hover:bg-zinc-900/50"
+                >
+                  <div className="truncate text-sm font-semibold">
+                    <span className="text-zinc-500 dark:text-zinc-400">{r.owner}/</span>
+                    <span className="text-zinc-900 dark:text-white">{r.name}</span>
+                  </div>
+                  {r.description && <p className="mt-0.5 line-clamp-2 text-xs text-zinc-600 dark:text-zinc-400">{r.description}</p>}
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-zinc-500">
+                    {r.language && <span>{r.language}</span>}
+                    <span>★ {r.totalStars.toLocaleString()}</span>
+                    {r.details && r.details.topics.length > 1 && (
+                      <span className="text-zinc-400">{r.details.topics.filter((x) => x !== activeTopic).slice(0, 3).map((x) => `#${x}`).join(" ")}</span>
+                    )}
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    );
+  }
+
   if (!current) {
     return (
       <div className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">
