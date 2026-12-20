@@ -1,0 +1,18 @@
+{
+  "fullName": "keiyoushi/extensions-source",
+  "fetchedAt": "2026-12-20T06:18:24.364Z",
+  "topics": [
+    "android",
+    "hacktoberfest",
+    "kotlin",
+    "mihon",
+    "tachiyomi"
+  ],
+  "openIssues": 134,
+  "homepage": "https://keiyoushi.github.io/",
+  "license": "Apache-2.0",
+  "createdAt": "2024-01-08T22:47:46Z",
+  "pushedAt": "2026-12-20T01:01:48Z",
+  "readmeExcerpt": "Please give the repo a :star:\n\nIf you are new to repository/extensions, please read the Keiyoushi Getting Started guide first.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/113362897?v=4"
+}

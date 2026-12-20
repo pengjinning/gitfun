@@ -1,0 +1,32 @@
+{
+  "fullName": "1N3/Sn1per",
+  "fetchedAt": "2026-12-20T06:18:15.772Z",
+  "topics": [
+    "attack-surface",
+    "attack-surface-management",
+    "attacksurface",
+    "bugbounty-platform",
+    "cybersecurity",
+    "hacking",
+    "hacking-tools",
+    "osint-framework",
+    "osint-tool",
+    "penetration-testing",
+    "pentest-scripts",
+    "pentest-tool",
+    "pentest-tools",
+    "pentesting",
+    "pentesting-tools",
+    "security",
+    "security-tools",
+    "sn1per",
+    "sn1per-professional"
+  ],
+  "openIssues": 9,
+  "homepage": "https://sn1persecurity.com",
+  "license": null,
+  "createdAt": "2015-09-06T15:47:38Z",
+  "pushedAt": "2026-11-23T23:32:11Z",
+  "readmeExcerpt": "[Products] [Attack Surface Management] [About Sn1per] [News] [Contact] [Demo] [Pricing] [Shop]\n\nRecon, scanning, exploitation, and reporting in a single workspace - whether you're a solo pentester or a global SOC.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7894221?v=4"
+}

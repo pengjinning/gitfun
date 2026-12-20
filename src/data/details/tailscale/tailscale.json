@@ -1,0 +1,19 @@
+{
+  "fullName": "tailscale/tailscale",
+  "fetchedAt": "2026-12-20T06:20:02.058Z",
+  "topics": [
+    "2fa",
+    "oauth",
+    "sso",
+    "tailscale",
+    "vpn",
+    "wireguard"
+  ],
+  "openIssues": 4843,
+  "homepage": "https://tailscale.com",
+  "license": "BSD-3-Clause",
+  "createdAt": "2020-01-31T22:00:03Z",
+  "pushedAt": "2026-12-19T01:25:33Z",
+  "readmeExcerpt": "https://tailscale.com\n\nPrivate WireGuard® networks made easy",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4"
+}

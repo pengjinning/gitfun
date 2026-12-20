@@ -1,0 +1,19 @@
+{
+  "fullName": "recloudstream/cloudstream",
+  "fetchedAt": "2026-12-20T06:20:45.135Z",
+  "topics": [
+    "android",
+    "good-first-issue",
+    "home-theater",
+    "media-center",
+    "multimedia",
+    "video-streaming"
+  ],
+  "openIssues": 625,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2022-08-04T08:42:38Z",
+  "pushedAt": "2026-12-19T15:44:08Z",
+  "readmeExcerpt": "⚠️ Warning: By default, this app doesn't provide any video sources; you have to install extensions to add functionality to the app.\n\nCloudStream is a media center that prioritizes and emphasizes complete freedom and flexibility for users and developers.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/110591699?v=4"
+}

@@ -1,0 +1,28 @@
+{
+  "fullName": "microsoft/playwright",
+  "fetchedAt": "2026-12-20T06:19:42.956Z",
+  "topics": [
+    "automation",
+    "chrome",
+    "chromium",
+    "e2e-testing",
+    "electron",
+    "end-to-end-testing",
+    "firefox",
+    "javascript",
+    "playwright",
+    "test",
+    "test-automation",
+    "testing",
+    "testing-tools",
+    "web",
+    "webkit"
+  ],
+  "openIssues": 34,
+  "homepage": "https://playwright.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2019-11-15T18:32:42Z",
+  "pushedAt": "2026-12-20T05:18:38Z",
+  "readmeExcerpt": "Documentation API reference\n\nPlaywright is a framework for web automation and testing. It drives Chromium, Firefox, and WebKit with a single API — in your tests, in your scripts, and as a tool for AI agents.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
+}

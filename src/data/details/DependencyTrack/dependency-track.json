@@ -1,0 +1,32 @@
+{
+  "fullName": "DependencyTrack/dependency-track",
+  "fetchedAt": "2026-12-20T06:17:52.455Z",
+  "topics": [
+    "appsec",
+    "bill-of-materials",
+    "bom",
+    "component-analysis",
+    "cyclonedx",
+    "devsecops",
+    "nvd",
+    "ossindex",
+    "owasp",
+    "package-url",
+    "purl",
+    "sbom",
+    "sca",
+    "security",
+    "security-automation",
+    "software-composition-analysis",
+    "software-security",
+    "vulnerabilities",
+    "vulnerability-detection"
+  ],
+  "openIssues": 937,
+  "homepage": "https://dependencytrack.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2013-07-16T19:16:43Z",
+  "pushedAt": "2026-12-19T17:04:55Z",
+  "readmeExcerpt": "Looking for Dependency-Track v4? v4 reached end-of-life in December 2026, and no longer receives updates, including security fixes. v4 source code remains available on the 4.14.x branch. Migrating from v4 to v5? See V5MIGRATION.md.\n\nto get a local instance running with Docker Compose in a few minutes.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/40258585?v=4"
+}

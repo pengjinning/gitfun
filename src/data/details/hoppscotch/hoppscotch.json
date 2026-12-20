@@ -1,0 +1,31 @@
+{
+  "fullName": "hoppscotch/hoppscotch",
+  "fetchedAt": "2026-12-20T06:17:19.257Z",
+  "topics": [
+    "api",
+    "api-client",
+    "api-rest",
+    "api-testing",
+    "developer-tools",
+    "graphql",
+    "http",
+    "http-client",
+    "pwa",
+    "rest",
+    "rest-api",
+    "spa",
+    "testing",
+    "testing-tools",
+    "tools",
+    "vue",
+    "vuejs",
+    "websocket"
+  ],
+  "openIssues": 986,
+  "homepage": "https://hoppscotch.io",
+  "license": "MIT",
+  "createdAt": "2019-08-21T13:15:24Z",
+  "pushedAt": "2026-12-14T13:53:22Z",
+  "readmeExcerpt": "We highly recommend you take a look at the Hoppscotch Documentation to learn more about the app.\n\n❤️ Lightweight: Crafted with minimalistic UI design.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/56705483?v=4"
+}

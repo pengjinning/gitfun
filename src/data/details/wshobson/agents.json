@@ -1,0 +1,33 @@
+{
+  "fullName": "wshobson/agents",
+  "fetchedAt": "2026-12-20T06:18:45.110Z",
+  "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "anthropic",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "cursor-rules",
+    "github-copilot",
+    "mcp",
+    "multi-agent",
+    "opencode",
+    "pi-coding-agent",
+    "subagents"
+  ],
+  "openIssues": 21,
+  "homepage": "https://sethhobson.com",
+  "license": "MIT",
+  "createdAt": "2025-07-24T23:28:14Z",
+  "pushedAt": "2026-12-14T17:34:46Z",
+  "readmeExcerpt": "New: A deterministic judge scored the Verified versions of two workflows. See the scorecards or join the agents Verified waitlist. Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.\n\nUse one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. A harness is the coding tool that loads and runs the components.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/553618?v=4"
+}

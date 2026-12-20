@@ -1,0 +1,20 @@
+{
+  "fullName": "p-e-w/heretic",
+  "fetchedAt": "2026-12-20T06:17:28.882Z",
+  "topics": [
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm",
+    "transformer"
+  ],
+  "openIssues": 70,
+  "homepage": "https://heretic-project.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2025-09-21T05:46:16Z",
+  "pushedAt": "2026-11-28T10:32:25Z",
+  "readmeExcerpt": "&nbsp;&nbsp;&nbsp;&nbsp;\n\nModify any LLM that you can run on your hardware[^1]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2702526?v=4"
+}

@@ -1,0 +1,15 @@
+{
+  "fullName": "jeequan/jeepay",
+  "fetchedAt": "2026-12-20T06:17:50.378Z",
+  "topics": [
+    "jeepay",
+    "xxpay"
+  ],
+  "openIssues": 56,
+  "homepage": "https://www.jeequan.com",
+  "license": "LGPL-3.0",
+  "createdAt": "2017-08-12T02:40:32Z",
+  "pushedAt": "2026-11-13T00:23:59Z",
+  "readmeExcerpt": "Jeepay 是一套面向互联网企业的开源支付系统，支持 普通商户模式 / 多渠道服务商模式 / 聚合码支付 / 多商户多应用接入。已对接微信支付、支付宝、云闪付等主流渠道。\n\n后端 Spring Boot 3.3.7 + JDK 17 + Spring Security，前端 Ant Design Vue，MQ 支持 RocketMQ / ActiveMQ / RabbitMQ。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4647835?v=4"
+}

@@ -1,0 +1,12 @@
+{
+  "fullName": "google-labs-code/stitch-skills",
+  "fetchedAt": "2026-12-20T06:19:37.619Z",
+  "topics": [],
+  "openIssues": 22,
+  "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+  "license": "Apache-2.0",
+  "createdAt": "2026-01-16T17:17:17Z",
+  "pushedAt": "2026-12-16T22:04:54Z",
+  "readmeExcerpt": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.\n\nThese skills require the Stitch MCP server (https://stitch.googleapis.com/mcp).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/161364575?v=4"
+}

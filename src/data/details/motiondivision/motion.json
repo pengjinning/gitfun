@@ -1,0 +1,19 @@
+{
+  "fullName": "motiondivision/motion",
+  "fetchedAt": "2026-12-20T06:19:44.492Z",
+  "topics": [
+    "animation",
+    "animation-js",
+    "motion",
+    "react",
+    "reactanimations",
+    "spring"
+  ],
+  "openIssues": 16,
+  "homepage": "https://motion.dev",
+  "license": "MIT",
+  "createdAt": "2018-11-16T09:48:38Z",
+  "pushedAt": "2026-12-15T11:20:14Z",
+  "readmeExcerpt": "for JavaScript, React and Vue\n\nReact / JavaScript npm install motion",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/84441432?v=4"
+}

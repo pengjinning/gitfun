@@ -1,0 +1,12 @@
+{
+  "fullName": "tashfeenahmed/freellmapi",
+  "fetchedAt": "2026-12-20T06:19:46.011Z",
+  "topics": [],
+  "openIssues": 73,
+  "homepage": "https://freellmapi.co",
+  "license": "MIT",
+  "createdAt": "2026-04-21T13:38:59Z",
+  "pushedAt": "2026-12-19T23:22:55Z",
+  "readmeExcerpt": "Guides: Install & deploy · API reference · Clients & coding agents · Prompt compression · Architecture & internals · Documentation index · Contributor guide\n\nEvery serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own each tier is a toy. Stacked together, they add up to roughly 10.1 billion tokens per month of working inference capacity, across 736 model families / 1,313 provider endpoints from small-and-fast to reasonably capable.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9307356?v=4"
+}

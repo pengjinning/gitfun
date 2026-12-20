@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 353115,
-      "forks": 29931,
+      "totalStars": 353229,
+      "forks": 29940,
       "starsToday": 7742,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27420,
+      "totalStars": 27424,
       "forks": 3143,
       "starsToday": 230,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 176943,
+      "totalStars": 176959,
       "forks": 28938,
       "starsToday": 2704,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30379,
+      "totalStars": 30381,
       "forks": 2991,
       "starsToday": 94,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 9738,
+      "totalStars": 9740,
       "forks": 2919,
       "starsToday": 180,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3611,
+      "totalStars": 3616,
       "forks": 358,
       "starsToday": 214,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2195,
+      "totalStars": 2196,
       "forks": 248,
       "starsToday": 42,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17628,
+      "totalStars": 17632,
       "forks": 4649,
       "starsToday": 75,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2596,
+      "totalStars": 2597,
       "forks": 1453,
       "starsToday": 66,
       "rank": 9
@@ -142,7 +142,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3333,
+      "totalStars": 3334,
       "forks": 284,
       "starsToday": 68,
       "rank": 11
@@ -156,7 +156,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 22706,
-      "forks": 5566,
+      "forks": 5567,
       "starsToday": 79,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 10464,
-      "forks": 3320,
+      "forks": 3319,
       "starsToday": 36,
       "rank": 13
     },
@@ -194,7 +194,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 12927,
+      "totalStars": 12948,
       "forks": 428,
       "starsToday": 1203,
       "rank": 15

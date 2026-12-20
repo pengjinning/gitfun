@@ -1,0 +1,23 @@
+{
+  "fullName": "man-group/ArcticDB",
+  "fetchedAt": "2026-12-20T06:19:09.168Z",
+  "topics": [
+    "big-data",
+    "data",
+    "data-analysis",
+    "data-science",
+    "database",
+    "dataframe",
+    "pandas",
+    "quantitative-analysis",
+    "quantitative-finance",
+    "quantitative-trading"
+  ],
+  "openIssues": 394,
+  "homepage": "http://arcticdb.io",
+  "license": null,
+  "createdAt": "2022-11-11T09:09:46Z",
+  "pushedAt": "2026-12-19T22:04:53Z",
+  "readmeExcerpt": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem. Launched in March 2023, it is the successor to Arctic.\n\nUse of ArcticDB in production (including business or commercial environments) or for a Database Service requires a paid for license from ArcticDB Limited . Please contact info@arcticdb.io for further details.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5859004?v=4"
+}

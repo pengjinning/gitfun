@@ -1,0 +1,28 @@
+{
+  "fullName": "is-a-dev/register",
+  "fetchedAt": "2026-12-20T06:18:40.571Z",
+  "topics": [
+    "cloudflare",
+    "dev",
+    "developer",
+    "dns",
+    "domain",
+    "foss",
+    "free",
+    "free-domain",
+    "free-for-dev",
+    "free-for-developers",
+    "github-pages",
+    "oss",
+    "subdomain",
+    "vercel",
+    "website"
+  ],
+  "openIssues": 519,
+  "homepage": "https://is-a.dev",
+  "license": "MIT",
+  "createdAt": "2020-10-04T20:05:28Z",
+  "pushedAt": "2026-12-20T00:24:42Z",
+  "readmeExcerpt": "Please join our Discord server for announcements, service updates, and downtime notifications regarding the service.\n\nOnly critical announcements are posted on GitHub, everything else is posted on our Discord server.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72358814?v=4"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "pingdotgg/t3code",
+  "fetchedAt": "2026-12-20T06:19:37.062Z",
+  "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "code",
+    "vibe-coding"
+  ],
+  "openIssues": 5374,
+  "homepage": "https://t3.codes",
+  "license": "MIT",
+  "createdAt": "2026-02-08T23:46:22Z",
+  "pushedAt": "2026-12-20T06:18:31Z",
+  "readmeExcerpt": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP agent. If an agent is set up on your computer, T3 Code can control it.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4"
+}

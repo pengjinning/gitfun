@@ -1,0 +1,19 @@
+{
+  "fullName": "Neet-Nestor/Telegram-Media-Downloader",
+  "fetchedAt": "2026-12-20T06:17:23.732Z",
+  "topics": [
+    "greasyfork",
+    "greasymonkey",
+    "greasymonkey-userscript",
+    "javascript",
+    "telegram",
+    "userscript"
+  ],
+  "openIssues": 76,
+  "homepage": "https://greasyfork.org/scripts/446342-telegram-media-downloader",
+  "license": "GPL-3.0",
+  "createdAt": "2022-06-11T06:20:37Z",
+  "pushedAt": "2026-10-19T17:01:35Z",
+  "readmeExcerpt": "This user script unlocks and enables download of images, GIFs, audios, and videos in Telegram webapps from chats, stories, and even private channels where downloading is disabled or restricted.\n\nWhat are user scripts? User scripts put you in control of your browsing experience. Once installed, they automatically make the sites you visit better by adding features, making them easier to use, or taking out the annoying bits. The user scripts on Greasy Fork were written by other users and posted to share with the world. They're free to install and easy to use.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/23090573?v=4"
+}

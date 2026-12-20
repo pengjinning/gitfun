@@ -1,0 +1,33 @@
+{
+  "fullName": "Javis603/token-monitor",
+  "fetchedAt": "2026-12-20T06:17:24.225Z",
+  "topics": [
+    "ai",
+    "ai-tools",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "hermes-agent",
+    "linux",
+    "llm",
+    "local-first",
+    "macos",
+    "openclaw",
+    "opencode",
+    "self-hosted",
+    "token-tracker",
+    "token-usage",
+    "windows"
+  ],
+  "openIssues": 170,
+  "homepage": "http://javis-ai.com/token-monitor/",
+  "license": "MIT",
+  "createdAt": "2026-05-19T09:33:54Z",
+  "pushedAt": "2026-12-20T02:13:08Z",
+  "readmeExcerpt": "What is Token Monitor?\n\nA desktop app that shows live token usage and AI Tool Limits across 57+ AI coding tools — Claude Code, Codex, Cursor, GitHub Copilot, Cherry Studio, and more — with real-time multi-device sync, historical usage trends, and breakdowns by tool, device, model, session, or project. It lives wherever you look: the main window, the MacBook notch, the menu bar or system tray, the edge of the screen, a floating bubble, and native macOS widgets.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/81982673?v=4"
+}

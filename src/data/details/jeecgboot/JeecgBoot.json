@@ -1,0 +1,33 @@
+{
+  "fullName": "jeecgboot/JeecgBoot",
+  "fetchedAt": "2026-12-20T06:17:49.888Z",
+  "topics": [
+    "activiti",
+    "agent",
+    "ai",
+    "antd",
+    "claude-code",
+    "cli",
+    "codegenerator",
+    "codex",
+    "flowable",
+    "langchain4j",
+    "llm",
+    "low-code",
+    "mcp",
+    "mybatis-plus",
+    "rag",
+    "skills",
+    "spring-ai",
+    "springboot",
+    "springcloud",
+    "vue3"
+  ],
+  "openIssues": 20,
+  "homepage": "https://jeecg.com",
+  "license": "Apache-2.0",
+  "createdAt": "2018-11-26T10:40:00Z",
+  "pushedAt": "2026-12-02T12:09:14Z",
+  "readmeExcerpt": "JeecgBoot 免费开源的 AI 低代码平台\n\n当前最新版本： 3.9.6（2026-11-05）",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/86360035?v=4"
+}

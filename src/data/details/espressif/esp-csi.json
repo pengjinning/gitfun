@@ -1,0 +1,12 @@
+{
+  "fullName": "espressif/esp-csi",
+  "fetchedAt": "2026-12-20T06:18:15.307Z",
+  "topics": [],
+  "openIssues": 101,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2021-02-20T03:01:53Z",
+  "pushedAt": "2026-04-22T08:07:36Z",
+  "readmeExcerpt": "Channel State Information (CSI) is an important parameter that describes the characteristics of a wireless channel, including indicators such as signal amplitude, phase, and signal delay. In Wi-Fi communication, CSI is used to measure the state of the wireless network channel. By analyzing and studying changes in CSI, one can infer physical environmental changes that cause channel state changes, achieving non-contact intelligent sensing. CSI is very sensitive to environmental changes. It can sense not only large movements such as people or animals walking and running but also subtle actions in a static environment, such as breathing and chewing. These capabilities make CSI widely applicable…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9460735?v=4"
+}

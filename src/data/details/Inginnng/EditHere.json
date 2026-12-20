@@ -1,0 +1,12 @@
+{
+  "fullName": "Inginnng/EditHere",
+  "fetchedAt": "2026-12-20T06:17:57.003Z",
+  "topics": [],
+  "openIssues": 15,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-09-11T10:47:27Z",
+  "pushedAt": "2026-12-19T09:58:38Z",
+  "readmeExcerpt": "0.13 系列重点：项目组图 + AI 解析 项目组图：最多 64 页集中评审，支持逐页批注与整组意见；AI 修改后只替换有变化的截图，继续在同一组图中复审。 AI 解析（桌面预览功能）：把截图、批注与布局调整整理成可编辑的纯文本修改清单，核对后交给目标 AI。\n\nAI 已经生成了能运行的界面，细节却还差一点：按钮的位置不对、几张卡片不够协调、第三秒的字幕挡住了人物。你一眼能看出的问题，常常要用一大段文字解释；页面一多，截图和意见又散在聊天记录里。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/96120304?v=4"
+}

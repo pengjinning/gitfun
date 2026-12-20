@@ -1,0 +1,33 @@
+{
+  "fullName": "paperclipai/paperclip",
+  "fetchedAt": "2026-12-20T06:18:38.163Z",
+  "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering",
+    "ai-governance",
+    "ai-tools",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "hermes",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "openclaw",
+    "project-management",
+    "workflow-automation"
+  ],
+  "openIssues": 6937,
+  "homepage": "https://paperclip.ing",
+  "license": "MIT",
+  "createdAt": "2026-03-02T15:01:51Z",
+  "pushedAt": "2026-12-20T06:15:08Z",
+  "readmeExcerpt": "Open-source orchestration for teams of AI agents.\n\nIf OpenClaw is an employee, Paperclip is the company.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4"
+}

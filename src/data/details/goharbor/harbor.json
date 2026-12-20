@@ -1,0 +1,25 @@
+{
+  "fullName": "goharbor/harbor",
+  "fetchedAt": "2026-12-20T06:20:06.133Z",
+  "topics": [
+    "cloud-native",
+    "cncf",
+    "cncf-project",
+    "container",
+    "container-management",
+    "container-registry",
+    "containers",
+    "docker",
+    "hacktoberfest",
+    "helm",
+    "kubernetes",
+    "registry"
+  ],
+  "openIssues": 1127,
+  "homepage": "https://goharbor.io",
+  "license": "Apache-2.0",
+  "createdAt": "2016-01-28T21:10:28Z",
+  "pushedAt": "2026-12-18T11:16:12Z",
+  "readmeExcerpt": "Community Meeting The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting schedule.\n\nNote: The main branch may be in an unstable or even broken state during development. Please use releases instead of the main branch in order to get a stable set of binaries.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/40275816?v=4"
+}

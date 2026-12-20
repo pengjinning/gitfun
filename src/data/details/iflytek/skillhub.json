@@ -1,0 +1,32 @@
+{
+  "fullName": "iflytek/skillhub",
+  "fetchedAt": "2026-12-20T06:17:49.321Z",
+  "topics": [
+    "agent-framework",
+    "ai-agent",
+    "ai-governance",
+    "ai-infrastructure",
+    "ai-orchestration",
+    "audit-log",
+    "dsh-plugin",
+    "enterprise-ai",
+    "iflytek-astron",
+    "openclaw",
+    "openclaw-skills",
+    "rbac",
+    "skill",
+    "skill-hub",
+    "skill-management",
+    "skill-manager",
+    "skill-registry",
+    "skills",
+    "version-control"
+  ],
+  "openIssues": 22,
+  "homepage": "https://skill.xfyun.cn",
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-11T12:17:05Z",
+  "pushedAt": "2026-12-19T02:50:34Z",
+  "readmeExcerpt": "SkillHub is a self-hosted platform that gives teams a private, governed place to share agent skills. Publish a skill package, push it to a namespace, and let others find it through search or install it via CLI. Built for on-premise deployment behind your firewall, with the same polish you'd expect from a public registry.\n\n⭐ If SkillHub fits your team, star the repo to help other teams find it, and Watch → Custom → Releases to get notified when a new version ships.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26786495?v=4"
+}

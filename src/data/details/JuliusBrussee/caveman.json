@@ -1,0 +1,23 @@
+{
+  "fullName": "JuliusBrussee/caveman",
+  "fetchedAt": "2026-12-20T06:17:40.143Z",
+  "topics": [
+    "ai",
+    "anthropic",
+    "caveman",
+    "claude",
+    "claude-code",
+    "llm",
+    "meme",
+    "prompt-engineering",
+    "skill",
+    "tokens"
+  ],
+  "openIssues": 193,
+  "homepage": "https://docs.caveman.so/caveman",
+  "license": "Apache-2.0",
+  "createdAt": "2026-04-04T10:03:00Z",
+  "pushedAt": "2026-12-16T05:14:27Z",
+  "readmeExcerpt": "Same fix. 63 token become 20. Brain still big.\n\nSkill Same answer Tokens /caveman New object ref each render, so React re-renders. Wrap the prop in useMemo. 20 /ultracave Inline object prop, new ref, re-render. useMemo. 14 /megacave 新參照致重繪。useMemo。 13",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/104168679?v=4"
+}

@@ -1,0 +1,24 @@
+{
+  "fullName": "QuantumNous/new-api",
+  "fetchedAt": "2026-12-20T06:17:43.227Z",
+  "topics": [
+    "ai-gateway",
+    "api-management",
+    "claude",
+    "deepseek",
+    "gemini",
+    "llm-gateway",
+    "model-routing",
+    "newapi",
+    "openai",
+    "rerank",
+    "self-hosted"
+  ],
+  "openIssues": 1289,
+  "homepage": "https://www.newapi.ai",
+  "license": "AGPL-3.0",
+  "createdAt": "2023-11-10T19:33:36Z",
+  "pushedAt": "2026-12-19T05:27:52Z",
+  "readmeExcerpt": "📝 Project Description\n\nNew API is a self-hosted AI gateway for applications, agents, and teams. Connect upstream model services, expose a consistent API to your clients, and manage routing, access, usage, and costs in one place.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/205075698?v=4"
+}

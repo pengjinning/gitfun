@@ -1,0 +1,18 @@
+{
+  "fullName": "garrytan/gstack",
+  "fetchedAt": "2026-12-20T06:18:36.984Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
+  "openIssues": 70,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-03-11T21:22:45Z",
+  "pushedAt": "2026-12-20T06:15:27Z",
+  "readmeExcerpt": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose.\n\nInside Claude Code, Codex CLI ($ mentions), and other coding agents, gstack gives you slash-command roles: /office-hours pushes back on your idea, /review catches production bugs in your diff, /qa tests in a real browser, and /gstack-ship runs the review panel, tests, and opens the PR.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4"
+}

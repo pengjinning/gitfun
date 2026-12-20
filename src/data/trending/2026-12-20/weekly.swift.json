@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19034,
-      "forks": 1328,
+      "totalStars": 19047,
+      "forks": 1329,
       "starsToday": 1295,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121336,
-      "forks": 11522,
+      "totalStars": 121347,
+      "forks": 11529,
       "starsToday": 554,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 14986,
-      "forks": 754,
+      "totalStars": 15050,
+      "forks": 758,
       "starsToday": 469,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 5644,
-      "forks": 432,
+      "forks": 433,
       "starsToday": 41,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7077,
-      "forks": 553,
+      "totalStars": 7079,
+      "forks": 554,
       "starsToday": 207,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37392,
+      "totalStars": 37393,
       "forks": 5913,
       "starsToday": 89,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7415,
+      "totalStars": 7420,
       "forks": 1061,
       "starsToday": 71,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13253,
-      "forks": 1555,
+      "totalStars": 13257,
+      "forks": 1556,
       "starsToday": 90,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2306,
+      "totalStars": 2307,
       "forks": 303,
       "starsToday": 109,
       "rank": 9
@@ -142,8 +142,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9663,
-      "forks": 3586,
+      "totalStars": 9666,
+      "forks": 3588,
       "starsToday": 42,
       "rank": 11
     }

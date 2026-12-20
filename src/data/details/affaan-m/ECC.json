@@ -1,0 +1,21 @@
+{
+  "fullName": "affaan-m/ECC",
+  "fetchedAt": "2026-12-20T06:19:48.480Z",
+  "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+  ],
+  "openIssues": 206,
+  "homepage": "https://ecc.tools",
+  "license": "MIT",
+  "createdAt": "2026-01-18T00:51:51Z",
+  "pushedAt": "2026-12-19T10:14:38Z",
+  "readmeExcerpt": "Official sources only. Install ECC only from verified channels: the GitHub repository github.com/affaan-m/ECC, the npm packages ecc-universal and ecc-agentshield, the GitHub App, the plugin slug ecc@ecc, and the project website ecc.tools. Third-party re-uploads and unofficial mirrors are not maintained or reviewed by the project and may contain malware.\n\nInstall with Claude Code",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4"
+}

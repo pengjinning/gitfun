@@ -1,0 +1,33 @@
+{
+  "fullName": "tt-a1i/archify",
+  "fetchedAt": "2026-12-20T06:18:38.610Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis",
+    "codex",
+    "coding-agents",
+    "deepseek-harness",
+    "developer-tools",
+    "diagrams",
+    "diagrams-as-code",
+    "dsh-plugin",
+    "flowchart",
+    "llm",
+    "mermaid",
+    "opencode",
+    "software-architecture",
+    "system-design",
+    "visualization"
+  ],
+  "openIssues": 409,
+  "homepage": "https://archify.si",
+  "license": "Apache-2.0",
+  "createdAt": "2026-04-15T05:27:37Z",
+  "pushedAt": "2026-12-20T04:47:06Z",
+  "readmeExcerpt": "Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.\n\nSee Archify in action",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4"
+}

@@ -1,0 +1,29 @@
+{
+  "fullName": "elementalsouls/Claude-BugHunter",
+  "fetchedAt": "2026-12-20T06:19:35.585Z",
+  "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "ethical-hacking",
+    "hackerone",
+    "offensive-security",
+    "pentesting",
+    "red-team",
+    "security-tools",
+    "web-security"
+  ],
+  "openIssues": 22,
+  "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+  "license": "MIT",
+  "createdAt": "2026-05-05T11:22:32Z",
+  "pushedAt": "2026-12-20T04:28:36Z",
+  "readmeExcerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 87 skills · 17 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).\n\nBuilt by Sachin Sharma — Bug Hunting & GenAI Security Research.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49252733?v=4"
+}

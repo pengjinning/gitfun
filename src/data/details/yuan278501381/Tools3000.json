@@ -1,0 +1,33 @@
+{
+  "fullName": "yuan278501381/Tools3000",
+  "fetchedAt": "2026-12-20T06:19:08.134Z",
+  "topics": [
+    "clipboard-manager",
+    "cpp",
+    "file-search",
+    "gpui",
+    "image-viewer",
+    "launcher",
+    "mcp-server",
+    "mouse-gestures",
+    "ocr",
+    "powertoys",
+    "productivity",
+    "quicklook",
+    "rust",
+    "screen-recorder",
+    "screenshot",
+    "text-expander",
+    "translate",
+    "window-manager",
+    "windows",
+    "windows-utilities"
+  ],
+  "openIssues": 69,
+  "homepage": "https://tools3000.org/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-06-19T09:10:22Z",
+  "pushedAt": "2026-12-20T05:57:13Z",
+  "readmeExcerpt": "Tools3000 unifies instant NTFS file/app/command/bookmark/Web search (plus CLI & local AI MCP), full-text document search, native QuickLook preview, persistent clipboard history, native To Do, standalone multi-engine Translator, Super Panel workflows, Text Expander, opt-in Window Manager (SnapZones / Workspaces / Fluent Alt+Tab), Keyboard Remapper, File Dialog jump, zero-resident File Locksmith, panoramic scrolling capture, precision markup & 120Hz pins (with GIF playback), 50-language offline OCR & 1:1 in-place translation, auto-zoom screen Studio, global mouse & rocker gestures, and an optional <2 MB standalone Rust Picasa photo viewer into one cohesive native Windows suite. As of v1.7.0,…\n\nQ…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16939037?v=4"
+}

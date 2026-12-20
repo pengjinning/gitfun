@@ -1,0 +1,32 @@
+{
+  "fullName": "nlohmann/json",
+  "fetchedAt": "2026-12-20T06:20:24.345Z",
+  "topics": [
+    "bson",
+    "cbor",
+    "header-only",
+    "json",
+    "json-diff",
+    "json-merge-patch",
+    "json-parser",
+    "json-patch",
+    "json-pointer",
+    "json-serialization",
+    "messagepack",
+    "msgpack",
+    "rfc-6901",
+    "rfc-6902",
+    "rfc-7049",
+    "rfc-7159",
+    "rfc-8259",
+    "stl-containers",
+    "ubjson"
+  ],
+  "openIssues": 33,
+  "homepage": "https://json.nlohmann.me",
+  "license": "MIT",
+  "createdAt": "2013-07-04T08:47:49Z",
+  "pushedAt": "2026-12-19T11:59:59Z",
+  "readmeExcerpt": "There are myriads of JSON libraries out there, and each may even have its reason to exist. Our class had these design goals:\n\nIntuitive syntax. In languages such as Python, JSON feels like a first-class data type. We used all the operator magic of modern C++ to achieve the same feeling in your code. Check out the examples below and you'll know what I mean.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/159488?v=4"
+}

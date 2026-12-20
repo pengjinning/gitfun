@@ -1,0 +1,12 @@
+{
+  "fullName": "RikkaApps/Shizuku",
+  "fetchedAt": "2026-12-20T06:19:30.113Z",
+  "topics": [],
+  "openIssues": 602,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2017-05-24T13:53:49Z",
+  "pushedAt": "2025-06-18T04:21:02Z",
+  "readmeExcerpt": "When developing apps that requires root, the most common method is to run some commands in the su shell. For example, there is an app that uses the pm enable/disable command to enable/disable components.\n\nThis method has very big disadvantages:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4"
+}

@@ -1,0 +1,12 @@
+{
+  "fullName": "steelbrain/reims-vgpu",
+  "fetchedAt": "2026-12-20T06:18:49.349Z",
+  "topics": [],
+  "openIssues": 94,
+  "homepage": "https://reims-vgpu.com/",
+  "license": null,
+  "createdAt": "2026-07-26T12:23:35Z",
+  "pushedAt": "2026-12-19T08:06:38Z",
+  "readmeExcerpt": "Beta. reims-vgpu has largely stabilized. We're now working through differences between platforms and GPU drivers, so how well it runs can still depend on your host and its GPU. docs/known-issues.md lists what we know is wrong right now.\n\nreims-vgpu is a virtual GPU for macOS VMs. It gives macOS running in QEMU accelerated graphics, on your GPU's Vulkan driver, on x86-64 and arm64 hosts alike:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4278113?v=4"
+}

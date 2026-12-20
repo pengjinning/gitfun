@@ -1,0 +1,31 @@
+{
+  "fullName": "abhinavxd/libredesk",
+  "fetchedAt": "2026-12-20T06:18:52.446Z",
+  "topics": [
+    "ai-agent",
+    "chat-widget",
+    "customer-service",
+    "customer-success",
+    "customer-support",
+    "customer-support-automation",
+    "golang",
+    "helpcenter",
+    "helpdesk",
+    "intercom",
+    "knowledge-base",
+    "livechat",
+    "omnichannel",
+    "self-hosted",
+    "support",
+    "ticketing-system",
+    "vue",
+    "zendesk"
+  ],
+  "openIssues": 128,
+  "homepage": "https://libredesk.io",
+  "license": "AGPL-3.0",
+  "createdAt": "2024-05-12T12:14:24Z",
+  "pushedAt": "2026-12-19T21:39:17Z",
+  "readmeExcerpt": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.\n\nVisit libredesk.io for more info. Check out the live demo.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48166553?v=4"
+}

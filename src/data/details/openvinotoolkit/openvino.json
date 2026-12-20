@@ -1,0 +1,32 @@
+{
+  "fullName": "openvinotoolkit/openvino",
+  "fetchedAt": "2026-12-20T06:18:02.319Z",
+  "topics": [
+    "ai",
+    "computer-vision",
+    "deep-learning",
+    "deploy-ai",
+    "diffusion-models",
+    "generative-ai",
+    "good-first-issue",
+    "inference",
+    "llm-inference",
+    "natural-language-processing",
+    "nlp",
+    "openvino",
+    "optimize-ai",
+    "performance-boost",
+    "recommendation-system",
+    "speech-recognition",
+    "stable-diffusion",
+    "transformers",
+    "yolo"
+  ],
+  "openIssues": 1517,
+  "homepage": "https://docs.openvino.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2018-10-15T10:54:40Z",
+  "pushedAt": "2026-12-19T19:11:40Z",
+  "readmeExcerpt": "Inference Optimization: Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small language models, and many other common tasks. Flexible Model Support: Use models trained with popular frameworks such as PyTorch, TensorFlow, ONNX, Keras, PaddlePaddle, and JAX/Flax. Directly integrate models built with transformers and diffusers from the Hugging Face Hub using Optimum Intel. Convert and deploy models without original frameworks. Broad Platform Compatibility: Reduce resource demands and efficiently deploy on a range of platforms from edge to cloud. OpenVINO™ supports inference on CPU (x86, ARM), GPU (Intel…\n\nC…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/55443902?v=4"
+}

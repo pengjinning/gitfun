@@ -1,0 +1,26 @@
+{
+  "fullName": "traccar/traccar",
+  "fetchedAt": "2026-12-20T06:20:15.865Z",
+  "topics": [
+    "docker",
+    "fleet-management",
+    "gps",
+    "gps-tracking",
+    "hacktoberfest",
+    "iot",
+    "java",
+    "open-source",
+    "rest-api",
+    "self-hosted",
+    "telematics",
+    "traccar",
+    "vehicle-tracking"
+  ],
+  "openIssues": 409,
+  "homepage": "https://www.traccar.org",
+  "license": "Apache-2.0",
+  "createdAt": "2012-04-16T08:33:49Z",
+  "pushedAt": "2026-12-19T23:00:36Z",
+  "readmeExcerpt": "Traccar is a free, open source GPS tracking platform. This repository contains the Java-based back-end server, which supports more than 200 GPS protocols and 2000+ models of GPS tracking devices out of the box. Traccar works with any major SQL database and provides an easy to use REST API.\n\nTraccar is built for anyone who needs to track vehicles, assets, or people: fleet operators, GPS tracking resellers running their own white-label platform, and individuals tracking their own devices. You can self-host it for free, or use official managed hosting if you'd rather not run a server yourself.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/37892282?v=4"
+}

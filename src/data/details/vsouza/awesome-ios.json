@@ -1,0 +1,26 @@
+{
+  "fullName": "vsouza/awesome-ios",
+  "fetchedAt": "2026-12-20T06:20:37.972Z",
+  "topics": [
+    "apple-swift",
+    "arkit",
+    "awesome",
+    "ios",
+    "ios-animation",
+    "ios-libraries",
+    "objective-c",
+    "objective-c-library",
+    "swift-extensions",
+    "swift-framework",
+    "swift-language",
+    "swift-library",
+    "swift-programming"
+  ],
+  "openIssues": 39,
+  "homepage": "http://awesomeios.dev",
+  "license": "MIT",
+  "createdAt": "2014-07-10T16:03:45Z",
+  "pushedAt": "2026-08-27T19:34:29Z",
+  "readmeExcerpt": "Please see CONTRIBUTING and CODE-OF-CONDUCT for details.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/484656?v=4"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "apple/foundationdb",
+  "fetchedAt": "2026-12-20T06:18:03.874Z",
+  "topics": [
+    "acid",
+    "distributed-database",
+    "foundationdb",
+    "key-value-store",
+    "transactional"
+  ],
+  "openIssues": 976,
+  "homepage": "https://apple.github.io/foundationdb/",
+  "license": "Apache-2.0",
+  "createdAt": "2017-12-14T01:40:42Z",
+  "pushedAt": "2026-12-20T05:45:11Z",
+  "readmeExcerpt": "FoundationDB is a distributed database designed to handle large volumes of structured data across clusters of commodity servers. It organizes data as an ordered key-value store and employs ACID transactions for all operations. It is especially well-suited for read/write workloads, but also has excellent performance for write-intensive workloads. Users interact with the database using API language bindings.\n\nDocumentation can be found online at . The documentation covers details of API usage, background information on design philosophy, and extensive usage examples. Docs are built from the source in this repo.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10639145?v=4"
+}

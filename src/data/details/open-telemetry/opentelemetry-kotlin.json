@@ -1,0 +1,23 @@
+{
+  "fullName": "open-telemetry/opentelemetry-kotlin",
+  "fetchedAt": "2026-12-20T06:18:23.316Z",
+  "topics": [
+    "android",
+    "ios",
+    "javascript",
+    "jvm",
+    "kotlin",
+    "kotlin-android",
+    "kotlin-library",
+    "kotlin-multiplatform",
+    "observability",
+    "opentelemetry"
+  ],
+  "openIssues": 169,
+  "homepage": "https://opentelemetry.io",
+  "license": "Apache-2.0",
+  "createdAt": "2026-01-08T02:21:04Z",
+  "pushedAt": "2026-12-18T17:39:52Z",
+  "readmeExcerpt": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library.\n\nPlease read the docs to get started.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49998002?v=4"
+}

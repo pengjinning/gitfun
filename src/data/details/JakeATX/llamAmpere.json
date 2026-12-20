@@ -1,0 +1,33 @@
+{
+  "fullName": "JakeATX/llamAmpere",
+  "fetchedAt": "2026-12-20T06:17:58.061Z",
+  "topics": [
+    "ampere",
+    "consumer-gpu",
+    "cuda",
+    "ggml",
+    "gguf",
+    "kv-cache-quantization",
+    "llama-cpp",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "long-context",
+    "mtp",
+    "multi-token-prediction",
+    "quantization",
+    "qwen",
+    "qwen3",
+    "rtx-3090",
+    "rtx-3090-ti",
+    "speculative-decoding",
+    "turboquant"
+  ],
+  "openIssues": 11,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-07T14:19:35Z",
+  "pushedAt": "2026-12-19T23:54:26Z",
+  "readmeExcerpt": "llamAmpere is llama.cpp (mainline v1.0) tuned for NVIDIA RTX 30-series (Ampere, sm86) GPUs from 8 GB to 24+ GB. It combines custom Ampere CUDA kernels, our 4-bit SJ-KVaRN KV cache (cutting conversation memory roughly 4× so long chats fit in VRAM), Dynamic Tiered KV host-RAM failover, bounded hot-expert RAM + direct SSD streaming (--moe-ram-mib), native .safetensors directory loading with EXL3-KFC support (ported from spiritbuun/buun-llama-cpp, MIT) alongside native EXL3, one-flag runtime decensoring (--decensor), default direct PCIe P2P transport, and one-flag --preset defaults across Linux, Windows, Docker, vision (--mmproj), and an OpenAI-compatible server.\n\nQuick Glossary: Drafter / MTP…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52750835?v=4"
+}

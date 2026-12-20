@@ -1,0 +1,12 @@
+{
+  "fullName": "shiyu-coder/Kronos",
+  "fetchedAt": "2026-12-20T06:18:28.781Z",
+  "topics": [],
+  "openIssues": 319,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-07-01T02:54:32Z",
+  "pushedAt": "2026-04-13T12:38:49Z",
+  "readmeExcerpt": "Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from over 45 global exchanges.\n\n🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026. 🚩 [2025.08.17] We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65760973?v=4"
+}

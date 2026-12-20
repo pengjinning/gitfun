@@ -1,0 +1,29 @@
+{
+  "fullName": "wondelai/skills",
+  "fetchedAt": "2026-12-20T06:19:18.907Z",
+  "topics": [
+    "agent-skills",
+    "ai-skills",
+    "business",
+    "claude-code",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "claude-code-skills",
+    "claude-plugins",
+    "claude-skills",
+    "code-quality",
+    "frameworks",
+    "marketing",
+    "product-strategy",
+    "skill-md",
+    "skillsmp",
+    "ux"
+  ],
+  "openIssues": 14,
+  "homepage": "https://skills.wondel.ai",
+  "license": "MIT",
+  "createdAt": "2026-01-29T13:54:15Z",
+  "pushedAt": "2026-12-19T17:00:48Z",
+  "readmeExcerpt": "67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents — also packaged as spec-conformant Agent Plugins: 52 expert frameworks from bestselling books and industry style guides, plus 15 metaskills that run them for you. Fourteen are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, or optimize an existing codebase. Each journey asks you the decision questions phase by phase and keeps its state in your project's docs/ folder, so it survives…\n\nVi…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/138923546?v=4"
+}

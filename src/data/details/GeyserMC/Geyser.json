@@ -1,0 +1,31 @@
+{
+  "fullName": "GeyserMC/Geyser",
+  "fetchedAt": "2026-12-20T06:19:04.273Z",
+  "topics": [
+    "bedrock",
+    "bedrock-edition",
+    "bedrock-to-java",
+    "bungee",
+    "fabric",
+    "geyser",
+    "geysermc",
+    "java",
+    "java-edition",
+    "minecraft",
+    "minecraft-bedrock-edition",
+    "packet",
+    "pe",
+    "protocol",
+    "proxy",
+    "spigot",
+    "translator",
+    "velocity"
+  ],
+  "openIssues": 364,
+  "homepage": "https://geysermc.org",
+  "license": "MIT",
+  "createdAt": "2019-07-08T17:23:17Z",
+  "pushedAt": "2026-12-20T03:09:27Z",
+  "readmeExcerpt": "Geyser is a bridge between Minecraft: Bedrock Edition and Minecraft: Java Edition, closing the gap from those wanting to play true cross-platform.\n\nGeyser is an Open Collaboration project.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52673035?v=4"
+}

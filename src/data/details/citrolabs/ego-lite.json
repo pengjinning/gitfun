@@ -1,0 +1,23 @@
+{
+  "fullName": "citrolabs/ego-lite",
+  "fetchedAt": "2026-12-20T06:19:48.038Z",
+  "topics": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "browser",
+    "browser-automation",
+    "claude-code",
+    "codex",
+    "hermes-agent",
+    "skills",
+    "skills-sh"
+  ],
+  "openIssues": 419,
+  "homepage": "https://lite.ego.app",
+  "license": "MIT",
+  "createdAt": "2026-04-16T12:51:09Z",
+  "pushedAt": "2026-12-20T04:22:37Z",
+  "readmeExcerpt": "ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside the same browser, while you keep browsing in yours, so no agent ever takes the browser away from you. And the automation itself finishes faster, on fewer tokens.\n\nExisting tools like browser-use and agent-browser are a bridge to the browser, not a browser of their own: they need a separate one to drive, your browser data rarely carries over intact, the connection is unstable, and you and the agent end up fighting over control of the browser. ego lite is one browser designed from the start for the two of you to share. No extra setup, and the…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/234319236?v=4"
+}

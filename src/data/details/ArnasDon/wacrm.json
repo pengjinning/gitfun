@@ -1,0 +1,29 @@
+{
+  "fullName": "ArnasDon/wacrm",
+  "fetchedAt": "2026-12-20T06:18:34.410Z",
+  "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "team-inbox",
+    "typescript",
+    "whatsapp",
+    "whatsapp-business-api",
+    "whatsapp-cloud-api",
+    "whatsapp-crm"
+  ],
+  "openIssues": 35,
+  "homepage": "https://fabulacrm.tech",
+  "license": "MIT",
+  "createdAt": "2026-04-16T14:04:40Z",
+  "pushedAt": "2026-12-16T14:40:41Z",
+  "readmeExcerpt": "Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it.\n\nThis repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at (Fabula CRM, formerly wacrm.tech).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/61235555?v=4"
+}

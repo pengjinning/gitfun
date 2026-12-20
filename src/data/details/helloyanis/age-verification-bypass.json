@@ -1,0 +1,18 @@
+{
+  "fullName": "helloyanis/age-verification-bypass",
+  "fetchedAt": "2026-12-20T06:17:25.397Z",
+  "topics": [
+    "age-verification",
+    "ageverif",
+    "bypasser",
+    "firefox-addon",
+    "webextension"
+  ],
+  "openIssues": 25,
+  "homepage": "https://addons.mozilla.org/addon/age-verification-bypass?utm_source=github_about_link",
+  "license": "MIT",
+  "createdAt": "2026-06-23T12:57:58Z",
+  "pushedAt": "2026-12-19T10:03:34Z",
+  "readmeExcerpt": "The extension is currently de-listed from AMO (the add-ons store)! Please check this post for why this happened. To install the extension on PC, For Firefox Android, this will not install it but download a file. Follow these steps, section Install add-on from file on Android with the .xpi file linked above.\n\nDownload the extension on Firefox, or the releases page. It will only work on Firefox and Firefox-based browsers, like Tor or Librewolf. It will NOT work on Chrome, even if you sideload it.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/40769776?v=4"
+}

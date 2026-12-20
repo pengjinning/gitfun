@@ -1,0 +1,12 @@
+{
+  "fullName": "php/php-src",
+  "fetchedAt": "2026-12-20T06:18:04.395Z",
+  "topics": [],
+  "openIssues": 2507,
+  "homepage": "https://www.php.net",
+  "license": "BSD-3-Clause",
+  "createdAt": "2011-06-16T01:52:25Z",
+  "pushedAt": "2026-12-20T05:53:14Z",
+  "readmeExcerpt": "PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world.\n\n(SPDX-License-Identifier: BSD-3-Clause).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25158?v=4"
+}

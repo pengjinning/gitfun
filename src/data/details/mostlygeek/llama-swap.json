@@ -1,0 +1,19 @@
+{
+  "fullName": "mostlygeek/llama-swap",
+  "fetchedAt": "2026-12-20T06:18:59.182Z",
+  "topics": [
+    "ai",
+    "golang",
+    "llama",
+    "llm",
+    "localllama",
+    "localllm"
+  ],
+  "openIssues": 132,
+  "homepage": "https://llama-swap.ai",
+  "license": "MIT",
+  "createdAt": "2024-10-04T04:06:01Z",
+  "pushedAt": "2026-12-20T02:50:04Z",
+  "readmeExcerpt": "Run multiple generative AI models on your machine and hot-swap between them on demand. llama-swap works with any OpenAI and Anthropic API compatible server and is used by thousands of people to power their local AI workflows.\n\nBuilt in Go for performance and simplicity, llama-swap has zero dependencies and is incredibly easy to set up. Get started in minutes - just one binary and one configuration file.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83972?v=4"
+}

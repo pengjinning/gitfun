@@ -1,0 +1,15 @@
+{
+  "fullName": "lbjlaq/Antigravity-Manager",
+  "fetchedAt": "2026-12-20T06:19:56.853Z",
+  "topics": [
+    "account-manager",
+    "antigravity"
+  ],
+  "openIssues": 1483,
+  "homepage": "https://lbjlaq.github.io/Antigravity-Manager/",
+  "license": null,
+  "createdAt": "2025-11-26T10:47:13Z",
+  "pushedAt": "2026-12-20T04:32:51Z",
+  "readmeExcerpt": "Antigravity Tools is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost Local AI Relay Station.\n\nBy leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between different providers.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/22748003?v=4"
+}

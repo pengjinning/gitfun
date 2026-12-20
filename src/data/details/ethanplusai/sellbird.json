@@ -1,0 +1,30 @@
+{
+  "fullName": "ethanplusai/sellbird",
+  "fetchedAt": "2026-12-20T06:19:51.898Z",
+  "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "cold-email",
+    "email-verification",
+    "grok",
+    "grok-bot",
+    "harvey",
+    "lead-generation",
+    "outreach",
+    "prospecting",
+    "python",
+    "sales-agent",
+    "sales-automation",
+    "sellbird"
+  ],
+  "openIssues": 182,
+  "homepage": "https://sellbird.ai",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-03-12T01:24:50Z",
+  "pushedAt": "2026-12-19T08:29:35Z",
+  "readmeExcerpt": "Harvey is now Sellbird. Same project, same history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey.\n\nNew releases, features and the roadmap go out first on X: follow @sellbirdagent.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/249879463?v=4"
+}

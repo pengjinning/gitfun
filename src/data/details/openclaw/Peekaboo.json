@@ -1,0 +1,18 @@
+{
+  "fullName": "openclaw/Peekaboo",
+  "fetchedAt": "2026-12-20T06:19:24.751Z",
+  "topics": [
+    "ai",
+    "macos",
+    "mcp",
+    "screenshots",
+    "swift"
+  ],
+  "openIssues": 9,
+  "homepage": "http://www.peekaboo.boo",
+  "license": "MIT",
+  "createdAt": "2025-05-22T16:09:06Z",
+  "pushedAt": "2026-12-19T20:28:34Z",
+  "readmeExcerpt": "Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use it directly, let its agent plan multi-step work, or expose the same toolset to MCP clients.\n\nThe released CLI and app require macOS 15 or later.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4"
+}

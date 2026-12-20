@@ -1,0 +1,29 @@
+{
+  "fullName": "bin456789/reinstall",
+  "fetchedAt": "2026-12-20T06:18:12.570Z",
+  "topics": [
+    "alpine",
+    "alpine-linux",
+    "boot",
+    "distro",
+    "linux",
+    "linux-distribution",
+    "liveos",
+    "netboot",
+    "netinst",
+    "netinstall",
+    "operating-systems",
+    "os",
+    "reinstall",
+    "shell-script",
+    "vps",
+    "windows"
+  ],
+  "openIssues": 46,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2022-09-25T13:56:51Z",
+  "pushedAt": "2026-12-20T04:29:36Z",
+  "readmeExcerpt": "一键重装到 Linux，支持 20 种常见发行版 一键重装到 Windows，使用官方原版 ISO 而非自制镜像，支持自动查找 ISO 链接、自动安装 VirtIO 等公有云驱动 支持任意方向重装，即 Linux to Linux、Linux to Windows、Windows to Windows、Windows to Linux 自动设置 IP，智能设置动静态，支持 /32、/128、网关不在子网范围内、纯 IPv6、IPv4/IPv6 在不同网卡 专门适配低配小鸡，比官方 netboot 需要更少的内存 全程用分区表 ID 识别硬盘，确保不会写错硬盘 支持 BIOS、EFI 引导，支持 ARM 服务器 不含自制包，所有资源均实时从镜像源获得\n\n系统 版本 内存 硬盘 Debian 9 ELTS - 11 ELTS, 12, 13 256 MB 1 1.5 GB ^ Kali Last-Snapshot, Rolling (滚动) 256 MB 1 1.5 GB ^ Ubuntu 18.04 LTS - 26.04 LTS, 26.10 512 MB \\ 2 GB RHEL &nbsp; AlmaLinux &nbsp; Rocky &nbsp; Oracle 8, 9, 10 512 MB \\ 5 GB OpenCloudOS 8, 9, Stream 23 512 MB \\ 5 GB CentOS Stream 9, 10 512 MB \\ 5 GB openEuler 20.03 LTS - 24.03 LTS, 26.09 512 MB \\ 5 GB…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7548515?v=4"
+}

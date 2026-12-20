@@ -1,0 +1,33 @@
+{
+  "fullName": "asgeirtj/system_prompts_leaks",
+  "fetchedAt": "2026-12-20T06:17:25.888Z",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "ai-prompts",
+    "anthropic",
+    "chatbot",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini",
+    "generative-ai",
+    "google",
+    "grok",
+    "llm",
+    "openai",
+    "prompt",
+    "prompt-engineering",
+    "system-prompt",
+    "system-prompts"
+  ],
+  "openIssues": 22,
+  "homepage": null,
+  "license": "CC0-1.0",
+  "createdAt": "2025-05-03T02:43:56Z",
+  "pushedAt": "2026-12-20T04:53:42Z",
+  "readmeExcerpt": "Used as the definitive source in:\n\nThe Washington Post: See the hidden rules behind AI. Then use them to rewrite this article. (May 11, 2026) CEPS' AI World: System prompts and what they tell us about the chat before the chat (July 10, 2026) Simon Willison: \"the most thorough leaked system prompt collection I know of\" in ChatGPT search now uses the site:operator at scale (August 20, 2026) 23 academic papers, among them IEEE S&P 2026, ICLR 2026, CHI 2026 and EMNLP 2025 (November 18, 2026)",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/27446620?v=4"
+}

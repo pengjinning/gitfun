@@ -1,0 +1,12 @@
+{
+  "fullName": "kunchenguid/firstmate",
+  "fetchedAt": "2026-12-20T06:19:18.377Z",
+  "topics": [],
+  "openIssues": 2981,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-06-12T03:21:10Z",
+  "pushedAt": "2026-12-17T19:45:09Z",
+  "readmeExcerpt": "Talk to one agent. Ship with a crew.\n\nTell one agent what you want done. It runs a crew of agents for you, each in its own clean git worktree, and brings back pull requests ready for your review.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?v=4"
+}

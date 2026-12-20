@@ -1,0 +1,21 @@
+{
+  "fullName": "addyosmani/web-quality-skills",
+  "fetchedAt": "2026-12-20T06:19:21.517Z",
+  "topics": [
+    "accessibility",
+    "agent-skills",
+    "claude-skills",
+    "core-web-vitals",
+    "lighthouse",
+    "skills",
+    "testing",
+    "web-performance"
+  ],
+  "openIssues": 12,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-01-18T10:53:04Z",
+  "pushedAt": "2026-08-24T21:07:36Z",
+  "readmeExcerpt": "An (unofficial) measurement-first collection of Agent Skills for optimizing web projects with Google Lighthouse, Chrome DevTools for agents, Core Web Vitals, WCAG, and search guidance.\n\nStack-agnostic. Works with any framework: React, Vue, Angular, Svelte, Next.js, Nuxt, Astro, plain HTML, and more.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/110953?v=4"
+}

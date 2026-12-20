@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 340925,
-      "forks": 30338,
+      "totalStars": 340974,
+      "forks": 30344,
       "starsToday": 21910,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3611,
+      "totalStars": 3616,
       "forks": 358,
       "starsToday": 866,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 176943,
+      "totalStars": 176959,
       "forks": 28938,
       "starsToday": 8068,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 12065,
-      "forks": 877,
+      "totalStars": 12115,
+      "forks": 884,
       "starsToday": 10465,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 353115,
-      "forks": 29931,
+      "totalStars": 353230,
+      "forks": 29940,
       "starsToday": 25911,
       "rank": 5
     },
@@ -103,7 +103,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3739,
+      "totalStars": 3740,
       "forks": 394,
       "starsToday": 347,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3333,
+      "totalStars": 3334,
       "forks": 284,
       "starsToday": 230,
       "rank": 9
@@ -142,7 +142,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22140,
+      "totalStars": 22142,
       "forks": 1169,
       "starsToday": 433,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6165,
+      "totalStars": 6167,
       "forks": 401,
       "starsToday": 181,
       "rank": 12
@@ -182,7 +182,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 3515,
-      "forks": 226,
+      "forks": 227,
       "starsToday": 306,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 13885,
-      "forks": 3237,
+      "forks": 3236,
       "starsToday": 90,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2851,
+      "totalStars": 2857,
       "forks": 352,
       "starsToday": 1153,
       "rank": 16

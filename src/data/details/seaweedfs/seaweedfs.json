@@ -1,0 +1,31 @@
+{
+  "fullName": "seaweedfs/seaweedfs",
+  "fetchedAt": "2026-12-20T06:17:43.784Z",
+  "topics": [
+    "blob-storage",
+    "cloud-drive",
+    "distributed-file-system",
+    "distributed-storage",
+    "erasure-coding",
+    "fuse",
+    "hadoop-hdfs",
+    "hdfs",
+    "kubernetes",
+    "lance",
+    "lancedb",
+    "object-storage",
+    "posix",
+    "s3",
+    "s3-storage",
+    "seaweedfs",
+    "tiered-file-system",
+    "vector-search"
+  ],
+  "openIssues": 727,
+  "homepage": "https://seaweedfs.com",
+  "license": "Apache-2.0",
+  "createdAt": "2014-07-14T16:41:37Z",
+  "pushedAt": "2026-12-20T06:09:53Z",
+  "readmeExcerpt": "SeaweedFS is a simple and highly scalable distributed file system. There are two objectives:\n\nto store billions of files! to serve the files fast!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11985425?v=4"
+}

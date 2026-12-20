@@ -1,0 +1,28 @@
+{
+  "fullName": "anomalyco/hex",
+  "fetchedAt": "2026-12-20T06:19:55.370Z",
+  "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription",
+    "offline",
+    "open-source",
+    "parakeet",
+    "rust",
+    "speech-recognition",
+    "speech-to-text",
+    "voice-control",
+    "voice-dictation",
+    "whisper"
+  ],
+  "openIssues": 740,
+  "homepage": "https://anoma.ly/hex",
+  "license": "MIT",
+  "createdAt": "2026-07-17T23:48:56Z",
+  "pushedAt": "2026-12-20T03:37:44Z",
+  "readmeExcerpt": "Hex is local voice dictation for Mac, Windows and Linux. Hold a key, speak, and\n\nhold the shortcut, speak, then let go Hex transcribes on your device and pastes into whatever app you're in the first run downloads a speech model; after that nothing leaves your machine experimental features live in Labs, at the bottom of the sidebar",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4"
+}

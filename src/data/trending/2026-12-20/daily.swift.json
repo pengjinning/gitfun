@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 14986,
-      "forks": 754,
+      "totalStars": 15050,
+      "forks": 758,
       "starsToday": 128,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 1654,
-      "forks": 292,
+      "forks": 293,
       "starsToday": 16,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6287,
+      "totalStars": 6291,
       "forks": 866,
       "starsToday": 30,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 10611,
-      "forks": 697,
+      "totalStars": 10612,
+      "forks": 698,
       "starsToday": 22,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 10532,
+      "totalStars": 10534,
       "forks": 456,
       "starsToday": 5,
       "rank": 5

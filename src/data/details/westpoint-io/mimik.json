@@ -1,0 +1,29 @@
+{
+  "fullName": "westpoint-io/mimik",
+  "fetchedAt": "2026-12-20T06:17:18.758Z",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "guide-generator",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt"
+  ],
+  "openIssues": 10,
+  "homepage": "https://mimik.westpoint.io",
+  "license": "MIT",
+  "createdAt": "2026-03-20T15:16:16Z",
+  "pushedAt": "2026-12-18T20:12:04Z",
+  "readmeExcerpt": "https://github.com/user-attachments/assets/f71f5898-ee5e-4b22-b9fd-d5b45af73459\n\nMimik turns any repetitive task into a documented, shareable guide in seconds. The browser extension records a tab, and the desktop app records any application on your screen. Both run entirely on your machine. No backend, no account, no telemetry, and nothing ever leaves your device.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48803318?v=4"
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "dagger/dagger",
+  "fetchedAt": "2026-12-20T06:17:44.305Z",
+  "topics": [
+    "agents",
+    "caching",
+    "ci-cd",
+    "containers",
+    "continuous-deployment",
+    "continuous-integration",
+    "devops",
+    "docker",
+    "graphql",
+    "workflows"
+  ],
+  "openIssues": 370,
+  "homepage": "https://dagger.io",
+  "license": "Apache-2.0",
+  "createdAt": "2019-11-20T01:31:51Z",
+  "pushedAt": "2026-12-20T01:04:40Z",
+  "readmeExcerpt": "Dagger: a better way to ship\n\nDagger is a platform for automating software delivery. It can build, test and ship any codebase, reliably and at scale.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/78824383?v=4"
+}

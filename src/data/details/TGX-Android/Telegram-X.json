@@ -1,0 +1,16 @@
+{
+  "fullName": "TGX-Android/Telegram-X",
+  "fetchedAt": "2026-12-20T06:20:13.755Z",
+  "topics": [
+    "android",
+    "telegram",
+    "telegram-x"
+  ],
+  "openIssues": 225,
+  "homepage": "https://play.google.com/store/apps/details?id=org.thunderdog.challegram",
+  "license": "GPL-3.0",
+  "createdAt": "2021-08-17T17:09:25Z",
+  "pushedAt": "2026-12-18T23:14:36Z",
+  "readmeExcerpt": "This is the complete source code and the build instructions for the official alternative Android client for the Telegram messenger, based on the Telegram API and the MTProto secure protocol via TDLib.\n\nRepository must be fetched via git At least 8GB of RAM At least 7,32GB of free disk space when cloning with --shallow-submodules --depth=1 At least 2-5x times more disk space for files generated during build process.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/77549562?v=4"
+}

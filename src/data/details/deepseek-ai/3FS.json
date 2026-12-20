@@ -1,0 +1,18 @@
+{
+  "fullName": "deepseek-ai/3FS",
+  "fetchedAt": "2026-12-20T06:17:56.494Z",
+  "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+  ],
+  "openIssues": 219,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-02-27T13:36:53Z",
+  "pushedAt": "2026-12-19T13:58:53Z",
+  "readmeExcerpt": "Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/148330874?v=4"
+}

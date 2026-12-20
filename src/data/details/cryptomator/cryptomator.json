@@ -1,0 +1,21 @@
+{
+  "fullName": "cryptomator/cryptomator",
+  "fetchedAt": "2026-12-20T06:17:53.904Z",
+  "topics": [
+    "cloud-storage",
+    "crypto",
+    "cryptography",
+    "cryptomator",
+    "encryption",
+    "java",
+    "privacy",
+    "security"
+  ],
+  "openIssues": 264,
+  "homepage": "https://cryptomator.org",
+  "license": "GPL-3.0",
+  "createdAt": "2014-02-02T00:43:47Z",
+  "pushedAt": "2026-12-17T12:34:38Z",
+  "readmeExcerpt": "Supporting Cryptomator\n\nCryptomator is provided free of charge as an open-source project despite the high development effort and is therefore dependent on donations. If you are also interested in further development, we offer you the opportunity to support us:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11850518?v=4"
+}

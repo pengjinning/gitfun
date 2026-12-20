@@ -1,0 +1,12 @@
+{
+  "fullName": "googlecolab/colab-mcp",
+  "fetchedAt": "2026-12-20T06:18:44.613Z",
+  "topics": [],
+  "openIssues": 41,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2025-10-24T18:38:59Z",
+  "pushedAt": "2026-06-23T21:04:25Z",
+  "readmeExcerpt": "An MCP server for bridging your local agent to a Colab session in the browser.\n\nSupported Clients This MCP server requires client support for notifications/tools/listchanged and for the client to be running locally on your device.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33467679?v=4"
+}

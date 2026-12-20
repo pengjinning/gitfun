@@ -1,0 +1,25 @@
+{
+  "fullName": "microsoft/PowerToys",
+  "fetchedAt": "2026-12-20T06:20:25.408Z",
+  "topics": [
+    "advanced-paste",
+    "color-picker",
+    "command-palette",
+    "desktop",
+    "fancyzones",
+    "keyboard-manager",
+    "microsoft-powertoys",
+    "powerrename",
+    "powertoys",
+    "windows",
+    "windows-10",
+    "windows-11"
+  ],
+  "openIssues": 6631,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2019-05-01T17:44:02Z",
+  "pushedAt": "2026-12-20T01:42:26Z",
+  "readmeExcerpt": "PowerToys includes over 30 utilities to help you customize and optimize your Windows experience:\n\nFor detailed installation instructions and system requirements, visit the installation docs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
+}

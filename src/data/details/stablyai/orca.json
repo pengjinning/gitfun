@@ -1,0 +1,33 @@
+{
+  "fullName": "stablyai/orca",
+  "fetchedAt": "2026-12-20T06:18:29.821Z",
+  "topics": [
+    "ade",
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex",
+    "ghostty",
+    "grok-bot",
+    "hermes-agent",
+    "mobile-app",
+    "openclaw",
+    "opencode",
+    "orchestration",
+    "pi",
+    "runtime",
+    "swarm",
+    "terminal",
+    "worktrees",
+    "yc-backed"
+  ],
+  "openIssues": 14875,
+  "homepage": "https://orca.dev",
+  "license": "MIT",
+  "createdAt": "2026-03-17T03:28:57Z",
+  "pushedAt": "2026-12-20T06:18:26Z",
+  "readmeExcerpt": "Bots inside your agent IDE.\n\nDownload Orca &nbsp;·&nbsp; Explore bots →",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4"
+}

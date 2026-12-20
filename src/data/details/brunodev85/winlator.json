@@ -1,0 +1,12 @@
+{
+  "fullName": "brunodev85/winlator",
+  "fetchedAt": "2026-12-20T06:20:29.622Z",
+  "topics": [],
+  "openIssues": 388,
+  "homepage": "https://winlator.org",
+  "license": "LGPL-2.1",
+  "createdAt": "2023-07-26T13:02:11Z",
+  "pushedAt": "2026-12-10T20:12:28Z",
+  "readmeExcerpt": "Winlator is an Android application that lets you to run Windows (x8664) applications with Wine and Box86/Box64.\n\nLaunch the app and wait for the installation process to finish",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11407071?v=4"
+}

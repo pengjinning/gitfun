@@ -1,0 +1,12 @@
+{
+  "fullName": "magnitudedev/magnitude",
+  "fetchedAt": "2026-12-20T06:18:27.779Z",
+  "topics": [],
+  "openIssues": 133,
+  "homepage": "https://magnitude.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2026-06-12T09:06:26Z",
+  "pushedAt": "2026-12-20T06:17:21Z",
+  "readmeExcerpt": "Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).\n\n⭐ Help us reach more developers and grow the Magnitude community. Star this repo!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/199500616?v=4"
+}

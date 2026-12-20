@@ -1,0 +1,16 @@
+{
+  "fullName": "hrydgard/ppsspp",
+  "fetchedAt": "2026-12-20T06:19:09.652Z",
+  "topics": [
+    "emulators",
+    "ppsspp",
+    "psp"
+  ],
+  "openIssues": 783,
+  "homepage": "https://www.ppsspp.org",
+  "license": null,
+  "createdAt": "2012-11-01T08:41:48Z",
+  "pushedAt": "2026-12-19T19:02:47Z",
+  "readmeExcerpt": "PPSSPP - a fast and portable PSP emulator\n\nCreated by Henrik Rydgård",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/130929?v=4"
+}

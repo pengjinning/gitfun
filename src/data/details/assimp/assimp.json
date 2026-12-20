@@ -1,0 +1,32 @@
+{
+  "fullName": "assimp/assimp",
+  "fetchedAt": "2026-12-20T06:17:59.121Z",
+  "topics": [
+    "3mf",
+    "android",
+    "asset-pipeline",
+    "assets",
+    "assimp",
+    "c-plus-plus",
+    "collada",
+    "dae",
+    "fbx",
+    "fbx-exporter",
+    "game-development",
+    "gamedev-tool",
+    "gamedevelopment",
+    "gltf",
+    "gltf2",
+    "ifc",
+    "patreon",
+    "python",
+    "stl"
+  ],
+  "openIssues": 657,
+  "homepage": "https://www.assimp.org",
+  "license": null,
+  "createdAt": "2010-05-05T12:53:45Z",
+  "pushedAt": "2026-12-19T15:30:23Z",
+  "readmeExcerpt": "Open Asset Import Library is a library that loads various 3D file formats into a shared, in-memory format. It supports more than 40 file formats for import and a growing selection of file formats for export.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/265533?v=4"
+}

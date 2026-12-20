@@ -1,0 +1,27 @@
+{
+  "fullName": "ollama/ollama",
+  "fetchedAt": "2026-12-20T06:20:07.326Z",
+  "topics": [
+    "deepseek",
+    "gemma",
+    "glm",
+    "go",
+    "golang",
+    "gpt-oss",
+    "llama",
+    "llm",
+    "llms",
+    "minimax",
+    "mistral",
+    "muse",
+    "ollama",
+    "qwen"
+  ],
+  "openIssues": 5258,
+  "homepage": "https://ollama.com",
+  "license": "MIT",
+  "createdAt": "2023-06-26T19:39:32Z",
+  "pushedAt": "2026-12-19T20:14:55Z",
+  "readmeExcerpt": "Start building with open models. Access the latest releases locally or in the cloud with complete privacy.\n\nThe official Ollama Docker image ollama/ollama is available on Docker Hub.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4"
+}

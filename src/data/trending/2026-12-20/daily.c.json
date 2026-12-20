@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24880,
-      "forks": 2447,
+      "totalStars": 24908,
+      "forks": 2449,
       "starsToday": 77,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 42016,
+      "totalStars": 42017,
       "forks": 8572,
       "starsToday": 57,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1708,
+      "totalStars": 1710,
       "forks": 386,
       "starsToday": 32,
       "rank": 3
@@ -64,7 +64,7 @@
       "description": "The systemd System and Service Manager",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17144,
+      "totalStars": 17145,
       "forks": 4947,
       "starsToday": 5,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3430,
+      "totalStars": 3442,
       "forks": 286,
       "starsToday": 64,
       "rank": 6
@@ -91,7 +91,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 31751,
-      "forks": 11742,
+      "forks": 11744,
       "starsToday": 7,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5269,
+      "totalStars": 5271,
       "forks": 1379,
       "starsToday": 22,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 439,
+      "totalStars": 441,
       "forks": 51,
       "starsToday": 8,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28090,
+      "totalStars": 28091,
       "forks": 1579,
       "starsToday": 5,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29732,
-      "forks": 13735,
+      "totalStars": 29733,
+      "forks": 13738,
       "starsToday": 14,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50180,
-      "forks": 4182,
+      "totalStars": 50182,
+      "forks": 4181,
       "starsToday": 37,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1639,
-      "forks": 232,
+      "totalStars": 1646,
+      "forks": 234,
       "starsToday": 53,
       "rank": 13
     }

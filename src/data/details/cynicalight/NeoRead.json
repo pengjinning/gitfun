@@ -1,0 +1,24 @@
+{
+  "fullName": "cynicalight/NeoRead",
+  "fetchedAt": "2026-12-20T06:17:21.773Z",
+  "topics": [
+    "academic",
+    "codex",
+    "ebook-reader",
+    "electron",
+    "epub",
+    "epub-reader",
+    "local-first",
+    "pdf-reader",
+    "reader",
+    "reading",
+    "typescript"
+  ],
+  "openIssues": 78,
+  "homepage": "https://neoread.app",
+  "license": null,
+  "createdAt": "2026-10-03T15:00:08Z",
+  "pushedAt": "2026-12-19T18:10:31Z",
+  "readmeExcerpt": "NeoRead的命名灵感完全来源于NeoVim，纪念那个离我渐渐远去的古法编辑器。\n\n本地优先的 EPUB / PDF 阅读器，面向长篇书籍与短篇文献，兼顾原版排版、双语对照与可溯源的 AI 助读。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/62256044?v=4"
+}

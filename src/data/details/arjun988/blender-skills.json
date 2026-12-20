@@ -1,0 +1,24 @@
+{
+  "fullName": "arjun988/blender-skills",
+  "fetchedAt": "2026-12-20T06:18:37.663Z",
+  "topics": [
+    "3d-models",
+    "agent",
+    "agent-skills",
+    "blender",
+    "blender-addon",
+    "blender-mcp",
+    "claude-code",
+    "claude-skills",
+    "cursor-ai",
+    "game-development",
+    "mcp"
+  ],
+  "openIssues": 13,
+  "homepage": "https://blender-skills.vercel.app",
+  "license": "MIT",
+  "createdAt": "2026-07-05T08:36:06Z",
+  "pushedAt": "2026-12-10T16:47:06Z",
+  "readmeExcerpt": "Marketplace listing is currently under review by Anthropic. Install directly from GitHub in the meantime.\n\nWorks with Cursor, Claude Code, Kiro, and Codex — same skill pack, Blender MCP execution.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/95240136?v=4"
+}
