@@ -18,6 +18,7 @@ const dict = {
   "nav.home": { zh: "首页", en: "Home" },
   "nav.archive": { zh: "归档", en: "Archive" },
   "nav.favorites": { zh: "收藏", en: "Favorites" },
+  "nav.history": { zh: "浏览记录", en: "History" },
 
   "sidebar.period": { zh: "时间窗", en: "Period" },
   "sidebar.language": { zh: "语言", en: "Language" },
