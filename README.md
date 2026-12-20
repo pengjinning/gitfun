@@ -6,7 +6,7 @@
 
 一个静态站点，**定期同步 GitHub Trending** 并把每次抓取的快照归档下来，这样你不仅能看到今天的热门项目，还能回看任意一天的榜单。
 
-- **三栏浏览**：左侧是时间窗（今天 / 本周 / 本月）、语言和 topics 快速过滤，中间顶部一行搜索 + 排序 + 计数，下方是列表或项目详情，右侧显示同语言、同 topics 的同类项目
+- **三栏浏览**：顶部导航下方一行全宽搜索框；下方左侧是时间窗（今天 / 本周 / 本月）、语言和 topics 快速过滤，中间是列表（顶部排序 + 计数）或项目详情，右侧显示同语言、同 topics 的同类项目
 - **项目详情**：topics、README 摘要、许可、issues、主页、最近更新时间（抓取时从 GitHub API 补充）
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
@@ -62,7 +62,7 @@ src/lib/
   load.ts                   # 构建时用 import.meta.glob 读取 JSON，合并 details
   repoItem.ts               # 传给 island 的仓库类型
 src/components/
-  RepoExplorer.tsx          # 三栏布局 island（状态 / 过滤 / 选中项 / 中栏工具条）
+  RepoExplorer.tsx          # 三栏布局 island（全宽搜索 / 状态 / 过滤 / 选中项）
   FilterSidebar.tsx          # 左栏：时间窗导航、语言 & topics chips
   RepoListRow.tsx            # 中栏列表行
   RepoDetailPanel.tsx       # 中栏详情（选中后原地替换列表）

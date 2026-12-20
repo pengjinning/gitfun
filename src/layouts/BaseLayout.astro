@@ -62,7 +62,7 @@ const updatedLabel = updatedAt
       </nav>
     </header>
 
-    <main class="mx-auto w-full max-w-5xl px-4 pt-6 pb-8">
+    <main class="mx-auto w-full max-w-5xl px-4 pt-4 pb-8">
       <slot />
     </main>
 
@@ -70,7 +70,12 @@ const updatedLabel = updatedAt
       {
         updatedLabel && (
           <p class="mb-1">
-            {context && <span class="mr-2 text-zinc-700 dark:text-zinc-300">{context}</span>}
+            {context && (
+              <>
+                <span class="text-zinc-700 dark:text-zinc-300">{context}</span>
+                <span aria-hidden="true"> · </span>
+              </>
+            )}
             本页数据更新于 <time datetime={updatedAt}>{updatedLabel} UTC</time>
             {source === "api" && (
               <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
@@ -81,9 +86,9 @@ const updatedLabel = updatedAt
         )
       }
       <p>
-        定期同步自
+        数据来源{" "}
         <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer" class="underline">github.com/trending</a>
-        · 由 GitHub Actions 定时同步 · RSS:
+        {" "}· 由 GitHub Actions 定时同步 · RSS:{" "}
         <a href={withBase("rss.xml")} class="underline">订阅</a>
       </p>
     </footer>

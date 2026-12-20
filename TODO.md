@@ -13,6 +13,8 @@
     - [x] 同类项目：同语言 + 共享 topics 打分，topics 缺失时退回描述词重叠
     - [x] 详情在中间栏原地展开，Esc / 返回按钮回到列表，右栏可链式跳转
     - [x] 时间窗（今天/本周/本月）、语言、topics 全部收进左栏；topics 默认展开
+    - [x] 去掉页面顶部标题；数据更新时间移到 footer（归档页附带日期上下文）
+    - [x] 搜索框移到三列上方、导航下方，全宽
 
 ## 后续
 
@@ -20,3 +22,4 @@
 - [ ] 仓库「归类整理」：给项目打标签（AI / 工具 / 教程……），不只按语言
 - [ ] 首页增加「本周涨幅最大」之类的聚合视图
 - [ ] 加入 `astro-og-canvas` 生成分享卡片
+- [ ] 参考 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 中

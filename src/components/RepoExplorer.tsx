@@ -104,50 +104,54 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
   const hasFilters = Boolean(query || language || topic);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[180px_minmax(0,1fr)_280px]">
-      <aside className="lg:sticky lg:top-20 lg:self-start">
-        <FilterSidebar
-          period={period}
-          periods={periods}
-          language={language}
-          onLanguage={setLanguage}
-          topic={topic}
-          onTopic={setTopic}
-          languages={languages}
-          topics={topics.slice(0, 40)}
-          hasFilters={hasFilters}
-          onClear={clearAll}
-        />
-      </aside>
+    <div className="space-y-5">
+      {/* Search spans the full width above the three columns. It lives in the
+          same React tree as the list so it can drive filtering directly. */}
+      <input
+        type="search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder="搜索名称、描述、语言或 topic…"
+        aria-label="搜索项目"
+        className="mx-auto block w-full rounded-md border border-zinc-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 sm:w-2/3 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
+      />
 
-      <section className="min-w-0" aria-label="项目列表">
-        {current ? (
-          <RepoDetailPanel repo={current} periodLabel={periodLabel} onBack={() => setSelected(null)} />
-        ) : (
-          <>
-            <div className="mb-3 flex flex-wrap items-center gap-2">
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="搜索名称、描述、语言或 topic…"
-                aria-label="搜索项目"
-                className="min-w-40 flex-1 rounded-md border border-zinc-300 bg-white px-3 py-1.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
-              />
-              <label className="inline-flex h-[34px] items-center gap-1.5 text-xs text-zinc-600 dark:text-zinc-400">
-                排序
-                <select
-                  value={sort}
-                  onChange={(e) => setSort(e.target.value as SortKey)}
-                  className="rounded-md border border-zinc-300 bg-white px-2 py-1.5 text-xs dark:border-zinc-700 dark:bg-zinc-900"
-                >
-                  <option value="rank">trending 排名</option>
-                  <option value="stars">总 stars</option>
-                  <option value="delta">{periodLabel}</option>
-                </select>
-              </label>
-              <span className="text-xs text-zinc-500 tabular-nums sm:ml-auto">
-                {filtered.length} / {repos.length} 个项目
+      <div className="grid gap-6 lg:grid-cols-[180px_minmax(0,1fr)_280px]">
+        <aside className="lg:sticky lg:top-20 lg:self-start">
+          <FilterSidebar
+            period={period}
+            periods={periods}
+            language={language}
+            onLanguage={setLanguage}
+            topic={topic}
+            onTopic={setTopic}
+            languages={languages}
+            topics={topics.slice(0, 40)}
+            hasFilters={hasFilters}
+            onClear={clearAll}
+          />
+        </aside>
+
+        <section className="min-w-0" aria-label="项目列表">
+          {current ? (
+            <RepoDetailPanel repo={current} periodLabel={periodLabel} onBack={() => setSelected(null)} />
+          ) : (
+            <>
+              <div className="mb-3 flex flex-wrap items-center gap-2">
+                <label className="inline-flex h-[34px] items-center gap-1.5 text-xs text-zinc-600 dark:text-zinc-400">
+                  排序
+                  <select
+                    value={sort}
+                    onChange={(e) => setSort(e.target.value as SortKey)}
+                    className="rounded-md border border-zinc-300 bg-white px-2 py-1.5 text-xs dark:border-zinc-700 dark:bg-zinc-900"
+                  >
+                    <option value="rank">trending 排名</option>
+                    <option value="stars">总 stars</option>
+                    <option value="delta">{periodLabel}</option>
+                  </select>
+                </label>
+                <span className="text-xs text-zinc-500 tabular-nums sm:ml-auto">
+                  {filtered.length} / {repos.length} 个项目
                 {hasFilters && (
                   <button type="button" onClick={clearAll} className="ml-2 underline hover:text-zinc-900 dark:hover:text-white">
                     清除过滤
@@ -179,6 +183,7 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
       <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start" aria-label="同类项目">
         <SimilarPanel current={current} similar={similar} onSelect={setSelected} />
       </aside>
+      </div>
     </div>
   );
 }
