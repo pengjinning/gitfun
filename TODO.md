@@ -6,8 +6,8 @@
   - [x] 今日 / 本周 / 本月 + 按语言筛选 + 历史归档
   - [x] RSS 订阅
   - [x] GitHub Actions：每 6 小时抓取 → 提交 JSON → 构建部署 Pages
-  - [ ] 在仓库 Settings → Pages 里把 Source 切到 **GitHub Actions**（需手动操作一次）
-  - [ ] 首次推送后到 Actions 页面确认工作流跑通
+  - [x] 在仓库 Settings → Pages 里把 Source 切到 **GitHub Actions**
+  - [x] 首次推送后到 Actions 页面确认工作流跑通 — 已上线 <https://pengjinning.github.io/gitfun/>
   - [x] 页面分三栏，左侧用于快速过滤，中间显示项目列表或项目详情，右侧显示同类项目
     - [x] 抓取时用 GitHub API 补充 topics / README / license 等（增量、24h 缓存、限额保护）
     - [x] 同类项目：同语言 + 共享 topics 打分，topics 缺失时退回描述词重叠
