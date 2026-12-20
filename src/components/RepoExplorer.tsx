@@ -47,7 +47,6 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
   /** Search scope: "local" filters the snapshot as you type; "github" queries the
    *  Search API on Enter (it has a rate limit, so it must not fire per keystroke). */
   const [searchMode, setSearchMode] = useState<"local" | "github">("local");
-  const [ghQuery, setGhQuery] = useState("");
   const [ghResult, setGhResult] = useState<TopicResult | null>(null);
   const [ghLoading, setGhLoading] = useState(false);
   const [ghError, setGhError] = useState<string | null>(null);
@@ -164,7 +163,7 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     setTopic(null);
   };
 
-  const runGitHubSearch = () => runGitHubSearchFor(ghQuery);
+  const runGitHubSearch = () => runGitHubSearchFor(query);
 
   const runGitHubSearchFor = async (raw: string) => {
     const q = raw.trim();
@@ -196,13 +195,12 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
   /** Replay a recent search: switch to GitHub scope and run it. */
   const replayRecent = (q: string) => {
     setSearchMode("github");
-    setGhQuery(q);
+    setQuery(q);
     void runGitHubSearchFor(q);
   };
 
   const exitGitHubSearch = () => {
     setSearchMode("local");
-    setGhQuery("");
     setGhResult(null);
     setGhError(null);
     setGhSubmitted(null);
@@ -253,8 +251,8 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
           <>
             <input
               type="search"
-              value={ghQuery}
-              onChange={(e) => setGhQuery(e.target.value)}
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
                 if (e.key === "Enter") {
                   e.preventDefault();
