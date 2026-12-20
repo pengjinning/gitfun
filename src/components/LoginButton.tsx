@@ -1,3 +1,4 @@
+import { createPortal } from "react-dom";
 import { useEffect, useRef, useState } from "react";
 import {
   clearAuth,
@@ -98,6 +99,16 @@ export default function LoginButton() {
     const timer = setTimeout(() => setCountdown((v) => v - 1), 1000);
     return () => clearTimeout(timer);
   }, [countdown]);
+
+  // Lock body scroll while the modal is open.
+  useEffect(() => {
+    if (!open) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [open]);
 
   // Escape closes the modal.
   useEffect(() => {
@@ -209,11 +220,12 @@ export default function LoginButton() {
         {auth ? maskMobile(auth.user.mobile || auth.user.nickname || auth.user.uid) : t("auth.login", locale)}
       </button>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4"
-          onClick={() => !busy && setOpen(false)}
-        >
+      {open &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/40 p-4"
+            onClick={() => !busy && setOpen(false)}
+          >
           <div
             role="dialog"
             aria-modal="true"
@@ -320,14 +332,17 @@ export default function LoginButton() {
               </div>
             )}
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
 
-      {toast && (
-        <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-md bg-zinc-900 px-4 py-2 text-sm text-white shadow-lg dark:bg-zinc-100 dark:text-zinc-900">
-          {toast}
-        </div>
-      )}
+      {toast &&
+        createPortal(
+          <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-md bg-zinc-900 px-4 py-2 text-sm text-white shadow-lg dark:bg-zinc-100 dark:text-zinc-900">
+            {toast}
+          </div>,
+          document.body,
+        )}
     </>
   );
 }
