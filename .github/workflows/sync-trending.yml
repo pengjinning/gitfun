@@ -14,9 +14,13 @@ on:
     # Every 6 hours at :00 (UTC). GitHub cron can drift by a few minutes.
     # 17:00 UTC ≈ 01:00 Beijing time, which captures the "daily" reset.
     - cron: "0 */6 * * *"
+  # Manual trigger from the Actions tab; ignores the `paths` filter below.
   workflow_dispatch:
   push:
     branches: [main]
+    # Only rebuild when something that affects output changes. Docs-only
+    # pushes (README, TODO) deliberately do not trigger a run — use
+    # workflow_dispatch if you need a deploy without a code change.
     paths:
       - "src/**"
       - "public/**"
@@ -24,6 +28,7 @@ on:
       - "astro.config.*"
       - "package.json"
       - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
       - ".github/workflows/sync-trending.yml"
 
 # Cancel any in-progress run when a new one starts on the same ref.
