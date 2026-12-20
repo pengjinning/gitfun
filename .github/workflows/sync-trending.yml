@@ -156,3 +156,10 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        # The Pages backend occasionally answers 5xx; a re-run succeeds.
+        # Retry once before failing the job so a blip doesn't need a manual re-trigger.
+        continue-on-error: true
+
+      - name: Retry deploy (once) if the first attempt failed
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
