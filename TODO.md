@@ -17,7 +17,6 @@
     - [x] 搜索框移到三列上方、导航下方，全宽
 - [x] 希望将gitfun作为 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 的一个子文件夹模块，访问路径为 <https://liangshibao.com/gitfun>，并在 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 上方导航和banner中增加链接，参考其 liangshibao/web/cicd 中脚本在当前gitfun创建cicd文件和脚本，将 gitfun 编译上传到liangshibao服务器
 
-
 ## 后续
 
 - [ ] 自动推送：公众号、邮箱、X.com 等社媒（README 目标里的第二项）
