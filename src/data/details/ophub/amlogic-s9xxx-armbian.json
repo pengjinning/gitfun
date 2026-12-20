@@ -24,5 +24,6 @@
   "createdAt": "2021-09-19T09:25:47Z",
   "pushedAt": "2026-12-19T08:36:14Z",
   "readmeExcerpt": "Armbian is a lightweight Linux distribution built specifically for ARM chips, based on Debian/Ubuntu. The Armbian system is lean, clean, and 100% compatible with Debian/Ubuntu, inheriting its functionality and rich software ecosystem. It runs securely and stably on TF/SD/USB storage and the device's eMMC. This project preserves the integrity of the official Armbian system while extending support for unofficially supported devices such as TV boxes, and adds a set of convenient management commands. You can now replace the Android TV system on your TV box with Armbian, transforming it into a powerful server.\n\nThis project relies on many contributors to build the Armbian system for Amlogic,…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/68696949?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68696949?v=4",
+  "descriptionZh": "支持在 Amlogic、全志和瑞芯微设备上运行 Armbian。支持 a311d、s922x、s905x3、s905x2、s912、s905d、s905x、s905w、s905、s905l、rk3588、rk3568、rk3399、rk3328、h6 等。"
 }

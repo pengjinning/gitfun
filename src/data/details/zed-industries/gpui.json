@@ -19,5 +19,6 @@
   "createdAt": "2022-06-20T19:43:39Z",
   "pushedAt": "2026-12-19T16:49:08Z",
   "readmeExcerpt": "GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI is free and open source under Apache-2.0.\n\nGPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/79345384?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/79345384?v=4",
+  "descriptionZh": "一个适用于 Rust 的 GPU 加速开源 UI 框架，结合了即时模式和保留模式。🚀"
 }

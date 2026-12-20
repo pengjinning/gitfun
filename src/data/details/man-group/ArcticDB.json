@@ -19,5 +19,6 @@
   "createdAt": "2022-11-11T09:09:46Z",
   "pushedAt": "2026-12-19T22:04:53Z",
   "readmeExcerpt": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem. Launched in March 2023, it is the successor to Arctic.\n\nUse of ArcticDB in production (including business or commercial environments) or for a Database Service requires a paid for license from ArcticDB Limited . Please contact info@arcticdb.io for further details.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/5859004?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5859004?v=4",
+  "descriptionZh": "ArcticDB 是一款高性能的无服务器 DataFrame 数据库，专为 Python 数据科学生态系统打造。"
 }

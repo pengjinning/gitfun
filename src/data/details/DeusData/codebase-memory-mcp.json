@@ -29,5 +29,6 @@
   "createdAt": "2026-02-24T22:01:00Z",
   "pushedAt": "2026-12-20T03:16:01Z",
   "readmeExcerpt": "Understand your repository, from source code to the systems around it. codebase-memory-mcp is an MCP server that connects code, documentation, configuration, and infrastructure in a persistent local knowledge graph. Use it to find an unfamiliar feature, follow a call across services, trace a deployment back to its source, or assess which parts of a project a change could affect.\n\nGive your coding agent structural context through Model Context Protocol (MCP), or query the graph directly from the CLI. The MCP server is the core of the project. Its optional visual companion, CBM Lens, is in open beta (v0.0.1), with a source reader, architecture maps, the Galaxy graph, coverage diagnostics,…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/81762164?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/81762164?v=4",
+  "descriptionZh": "为开发人员和人工智能代理提供本地代码智能。通过 CBM Lens、MCP 工具、代理集成和变化感知测试选择，将代码、文档和基础设施连接到持久图表中。"
 }

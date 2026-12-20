@@ -21,5 +21,6 @@
   "createdAt": "2012-10-15T02:22:48Z",
   "pushedAt": "2026-12-18T19:32:56Z",
   "readmeExcerpt": "OpenRefine is a Java-based power tool that allows you to load data, understand it, clean it up, reconcile it, and augment it with data coming from the web. All from a web browser and the comfort and privacy of your own computer.\n\nOfficial website: https://openrefine.org",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/2538880?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2538880?v=4",
+  "descriptionZh": "OpenRefine 是一款免费的开源实用工具，用于处理杂乱无章的数据并对其进行改进"
 }

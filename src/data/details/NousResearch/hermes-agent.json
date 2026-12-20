@@ -22,5 +22,6 @@
   "createdAt": "2025-07-22T22:22:28Z",
   "pushedAt": "2026-12-20T06:17:59Z",
   "readmeExcerpt": "The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.\n\nUse any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
+  "descriptionZh": "与您共同成长的代理商"
 }

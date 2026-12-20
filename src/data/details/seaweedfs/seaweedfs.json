@@ -27,5 +27,6 @@
   "createdAt": "2014-07-14T16:41:37Z",
   "pushedAt": "2026-12-20T06:09:53Z",
   "readmeExcerpt": "SeaweedFS is a simple and highly scalable distributed file system. There are two objectives:\n\nto store billions of files! to serve the files fast!",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/11985425?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11985425?v=4",
+  "descriptionZh": "SeaweedFS 是一个用于对象存储 (S3)、文件系统、Iceberg 表存储桶和 Lance 矢量存储桶的分布式存储系统，旨在通过 O(1) 磁盘访问和轻松的水平扩展来处理数十亿个文件。"
 }

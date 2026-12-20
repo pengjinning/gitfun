@@ -19,5 +19,6 @@
   "createdAt": "2023-07-30T19:55:48Z",
   "pushedAt": "2026-12-19T22:31:27Z",
   "readmeExcerpt": "Edit Gaussian Splats\n\nLichtFeld Studio edits splats from any tool, not only scenes it trained. File > Import, or dropping a file onto the window, opens PLY, SOG, SSOG, SPZ, GLB, RAD, and USD.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/33876434?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33876434?v=4",
+  "descriptionZh": "从单个本机应用程序训练、检查、编辑、自动化和导出 3D 高斯泼溅场景。"
 }

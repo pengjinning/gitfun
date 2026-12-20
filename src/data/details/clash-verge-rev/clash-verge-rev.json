@@ -17,5 +17,6 @@
   "createdAt": "2023-11-21T18:24:03Z",
   "pushedAt": "2026-12-20T05:01:01Z",
   "readmeExcerpt": "Continuation of Clash Verge\n\nGo to the Release page to download the corresponding installation package",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/152534467?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/152534467?v=4",
+  "descriptionZh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验"
 }

@@ -19,5 +19,6 @@
   "createdAt": "2025-07-04T14:34:38Z",
   "pushedAt": "2026-12-20T02:14:00Z",
   "readmeExcerpt": "A decentralized peer-to-peer messaging app with dual transport architecture: local Bluetooth mesh networks for offline communication and internet-based Nostr protocol for global reach. No accounts, no phone numbers, no central servers. It's the side-groupchat.\n\nGetting a copy you can trust",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/220183803?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/220183803?v=4",
+  "descriptionZh": "蓝牙网状网络聊天，IRC氛围"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11202,
-      "forks": 912,
-      "starsToday": 595,
+      "totalStars": 11345,
+      "forks": 914,
+      "starsToday": 532,
       "rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 234587,
-      "forks": 32275,
+      "totalStars": 234655,
+      "forks": 32285,
       "starsToday": 345,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 21628,
-      "forks": 2259,
+      "totalStars": 21645,
+      "forks": 2262,
       "starsToday": 144,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4953,
-      "forks": 645,
+      "totalStars": 4989,
+      "forks": 649,
       "starsToday": 130,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5231,
-      "forks": 446,
+      "totalStars": 5254,
+      "forks": 449,
       "starsToday": 117,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Open-source TradingView alternative with Pine Script & MT5 support",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 568,
-      "forks": 142,
+      "totalStars": 578,
+      "forks": 145,
       "starsToday": 44,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5915,
-      "forks": 330,
+      "totalStars": 5969,
+      "forks": 331,
       "starsToday": 199,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11441,
-      "forks": 1328,
+      "totalStars": 11443,
+      "forks": 1329,
       "starsToday": 12,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 44065,
+      "totalStars": 44081,
       "forks": 2018,
       "starsToday": 49,
       "rank": 9

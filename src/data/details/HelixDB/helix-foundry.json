@@ -17,5 +17,6 @@
   "createdAt": "2026-10-07T05:10:45Z",
   "pushedAt": "2026-12-20T03:58:33Z",
   "readmeExcerpt": "Connect your databases, tools and documents, let an agent draft an ontology over them, and load it into HelixDB as one connected graph. Explore it, follow every value back to the row or quote it came from, and ask questions with cited answers. Use it hosted at foundry.helix-db.com, or run it on your own computer with one command.\n\nHelix Foundry is an open-source AI knowledge graph builder. It turns a company's databases, SaaS tools and documents into one ontology that people and AI agents can query, with every fact traced back to where it came from.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/189895202?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189895202?v=4",
+  "descriptionZh": "连接贵公司的数据，让代理在其上起草本体，然后将其加载到 HelixDB 中，作为一个您可以探索并提出问题的图。托管在foundry.helix-db.com上，或在您自己的计算机上运行。"
 }

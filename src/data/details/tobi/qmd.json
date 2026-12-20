@@ -8,5 +8,6 @@
   "createdAt": "2025-12-08T14:22:57Z",
   "pushedAt": "2026-12-19T03:07:50Z",
   "readmeExcerpt": "An on-device search engine for everything you need to remember. Index your markdown notes, meeting transcripts, documentation, and knowledge bases. Search with keywords or natural language. Ideal for your agentic flows.\n\nQMD combines BM25 full-text search, vector semantic search, and LLM re-ranking—all running locally via node-llama-cpp with GGUF models.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/347?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/347?v=4",
+  "descriptionZh": "迷你 cli 搜索引擎，用于搜索您的文档、知识库、会议记录等。跟踪当前的 sota 方法，同时都是本地的"
 }

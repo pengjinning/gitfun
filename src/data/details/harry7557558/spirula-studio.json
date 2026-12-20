@@ -23,5 +23,6 @@
   "createdAt": "2024-05-04T03:03:05Z",
   "pushedAt": "2026-12-19T16:18:39Z",
   "readmeExcerpt": "Spirula Studio trains 3D Gaussian Splatting models &ndash; from raw photo/video to splat to textured mesh &ndash; in one self-contained binary. No Python/PyTorch, no separate COLMAP install. Runs on NVIDIA, AMD, Intel, and Apple GPUs via Vulkan, trains 10M full-SH Gaussians in 8 GB VRAM, and has native support for fisheye and 360° cameras.\n\nCross vendor support via Vulkan compute &ndash; Runs on NVIDIA, AMD, Intel, and Apple GPUs",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/44143868?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44143868?v=4",
+  "descriptionZh": "跨供应商 3D 高斯泼溅训练器 - 泼溅到网格、Vulkan 或 CUDA 的视频。"
 }

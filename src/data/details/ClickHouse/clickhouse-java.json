@@ -13,5 +13,6 @@
   "createdAt": "2016-07-15T12:48:27Z",
   "pushedAt": "2026-12-20T03:29:26Z",
   "readmeExcerpt": "This is the repository for the Java Client and JDBC Driver for the ClickHouse database, supported by the ClickHouse team.\n\nThe Java Client is the core component that provides an API to interact with the database via HTTP Protocol. The JDBC driver component implements the JDBC specification and communicates with ClickHouse using the Java Client API.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4",
+  "descriptionZh": "ClickHouse Java 客户端和 JDBC 驱动程序"
 }

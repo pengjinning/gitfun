@@ -11,5 +11,6 @@
   "createdAt": "2026-02-21T14:07:55Z",
   "pushedAt": "2026-12-19T22:19:58Z",
   "readmeExcerpt": "AgentTeams is an open-source collaborative multi-agent runtime platform. It enables multiple Agents to collaborate in a controlled and auditable room, with full human visibility and intervention capabilities throughout the process.\n\nBuilt on a Manager-Workers architecture, AgentTeams features a Manager that centrally orchestrates multiple Workers, focusing on collaboration scenarios between humans and Agents, as well as among Agents within enterprise environments.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/211762292?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/211762292?v=4",
+  "descriptionZh": "开源协作多代理操作系统，可通过 Matrix 房间进行透明的人机循环任务协调。"
 }

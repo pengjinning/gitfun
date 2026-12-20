@@ -8,5 +8,6 @@
   "createdAt": "2024-06-27T06:01:47Z",
   "pushedAt": "2026-12-19T11:28:49Z",
   "readmeExcerpt": "Fork of llama.cpp, started in June 2024 and last synced in August 2024. It adds SOTA quantization types and often better performance. Many inference features landed here first: MLA, quant repacking, fused delta-net (GDN in llama.cpp), tensor parallel, MTP, DFlash. As of late 2026 it has diverged substantially from upstream. See Latest News for recent changes and Model Support / Quantization for the full lists.\n\nIf you are running hybrid CPU/GPU inference for MoE models with all or some experts left on the CPU, do not use -rtr unless you know what you are doing. The -rtr option causes all tensors left in RAM to be repacked to row-interleaved format while loading the model. As not all…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/48489457?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48489457?v=4",
+  "descriptionZh": "llama.cpp 分支，具有额外的 SOTA 量化和更高的性能"
 }

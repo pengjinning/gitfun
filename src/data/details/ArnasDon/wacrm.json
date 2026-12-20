@@ -25,5 +25,6 @@
   "createdAt": "2026-04-16T14:04:40Z",
   "pushedAt": "2026-12-16T14:40:41Z",
   "readmeExcerpt": "Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it.\n\nThis repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at (Fabula CRM, formerly wacrm.tech).",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/61235555?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/61235555?v=4",
+  "descriptionZh": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售管道、群发消息和无代码自动化。分叉、贴牌、托管。"
 }

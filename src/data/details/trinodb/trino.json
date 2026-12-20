@@ -28,5 +28,6 @@
   "createdAt": "2019-01-19T06:38:14Z",
   "pushedAt": "2026-12-20T04:57:24Z",
   "readmeExcerpt": "See DEVELOPMENT for information about development and release process, code style and guidelines for implementors of Trino plugins.\n\nSee CONTRIBUTING for contribution requirements.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/34147222?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34147222?v=4",
+  "descriptionZh": "Trino 的官方代码仓库，Trino 是用于大数据的分布式 SQL 查询引擎，前身为 PrestoSQL (https://trino.io)"
 }

@@ -12,5 +12,6 @@
   "createdAt": "2013-07-02T13:38:51Z",
   "pushedAt": "2026-12-20T04:14:26Z",
   "readmeExcerpt": "Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users.\n\nKeycloak provides user federation, strong authentication, user management, fine-grained authorization, and more.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/4921466?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4921466?v=4",
+  "descriptionZh": "现代应用程序和服务的开源身份和访问管理"
 }

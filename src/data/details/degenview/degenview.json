@@ -17,5 +17,6 @@
   "createdAt": "2026-10-10T06:52:49Z",
   "pushedAt": "2026-12-20T00:13:51Z",
   "readmeExcerpt": "Free and open source. GPL-3.0, no paywalled features. No account. Install it and start charting. Private. Your scripts, alerts, watchlists and portfolios stay on your device. Native and fast. Built in Rust for macOS, Windows and Linux.\n\nCrypto from Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Robinhood, Hyperliquid, CoinGecko and on-chain DEX pairs, searchable side by side. Crypto market caps: TOTAL, TOTAL2, TOTAL3, BTC.D, ETH.D and USDT.D as candle charts, named as on TradingView (CRYPTOCAP:TOTAL), from CoinMarketCap's website data with no key. In search, watchlists, alerts, indicators and Pine. Binance, Bybit and Bitget perpetual futures (USDⓈ-M,…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/319947050?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/319947050?v=4",
+  "descriptionZh": "支持 Pine Script 和 MT5 的开源 TradingView 替代品"
 }

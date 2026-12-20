@@ -28,5 +28,6 @@
   "createdAt": "2015-09-06T15:47:38Z",
   "pushedAt": "2026-11-23T23:32:11Z",
   "readmeExcerpt": "[Products] [Attack Surface Management] [About Sn1per] [News] [Contact] [Demo] [Pricing] [Shop]\n\nRecon, scanning, exploitation, and reporting in a single workspace - whether you're a solo pentester or a global SOC.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/7894221?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7894221?v=4",
+  "descriptionZh": "自动化渗透测试和攻击面管理平台。侦察、扫描、利用、报告 - 600 多个漏洞、90 多个集成、10K 多个检测。"
 }

@@ -29,5 +29,6 @@
   "createdAt": "2024-11-01T14:06:43Z",
   "pushedAt": "2026-12-20T02:02:51Z",
   "readmeExcerpt": "The canonical application scripts. More than 700 of them, covering home automation, media, networking, databases, monitoring, security and developer tooling. Paste one command into your Proxmox shell and the container or VM is built, configured and running.\n\nA script only describes what to install. Creating the container, asking the questions and handling the errors is the job of the shared engine in core, which every script loads at start-up. The same scripts run unchanged on an Incus host through the Incus repository.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/187033296?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/187033296?v=4",
+  "descriptionZh": "Proxmox VE 帮助脚本（社区版）"
 }

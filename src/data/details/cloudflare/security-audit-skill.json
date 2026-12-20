@@ -8,5 +8,6 @@
   "createdAt": "2026-06-18T14:08:44Z",
   "pushedAt": "2026-12-17T12:50:39Z",
   "readmeExcerpt": "A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\n\nThis is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability harness. The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4",
+  "descriptionZh": "一种用于多阶段安全审计的编码代理技能，提供经过独立验证、可由机器读取的结果"
 }

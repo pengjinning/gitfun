@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4251,
-      "forks": 779,
+      "totalStars": 4280,
+      "forks": 782,
       "starsToday": 340,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 795,
+      "totalStars": 798,
       "forks": 48,
       "starsToday": 34,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1265,
+      "totalStars": 1267,
       "forks": 95,
       "starsToday": 10,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38464,
+      "totalStars": 38465,
       "forks": 9381,
       "starsToday": 15,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82019,
-      "forks": 41989,
+      "totalStars": 82021,
+      "forks": 41986,
       "starsToday": 20,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 24303,
-      "forks": 13634,
+      "totalStars": 24302,
+      "forks": 13635,
       "starsToday": 5,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40758,
-      "forks": 10313,
+      "totalStars": 40767,
+      "forks": 10312,
       "starsToday": 12,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5583,
+      "totalStars": 5584,
       "forks": 783,
       "starsToday": 3,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 48843,
-      "forks": 16212,
+      "totalStars": 48848,
+      "forks": 16211,
       "starsToday": 10,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6706,
+      "totalStars": 6710,
       "forks": 2075,
       "starsToday": 16,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "a fast, scalable, multi-language and extensible build system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26225,
+      "totalStars": 26227,
       "forks": 4737,
       "starsToday": 7,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3463,
+      "totalStars": 3468,
       "forks": 312,
       "starsToday": 23,
       "rank": 12
@@ -194,7 +194,7 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11250,
+      "totalStars": 11256,
       "forks": 1306,
       "starsToday": 15,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16122,
-      "forks": 2585,
+      "totalStars": 16123,
+      "forks": 2586,
       "starsToday": 15,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16736,
+      "totalStars": 16738,
       "forks": 1441,
       "starsToday": 8,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "ClickHouse Java Clients & JDBC Driver",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1639,
-      "forks": 694,
+      "totalStars": 1640,
+      "forks": 695,
       "starsToday": 1,
       "rank": 18
     }

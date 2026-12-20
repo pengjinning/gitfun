@@ -17,5 +17,6 @@
   "createdAt": "2015-01-09T18:10:16Z",
   "pushedAt": "2026-12-19T21:50:42Z",
   "readmeExcerpt": "React Native lets you build native apps using React. Written in JavaScript, rendered with native code.\n\nNative UI. React Native primitives render to native platform UI, meaning your app uses the same native platform APIs other apps do. Gestures, text scaling, and accessibility behave the way users expect on each OS. React, everywhere. Declarative UI, components, hooks, and Suspense, reused across Android, iOS, and other platforms. Developer Velocity. See local changes in seconds. Changes to JavaScript code are applied with Fast Refresh, without rebuilding the native app. Extend it yourself. Native Modules let you call platform code directly from JavaScript, synchronously and type-safe — or…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/102812?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/102812?v=4",
+  "descriptionZh": "使用 React 构建本机应用程序的框架"
 }

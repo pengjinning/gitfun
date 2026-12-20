@@ -21,5 +21,6 @@
   "createdAt": "2020-06-15T14:16:13Z",
   "pushedAt": "2026-12-18T20:58:54Z",
   "readmeExcerpt": "Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX-approved polyglot format that runs natively on Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS with the best possible performance and the tiniest footprint imaginable.\n\nFor an introduction to this project, please read the [actually portable executable](https://jart.dev/ape.html) blog post and [cosmopolitan libc](https://jart.dev/cosmopolitan/index.html) website. We also have documentation](https://jart.dev/cosmopolitan/documentation.html).",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/49262?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49262?v=4",
+  "descriptionZh": "一处编译、随处运行的 C 库"
 }

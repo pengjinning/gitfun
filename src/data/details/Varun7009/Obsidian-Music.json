@@ -8,5 +8,6 @@
   "createdAt": "2026-07-29T10:44:31Z",
   "pushedAt": "2026-12-18T16:43:44Z",
   "readmeExcerpt": "Obsidian Music is an independent third-party audio player and client. It is not affiliated with, endorsed by, or connected to YouTube, Google, Spotify, or any third-party service in any way. Use it at your own discretion.\n\nCommunity & Support: Have a feature request or found a bug? Join our Telegram group or open an issue on GitHub.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/172420519?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/172420519?v=4",
+  "descriptionZh": "🌌 Obsidian Music：一款精心打造的高级本地音乐播放器，适用于 Android。采用 Jetpack Compose、ExoPlayer 构建，并具备令人惊叹的现代美感🎧✨"
 }

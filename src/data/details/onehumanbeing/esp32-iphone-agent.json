@@ -29,5 +29,6 @@
   "createdAt": "2026-10-11T19:10:25Z",
   "pushedAt": "2026-12-19T14:52:01Z",
   "readmeExcerpt": "Skydive for phones — Run manina skydive on your computer without an ESP32. Type or say “Open Settings” and watch your connected iPhone or Android phone. This independent Manina CLI experiment requires a ChatGPT account with Skydive access.\n\nDevelopers can start without a board. Try Manina-4B with a screenshot or call Locate for tap coordinates and Act for the next action.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/20528382?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20528382?v=4",
+  "descriptionZh": "Manina AI：让 AI 模型使用一台真正的 iPhone，搭配一块 7 美元的 ESP32：AirPlay 充当眼睛，USB HID 充当双手，以及任何与 OpenAI 兼容的视觉模型。无需 Mac，无需开发者账号，无需越狱。"
 }

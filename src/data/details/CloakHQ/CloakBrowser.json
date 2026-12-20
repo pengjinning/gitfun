@@ -29,5 +29,6 @@
   "createdAt": "2026-02-22T08:09:57Z",
   "pushedAt": "2026-12-15T18:09:41Z",
   "readmeExcerpt": "Stealth Chromium that passes every bot detection test.\n\n108 source-level C++ patches — canvas, WebGL, audio, fonts, GPU, screen, WebRTC, network timing, automation signals, CDP input behavior humanize=True — human-like mouse curves, keyboard timing, and scroll patterns. One flag, behavioral detection passes Pro: 0.9 reCAPTCHA v3 score — human-level, server-verified Passes Cloudflare Turnstile, FingerprintJS, BrowserScan — tested against 50+ detection sites Auto-downloads the right binary — the latest build for your platform pip install cloakbrowser or npm install cloakbrowser — binary auto-downloads, zero config Latest binary, free to try — get a free key with your email (or just launch: the…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/263128610?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/263128610?v=4",
+  "descriptionZh": "Stealth Chromium 通过了所有机器人检测测试。使用源级指纹补丁替换 Playwright。通过了 50 多项测试。"
 }

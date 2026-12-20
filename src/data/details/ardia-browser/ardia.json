@@ -21,5 +21,6 @@
   "createdAt": "2026-06-19T19:56:08Z",
   "pushedAt": "2026-12-20T06:15:15Z",
   "readmeExcerpt": "Move the address bar into the sidebar and the page runs all the way to the top of the window.\n\nTwo pages, one window.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/355555179?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/355555179?v=4",
+  "descriptionZh": "免费、开源的 Chromium 浏览器，带有 Arc 的侧边栏、Dia 的 Polish、uBlock Origin 以及供您自己的代理使用的 CLI。 Mac、Windows、Linux、iOS 和 Android。"
 }

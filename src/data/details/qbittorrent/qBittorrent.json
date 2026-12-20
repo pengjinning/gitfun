@@ -15,5 +15,6 @@
   "createdAt": "2012-02-04T09:37:46Z",
   "pushedAt": "2026-12-19T10:56:29Z",
   "readmeExcerpt": "qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.\n\nIt aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many features.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/2131270?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2131270?v=4",
+  "descriptionZh": "qBittorrent BitTorrent 客户端"
 }

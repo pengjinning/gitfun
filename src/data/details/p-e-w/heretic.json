@@ -16,5 +16,6 @@
   "createdAt": "2025-09-21T05:46:16Z",
   "pushedAt": "2026-11-28T10:32:25Z",
   "readmeExcerpt": "&nbsp;&nbsp;&nbsp;&nbsp;\n\nModify any LLM that you can run on your hardware[^1]",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/2702526?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2702526?v=4",
+  "descriptionZh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
 }

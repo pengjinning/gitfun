@@ -22,5 +22,6 @@
   "createdAt": "2021-07-30T12:23:25Z",
   "pushedAt": "2024-08-18T08:21:57Z",
   "readmeExcerpt": "- Assignments (solutions can be found on LeetCode)",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/42698533?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42698533?v=4",
+  "descriptionZh": "该存储库包含 WeMakeDevs 的 Java 数据结构和算法 + 面试准备训练营的代码示例、作业和注释。"
 }

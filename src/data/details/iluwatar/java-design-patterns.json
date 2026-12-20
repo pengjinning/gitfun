@@ -17,5 +17,6 @@
   "createdAt": "2014-08-09T16:45:18Z",
   "pushedAt": "2026-10-08T12:44:21Z",
   "readmeExcerpt": "Read in different language : zh, zh-TW\n\nDesign patterns are the best, formalized practices a programmer can use to solve common problems when designing an application or system.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/582346?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/582346?v=4",
+  "descriptionZh": "在 Java 中实现的设计模式"
 }

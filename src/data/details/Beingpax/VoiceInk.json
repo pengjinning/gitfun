@@ -12,5 +12,6 @@
   "createdAt": "2024-10-20T15:11:17Z",
   "pushedAt": "2026-12-20T05:46:56Z",
   "readmeExcerpt": "VoiceInk is a native macOS application that transcribes what you say to text almost instantly. You can find all the information and download the app from here.\n\nAfter dedicating the past 5 months to developing this app, I've decided to open source it for the greater good.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/101010368?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/101010368?v=4",
+  "descriptionZh": "Superwhisper 和 Wispr Flow 的最佳开源替代品。适用于 macOS 的语音转文本应用程序，无需订阅"
 }

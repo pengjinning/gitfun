@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2211,
+      "totalStars": 2214,
       "forks": 125,
       "starsToday": 16,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 586,
+      "totalStars": 587,
       "forks": 34,
       "starsToday": 18,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Fast, reliable download accelerator and video downloader since 2013",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9338,
-      "forks": 1258,
+      "totalStars": 9344,
+      "forks": 1259,
       "starsToday": 56,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Android port of melonDS",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1832,
-      "forks": 228,
+      "totalStars": 1833,
+      "forks": 230,
       "starsToday": 6,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4015,
+      "totalStars": 4025,
       "forks": 151,
       "starsToday": 76,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "An Android native video player",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4958,
+      "totalStars": 4963,
       "forks": 439,
       "starsToday": 13,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "阅读Sigma是legado的继承，保持开源免费，延续开源精神。",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3324,
+      "totalStars": 3325,
       "forks": 802,
       "starsToday": 10,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 167,
-      "forks": 137,
+      "totalStars": 168,
+      "forks": 138,
       "starsToday": 3,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 46622,
-      "forks": 2199,
+      "totalStars": 46634,
+      "forks": 2198,
       "starsToday": 39,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 4998,
-      "forks": 1923,
+      "forks": 1925,
       "starsToday": 3,
       "rank": 10
     }

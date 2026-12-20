@@ -25,5 +25,6 @@
   "createdAt": "2026-03-20T15:16:16Z",
   "pushedAt": "2026-12-18T20:12:04Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/f71f5898-ee5e-4b22-b9fd-d5b45af73459\n\nMimik turns any repetitive task into a documented, shareable guide in seconds. The browser extension records a tab, and the desktop app records any application on your screen. Both run entirely on your machine. No backend, no account, no telemetry, and nothing ever leaves your device.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/48803318?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48803318?v=4",
+  "descriptionZh": "🎬 浏览器扩展和桌面应用程序，可将您的点击转化为带有注释屏幕截图的分步指南 📖"
 }

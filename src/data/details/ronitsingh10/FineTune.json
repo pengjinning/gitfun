@@ -24,5 +24,6 @@
   "createdAt": "2026-01-18T19:29:15Z",
   "pushedAt": "2026-07-09T07:54:56Z",
   "readmeExcerpt": "Control the volume of every app independently, boost quiet ones up to 4x, route audio to different speakers, and shape your sound with EQ and headphone correction. Lives in your menu bar. Free and open-source.\n\nInstall FineTune and launch it from your Applications folder Grant Screen & System Audio Recording permission when prompted Click the FineTune icon in your menu bar. Apps playing audio appear automatically.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/70445944?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/70445944?v=4",
+  "descriptionZh": "FineTune 是一款 macOS 菜单栏应用程序，用于实现按应用程序控制音量、多设备输出、音频路由和 10 段均衡器。SoundSource 的免费开源替代品。"
 }

@@ -15,5 +15,6 @@
   "createdAt": "2020-12-18T18:36:13Z",
   "pushedAt": "2025-09-12T08:36:51Z",
   "readmeExcerpt": "Click the button below to deploy, and remember to Star if it works:\n\nDeployment can be done on any server with the help of DockerFile. Heroku Deployment requires registration of a heroku account, a email is required when registering a heroku account (otherwise the verification code cannot be brushed out). If app gets ban on Heroku, try forking and then deploying OR deploy using Heroku-CLI. When deploying using Heroku-cli, remember to set stack to container.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/18643014?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/18643014?v=4",
+  "descriptionZh": "使用 Shadowsocks 和 v2ray 的个人 VPN"
 }

@@ -23,5 +23,6 @@
   "createdAt": "2026-02-12T09:56:20Z",
   "pushedAt": "2026-12-18T14:50:14Z",
   "readmeExcerpt": "Most AI assistants stop at an answer. LobsterAI is built to finish the job — and keep you in command wherever you are.\n\nIt works where your work lives. Point it at a local folder and it reads spreadsheets, writes documents, runs scripts, browses the web, and operates desktop apps under explicit permission presets (read-only, workspace-write, full access) and interactive approvals. You see and edit the result, not just a reply. Web pages, charts, images, videos, PDFs, and Word, Excel, and PowerPoint files open in a live side panel — ready to co-edit alongside the agent or share as a link. Desktop power, native mobile & IM control. Pair your computer with the open-source native iOS (SwiftUI),…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/3909232?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3909232?v=4",
+  "descriptionZh": "由 DeepSeek Harness (DSH) 提供支持的开源、本地优先桌面 AI 代理——原生 Office 编辑、浏览器和电脑使用、多代理、MCP、插件和计划任务，可通过微信、企业微信、飞书、钉钉、QQ、Telegram 和 Discord 进行控制。"
 }

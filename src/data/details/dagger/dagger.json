@@ -19,5 +19,6 @@
   "createdAt": "2019-11-20T01:31:51Z",
   "pushedAt": "2026-12-20T01:04:40Z",
   "readmeExcerpt": "Dagger: a better way to ship\n\nDagger is a platform for automating software delivery. It can build, test and ship any codebase, reliably and at scale.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/78824383?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/78824383?v=4",
+  "descriptionZh": "用于构建、测试和发布任何代码库的自动化引擎。在本地、CI 中或直接在云中运行"
 }

@@ -12,5 +12,6 @@
   "createdAt": "2018-11-25T18:13:33Z",
   "pushedAt": "2026-11-20T01:32:32Z",
   "readmeExcerpt": "Missing Features Local Multiplayer DSi SD card support Customizable button skins More display filters\n\nPerformance is solid on 64 bit devices with thread rendering and JIT enabled, and should run at full speed on flagship devices. Performance on older devices, specially 32 bit devices, is very poor due to the lack of JIT support.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/9086379?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9086379?v=4",
+  "descriptionZh": "melonDS 的 Android 移植版"
 }

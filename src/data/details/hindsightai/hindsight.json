@@ -13,5 +13,6 @@
   "createdAt": "2025-10-30T11:49:48Z",
   "pushedAt": "2026-12-19T20:25:17Z",
   "readmeExcerpt": "Hindsight™ is the most popular open source agent memory by GitHub stars, built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.\n\nIt eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/255575677?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/255575677?v=4",
+  "descriptionZh": "Hindsight：会学习的代理记忆"
 }

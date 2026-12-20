@@ -27,5 +27,6 @@
   "createdAt": "2023-04-15T04:53:33Z",
   "pushedAt": "2026-12-19T06:27:22Z",
   "readmeExcerpt": "kotlin-footguns — the Kotlin, Compose Multiplatform and desktop JVM traps this project ran into the hard way. Star it if it saves you a night.\n\nDiscord · GitHub Issues · Reddit",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/113747128?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/113747128?v=4",
+  "descriptionZh": "一款使用YouTube Music作为后端的跨平台音乐应用"
 }

@@ -28,5 +28,6 @@
   "createdAt": "2010-05-05T12:53:45Z",
   "pushedAt": "2026-12-19T15:30:23Z",
   "readmeExcerpt": "Open Asset Import Library is a library that loads various 3D file formats into a shared, in-memory format. It supports more than 40 file formats for import and a growing selection of file formats for export.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/265533?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/265533?v=4",
+  "descriptionZh": "官方开放资产导入器库存储库。将 40 多种 3D 文件格式加载到一个统一且干净的数据结构中。"
 }

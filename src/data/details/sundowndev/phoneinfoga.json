@@ -19,5 +19,6 @@
   "createdAt": "2018-10-25T09:19:47Z",
   "pushedAt": "2026-08-25T07:42:10Z",
   "readmeExcerpt": "Information gathering framework for phone numbers\n\nPhoneInfoga is one of the most advanced tools to scan international phone numbers. It allows you to first gather basic information such as country, area, carrier and line type, then use various techniques to try to find the VoIP provider or identify the owner. It works with a collection of scanners that must be configured in order for the tool to be effective. PhoneInfoga doesn't automate everything, it's just there to help investigating on phone numbers.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/16480203?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16480203?v=4",
+  "descriptionZh": "电话号码信息收集框架"
 }

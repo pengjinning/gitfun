@@ -20,5 +20,6 @@
   "createdAt": "2025-08-26T21:49:50Z",
   "pushedAt": "2026-12-20T04:28:45Z",
   "readmeExcerpt": "Intelligence beyond any one model.\n\nGive your agent harness one API for many models. vLLM Semantic Router selects or combines models for each call, guided by your policy.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
+  "descriptionZh": "一个用于模型和计算的开放式、可编程决策层。"
 }

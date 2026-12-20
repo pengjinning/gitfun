@@ -20,5 +20,6 @@
   "createdAt": "2023-11-10T19:33:36Z",
   "pushedAt": "2026-12-19T05:27:52Z",
   "readmeExcerpt": "📝 Project Description\n\nNew API is a self-hosted AI gateway for applications, agents, and teams. Connect upstream model services, expose a consistent API to your clients, and manage routing, access, usage, and costs in one place.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/205075698?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/205075698?v=4",
+  "descriptionZh": "开源人工智能网关。自托管 LLM 网关，具有 OpenAI、Claude 和 Gemini 兼容的 API、模型路由、访问控制、使用情况跟踪和成本核算。"
 }

@@ -8,5 +8,6 @@
   "createdAt": "2026-07-18T14:11:04Z",
   "pushedAt": "2026-10-24T02:19:43Z",
   "readmeExcerpt": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/173111614?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173111614?v=4",
+  "descriptionZh": "代理技能：将任何流程、想法或问题设计成 ICM 工作空间（文件夹结构作为代理架构），或将现有文件夹重构为一个工作空间"
 }

@@ -29,5 +29,6 @@
   "createdAt": "2025-09-27T01:51:47Z",
   "pushedAt": "2026-12-18T19:57:16Z",
   "readmeExcerpt": "Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\n\nAI agents and LLMs: start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/182008209?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182008209?v=4",
+  "descriptionZh": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。"
 }

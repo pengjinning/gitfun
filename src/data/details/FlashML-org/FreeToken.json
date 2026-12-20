@@ -17,5 +17,6 @@
   "createdAt": "2026-07-20T20:44:11Z",
   "pushedAt": "2026-12-18T11:17:54Z",
   "readmeExcerpt": "Unlock datacenter-class intelligence on the hardware you already own — Run 290B+ frontier MoE models locally on your gaming PC at blistering interactive speeds.\n\nFreeToken is an edge-native Mixture-of-Experts (MoE) serving engine designed for running frontier-scale open-weight models on personal and consumer hardware. It treats heterogeneous edge resources—GPUs, CPUs, host memory, and interconnects—as a unified, elastic inference platform. Its core features include:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/286493426?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/286493426?v=4",
+  "descriptionZh": "FreeToken 将数据中心规模的模型服务带到您的桌面。在本地快速高效地运行大规模模型。"
 }

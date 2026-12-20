@@ -15,5 +15,6 @@
   "createdAt": "2013-01-15T22:34:48Z",
   "pushedAt": "2026-12-20T02:05:13Z",
   "readmeExcerpt": "Welcome to the OpenSSL Project\n\n[![openssl logo]][www.openssl.org]",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/3279138?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3279138?v=4",
+  "descriptionZh": "通用 TLS 和加密库"
 }

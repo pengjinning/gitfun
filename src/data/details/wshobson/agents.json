@@ -29,5 +29,6 @@
   "createdAt": "2025-07-24T23:28:14Z",
   "pushedAt": "2026-12-14T17:34:46Z",
   "readmeExcerpt": "New: A deterministic judge scored the Verified versions of two workflows. See the scorecards or join the agents Verified waitlist. Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.\n\nUse one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. A harness is the coding tool that loads and runs the components.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/553618?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/553618?v=4",
+  "descriptionZh": "适用于 Claude Code、Codex CLI、Cursor、OpenCode、Antigravity CLI、GitHub Copilot 和 Pi 的插件、代理、技能和命令，以 Markdown 格式一次性编写，并通过带验证和评估功能的生成器适配到每个工具。"
 }

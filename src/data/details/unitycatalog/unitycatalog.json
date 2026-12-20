@@ -15,5 +15,6 @@
   "createdAt": "2024-06-13T14:39:25Z",
   "pushedAt": "2026-12-19T01:20:34Z",
   "readmeExcerpt": "Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n\nUnified catalog for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface. Unity Ontology (prototype, coming in 1.0) - An open, governed context layer for AI agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint. Open source API and implementation - OpenAPI spec and OSS implementation (Apache 2.0 license). It is also compatible with Apache Hive's metastore API and Apache Iceberg's REST catalog API. Unity Catalog…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/171874451?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/171874451?v=4",
+  "descriptionZh": "数据和人工智能的开放式多模式目录"
 }

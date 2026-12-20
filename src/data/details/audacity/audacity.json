@@ -16,5 +16,6 @@
   "createdAt": "2015-03-26T10:46:17Z",
   "pushedAt": "2026-12-18T13:36:40Z",
   "readmeExcerpt": "Audacity is an easy-to-use, multi-track audio editor and recorder for Windows, macOS, GNU/Linux and other operating systems. More info can be found on https://www.audacityteam.org\n\nThis repository is currently undergoing major structural change.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/11648186?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11648186?v=4",
+  "descriptionZh": "音频编辑器"
 }

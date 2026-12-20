@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 353229,
-      "forks": 29940,
+      "totalStars": 353462,
+      "forks": 29954,
       "starsToday": 7742,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27424,
-      "forks": 3143,
+      "totalStars": 27426,
+      "forks": 3144,
       "starsToday": 230,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 176959,
-      "forks": 28938,
+      "totalStars": 176998,
+      "forks": 28942,
       "starsToday": 2704,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 30381,
-      "forks": 2991,
+      "forks": 2993,
       "starsToday": 94,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 9740,
+      "totalStars": 9742,
       "forks": 2919,
       "starsToday": 180,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3616,
+      "totalStars": 3624,
       "forks": 358,
       "starsToday": 214,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2196,
+      "totalStars": 2199,
       "forks": 248,
       "starsToday": 42,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17632,
-      "forks": 4649,
+      "totalStars": 17634,
+      "forks": 4650,
       "starsToday": 75,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2597,
-      "forks": 1453,
+      "totalStars": 2599,
+      "forks": 1454,
       "starsToday": 66,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28688,
+      "totalStars": 28690,
       "forks": 2369,
       "starsToday": 170,
       "rank": 10
@@ -155,8 +155,8 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22706,
-      "forks": 5567,
+      "totalStars": 22707,
+      "forks": 5566,
       "starsToday": 79,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 10464,
-      "forks": 3319,
+      "totalStars": 10467,
+      "forks": 3320,
       "starsToday": 36,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Claude Code skill to support Android app's reverse engineering",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8946,
+      "totalStars": 8947,
       "forks": 1024,
       "starsToday": 67,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 12948,
+      "totalStars": 12987,
       "forks": 428,
       "starsToday": 1203,
       "rank": 15

@@ -16,5 +16,6 @@
   "createdAt": "2016-03-20T03:38:04Z",
   "pushedAt": "2026-12-20T06:17:49Z",
   "readmeExcerpt": "Camunda 8 is an agentic orchestration platform. Build AI agents directly in your BPMN processes, and orchestrate them together with external agents, people, and systems. Processes can combine deterministic BPMN flows and DMN decisions with dynamic steps where AI agents decide what to do next. Built for the enterprise, Camunda 8 provides reliable execution, end-to-end visibility, and control over complex business processes, alongside tools for collaborative modeling, operations, and analytics.\n\nThis repository contains the Orchestration cluster components of Camunda 8 and Optimize:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/2443838?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2443838?v=4",
+  "descriptionZh": "代理编排平台"
 }

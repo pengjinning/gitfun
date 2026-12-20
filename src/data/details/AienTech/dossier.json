@@ -22,5 +22,6 @@
   "createdAt": "2026-10-03T21:26:15Z",
   "pushedAt": "2026-12-13T22:17:12Z",
   "readmeExcerpt": "Dossier keeps your career history in one profile and turns it into a clean resume. For every job you apply to, it reads the posting, shows how you match, and drafts a tailored resume and cover letter that only use facts from your profile. You refine them in a chat, download them as PDFs and track each application from draft to offer.\n\nIt's for one person on a small server: one password, your data in your own PostgreSQL database (or a single SQLite file), and an AI model of your choice. That can be a local model through Ollama or LM Studio, so your profile and documents stay on your own hardware, or a hosted one (any OpenAI-compatible API, Anthropic or Mistral), which then receives what it…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/2676700?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2676700?v=4",
+  "descriptionZh": "一个自托管的求职和简历生成器应用程序，可以根据您的个人资料编写量身定制的简历和求职信。"
 }

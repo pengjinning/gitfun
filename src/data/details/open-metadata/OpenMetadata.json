@@ -29,5 +29,6 @@
   "createdAt": "2021-08-01T21:17:17Z",
   "pushedAt": "2026-12-20T06:13:08Z",
   "readmeExcerpt": "The Open Context Layer for AI\n\nThe largest and fastest-growing open-source project for AI context, data cataloging, and metadata management.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/86132257?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/86132257?v=4",
+  "descriptionZh": "数据和人工智能的开放上下文层 OpenMetadata 是一个开放平台，用于为人类、人工智能助手和代理构建可信的数据上下文和业务语义。"
 }

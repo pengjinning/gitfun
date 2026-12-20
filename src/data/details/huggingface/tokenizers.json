@@ -16,5 +16,6 @@
   "createdAt": "2019-11-01T17:52:20Z",
   "pushedAt": "2026-12-18T22:49:34Z",
   "readmeExcerpt": "The SOTA tokenization library on all languages, all models, all hardwares.\n\nOur goal with tokenizers is to develop and maintain the industry's standard tokenization engine, making it the defacto place for everyone to contribute to the whole ecosystem.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "descriptionZh": "💥 针对研究和生产进行优化的快速、最先进的分词器"
 }

@@ -16,5 +16,6 @@
   "createdAt": "2026-04-27T17:56:27Z",
   "pushedAt": "2026-12-19T07:22:50Z",
   "readmeExcerpt": "Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it yourself with your own provider keys. For the best experience, use the managed router hosted by Weave.\n\nWant to use the router to get the most out of open source models for $10/month? Try Weave Max, first month free!",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/174961884?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/174961884?v=4",
+  "descriptionZh": "用于代理系统的模型路由器。在不到50毫秒的时间内将每个提示路由到正确的模型。只需更改端点，即可将成本降低40-70%。"
 }

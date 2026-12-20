@@ -27,5 +27,6 @@
   "createdAt": "2025-05-05T17:16:25Z",
   "pushedAt": "2026-12-18T16:03:03Z",
   "readmeExcerpt": "Agent Development Kit (ADK) is designed for developers seeking fine-grained control and flexibility when building advanced AI agents that are tightly integrated with services in Google Cloud. It allows you to define agent behavior, orchestration, and tool use directly in code, enabling robust debugging, versioning, and deployment anywhere – from your laptop to the cloud.\n\nRich Tool Ecosystem: Utilize pre-built tools, custom functions, OpenAPI specs, or integrate existing tools to give agents diverse capabilities, all for tight integration with the Google ecosystem.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "一个开源、代码优先的 Java 工具包，用于构建、评估和部署具有灵活性和控制性的复杂 AI 代理。"
 }

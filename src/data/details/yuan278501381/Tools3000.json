@@ -29,5 +29,6 @@
   "createdAt": "2026-06-19T09:10:22Z",
   "pushedAt": "2026-12-20T05:57:13Z",
   "readmeExcerpt": "Tools3000 unifies instant NTFS file/app/command/bookmark/Web search (plus CLI & local AI MCP), full-text document search, native QuickLook preview, persistent clipboard history, native To Do, standalone multi-engine Translator, Super Panel workflows, Text Expander, opt-in Window Manager (SnapZones / Workspaces / Fluent Alt+Tab), Keyboard Remapper, File Dialog jump, zero-resident File Locksmith, panoramic scrolling capture, precision markup & 120Hz pins (with GIF playback), 50-language offline OCR & 1:1 in-place translation, auto-zoom screen Studio, global mouse & rocker gestures, and an optional <2 MB standalone Rust Picasa photo viewer into one cohesive native Windows suite. As of v1.7.0,…\n\nQ…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/16939037?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16939037?v=4",
+  "descriptionZh": "原生 C++20/Rust 28 工具 Windows 套件（空闲时约 7.6 MB，0 Electron）：即时 NTFS 和内容搜索（+ 350 KB MCP）、SnapZones 和工作区、CapsLayer、持久性剪贴板、文本扩展、8 种语言离线 OCR 和 1:1 翻译、自动缩放 Studio 录制器、空格键预览、手势和 <2 MB 查看器。"
 }

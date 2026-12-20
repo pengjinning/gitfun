@@ -22,5 +22,6 @@
   "createdAt": "2020-12-20T10:46:38Z",
   "pushedAt": "2026-11-29T20:31:11Z",
   "readmeExcerpt": "Open Data Platform by OpenBB (ODP) is the open-source toolset that helps data engineers integrate proprietary, licensed, and public data sources into downstream applications like AI copilots and research dashboards.\n\nODP operates as the \"connect once, consume everywhere\" infrastructure layer that consolidates and exposes data to multiple surfaces at once: Python environments for quants, OpenBB Workspace and Excel for analysts, MCP servers for AI agents, and REST APIs for other applications.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/328144346?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/328144346?v=4",
+  "descriptionZh": "面向分析师、量化分析师和人工智能代理的开放数据平台。"
 }

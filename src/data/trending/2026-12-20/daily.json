@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:58:12.882Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 3485,
-      "forks": 327,
-      "starsToday": 351,
+      "totalStars": 3554,
+      "forks": 332,
+      "starsToday": 1241,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 5907,
-      "forks": 382,
-      "starsToday": 1319,
+      "totalStars": 6004,
+      "forks": 386,
+      "starsToday": 1368,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 52397,
-      "forks": 7615,
-      "starsToday": 91,
+      "totalStars": 52426,
+      "forks": 7619,
+      "starsToday": 613,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 587,
-      "forks": 296,
-      "starsToday": 21,
+      "totalStars": 600,
+      "forks": 297,
+      "starsToday": 326,
       "rank": 4
     },
     {
@@ -64,9 +64,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 353407,
-      "forks": 29947,
-      "starsToday": 1170,
+      "totalStars": 353462,
+      "forks": 29954,
+      "starsToday": 937,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 66318,
-      "forks": 11646,
-      "starsToday": 382,
+      "totalStars": 66331,
+      "forks": 11647,
+      "starsToday": 340,
       "rank": 6
     },
     {
@@ -90,9 +90,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11321,
+      "totalStars": 11345,
       "forks": 914,
-      "starsToday": 595,
+      "starsToday": 532,
       "rank": 7
     },
     {
@@ -103,9 +103,9 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 4248,
-      "forks": 914,
-      "starsToday": 304,
+      "totalStars": 4266,
+      "forks": 915,
+      "starsToday": 326,
       "rank": 8
     },
     {
@@ -116,9 +116,9 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24940,
-      "forks": 2454,
-      "starsToday": 77,
+      "totalStars": 24949,
+      "forks": 2453,
+      "starsToday": 202,
       "rank": 9
     },
     {
@@ -129,9 +129,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15986,
-      "forks": 3288,
-      "starsToday": 299,
+      "totalStars": 16026,
+      "forks": 3290,
+      "starsToday": 632,
       "rank": 10
     },
     {
@@ -142,9 +142,9 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15150,
-      "forks": 770,
-      "starsToday": 128,
+      "totalStars": 15178,
+      "forks": 775,
+      "starsToday": 445,
       "rank": 11
     },
     {
@@ -155,9 +155,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 122583,
-      "forks": 7968,
-      "starsToday": 165,
+      "totalStars": 122612,
+      "forks": 7970,
+      "starsToday": 684,
       "rank": 12
     },
     {
@@ -168,9 +168,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 7320,
-      "forks": 730,
-      "starsToday": 464,
+      "totalStars": 7347,
+      "forks": 733,
+      "starsToday": 564,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 40942,
-      "forks": 6596,
-      "starsToday": 78,
+      "totalStars": 40966,
+      "forks": 6600,
+      "starsToday": 660,
       "rank": 14
     }
   ]

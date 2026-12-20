@@ -27,5 +27,6 @@
   "createdAt": "2025-01-06T22:22:48Z",
   "pushedAt": "2026-12-08T04:02:16Z",
   "readmeExcerpt": "PentAGI is an open-source, self-hosted multi-agent system for autonomous penetration testing. You describe a target and a goal in plain language; a team of specialized AI agents plans the work, runs 20+ professional tools such as nmap, Metasploit and sqlmap inside an isolated Docker sandbox, remembers what it learned and hands you a report.\n\nWho it is for. Security engineers, penetration testers, researchers and red teams who want an autonomous assistant on their own infrastructure, for authorized testing only. What sets it apart. It runs on your own servers with the model of your choice: 10+ cloud LLM providers, your own OpenAI-compatible gateway, or local models through Ollama or vLLM.…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/39194251?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39194251?v=4",
+  "descriptionZh": "完全自主的人工智能代理系统能够执行复杂的渗透测试任务"
 }

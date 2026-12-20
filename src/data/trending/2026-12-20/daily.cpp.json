@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3751,
-      "forks": 541,
+      "totalStars": 3754,
+      "forks": 540,
       "starsToday": 21,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 9044,
-      "forks": 2515,
+      "forks": 2516,
       "starsToday": 4,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4281,
-      "forks": 645,
+      "totalStars": 4298,
+      "forks": 647,
       "starsToday": 49,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 10898,
-      "forks": 1225,
+      "totalStars": 10936,
+      "forks": 1226,
       "starsToday": 158,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2200,
+      "totalStars": 2203,
       "forks": 142,
       "starsToday": 18,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "OpenToonz - An open-source full-featured 2D animation creation software",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 8552,
-      "forks": 1014,
+      "totalStars": 8556,
+      "forks": 1015,
       "starsToday": 20,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwen4 35a3b; 130+ tok/s at 100k depth for qwen 27b; Supports low memory (8-12gb) configs for 262k ctx with LSA. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 648,
+      "totalStars": 649,
       "forks": 79,
       "starsToday": 15,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 200272,
-      "forks": 76831,
+      "totalStars": 200274,
+      "forks": 76829,
       "starsToday": 37,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13399,
+      "totalStars": 13401,
       "forks": 3323,
       "starsToday": 5,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 77553,
-      "forks": 12093,
+      "totalStars": 77555,
+      "forks": 12094,
       "starsToday": 18,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2977,
-      "forks": 296,
+      "totalStars": 2982,
+      "forks": 297,
       "starsToday": 20,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 124422,
-      "forks": 17993,
+      "totalStars": 124425,
+      "forks": 17992,
       "starsToday": 17,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4193,
+      "totalStars": 4194,
       "forks": 558,
       "starsToday": 17,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Audio Editor",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 19388,
-      "forks": 2798,
+      "totalStars": 19390,
+      "forks": 2797,
       "starsToday": 15,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13902,
-      "forks": 4000,
+      "totalStars": 13903,
+      "forks": 4005,
       "starsToday": 9,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "A framework for building native applications using React",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 127168,
+      "totalStars": 127167,
       "forks": 25509,
       "starsToday": 15,
       "rank": 16
@@ -220,7 +220,7 @@
       "description": "Geometry library for topological robustness",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2517,
+      "totalStars": 2518,
       "forks": 316,
       "starsToday": 5,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "FoundationDB - the open source, distributed, transactional key-value store",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16945,
+      "totalStars": 16947,
       "forks": 1618,
       "starsToday": 3,
       "rank": 18

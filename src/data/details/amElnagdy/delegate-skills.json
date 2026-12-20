@@ -24,5 +24,6 @@
   "createdAt": "2026-06-14T10:35:48Z",
   "pushedAt": "2026-12-09T16:46:42Z",
   "readmeExcerpt": "Create your fleet of lanes. One orchestrator, the right implementer for every job.\n\nDiscover the implementer CLIs already installed on your machine, organize them into lanes like feature, tests, and ui, then delegate by lane — or choose one implementer directly. Either way, you keep the review and the commit.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?v=4",
+  "descriptionZh": "将编码任务委派给单独的编码代理 CLI，审核差异，自行提交代码——每个实施者一个。"
 }

@@ -12,5 +12,6 @@
   "createdAt": "2012-11-01T08:41:48Z",
   "pushedAt": "2026-12-19T19:02:47Z",
   "readmeExcerpt": "PPSSPP - a fast and portable PSP emulator\n\nCreated by Henrik Rydgård",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/130929?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/130929?v=4",
+  "descriptionZh": "一款适用于Android、Windows、Mac、Linux和iOS的PSP模拟器，用C++编写。想做出贡献吗？请通过 https://discord.gg/5NJB6dD 加入我们的 Discord，或直接发送拉取请求/问题。"
 }

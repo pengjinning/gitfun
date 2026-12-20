@@ -29,5 +29,6 @@
   "createdAt": "2026-03-17T03:28:57Z",
   "pushedAt": "2026-12-20T06:18:26Z",
   "readmeExcerpt": "Bots inside your agent IDE.\n\nDownload Orca &nbsp;·&nbsp; Explore bots →",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+  "descriptionZh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。"
 }

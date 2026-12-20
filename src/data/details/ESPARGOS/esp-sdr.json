@@ -11,5 +11,6 @@
   "createdAt": "2026-09-28T08:50:16Z",
   "pushedAt": "2026-11-16T22:15:46Z",
   "readmeExcerpt": "Try it yourself: Project overview · Browser SDR viewer · Browser firmware installer\n\nESP-SDR turns the Wi-Fi/Bluetooth radio of an ordinary ESP32 board into a receive-only software-defined radio. The firmware captures raw I/Q samples from the chip's own receiver and sends them to your computer over USB or UART. No extra SDR hardware is needed.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/160009804?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/160009804?v=4",
+  "descriptionZh": "ESP-SDR 使用 ESP32 系列芯片未公开的原始 I/Q 捕获功能将其转变为（低占空比）软件定义无线电"
 }

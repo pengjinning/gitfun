@@ -29,5 +29,6 @@
   "createdAt": "2026-09-07T14:19:35Z",
   "pushedAt": "2026-12-19T23:54:26Z",
   "readmeExcerpt": "llamAmpere is llama.cpp (mainline v1.0) tuned for NVIDIA RTX 30-series (Ampere, sm86) GPUs from 8 GB to 24+ GB. It combines custom Ampere CUDA kernels, our 4-bit SJ-KVaRN KV cache (cutting conversation memory roughly 4× so long chats fit in VRAM), Dynamic Tiered KV host-RAM failover, bounded hot-expert RAM + direct SSD streaming (--moe-ram-mib), native .safetensors directory loading with EXL3-KFC support (ported from spiritbuun/buun-llama-cpp, MIT) alongside native EXL3, one-flag runtime decensoring (--decensor), default direct PCIe P2P transport, and one-flag --preset defaults across Linux, Windows, Docker, vision (--mmproj), and an OpenAI-compatible server.\n\nQuick Glossary: Drafter / MTP…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/52750835?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52750835?v=4",
+  "descriptionZh": "llama.cpp fork 可显着提高 Ampere 一代卡的性能：3090 示例（temp=1）：qwen4 35a3b 上 100k 深度时 370TPS（6.3K 预填充）； qwen 27b 在 100k 深度时为 130+ tok/s；支持带有 LSA 的 262k ctx 的低内存 (8-12GB) 配置。 120+ TPS，3300+ QFN 3.8 预填充。 Inkling-2-mini：185+ TPS @100k 深度"
 }

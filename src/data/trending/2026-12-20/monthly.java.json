@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38464,
+      "totalStars": 38465,
       "forks": 9381,
       "starsToday": 561,
       "rank": 1
@@ -26,7 +26,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 34514,
-      "forks": 15776,
+      "forks": 15774,
       "starsToday": 441,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5721,
-      "forks": 525,
+      "totalStars": 5724,
+      "forks": 528,
       "starsToday": 770,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67464,
-      "forks": 8787,
+      "totalStars": 67482,
+      "forks": 8788,
       "starsToday": 2380,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30740,
-      "forks": 11113,
+      "totalStars": 30743,
+      "forks": 11117,
       "starsToday": 457,
       "rank": 5
     },
@@ -103,7 +103,7 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2966,
+      "totalStars": 2968,
       "forks": 1425,
       "starsToday": 177,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40758,
-      "forks": 10313,
+      "totalStars": 40767,
+      "forks": 10312,
       "starsToday": 482,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6008,
+      "totalStars": 6009,
       "forks": 517,
       "starsToday": 256,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6356,
+      "totalStars": 6357,
       "forks": 1271,
       "starsToday": 159,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14233,
-      "forks": 1928,
+      "totalStars": 14235,
+      "forks": 1929,
       "starsToday": 320,
       "rank": 12
     },
@@ -181,7 +181,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 795,
+      "totalStars": 798,
       "forks": 48,
       "starsToday": 392,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2488,
-      "forks": 368,
+      "totalStars": 2497,
+      "forks": 367,
       "starsToday": 391,
       "rank": 15
     },
@@ -220,7 +220,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8368,
+      "totalStars": 8370,
       "forks": 3567,
       "starsToday": 228,
       "rank": 17

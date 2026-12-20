@@ -24,5 +24,6 @@
   "createdAt": "2014-07-21T14:29:47Z",
   "pushedAt": "2026-12-18T16:44:59Z",
   "readmeExcerpt": "\"Give someone state and they'll have a bug one day, but teach them how to represent state in two separate locations that have to be kept in sync and they'll have bugs for a lifetime.\" -ryg\n\nBusinesses: support continued development and maintenance via invoiced sponsoring/support contracts:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/8225057?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8225057?v=4",
+  "descriptionZh": "Dear ImGui：C++ 的无膨胀图形用户界面，具有最小的依赖性"
 }

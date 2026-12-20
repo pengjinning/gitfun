@@ -13,5 +13,6 @@
   "createdAt": "2025-05-21T12:14:57Z",
   "pushedAt": "2026-12-20T04:06:46Z",
   "readmeExcerpt": "Multi-Model: choose from a wide range of LLMs or add your own via OpenAI- or Anthropic-compatible APIs Flexible: switch LLMs mid-session while preserving context Session-Based: maintain multiple work sessions and contexts per project LSP-Enhanced: Crush uses LSPs for additional context, just like you do Channel-Ready: MCP servers can push real-time events into your session via Claude Channels — CI failures, webhooks, and more, acting on them without you typing a thing Works Everywhere: first-class support in every terminal on macOS, Linux, Windows (PowerShell and WSL), Android, FreeBSD, OpenBSD, and NetBSD Industrial Grade: built on the Charm ecosystem, powering 40k+ applications, from…\n\nnpm…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4",
+  "descriptionZh": "适合所有人的迷人代理编码💘"
 }

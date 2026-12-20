@@ -29,5 +29,6 @@
   "createdAt": "2026-10-07T12:12:13Z",
   "pushedAt": "2026-12-15T12:17:45Z",
   "readmeExcerpt": "A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android phone.\n\nType or say what you want, like \"reply to Sam that I'm running late\" or \"add a Switch 2 to my Amazon cart\". Buddy reads the screen, taps and types to get it done, and asks you before anything is sent, posted, bought or deleted.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/33120058?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33120058?v=4",
+  "descriptionZh": "悬浮气泡中的安卓 AI 助手：Claude Code、Codex、OpenCode、Gemini（Antigravity CLI）或 Grok 为您操作手机——阅读屏幕、点击、输入。根据您的方案运行，开源，无需 Root，无需 adb，无需 PC。"
 }

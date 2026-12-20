@@ -13,5 +13,6 @@
   "createdAt": "2026-10-14T14:59:36Z",
   "pushedAt": "2026-12-20T06:16:15Z",
   "readmeExcerpt": "Build once, native everywhere. Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. It unifies components, state, logic and API, with app-owned visual design and platform rendering: native views on iOS, Android, macOS, Windows and Linux, HTML on the web, GPUI in GPUI apps, character Cells in a terminal, with the platform's own text, input and interaction (a menu is a popup on the desktop and a sheet on a phone). Write the app in TSX and extend it with Rust components, modules and classes through nshm crates, or write the whole app in Rust.\n\nPackage it as a standalone app on every platform, or embed it in an existing one. On the same engine,…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/68419756?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68419756?v=4",
+  "descriptionZh": "Native Shell 是一个适用于 iOS、Android、macOS、Windows、Linux 和 Web 的原生 UI 框架，使用 Rust 构建。"
 }

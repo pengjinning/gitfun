@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 70726,
-      "forks": 11054,
+      "forks": 11053,
       "starsToday": 252,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3043,
+      "totalStars": 3053,
       "forks": 243,
       "starsToday": 1551,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121347,
-      "forks": 11529,
+      "totalStars": 121356,
+      "forks": 11540,
       "starsToday": 2681,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4830,
-      "forks": 608,
+      "totalStars": 4831,
+      "forks": 610,
       "starsToday": 1513,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 235,
-      "forks": 164,
+      "forks": 166,
       "starsToday": 121,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15674,
+      "totalStars": 15685,
       "forks": 1477,
       "starsToday": 1312,
       "rank": 6
@@ -91,7 +91,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 9666,
-      "forks": 3588,
+      "forks": 3587,
       "starsToday": 234,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44132,
+      "totalStars": 44141,
       "forks": 1712,
       "starsToday": 702,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15050,
-      "forks": 758,
+      "totalStars": 15179,
+      "forks": 775,
       "starsToday": 682,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 834,
+      "totalStars": 837,
       "forks": 223,
       "starsToday": 286,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 54367,
+      "totalStars": 54372,
       "forks": 7031,
       "starsToday": 379,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8322,
-      "forks": 507,
+      "totalStars": 8323,
+      "forks": 506,
       "starsToday": 175,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 25134,
+      "totalStars": 25139,
       "forks": 2180,
       "starsToday": 510,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47606,
-      "forks": 3038,
+      "totalStars": 47608,
+      "forks": 3039,
       "starsToday": 485,
       "rank": 14
     },

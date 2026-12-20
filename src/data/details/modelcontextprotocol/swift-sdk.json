@@ -14,5 +14,6 @@
   "createdAt": "2025-02-05T20:50:16Z",
   "pushedAt": "2026-12-19T22:43:16Z",
   "readmeExcerpt": "(MCP): clients, servers and transports for building tools, prompts and resources that language-model applications can use.\n\nThe SDK serves two protocol eras at once:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
+  "descriptionZh": "适用于模型上下文协议（MCP）服务器和客户端的官方 Swift SDK。与 Apple 合作维护"
 }

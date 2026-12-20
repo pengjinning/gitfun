@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 529,
-      "forks": 283,
-      "starsToday": 21,
+      "totalStars": 600,
+      "forks": 297,
+      "starsToday": 326,
       "rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 131419,
-      "forks": 8932,
+      "totalStars": 131499,
+      "forks": 8938,
       "starsToday": 386,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12310,
-      "forks": 1444,
+      "totalStars": 12353,
+      "forks": 1452,
       "starsToday": 355,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122626,
-      "forks": 37545,
+      "totalStars": 122630,
+      "forks": 37547,
       "starsToday": 45,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "A script allowing you to download images and videos from Telegram web even if the group restricts downloading.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7122,
+      "totalStars": 7126,
       "forks": 692,
       "starsToday": 17,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4762,
-      "forks": 454,
+      "totalStars": 4778,
+      "forks": 455,
       "starsToday": 79,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 54888,
-      "forks": 11051,
+      "totalStars": 54889,
+      "forks": 11054,
       "starsToday": 20,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Extension to bypass age verification on some websites",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1808,
+      "totalStars": 1818,
       "forks": 61,
       "starsToday": 87,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 74933,
-      "forks": 12218,
+      "totalStars": 74941,
+      "forks": 12217,
       "starsToday": 47,
       "rank": 9
     }

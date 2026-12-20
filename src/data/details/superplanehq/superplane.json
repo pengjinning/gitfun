@@ -20,5 +20,6 @@
   "createdAt": "2025-05-07T17:48:39Z",
   "pushedAt": "2026-12-20T02:28:44Z",
   "readmeExcerpt": "Build your software factory\n\nSuperPlane is an open source automation engine with built-in runners for coding agents. Define how agents plan, build and verify changes and build your own software factory.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/210748804?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/210748804?v=4",
+  "descriptionZh": "用于构建您自己的软件工厂的开源工作流引擎。"
 }

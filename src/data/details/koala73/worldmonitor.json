@@ -22,5 +22,6 @@
   "createdAt": "2026-01-08T17:26:06Z",
   "pushedAt": "2026-12-20T05:45:27Z",
   "readmeExcerpt": "Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. Curated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map.\n\n▶ Open the free dashboard — no signup, no trial clock. &nbsp;·&nbsp; World Monitor Pro — AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo. &nbsp;·&nbsp; Prefer your own infrastructure? Self-host it — AGPL-3.0, $0.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/996596?v=4",
+  "descriptionZh": "开源实时全球情报仪表板、REST API和MCP服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:16:06.804Z",
+  "fetchedAt": "2026-12-20T12:13:00.217Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4191,
-      "forks": 391,
+      "totalStars": 4232,
+      "forks": 394,
       "starsToday": 1133,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9261,
-      "forks": 326,
+      "totalStars": 9314,
+      "forks": 330,
       "starsToday": 2411,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37273,
-      "forks": 4071,
+      "totalStars": 37306,
+      "forks": 4074,
       "starsToday": 925,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8732,
+      "totalStars": 8740,
       "forks": 871,
       "starsToday": 245,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22324,
-      "forks": 5665,
+      "totalStars": 22333,
+      "forks": 5674,
       "starsToday": 490,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14953,
-      "forks": 902,
+      "totalStars": 14966,
+      "forks": 901,
       "starsToday": 338,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8934,
-      "forks": 1177,
+      "totalStars": 8950,
+      "forks": 1183,
       "starsToday": 484,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2211,
+      "totalStars": 2214,
       "forks": 125,
       "starsToday": 112,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11787,
+      "totalStars": 11791,
       "forks": 342,
       "starsToday": 283,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29698,
+      "totalStars": 29705,
       "forks": 3621,
       "starsToday": 186,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1524,
+      "totalStars": 1532,
       "forks": 136,
       "starsToday": 424,
       "rank": 11
@@ -168,8 +168,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1110,
-      "forks": 118,
+      "totalStars": 1150,
+      "forks": 122,
       "starsToday": 238,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "💊 Application to use ReVanced on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 30502,
+      "totalStars": 30504,
       "forks": 1203,
       "starsToday": 136,
       "rank": 14

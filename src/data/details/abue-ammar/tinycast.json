@@ -18,5 +18,6 @@
   "createdAt": "2026-06-29T15:18:26Z",
   "pushedAt": "2026-12-19T16:07:31Z",
   "readmeExcerpt": "Built with SwiftUI and AppKit. No dependencies, no Electron, no telemetry.\n\nFor anything private, feel free to email hello@tinycast.dev.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/14371506?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14371506?v=4",
+  "descriptionZh": "一款专为提高工作效率而打造的 macOS 原生启动器。快速、轻量级且开源。"
 }
