@@ -85,6 +85,8 @@ const dict = {
   "archive.snapshotMissing": { zh: "该快照不存在。", en: "This snapshot does not exist." },
 
   "footer.updated": { zh: "本页数据更新于", en: "This page was updated" },
+  "footer.beijing": { zh: "北京时间", en: "Beijing time" },
+  "footer.apiBadge": { zh: "API 近似数据", en: "API-approximated" },
   "footer.source": { zh: "数据来源", en: "Data from" },
   "footer.sync": { zh: "由 GitHub Actions 定时同步", en: "synced by GitHub Actions" },
   "footer.rss": { zh: "订阅", en: "Subscribe" },

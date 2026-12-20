@@ -22,9 +22,24 @@ const {
   context = null,
 } = Astro.props;
 
-const updatedLabel = updatedAt
-  ? new Date(updatedAt).toISOString().slice(0, 16).replace("T", " ")
-  : null;
+/**
+ * Display timestamp in Beijing time (UTC+8, no DST). The `<time datetime>`
+ * attribute keeps the original ISO value so it stays machine-readable.
+ */
+const BEIJING_TZ = "Asia/Shanghai";
+const beijingTime = (iso: string): string =>
+  new Intl.DateTimeFormat("sv-SE", {
+    timeZone: BEIJING_TZ,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  })
+    .format(new Date(iso))
+    .replace(",", "");
+const updatedLabel = updatedAt ? beijingTime(updatedAt) : null;
 ---
 
 <!doctype html>
@@ -79,9 +94,10 @@ const updatedLabel = updatedAt
               </>
             )}
             <span data-i18n="footer.updated">本页数据更新于</span>{" "}
-            <time datetime={updatedAt}>{updatedLabel} UTC</time>
+            <time datetime={updatedAt}>{updatedLabel}</time>{" "}
+            <span data-i18n="footer.beijing">北京时间</span>
             {source === "api" && (
-              <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+              <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" data-i18n="footer.apiBadge">
                 API 近似数据
               </span>
             )}
