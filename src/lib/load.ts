@@ -38,6 +38,52 @@ export function detailsFor(fullName: string): RepoDetails | null {
   return detailsByFullName.get(fullName.toLowerCase()) ?? null;
 }
 
+/** Compact entry in `/repo-index.json`: enough to render a card without loading every snapshot. */
+export interface RepoIndexEntry {
+  fullName: string;
+  url: string;
+  description: string | null;
+  descriptionZh: string | null;
+  language: string | null;
+  languageColor: string | null;
+  totalStars: number;
+  forks: number;
+  /** Best (lowest) trending rank across every snapshot it appeared in. */
+  bestRank: number;
+  /** Newest stars-gained value seen, for the "+N today" badge. */
+  starsToday: number | null;
+  /** Period keys this repo appeared in. */
+  periods: Period[];
+}
+
+/**
+ * Every repo across every snapshot, deduped by `fullName`. The favourites
+ * and history pages resolve stored IDs against this at runtime.
+ */
+export function buildRepoIndex(): Record<string, RepoIndexEntry> {
+  const idx = new Map<string, RepoIndexEntry>();
+  for (const s of allSnapshots()) {
+    for (const r of s.snapshot.repos) {
+      const d = detailsFor(r.fullName);
+      const prev = idx.get(r.fullName);
+      idx.set(r.fullName, {
+        fullName: r.fullName,
+        url: r.url,
+        description: r.description,
+        descriptionZh: prev?.descriptionZh ?? d?.descriptionZh ?? null,
+        language: r.language,
+        languageColor: r.languageColor,
+        totalStars: Math.max(prev?.totalStars ?? 0, r.totalStars),
+        forks: Math.max(prev?.forks ?? 0, r.forks),
+        bestRank: Math.min(prev?.bestRank ?? Infinity, r.rank),
+        starsToday: Math.max(prev?.starsToday ?? 0, r.starsToday ?? 0) || null,
+        periods: [...new Set([...(prev?.periods ?? []), s.period])],
+      });
+    }
+  }
+  return Object.fromEntries([...idx.entries()].sort((a, b) => a[0].localeCompare(b[0])));
+}
+
 /**
  * Merge a snapshot's repos with their enrichment records into the shape the
  * `RepoExplorer` island expects. Keeps the island props small by only

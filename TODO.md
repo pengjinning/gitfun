@@ -21,6 +21,12 @@
   - [x] 导航右上角 简体中文 / English 切换，UI 文案跟随，选择存 localStorage
   - [x] 中文模式下详情面板同时显示译文和英文原文；英文模式回到原文
 - [x] 底部更新时间显示为：本页数据更新于 2026-12-20 10:58 UTC，能否修改为显示 北京时间 — 已改为 Asia/Shanghai，标注「北京时间」/「Beijing time」，`<time datetime>` 保留 ISO 原值
+- [x] 参考 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 中 登录 和 收藏功能，在 gitfun 中增加 登录、收藏、浏览记录等功能，[服务器代码](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-main/projects/liangshibao) 测试地址 <http://127.0.0.1:9003> 线上服务器地址: <https://api.weiyuai.cn>
+  - [x] 登录：图形验证码 → 短信 → JWT，platform=LIANGSHIBAO，无需改服务器
+  - [x] 收藏：owner/repo 存 KV sync，LWW 合并（修掉良师宝并集合并导致取消收藏不同步的问题）
+  - [x] 浏览记录：仅本地，最多 100 条
+  - [x] /favorites、/history 页面，通过 /repo-index.json 解析
+  - [ ] 真机走一遍完整登录（需要真实短信）
 
 ## 后续
 

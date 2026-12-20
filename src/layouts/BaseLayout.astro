@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import LocaleToggle from "../components/LocaleToggle";
+import LoginButton from "../components/LoginButton";
 import { withBase } from "../lib/load";
 
 interface Props {
@@ -66,6 +67,7 @@ const updatedLabel = updatedAt ? beijingTime(updatedAt) : null;
         <div class="flex items-center gap-4 text-sm">
           <a href={withBase()} data-i18n="nav.home" class="hover:text-zinc-900 dark:hover:text-white">首页</a>
           <a href={withBase("archive/")} data-i18n="nav.archive" class="hover:text-zinc-900 dark:hover:text-white">归档</a>
+          <a href={withBase("favorites/")} data-i18n="nav.favorites" class="hover:text-zinc-900 dark:hover:text-white">收藏</a>
           <a
             href="https://github.com/pengjinning/gitfun"
             target="_blank"
@@ -75,6 +77,7 @@ const updatedLabel = updatedAt ? beijingTime(updatedAt) : null;
             GitHub ↗
           </a>
           <LocaleToggle client:load />
+          <LoginButton client:load />
         </div>
       </nav>
     </header>

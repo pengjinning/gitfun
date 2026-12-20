@@ -1,0 +1,12 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import UserRepoList from "../components/UserRepoList";
+
+// Client-rendered: the list lives in localStorage. Excluded from the sitemap
+// in astro.config because there's nothing to index without a user.
+---
+
+<BaseLayout title="gitfun · 收藏">
+  <h1 class="mb-2 text-2xl font-bold tracking-tight sm:text-3xl" data-i18n="fav.pageTitle">我的收藏</h1>
+  <UserRepoList client:load mode="favorites" />
+</BaseLayout>

@@ -11,6 +11,7 @@
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
 - 站内搜索 + 按 stars / 涨幅排序，全在客户端完成，页面依然是纯静态
+- **登录 + 收藏 + 浏览记录**：手机号短信登录（复用良师宝 / bytedesk 账号体系），收藏跨设备同步，浏览记录本地保存
 - **中英双语**：右上角切换 简体中文 / English。仓库描述在抓取时用免费翻译接口译成中文，英文原文保留；UI 文案跟随切换，选择记在 localStorage
 - 深色模式自适应
 
@@ -51,6 +52,12 @@ GitHub Actions (cron 每 6 小时)
 
 **翻译**只针对仓库描述（`description`），在 crawl 时完成并写进 details JSON，所以站点依然零客户端请求。接口优先级：Google 非官方端点（`translate.googleapis.com`，免费无 key，质量最好）→ 失败回退 MyMemory（正式免费 API，匿名每天 5000 字符）。任一失败都只让该条保持英文，不影响页面。每次请求 8 秒超时，Google 一旦不通后续直接走 MyMemory。用 `TRANSLATE_PROVIDER=google|mymemory|both` 覆盖默认的 `both`。本地若访问不了 Google 会自动落到 MyMemory；GitHub Actions 的 runner 在海外，走 Google。
 
+**登录与收藏**复用良师宝 / bytedesk 后端，不需要任何服务器改动：
+- 登录走 `POST /kaptcha/api/v1/get` → `/auth/v1/send/mobile` → `/auth/v1/login/mobile`，返回 30 天 JWT。`platform` 用 `LIANGSHIBAO`，和良师宝 App 共享账号（良师宝网页用 `BYTEDESK`，是另一个池）。本地 dev 默认连 `127.0.0.1:9003`，生产构建连 `api.weiyuai.cn`，可用 `PUBLIC_API_BASE_URL` 覆盖。
+- 收藏走通用的 `/api/liangshibao/v1/sync/upload`，服务端对 key 内容透明，所以直接存 `owner/repo`。**合并规则是带时间戳的 LWW**（`{added:{id:ts}, removed:{id:ts}}`），不是良师宝的取并集——这样在一台设备取消收藏，合并到另一台也是取消状态。未登录时收藏照常，只是不上传。
+- 浏览记录仅本地（`gitfun_web_history`，最多 100 条），不占服务端单 key 64KB 配额。
+- `/favorites/` 和 `/history/` 通过构建时生成的 `/repo-index.json`（419 个仓库，gzip 55KB）把 ID 解析成卡片，不进 sitemap。
+
 **同类项目**在浏览器里实时计算：同语言 +2 分，每个共享 topic +3 分，再按 topics 的 Jaccard 相似度加权；topics 缺失时退回到描述文本的词重叠。同一 owner 的项目会被轻微降权，避免一个组织霸占整列。
 
 ### 目录结构
@@ -64,6 +71,8 @@ src/lib/
   translatePass.ts          # 翻译结果写回 details 缓存（增量）
   i18n.ts                   # UI 文案字典（zh / en），Astro 与 React 共用
   useLocale.ts              # 客户端 locale 状态：localStorage + 跨 island 事件
+  auth.ts                   # 登录（图形验证码 → 短信 → JWT）+ KV 同步 API 客户端
+  userData.ts               # 收藏（LWW 合并 + 云同步）、浏览记录（本地）、变更订阅
   similar.ts                # 「同类项目」打分（纯函数，构建/客户端共用）
   storage.ts                # 快照 & details 读写、latest.json 索引
   load.ts                   # 构建时用 import.meta.glob 读取 JSON，合并 details
@@ -75,11 +84,17 @@ src/components/
   RepoDetailPanel.tsx       # 中栏详情（选中后原地替换列表）
   SimilarPanel.tsx           # 右栏同类项目
   LocaleToggle.tsx           # 导航右侧 简体中文 / English 切换，同时替换 [data-i18n] 静态文案
+  LoginButton.tsx            # 登录弹窗（手机号 + 图形验证码 + 短信码）、账号信息、退出
+  FavoriteButton.tsx         # ★ 收藏切换，列表行 / 详情 / 收藏页共用
+  UserRepoList.tsx           # /favorites 与 /history 的列表 island
   PeriodPage.astro           # 今日/本周/本月 页面（共用），把时间窗链接传给 island
 src/pages/
   index.astro               # / → 今日
   [period]/                 # /daily /weekly /monthly；/lang/<slug> 仍作为深链接保留
   archive/                  # /archive 及 /archive/<date>/<slug>
+  favorites.astro           # /favorites 我的收藏
+  history.astro             # /history 浏览记录
+  repo-index.json.ts        # 全量仓库索引（构建时生成，供上面两页解析 ID）
   rss.xml.ts                # RSS
 src/data/
   trending/<date>/*.json    # 每次抓取的快照

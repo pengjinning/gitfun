@@ -1,5 +1,6 @@
 import { t, type Locale } from "../lib/i18n";
 import type { RepoItem } from "../lib/repoItem";
+import { FavoriteButton } from "./FavoriteButton";
 
 interface Props {
   repo: RepoItem;
@@ -22,11 +23,11 @@ export function pickDescription(repo: RepoItem, locale: Locale): string | null {
 export function RepoListRow({ repo, periodLabel, locale, onSelect }: Props) {
   const description = pickDescription(repo, locale);
   return (
-    <article className="group relative rounded-lg border border-zinc-200 bg-white transition-colors hover:border-zinc-400 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-zinc-600 dark:hover:bg-zinc-900/50">
+    <article className="group flex items-stretch rounded-lg border border-zinc-200 bg-white transition-colors hover:border-zinc-400 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-zinc-600 dark:hover:bg-zinc-900/50">
       <button
         type="button"
         onClick={onSelect}
-        className="flex w-full items-start gap-3 p-3 text-left"
+        className="flex min-w-0 flex-1 items-start gap-3 p-3 text-left"
         aria-label={t("toolbar.detailLabel", locale, { name: repo.fullName })}
       >
         <div className="w-7 shrink-0 pt-0.5 text-right font-mono text-xs text-zinc-400 tabular-nums">{repo.rank}</div>
@@ -75,6 +76,10 @@ export function RepoListRow({ repo, periodLabel, locale, onSelect }: Props) {
           ›
         </span>
       </button>
+      {/* A sibling of the row <button> (nested buttons are invalid HTML). */}
+      <div className="flex items-center pr-3">
+        <FavoriteButton repoId={repo.fullName} locale={locale} stopPropagation={false} />
+      </div>
     </article>
   );
 }

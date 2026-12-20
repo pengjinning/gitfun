@@ -1,0 +1,9 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import UserRepoList from "../components/UserRepoList";
+---
+
+<BaseLayout title="gitfun · 浏览记录">
+  <h1 class="mb-2 text-2xl font-bold tracking-tight sm:text-3xl" data-i18n="history.pageTitle">浏览记录</h1>
+  <UserRepoList client:load mode="history" />
+</BaseLayout>

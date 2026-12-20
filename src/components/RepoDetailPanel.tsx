@@ -1,6 +1,9 @@
+import { useEffect } from "react";
 import { t, type Locale } from "../lib/i18n";
 import type { RepoItem } from "../lib/repoItem";
+import { FavoriteButton } from "./FavoriteButton";
 import { pickDescription } from "./RepoListRow";
+import { recordView } from "../lib/userData";
 
 interface Props {
   repo: RepoItem;
@@ -33,6 +36,10 @@ function formatDate(iso: string | null): string | null {
  * "back" returns to the list (Escape works too).
  */
 export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
+  // Opening the detail counts as a view (local history only).
+  useEffect(() => {
+    recordView(repo.fullName);
+  }, [repo.fullName]);
   const d = repo.details;
   const created = formatDate(d?.createdAt ?? null);
   const pushed = timeAgo(d?.pushedAt ?? null, locale);
@@ -60,8 +67,9 @@ export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
             </a>
             <span className="ml-2 align-middle text-xs font-normal text-zinc-400">#{repo.rank}</span>
           </h2>
+          <div className="mt-1 flex items-start justify-between gap-3">
           {description && (
-            <p className="mt-1 text-sm text-zinc-700 dark:text-zinc-300" lang={zh ? "zh-CN" : "en"}>
+            <p className="text-sm text-zinc-700 dark:text-zinc-300" lang={zh ? "zh-CN" : "en"}>
               {description}
               {/* Keep the original visible so the translation can be checked. */}
               {zh && repo.description && (
@@ -69,6 +77,8 @@ export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
               )}
             </p>
           )}
+            <FavoriteButton repoId={repo.fullName} locale={locale} size="md" />
+          </div>
         </div>
       </header>
 

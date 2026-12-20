@@ -15,7 +15,11 @@ export default defineConfig({
   // `weekly/index.html`; mirror that locally so nav links with trailing
   // slashes don't 404 in preview.
   trailingSlash: "ignore",
-  integrations: [react(), sitemap()],
+  integrations: [
+    react(),
+    // favourites / history are per-user client pages; nothing to index.
+    sitemap({ filter: (page) => !/\/(favorites|history)\/?$/.test(page) }),
+  ],
   vite: {
     plugins: [tailwindcss()],
   },
