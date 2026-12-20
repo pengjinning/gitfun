@@ -5,12 +5,25 @@ import { withBase } from "../lib/load";
 interface Props {
   title: string;
   description?: string;
+  /** ISO timestamp of the data shown on this page; rendered in the footer. */
+  updatedAt?: string | null;
+  /** Where the data came from, to flag API-approximated snapshots. */
+  source?: "scrape" | "api" | null;
+  /** Short label describing what the page shows, prefixed to the footer timestamp (e.g. an archive date). */
+  context?: string | null;
 }
 
 const {
   title,
   description = "gitfun — 定期同步 GitHub Trending，归档每日、每周、每月最热门的开源项目。",
+  updatedAt = null,
+  source = null,
+  context = null,
 } = Astro.props;
+
+const updatedLabel = updatedAt
+  ? new Date(updatedAt).toISOString().slice(0, 16).replace("T", " ")
+  : null;
 ---
 
 <!doctype html>
@@ -49,13 +62,26 @@ const {
       </nav>
     </header>
 
-    <main class="mx-auto w-full max-w-5xl px-4 py-8">
+    <main class="mx-auto w-full max-w-5xl px-4 pt-6 pb-8">
       <slot />
     </main>
 
     <footer class="border-t border-zinc-200 py-6 text-center text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-500">
+      {
+        updatedLabel && (
+          <p class="mb-1">
+            {context && <span class="mr-2 text-zinc-700 dark:text-zinc-300">{context}</span>}
+            本页数据更新于 <time datetime={updatedAt}>{updatedLabel} UTC</time>
+            {source === "api" && (
+              <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+                API 近似数据
+              </span>
+            )}
+          </p>
+        )
+      }
       <p>
-        数据来源：
+        定期同步自
         <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer" class="underline">github.com/trending</a>
         · 由 GitHub Actions 定时同步 · RSS:
         <a href={withBase("rss.xml")} class="underline">订阅</a>

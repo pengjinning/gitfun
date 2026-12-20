@@ -6,8 +6,7 @@
 
 一个静态站点，**定期同步 GitHub Trending** 并把每次抓取的快照归档下来，这样你不仅能看到今天的热门项目，还能回看任意一天的榜单。
 
-- **今日 / 本周 / 本月** 三个时间窗
-- **三栏浏览**：左侧按语言 / topic 快速过滤（纯客户端，作用于当前榜单），中间顶部一行搜索 + 排序 + 计数，下方是列表或项目详情，右侧显示同语言、同 topics 的同类项目
+- **三栏浏览**：左侧是时间窗（今天 / 本周 / 本月）、语言和 topics 快速过滤，中间顶部一行搜索 + 排序 + 计数，下方是列表或项目详情，右侧显示同语言、同 topics 的同类项目
 - **项目详情**：topics、README 摘要、许可、issues、主页、最近更新时间（抓取时从 GitHub API 补充）
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
@@ -64,12 +63,11 @@ src/lib/
   repoItem.ts               # 传给 island 的仓库类型
 src/components/
   RepoExplorer.tsx          # 三栏布局 island（状态 / 过滤 / 选中项 / 中栏工具条）
-  FilterSidebar.tsx          # 左栏：语言 & topic chips
+  FilterSidebar.tsx          # 左栏：时间窗导航、语言 & topics chips
   RepoListRow.tsx            # 中栏列表行
   RepoDetailPanel.tsx       # 中栏详情（选中后原地替换列表）
   SimilarPanel.tsx           # 右栏同类项目
-  PeriodPage.astro          # 今日/本周/本月 页面（共用）
-  PeriodTabs.astro          # 顶部时间窗 tab
+  PeriodPage.astro           # 今日/本周/本月 页面（共用），把时间窗链接传给 island
 src/pages/
   index.astro               # / → 今日
   [period]/                 # /daily /weekly /monthly；/lang/<slug> 仍作为深链接保留

@@ -12,6 +12,7 @@
     - [x] 抓取时用 GitHub API 补充 topics / README / license 等（增量、24h 缓存、限额保护）
     - [x] 同类项目：同语言 + 共享 topics 打分，topics 缺失时退回描述词重叠
     - [x] 详情在中间栏原地展开，Esc / 返回按钮回到列表，右栏可链式跳转
+    - [x] 时间窗（今天/本周/本月）、语言、topics 全部收进左栏；topics 默认展开
 
 ## 后续
 

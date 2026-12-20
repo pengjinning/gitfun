@@ -38,29 +38,10 @@ const periodLinks = [
 ];
 ---
 
-<BaseLayout title={`gitfun · ${pageTitle}`}>
-  <section class="mb-6">
-    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{pageTitle}</h1>
-    <p class="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
-      定期同步自
-      <a
-        href={`https://github.com/trending?since=${period}${displayName ? `&language=${encodeURIComponent(displayName.toLowerCase())}` : ""}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="underline"
-      >
-        github.com/trending
-      </a>
-      {updatedAt && (
-        <>· 上次更新 <time datetime={updatedAt}>{new Date(updatedAt).toISOString().slice(0, 16).replace("T", " ")} UTC</time></>
-      )}
-      {snapshot && snapshot.source === "api" && (
-        <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
-          API 近似数据
-        </span>
-      )}
-    </p>
-  </section>
+<BaseLayout title={`gitfun · ${pageTitle}`} updatedAt={updatedAt} source={snapshot?.source ?? null}>
+  {/* Visually hidden: the left sidebar already says which period this is,
+      but the page still needs an h1 for screen readers and SEO. */}
+  <h1 class="sr-only">{pageTitle}</h1>
 
   {
     repos.length > 0 ? (
