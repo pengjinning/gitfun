@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { t } from "../lib/i18n";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { findSimilar } from "../lib/similar";
+import { addRecentSearch } from "../lib/recentSearches";
 import { RateLimitedError, searchByTopic, searchGitHub, type TopicResult } from "../lib/githubTopic";
 import { useLocale } from "../lib/useLocale";
 import type { SortKey } from "./explorer-types";
@@ -117,7 +118,10 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     setTopicResult(null);
     searchByTopic(activeTopic)
       .then((r) => {
-        if (!cancelled) setTopicResult(r);
+        if (!cancelled) {
+          setTopicResult(r);
+          addRecentSearch(activeTopic, "topic");
+        }
       })
       .catch((e: unknown) => {
         if (cancelled) return;
@@ -160,8 +164,10 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     setTopic(null);
   };
 
-  const runGitHubSearch = async () => {
-    const q = ghQuery.trim();
+  const runGitHubSearch = () => runGitHubSearchFor(ghQuery);
+
+  const runGitHubSearchFor = async (raw: string) => {
+    const q = raw.trim();
     if (q.length < 2) {
       setGhError(t("search.tooShort", locale));
       return;
@@ -173,7 +179,9 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     setGhError(null);
     setGhResult(null);
     try {
-      setGhResult(await searchGitHub(q));
+      const r = await searchGitHub(q);
+      setGhResult(r);
+      addRecentSearch(q, "query");
     } catch (e: unknown) {
       setGhError(
         e instanceof RateLimitedError
@@ -183,6 +191,13 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     } finally {
       setGhLoading(false);
     }
+  };
+
+  /** Replay a recent search: switch to GitHub scope and run it. */
+  const replayRecent = (q: string) => {
+    setSearchMode("github");
+    setGhQuery(q);
+    void runGitHubSearchFor(q);
   };
 
   const exitGitHubSearch = () => {
@@ -364,6 +379,7 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
           topicLoading={topicLoading}
           topicError={topicError}
           onClearTopic={() => setActiveTopic(null)}
+          onRecentPick={replayRecent}
         />
       </aside>
       </div>

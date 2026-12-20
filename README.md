@@ -9,6 +9,7 @@
 - **三栏浏览**：顶部导航下方一行全宽搜索框；下方左侧是时间窗（今天 / 本周 / 本月）、语言和 topics 快速过滤，中间是列表（顶部排序 + 计数）或项目详情，右侧显示同语言、同 topics 的同类项目
 - **项目详情**：topics、README 摘要、许可、issues、主页、最近更新时间（抓取时从 GitHub API 补充）
 - **搜索 GitHub**：搜索框左侧切换「本榜 / GitHub」，GitHub 模式下回车搜全站仓库（按 stars 排序，新窗口打开）
+- **最近搜索**：右栏空闲时显示最近的 GitHub 搜索 / topic，点击重放、可单条删除或清空（存 localStorage）
 - **按 topic 探索**：详情页点任意 topic，右栏实时切换为 GitHub 上带该 topic 的仓库（Search API `topic:xxx`，按 stars 排序）
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
@@ -76,6 +77,7 @@ src/lib/
   i18n.ts                   # UI 文案字典（zh / en），Astro 与 React 共用
   useLocale.ts              # 客户端 locale 状态：localStorage + 跨 island 事件
   githubTopic.ts            # 浏览器端 GitHub 搜索：关键词 + topic（匿名、缓存、限流处理）
+  recentSearches.ts         # 最近搜索历史（localStorage，最多 12 条）
   auth.ts                   # 登录（图形验证码 → 短信 → JWT）+ KV 同步 API 客户端
   userData.ts               # 收藏（LWW 合并 + 云同步）、浏览记录（本地）、变更订阅
   similar.ts                # 「同类项目」打分（纯函数，构建/客户端共用）

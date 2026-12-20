@@ -2,6 +2,7 @@ import { t, type Locale } from "../lib/i18n";
 import type { TopicResult } from "../lib/githubTopic";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { pickDescription } from "./RepoListRow";
+import { RecentSearches } from "./RecentSearches";
 
 interface Props {
   current: RepoItem | null;
@@ -14,6 +15,8 @@ interface Props {
   topicLoading?: boolean;
   topicError?: string | null;
   onClearTopic?: () => void;
+  /** Re-run a recent search from the empty state. */
+  onRecentPick?: (query: string) => void;
 }
 
 /**
@@ -31,6 +34,7 @@ export function SimilarPanel({
   topicLoading = false,
   topicError = null,
   onClearTopic,
+  onRecentPick,
 }: Props) {
   // --- Topic mode: results from GitHub, replacing the in-snapshot list ---
   if (activeTopic && current) {
@@ -91,9 +95,12 @@ export function SimilarPanel({
 
   if (!current) {
     return (
-      <div className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">
-        {t("similar.empty", locale)}
-      </div>
+      <>
+        {onRecentPick && <RecentSearches locale={locale} onPick={onRecentPick} />}
+        <div className="mt-2 rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">
+          {t("similar.empty", locale)}
+        </div>
+      </>
     );
   }
 
