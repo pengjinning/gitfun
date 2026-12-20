@@ -181,8 +181,8 @@ export default function LoginButton() {
       setCaptchaImage("");
       showToast(t("auth.loginOkSyncing", locale));
       try {
-        await syncNow();
-        showToast(t("auth.loginOkSynced", locale));
+        const synced = await syncNow();
+        showToast(synced ? t("auth.loginOkSynced", locale) : t("auth.loginOk", locale));
       } catch {
         showToast(t("auth.loginOk", locale));
       }

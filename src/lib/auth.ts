@@ -239,19 +239,38 @@ export function clearAuth(): void {
 // ===== 数据同步 =====
 
 /**
- * 401 means the token expired (web sessions last 30 days) or was revoked.
- * Clear the local session and notify the UI rather than silently retrying forever.
+ * A 401 from the sync API on *page load* means the stored token has expired
+ * (web sessions last 30 days) or was revoked — clear it so the user sees the
+ * sign-in button instead of a permanently broken "signed in" state.
+ *
+ * We deliberately do NOT do this for a sync that happens right after a
+ * successful login: that token is seconds old, so a 401 there points at the
+ * sync endpoint (or a server-side issue), not at the session. Revoking the
+ * fresh session would make "login succeeded" instantly undo itself.
  */
+/** A sync 401 within this window after login is not treated as an expired session. */
+const FRESH_SESSION_GRACE_MS = 60_000
+
+/** `loginAt` of the stored session (persisted, so it survives a reload). */
+function storedLoginAt(): number {
+  const auth = getStoredAuth()
+  return auth?.loginAt ?? 0
+}
+
 function handleUnauthorized(status: number): void {
   if (status !== 401) return
+  if (Date.now() - storedLoginAt() < FRESH_SESSION_GRACE_MS) return
   clearAuth()
   window.dispatchEvent(new Event('gitfun:auth'))
 }
 
-/** 拉取云端快照。未登录 / 401 返回空数组（401 会清除本地登录态）。 */
+/** 拉取云端快照。未登录 / 401 返回空数组（旧会话的 401 会清除本地登录态）。 */
 export async function syncQuery(accessToken: string): Promise<SyncRemoteItem[]> {
   const result = await requestJson('/api/liangshibao/v1/sync/query', { method: 'GET' }, accessToken)
   handleUnauthorized(result.status)
+  // A rejected token is an error, not "no data" — callers use the throw to
+  // tell the user sync did not happen instead of claiming it succeeded.
+  if (result.status === 401) throw new Error('sync: unauthorized')
   if (result.code !== 200 || !Array.isArray(result.data)) return []
   return (result.data as SyncRemoteItem[]).filter((i) => i && typeof i.key === 'string' && typeof i.value === 'string')
 }

@@ -183,12 +183,17 @@ export function cancelPendingUpload(): void {
   }
 }
 
-/** 登录成功 / 启动恢复登录态后调用：下载合并 → 回传 → 通知页面。 */
-export async function syncNow(): Promise<void> {
+/**
+ * 登录成功 / 启动恢复登录态后调用：下载合并 → 回传 → 通知页面。
+ * 返回本次是否真的和云端通信成功（false = 网络失败或被拒），供 toast 区分。
+ */
+export async function syncNow(): Promise<boolean> {
   const auth = getStoredAuth()
-  if (!auth) return
+  if (!auth) return false
+  let reached = false
   try {
     const remote = await syncQuery(auth.accessToken)
+    reached = true
     for (const item of remote) {
       if (item.key !== FAVORITES_KEY) continue
       mergeFavorites(item.value)
@@ -198,6 +203,7 @@ export async function syncNow(): Promise<void> {
   }
   await uploadNow()
   emitMerged()
+  return reached
 }
 
 // ===== 浏览记录（仅本地） =====
