@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9205,
-      "forks": 323,
+      "totalStars": 9261,
+      "forks": 326,
       "starsToday": 7084,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 3760,
-      "forks": 382,
+      "forks": 383,
       "starsToday": 1222,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37247,
-      "forks": 4070,
+      "totalStars": 37273,
+      "forks": 4071,
       "starsToday": 3288,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2821,
+      "totalStars": 2831,
       "forks": 405,
       "starsToday": 1498,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4920,
+      "totalStars": 4923,
       "forks": 185,
       "starsToday": 688,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11781,
+      "totalStars": 11787,
       "forks": 342,
       "starsToday": 1211,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5210,
-      "forks": 432,
+      "totalStars": 5215,
+      "forks": 434,
       "starsToday": 524,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29692,
-      "forks": 3619,
+      "totalStars": 29698,
+      "forks": 3621,
       "starsToday": 806,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53815,
+      "totalStars": 53817,
       "forks": 6515,
       "starsToday": 389,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12451,
+      "totalStars": 12462,
       "forks": 468,
       "starsToday": 448,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Modern Xposed Framework",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 13645,
-      "forks": 943,
+      "totalStars": 13646,
+      "forks": 944,
       "starsToday": 487,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14948,
-      "forks": 901,
+      "totalStars": 14953,
+      "forks": 902,
       "starsToday": 1406,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1906,
+      "totalStars": 1907,
       "forks": 99,
       "starsToday": 1166,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3394,
+      "totalStars": 3411,
       "forks": 187,
       "starsToday": 1889,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11678,
-      "forks": 1308,
+      "totalStars": 11681,
+      "forks": 1310,
       "starsToday": 358,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1517,
+      "totalStars": 1524,
       "forks": 136,
       "starsToday": 1183,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8105,
-      "forks": 303,
+      "totalStars": 8110,
+      "forks": 304,
       "starsToday": 565,
       "rank": 17
     }

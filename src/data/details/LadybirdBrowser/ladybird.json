@@ -1,0 +1,15 @@
+{
+  "fullName": "LadybirdBrowser/ladybird",
+  "fetchedAt": "2026-12-20T06:19:40.937Z",
+  "topics": [
+    "browser",
+    "browser-engine"
+  ],
+  "openIssues": 900,
+  "homepage": "https://ladybird.org",
+  "license": "BSD-2-Clause",
+  "createdAt": "2024-05-30T09:18:10Z",
+  "pushedAt": "2026-12-20T06:13:28Z",
+  "readmeExcerpt": "Ladybird is a truly independent web browser, using a novel engine based on web standards.\n\nLadybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can read the crash report and decide whether to send it. Our privacy policy has the details.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134672918?v=4"
+}

@@ -1,0 +1,27 @@
+{
+  "fullName": "harry7557558/spirula-studio",
+  "fetchedAt": "2026-12-20T06:18:00.094Z",
+  "topics": [
+    "360-camera",
+    "3d-gaussian-splatting",
+    "3d-reconstruction",
+    "3dgs",
+    "3dgs-acceleration",
+    "computer-vision",
+    "cross-vendor",
+    "cuda",
+    "gaussian-splatting",
+    "mesh-generation",
+    "quantized-training",
+    "structure-from-motion",
+    "vram-optimization",
+    "vulkan"
+  ],
+  "openIssues": 158,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2024-05-04T03:03:05Z",
+  "pushedAt": "2026-12-19T16:18:39Z",
+  "readmeExcerpt": "Spirula Studio trains 3D Gaussian Splatting models &ndash; from raw photo/video to splat to textured mesh &ndash; in one self-contained binary. No Python/PyTorch, no separate COLMAP install. Runs on NVIDIA, AMD, Intel, and Apple GPUs via Vulkan, trains 10M full-SH Gaussians in 8 GB VRAM, and has native support for fisheye and 360° cameras.\n\nCross vendor support via Vulkan compute &ndash; Runs on NVIDIA, AMD, Intel, and Apple GPUs",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44143868?v=4"
+}

@@ -1,0 +1,32 @@
+{
+  "fullName": "firecrawl/firecrawl",
+  "fetchedAt": "2026-12-20T06:19:41.426Z",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown",
+    "llm",
+    "markdown",
+    "scraper",
+    "scraping",
+    "web-crawler",
+    "web-data",
+    "web-data-extraction",
+    "web-scraper",
+    "web-scraping",
+    "web-search",
+    "webscraping"
+  ],
+  "openIssues": 1027,
+  "homepage": "https://firecrawl.dev",
+  "license": "AGPL-3.0",
+  "createdAt": "2024-04-15T21:02:29Z",
+  "pushedAt": "2026-12-20T03:53:48Z",
+  "readmeExcerpt": "Knowledge infrastructure to make your agents smarter.\n\nFirecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4"
+}

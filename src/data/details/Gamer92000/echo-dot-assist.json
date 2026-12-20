@@ -1,0 +1,20 @@
+{
+  "fullName": "Gamer92000/echo-dot-assist",
+  "fetchedAt": "2026-12-20T06:19:13.139Z",
+  "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+  ],
+  "openIssues": 124,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-21T22:04:22Z",
+  "pushedAt": "2026-12-19T18:11:54Z",
+  "readmeExcerpt": "Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42619277?v=4"
+}

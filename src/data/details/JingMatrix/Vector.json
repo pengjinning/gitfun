@@ -1,0 +1,18 @@
+{
+  "fullName": "JingMatrix/Vector",
+  "fetchedAt": "2026-12-20T06:20:43.722Z",
+  "topics": [
+    "android",
+    "arthook",
+    "lsposed",
+    "xposed",
+    "zygisk"
+  ],
+  "openIssues": 108,
+  "homepage": "https://modules.lsposed.org/",
+  "license": "GPL-3.0",
+  "createdAt": "2023-07-20T18:03:30Z",
+  "pushedAt": "2026-12-14T01:50:54Z",
+  "readmeExcerpt": "Vector is a Zygisk module providing an ART hooking framework that maintains API consistency with the original Xposed. It is engineered on top of LSPlant to deliver a stable, native-level instrumentation environment.\n\nThe framework allows modules to modify system and application behavior in-memory. Because no APK files are modified, changes are non-destructive, easily reversible via reboot, and compatible across various ROMs and Android versions.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24476093?v=4"
+}

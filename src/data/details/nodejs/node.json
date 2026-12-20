@@ -1,0 +1,22 @@
+{
+  "fullName": "nodejs/node",
+  "fetchedAt": "2026-12-20T06:17:23.235Z",
+  "topics": [
+    "javascript",
+    "js",
+    "linux",
+    "macos",
+    "mit",
+    "node",
+    "nodejs",
+    "runtime",
+    "windows"
+  ],
+  "openIssues": 1331,
+  "homepage": "https://nodejs.org",
+  "license": null,
+  "createdAt": "2014-11-26T19:57:11Z",
+  "pushedAt": "2026-12-20T06:02:28Z",
+  "readmeExcerpt": "Node.js is an open-source, cross-platform JavaScript runtime environment.\n\nFor information on using Node.js, see the [Node.js website][].",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9950313?v=4"
+}

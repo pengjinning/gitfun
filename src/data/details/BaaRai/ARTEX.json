@@ -1,0 +1,33 @@
+{
+  "fullName": "BaaRai/ARTEX",
+  "fetchedAt": "2026-12-20T06:18:54.031Z",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker",
+    "golang",
+    "linux",
+    "llm",
+    "mcp",
+    "nextjs",
+    "penetration-testing",
+    "pentest",
+    "postgresql",
+    "rea",
+    "red-team",
+    "security",
+    "security-automation",
+    "sqlite",
+    "typescript"
+  ],
+  "openIssues": 279,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2026-10-08T21:14:39Z",
+  "pushedAt": "2026-12-20T00:54:14Z",
+  "readmeExcerpt": "ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\nIt explores, it doesn't chat. Goal decomposition, intent dispatch, worker execution and write-back form a closed loop that keeps advancing until the goal is proven. Two graphs, one audit trail. The shared asset graph says…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4"
+}

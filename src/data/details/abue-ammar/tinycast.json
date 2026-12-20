@@ -1,0 +1,22 @@
+{
+  "fullName": "abue-ammar/tinycast",
+  "fetchedAt": "2026-12-20T06:18:18.544Z",
+  "topics": [
+    "app-launcher",
+    "clipboard-manager",
+    "macos",
+    "macos-launcher",
+    "menubar-app",
+    "native-macos",
+    "productivity",
+    "swift",
+    "window-manager"
+  ],
+  "openIssues": 5,
+  "homepage": "https://tinycast.dev",
+  "license": null,
+  "createdAt": "2026-06-29T15:18:26Z",
+  "pushedAt": "2026-12-19T16:07:31Z",
+  "readmeExcerpt": "Built with SwiftUI and AppKit. No dependencies, no Electron, no telemetry.\n\nFor anything private, feel free to email hello@tinycast.dev.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14371506?v=4"
+}

@@ -1,0 +1,30 @@
+{
+  "fullName": "chu0119/Pojun",
+  "fetchedAt": "2026-12-20T06:17:42.247Z",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "autonomous-pentest",
+    "c2",
+    "cybersecurity",
+    "docker",
+    "go",
+    "llm",
+    "nextjs",
+    "offensive-security",
+    "penetration-testing",
+    "pentest",
+    "pojun",
+    "post-exploitation",
+    "red-team",
+    "security",
+    "vulnerability-assessment"
+  ],
+  "openIssues": 11,
+  "homepage": "https://github.com/chu0119/Pojun/releases",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-10-09T18:15:13Z",
+  "pushedAt": "2026-12-20T03:56:16Z",
+  "readmeExcerpt": "依赖 PostgreSQL（安装脚本/Compose 自动处理）；探索需在 UI 里配置 LLM （Anthropic / OpenAI / 任意兼容网关，多通道轮询）。详细安装方式、系统选择、 公网部署与升级 → 安装详解。\n\nLinux（Debian / Ubuntu / RHEL / Kali 等，root 执行，全自动交互安装）：",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66305618?v=4"
+}

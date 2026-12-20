@@ -1,0 +1,27 @@
+{
+  "fullName": "microg/GmsCore",
+  "fetchedAt": "2026-12-20T06:19:00.272Z",
+  "topics": [
+    "android",
+    "auth",
+    "cloud-messaging",
+    "firebase",
+    "geolocation",
+    "google",
+    "google-cloud-messaging",
+    "java",
+    "kotlin",
+    "kotlin-android",
+    "maps",
+    "microg",
+    "mobile",
+    "push-notifications"
+  ],
+  "openIssues": 1550,
+  "homepage": "https://microg.org",
+  "license": "Apache-2.0",
+  "createdAt": "2014-04-23T19:28:47Z",
+  "pushedAt": "2026-12-18T20:34:47Z",
+  "readmeExcerpt": "microG Services is a FLOSS (Free/Libre Open Source Software) framework to allow applications designed for Google Play Services to run on systems, where Play Services is not available.\n\nPlease refer to the wiki for downloads and instructions",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2758598?v=4"
+}

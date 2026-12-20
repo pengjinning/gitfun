@@ -1,0 +1,23 @@
+{
+  "fullName": "Genymobile/scrcpy",
+  "fetchedAt": "2026-12-20T06:19:12.697Z",
+  "topics": [
+    "android",
+    "c",
+    "camera",
+    "ffmpeg",
+    "libav",
+    "mirroring",
+    "recording",
+    "screen",
+    "sdl3",
+    "virtualdisplay"
+  ],
+  "openIssues": 2983,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2017-11-21T18:00:27Z",
+  "pushedAt": "2026-12-18T23:08:20Z",
+  "readmeExcerpt": "This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy.\n\npronounced \"screen copy\"",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3427627?v=4"
+}

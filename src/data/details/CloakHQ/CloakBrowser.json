@@ -1,0 +1,33 @@
+{
+  "fullName": "CloakHQ/CloakBrowser",
+  "fetchedAt": "2026-12-20T06:17:28.443Z",
+  "topics": [
+    "ai-agents",
+    "anti-detect",
+    "antidetect-browser",
+    "bot-detection",
+    "browser-automation",
+    "captcha-bypass",
+    "chromium",
+    "cloudflare",
+    "cloudflare-bypass",
+    "fingerprint",
+    "headless-browser",
+    "playwright",
+    "puppeteer",
+    "python",
+    "recaptcha",
+    "selenium",
+    "stealth-browser",
+    "undetected",
+    "web-scraping",
+    "webscraping"
+  ],
+  "openIssues": 184,
+  "homepage": "https://cloakbrowser.dev/",
+  "license": "MIT",
+  "createdAt": "2026-02-22T08:09:57Z",
+  "pushedAt": "2026-12-15T18:09:41Z",
+  "readmeExcerpt": "Stealth Chromium that passes every bot detection test.\n\n108 source-level C++ patches — canvas, WebGL, audio, fonts, GPU, screen, WebRTC, network timing, automation signals, CDP input behavior humanize=True — human-like mouse curves, keyboard timing, and scroll patterns. One flag, behavioral detection passes Pro: 0.9 reCAPTCHA v3 score — human-level, server-verified Passes Cloudflare Turnstile, FingerprintJS, BrowserScan — tested against 50+ detection sites Auto-downloads the right binary — the latest build for your platform pip install cloakbrowser or npm install cloakbrowser — binary auto-downloads, zero config Latest binary, free to try — get a free key with your email (or just launch: the…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/263128610?v=4"
+}

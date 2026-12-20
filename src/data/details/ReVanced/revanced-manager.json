@@ -1,0 +1,19 @@
+{
+  "fullName": "ReVanced/revanced-manager",
+  "fetchedAt": "2026-12-20T06:19:35.053Z",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "manager",
+    "modding",
+    "patching",
+    "revanced"
+  ],
+  "openIssues": 252,
+  "homepage": "https://revanced.app",
+  "license": "GPL-3.0",
+  "createdAt": "2022-03-18T19:38:55Z",
+  "pushedAt": "2026-07-29T18:18:23Z",
+  "readmeExcerpt": "Application to use ReVanced on Android\n\nReVanced Manager is an application that uses ReVanced Patcher to patch Android apps.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/101597779?v=4"
+}

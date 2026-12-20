@@ -1,0 +1,33 @@
+{
+  "fullName": "CodebuffAI/freebuff",
+  "fetchedAt": "2026-12-20T06:17:17.052Z",
+  "topics": [
+    "ai-agent",
+    "ai-coding-agent",
+    "app-builder",
+    "autonomous-agents",
+    "cli",
+    "code-generation",
+    "coding-agent",
+    "deepseek",
+    "desktop-app",
+    "developer-tools",
+    "free",
+    "full-stack",
+    "mcp",
+    "open-source",
+    "pair-programming",
+    "personal-ai-assistant",
+    "terminal",
+    "unlimited",
+    "vibe-coding",
+    "web-development"
+  ],
+  "openIssues": 351,
+  "homepage": "https://freebuff.com",
+  "license": "Apache-2.0",
+  "createdAt": "2024-07-09T21:21:56Z",
+  "pushedAt": "2026-12-20T05:11:23Z",
+  "readmeExcerpt": "The largest free AI coding agent, used by over a million developers. Free unlimited usage of powerful coding models funded by ads — no subscription, credit card, or API key required.\n\nFreebuff brings specialized coding agents, full-stack web deployment, and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone — alongside Buffy, Freebuff's free unlimited personal AI assistant. Built by the team behind Codebuff and backed by Y Combinator.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189203002?v=4"
+}

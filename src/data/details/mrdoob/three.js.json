@@ -1,0 +1,25 @@
+{
+  "fullName": "mrdoob/three.js",
+  "fetchedAt": "2026-12-20T06:19:47.562Z",
+  "topics": [
+    "3d",
+    "augmented-reality",
+    "canvas",
+    "html5",
+    "javascript",
+    "svg",
+    "virtual-reality",
+    "webaudio",
+    "webgl",
+    "webgl2",
+    "webgpu",
+    "webxr"
+  ],
+  "openIssues": 396,
+  "homepage": "https://threejs.org/",
+  "license": "MIT",
+  "createdAt": "2010-03-23T18:58:01Z",
+  "pushedAt": "2026-12-20T03:32:10Z",
+  "readmeExcerpt": "[![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url]\n\nJavaScript 3D library",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97088?v=4"
+}

@@ -1,0 +1,20 @@
+{
+  "fullName": "woodpecker-ci/woodpecker",
+  "fetchedAt": "2026-12-20T06:17:44.773Z",
+  "topics": [
+    "automation",
+    "ci",
+    "cicd",
+    "devops",
+    "docker",
+    "kubernetes",
+    "woodpeckerci"
+  ],
+  "openIssues": 404,
+  "homepage": "https://woodpecker-ci.org",
+  "license": "Apache-2.0",
+  "createdAt": "2019-04-03T18:06:38Z",
+  "pushedAt": "2026-12-20T02:23:20Z",
+  "readmeExcerpt": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.\n\nInstallation & Resources",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/84780935?v=4"
+}

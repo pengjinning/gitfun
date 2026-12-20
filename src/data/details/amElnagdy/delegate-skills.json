@@ -1,0 +1,28 @@
+{
+  "fullName": "amElnagdy/delegate-skills",
+  "fetchedAt": "2026-12-20T06:18:40.076Z",
+  "topics": [
+    "agent-skills",
+    "ai-coding-agent",
+    "antigravity",
+    "claude-code",
+    "claude-code-skills",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "grok",
+    "kimi",
+    "mistral",
+    "openai-codex",
+    "opencode",
+    "qoder",
+    "skills-sh"
+  ],
+  "openIssues": 21,
+  "homepage": "https://www.skills.sh/amelnagdy/delegate-skills",
+  "license": "MIT",
+  "createdAt": "2026-06-14T10:35:48Z",
+  "pushedAt": "2026-12-09T16:46:42Z",
+  "readmeExcerpt": "Create your fleet of lanes. One orchestrator, the right implementer for every job.\n\nDiscover the implementer CLIs already installed on your machine, organize them into lanes like feature, tests, and ui, then delegate by lane — or choose one implementer directly. Either way, you keep the review and the commit.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?v=4"
+}

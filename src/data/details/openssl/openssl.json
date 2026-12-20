@@ -1,0 +1,19 @@
+{
+  "fullName": "openssl/openssl",
+  "fetchedAt": "2026-12-20T06:18:07.108Z",
+  "topics": [
+    "cryptography",
+    "decryption",
+    "encryption",
+    "openssl",
+    "ssl",
+    "tls"
+  ],
+  "openIssues": 1800,
+  "homepage": "https://openssl-library.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2013-01-15T22:34:48Z",
+  "pushedAt": "2026-12-20T02:05:13Z",
+  "readmeExcerpt": "Welcome to the OpenSSL Project\n\n[![openssl logo]][www.openssl.org]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3279138?v=4"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "FrizzleM/SideInstaller",
+  "fetchedAt": "2026-12-20T06:20:34.807Z",
+  "topics": [
+    "exploit",
+    "ios",
+    "ipa",
+    "sideloading",
+    "sidestore"
+  ],
+  "openIssues": 25,
+  "homepage": "https://SideInstaller.net",
+  "license": null,
+  "createdAt": "2026-06-21T19:54:59Z",
+  "pushedAt": "2026-12-19T15:44:27Z",
+  "readmeExcerpt": "Only install SideInstaller from the official source. This project is open source, which means anyone can fork the code, insert a credential stealer that uploads your Apple ID and password to their own server, rebuild it, and redistribute it under the same name and icon. A malicious fork looks identical to the real app from the outside. The only builds I publish are: Repository: https://github.com/FrizzleM/SideInstaller Do not install SideInstaller from any other site, AltStore source, Telegram channel, Discord server, app repo, or mirror, no matter how official it looks. Redistributing my builds without explicit consent is also prohibited by the license. There is a fake site called…\n\nSideStore…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182496942?v=4"
+}

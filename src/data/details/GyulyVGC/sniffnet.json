@@ -1,0 +1,33 @@
+{
+  "fullName": "GyulyVGC/sniffnet",
+  "fetchedAt": "2026-12-20T06:17:33.925Z",
+  "topics": [
+    "app",
+    "application",
+    "cybersecurity",
+    "gui",
+    "iced",
+    "ip-geolocation",
+    "ipfix",
+    "linux",
+    "macos",
+    "network",
+    "network-monitoring",
+    "networking",
+    "packet-capture",
+    "packet-sniffer",
+    "pcap",
+    "rust",
+    "security",
+    "tool",
+    "utility",
+    "windows"
+  ],
+  "openIssues": 58,
+  "homepage": "https://sniffnet.app",
+  "license": "Apache-2.0",
+  "createdAt": "2022-07-31T21:55:56Z",
+  "pushedAt": "2026-12-19T03:12:06Z",
+  "readmeExcerpt": "Support Sniffnet's development 💖\n\nSniffnet is completely free, open-source software which needs lots of effort and time to develop and maintain.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/100347457?v=4"
+}

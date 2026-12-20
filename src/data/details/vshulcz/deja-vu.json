@@ -1,0 +1,33 @@
+{
+  "fullName": "vshulcz/deja-vu",
+  "fetchedAt": "2026-12-20T06:18:54.551Z",
+  "topics": [
+    "agent-memory",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-memory",
+    "cline",
+    "codex",
+    "codex-memory",
+    "cursor",
+    "cursor-mcp",
+    "dsh-plugin",
+    "gemini-cli-extension",
+    "kimi-code",
+    "llm-memory",
+    "mcp",
+    "memory",
+    "openclaw",
+    "opencode",
+    "qwen-code",
+    "session-history",
+    "zed-extension"
+  ],
+  "openIssues": 36,
+  "homepage": "https://vshulcz.github.io/deja-vu/",
+  "license": "MIT",
+  "createdAt": "2026-07-14T07:45:44Z",
+  "pushedAt": "2026-12-19T10:01:14Z",
+  "readmeExcerpt": "Also via Scoop/winget on Windows and native plugins for Claude Code, Codex, Gemini CLI, and opencode — see Install .\n\n$ deja \"jwt refresh token\" # lexical + structural search across 55 coding agents $ deja handoff --to codex # transfer goal, decisions & open work across agents $ deja sync ssh devbox # encrypted session & memory sync across machines $ deja restore internal/auth/jwt.go # recover an edit span replaced before git commit $ deja blame internal/auth/jwt.go:42 # trace which agent session wrote or replaced a line",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/99616188?v=4"
+}

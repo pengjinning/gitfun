@@ -1,0 +1,12 @@
+{
+  "fullName": "tobi/qmd",
+  "fetchedAt": "2026-12-20T06:17:19.754Z",
+  "topics": [],
+  "openIssues": 323,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-12-08T14:22:57Z",
+  "pushedAt": "2026-12-19T03:07:50Z",
+  "readmeExcerpt": "An on-device search engine for everything you need to remember. Index your markdown notes, meeting transcripts, documentation, and knowledge bases. Search with keywords or natural language. Ideal for your agentic flows.\n\nQMD combines BM25 full-text search, vector semantic search, and LLM re-ranking—all running locally via node-llama-cpp with GGUF models.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/347?v=4"
+}

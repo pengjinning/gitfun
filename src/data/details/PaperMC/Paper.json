@@ -1,0 +1,23 @@
+{
+  "fullName": "PaperMC/Paper",
+  "fetchedAt": "2026-12-20T06:19:01.718Z",
+  "topics": [
+    "bukkit",
+    "java",
+    "minecraft",
+    "minecraft-api",
+    "minecraft-performance",
+    "minecraft-server",
+    "paper",
+    "paper-api",
+    "papermc",
+    "tacos"
+  ],
+  "openIssues": 678,
+  "homepage": "https://papermc.io/software/paper",
+  "license": null,
+  "createdAt": "2016-01-22T05:40:19Z",
+  "pushedAt": "2026-12-19T21:21:34Z",
+  "readmeExcerpt": "The most widely used, high-performance Minecraft server that aims to fix gameplay and mechanics inconsistencies.\n\nSupport and Project Discussion: Our forums or Discord",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7608950?v=4"
+}

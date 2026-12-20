@@ -1,0 +1,27 @@
+{
+  "fullName": "netease-youdao/LobsterAI",
+  "fetchedAt": "2026-12-20T06:18:31.796Z",
+  "topics": [
+    "ai-agents",
+    "ai-assistants",
+    "automations",
+    "autonomous-agents-",
+    "browser-automation",
+    "computer-use",
+    "deepseek-harness",
+    "desktop-apps",
+    "dsh",
+    "llms",
+    "local-first",
+    "model-context-protocol",
+    "multi-agent",
+    "typescript"
+  ],
+  "openIssues": 204,
+  "homepage": "https://lobsterai.youdao.com",
+  "license": "MIT",
+  "createdAt": "2026-02-12T09:56:20Z",
+  "pushedAt": "2026-12-18T14:50:14Z",
+  "readmeExcerpt": "Most AI assistants stop at an answer. LobsterAI is built to finish the job — and keep you in command wherever you are.\n\nIt works where your work lives. Point it at a local folder and it reads spreadsheets, writes documents, runs scripts, browses the web, and operates desktop apps under explicit permission presets (read-only, workspace-write, full access) and interactive approvals. You see and edit the result, not just a reply. Web pages, charts, images, videos, PDFs, and Word, Excel, and PowerPoint files open in a live side panel — ready to co-edit alongside the agent or share as a link. Desktop power, native mobile & IM control. Pair your computer with the open-source native iOS (SwiftUI),…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3909232?v=4"
+}

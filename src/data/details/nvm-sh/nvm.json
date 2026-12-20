@@ -1,0 +1,26 @@
+{
+  "fullName": "nvm-sh/nvm",
+  "fetchedAt": "2026-12-20T06:18:11.052Z",
+  "topics": [
+    "bash",
+    "install",
+    "lts",
+    "node",
+    "node-js",
+    "nodejs",
+    "nvm",
+    "nvmrc",
+    "posix",
+    "posix-compliant",
+    "shell",
+    "version-manager",
+    "zsh"
+  ],
+  "openIssues": 345,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2010-04-15T17:47:47Z",
+  "pushedAt": "2026-12-12T07:03:11Z",
+  "readmeExcerpt": "nvm allows you to quickly install and use different versions of node via the command line.\n\nnvm is a version manager for node.js, designed to be installed per-user, and invoked per-shell. nvm works on any POSIX-compliant shell (sh, dash, ksh, zsh, bash), in particular on these platforms: unix, macOS, and Windows WSL.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49963700?v=4"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "HelixDB/helix-foundry",
+  "fetchedAt": "2026-12-20T06:18:51.898Z",
+  "topics": [
+    "ai-agents",
+    "data-integration",
+    "golang",
+    "graph-database",
+    "helixdb",
+    "knowledge-graph",
+    "nextjs",
+    "ontology"
+  ],
+  "openIssues": 48,
+  "homepage": "https://foundry.helix-db.com",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-07T05:10:45Z",
+  "pushedAt": "2026-12-20T03:58:33Z",
+  "readmeExcerpt": "Connect your databases, tools and documents, let an agent draft an ontology over them, and load it into HelixDB as one connected graph. Explore it, follow every value back to the row or quote it came from, and ask questions with cited answers. Use it hosted at foundry.helix-db.com, or run it on your own computer with one command.\n\nHelix Foundry is an open-source AI knowledge graph builder. It turns a company's databases, SaaS tools and documents into one ontology that people and AI agents can query, with every fact traced back to where it came from.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189895202?v=4"
+}

@@ -1,0 +1,19 @@
+{
+  "fullName": "termux/termux-packages",
+  "fetchedAt": "2026-12-20T06:19:19.911Z",
+  "topics": [
+    "android",
+    "hacktoberfest",
+    "linux",
+    "linux-distribution",
+    "packages",
+    "termux"
+  ],
+  "openIssues": 1102,
+  "homepage": "https://termux.dev",
+  "license": null,
+  "createdAt": "2015-06-12T21:48:33Z",
+  "pushedAt": "2026-12-20T05:59:27Z",
+  "readmeExcerpt": "Android application.\n\nQuick how-to about Termux package management is available at Package Management. It also has info on how to fix repository is under maintenance or down errors when running apt or pkg commands.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4"
+}

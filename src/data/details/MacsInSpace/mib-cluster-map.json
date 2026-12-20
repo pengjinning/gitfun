@@ -1,0 +1,29 @@
+{
+  "fullName": "MacsInSpace/mib-cluster-map",
+  "fetchedAt": "2026-12-20T06:18:08.240Z",
+  "topics": [
+    "android-auto",
+    "androidauto",
+    "apple",
+    "audi",
+    "car-play",
+    "carplay",
+    "cherry",
+    "infotainment",
+    "iphone",
+    "maps",
+    "mib2",
+    "seat",
+    "skoda",
+    "virtual-cockpit",
+    "volkswagen",
+    "vw"
+  ],
+  "openIssues": 71,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-09T06:08:07Z",
+  "pushedAt": "2026-12-20T03:46:28Z",
+  "readmeExcerpt": "If this saves you a dealer visit, a coffee helps pay for the AI tokens that build it.\n\nPuts your phone's map on the digital cluster of Volkswagen-group cars with a Harman MIB2 / MIB2.5 High head unit (\"Discover Pro\").",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5847867?v=4"
+}

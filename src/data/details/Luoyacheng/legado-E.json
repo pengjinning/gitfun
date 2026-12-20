@@ -1,0 +1,12 @@
+{
+  "fullName": "Luoyacheng/legado-E",
+  "fetchedAt": "2026-12-20T06:18:22.737Z",
+  "topics": [],
+  "openIssues": 64,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2025-07-25T08:21:33Z",
+  "pushedAt": "2026-08-01T05:19:41Z",
+  "readmeExcerpt": "版本说明 测试版(beta)：包名与Legado原版相同，可覆盖更新，版本更新频繁 正式版(plus)：新的共存包名，安装后是一个新软件，不会覆盖Legado原版，每到一个稳定阶段进行一次更新\n\n新用户？ 软件不提供内容，需要您自己手动添加，例如导入书源等。 看看 帮助文档，也许里面就有你要的答案。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/59725261?v=4"
+}

@@ -1,0 +1,19 @@
+{
+  "fullName": "systemd/systemd",
+  "fetchedAt": "2026-12-20T06:18:06.134Z",
+  "topics": [
+    "c",
+    "init",
+    "linux",
+    "services",
+    "system",
+    "systemd"
+  ],
+  "openIssues": 3495,
+  "homepage": "https://systemd.io",
+  "license": "GPL-2.0",
+  "createdAt": "2015-03-25T15:27:27Z",
+  "pushedAt": "2026-12-20T05:26:09Z",
+  "readmeExcerpt": "System and Service Manager\n\nMost documentation is available on systemd's website.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1918868?v=4"
+}

@@ -1,0 +1,32 @@
+{
+  "fullName": "rawfilejson/awesome-osint-arsenal",
+  "fetchedAt": "2026-12-20T06:20:30.672Z",
+  "topics": [
+    "cybersecurity",
+    "data-breach",
+    "ethical-hacking",
+    "goverment-data",
+    "hacking",
+    "information-gathering",
+    "infosec",
+    "intelligence",
+    "investigation",
+    "kali-linux",
+    "open-data",
+    "osint",
+    "osint-tool",
+    "osint-tools",
+    "penetration-testing",
+    "public-records",
+    "recon",
+    "reconnaissance",
+    "security-tools"
+  ],
+  "openIssues": 63,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-04-12T20:32:23Z",
+  "pushedAt": "2026-08-29T03:14:19Z",
+  "readmeExcerpt": "## 🙏 A note before you fork This repo has 753 tools across 50 categories. Keeping that current — links, install commands, new tools every week — is a lot for one person. If nobody helps, parts of this list will go stale. That's just real talk. How you can help in 30 seconds: 🐛 Spotted a dead link? Open an issue, takes 1 minute 🧩 Adding a tool? Skim CONTRIBUTING.md first — keeps your PR from getting closed ☕ Buy me a coffee so weekends keep going to this 📢 Share it — tweet, Discord, wherever the security crowd hangs out If something's broken: don't just complain — open an issue or PR. That's how this stays useful.\n\nDISCLAIMER: This repository is for educational and authorized security…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68239032?v=4"
+}

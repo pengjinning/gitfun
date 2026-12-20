@@ -1,0 +1,21 @@
+{
+  "fullName": "valkey-io/valkey",
+  "fetchedAt": "2026-12-20T06:18:08.910Z",
+  "topics": [
+    "cache",
+    "database",
+    "key-value",
+    "key-value-store",
+    "nosql",
+    "redis",
+    "valkey",
+    "valkey-client"
+  ],
+  "openIssues": 1259,
+  "homepage": "https://valkey.io",
+  "license": "BSD-3-Clause",
+  "createdAt": "2024-03-22T00:42:17Z",
+  "pushedAt": "2026-12-20T02:13:12Z",
+  "readmeExcerpt": "This project was forked from the open source Redis project right before the transition to their new source available licenses.\n\nThis README is just a fast quick start document. More details can be found under valkey.io",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/164458127?v=4"
+}

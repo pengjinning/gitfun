@@ -1,0 +1,30 @@
+{
+  "fullName": "nmap/nmap",
+  "fetchedAt": "2026-12-20T06:20:28.602Z",
+  "topics": [
+    "asynchronous",
+    "c-plus-plus",
+    "libpcap",
+    "linux",
+    "lua",
+    "machine-learning",
+    "netcat",
+    "network-discovery",
+    "nmap",
+    "osx",
+    "pcre",
+    "ping",
+    "port-scanner",
+    "security",
+    "service-discovery",
+    "socket",
+    "windows"
+  ],
+  "openIssues": 740,
+  "homepage": "https://svn.nmap.org/",
+  "license": null,
+  "createdAt": "2012-03-09T14:47:43Z",
+  "pushedAt": "2026-12-06T16:00:07Z",
+  "readmeExcerpt": "Nmap is released under a custom license, which is based on (but not compatible with) GPLv2. The Nmap license allows free usage by end users, and we also offer a commercial license for companies that wish to redistribute Nmap technology for full details.\n\nThe latest version of this software as well as binary installers for Windows, macOS, and Linux (RPM) are available from",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/63385?v=4"
+}

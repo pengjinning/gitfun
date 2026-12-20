@@ -1,0 +1,21 @@
+{
+  "fullName": "SysAdminDoc/HushGram",
+  "fetchedAt": "2026-12-20T06:20:15.294Z",
+  "topics": [
+    "ad-blocker",
+    "android",
+    "customization",
+    "instagram",
+    "morphe",
+    "morphe-patches",
+    "patches",
+    "privacy"
+  ],
+  "openIssues": 222,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-29T23:20:20Z",
+  "pushedAt": "2026-12-15T12:14:13Z",
+  "readmeExcerpt": "HushGram is a set of Morphe patches for Instagram on Android. You bring the Instagram APK, Morphe Manager patches it on your phone, and you get an Instagram with a settings screen full of switches the stock app doesn't have. Hide ads, suggested posts and Meta AI. Strip tracking tags from the links you share. Watch stories and lives without landing on the viewer list. Save reels, stories, photos and voice messages, lock your chats, rearrange the tab bar and a lot more.\n\nMost switches start off, so a freshly patched Instagram looks like Instagram until you turn something on. It's the Instagram member of a small family. Hushfacebook does the same job for Facebook, and HushGram is built on its…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+}

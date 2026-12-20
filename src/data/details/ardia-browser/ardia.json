@@ -1,0 +1,25 @@
+{
+  "fullName": "ardia-browser/ardia",
+  "fetchedAt": "2026-12-20T06:17:31.526Z",
+  "topics": [
+    "arc-alternative",
+    "browser",
+    "browser-automation",
+    "chromium",
+    "claude-code",
+    "codex",
+    "linux",
+    "macos",
+    "open-source",
+    "sidebar",
+    "ublock-origin",
+    "windows"
+  ],
+  "openIssues": 2156,
+  "homepage": "https://ardia.dev",
+  "license": "GPL-3.0",
+  "createdAt": "2026-06-19T19:56:08Z",
+  "pushedAt": "2026-12-20T06:15:15Z",
+  "readmeExcerpt": "Move the address bar into the sidebar and the page runs all the way to the top of the window.\n\nTwo pages, one window.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/355555179?v=4"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "termux/termux-app",
+  "fetchedAt": "2026-12-20T06:19:01.244Z",
+  "topics": [
+    "android",
+    "hacktoberfest",
+    "linux",
+    "terminal",
+    "termux"
+  ],
+  "openIssues": 663,
+  "homepage": "https://f-droid.org/en/packages/com.termux",
+  "license": null,
+  "createdAt": "2015-10-23T09:42:46Z",
+  "pushedAt": "2026-12-19T23:24:42Z",
+  "readmeExcerpt": "Termux is an Android terminal application and Linux environment.\n\nNote that this repository is for the app itself (the user interface and the terminal emulation). For the packages installable inside the app, see termux/termux-packages.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4"
+}

@@ -1,0 +1,33 @@
+{
+  "fullName": "KeygraphHQ/shannon",
+  "fetchedAt": "2026-12-20T06:18:32.774Z",
+  "topics": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking",
+    "offensive-security",
+    "owasp",
+    "penetration-testing",
+    "pentesting",
+    "pentesting-tools",
+    "red-teaming",
+    "sarif",
+    "security",
+    "security-audit",
+    "security-automation",
+    "security-testing",
+    "security-tools"
+  ],
+  "openIssues": 31,
+  "homepage": "https://keygraph.io/",
+  "license": "AGPL-3.0",
+  "createdAt": "2025-09-27T01:51:47Z",
+  "pushedAt": "2026-12-18T19:57:16Z",
+  "readmeExcerpt": "Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\n\nAI agents and LLMs: start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182008209?v=4"
+}

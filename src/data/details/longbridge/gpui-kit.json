@@ -1,0 +1,17 @@
+{
+  "fullName": "longbridge/gpui-kit",
+  "fetchedAt": "2026-12-20T06:18:49.866Z",
+  "topics": [
+    "desktop-application",
+    "gpui",
+    "rust",
+    "uikit"
+  ],
+  "openIssues": 50,
+  "homepage": "http://gpui-kit.com",
+  "license": null,
+  "createdAt": "2024-06-13T13:45:39Z",
+  "pushedAt": "2026-12-20T04:02:14Z",
+  "readmeExcerpt": "Build fantastic, high-performance desktop apps with Rust and GPUI.\n\nGPUI Kit is a comprehensive Rust desktop application framework. It combines a production-ready UI system with application-grade data, layout, and editing capabilities, all built on a reusable foundation of behavior, state, and infrastructure. GPUI Kit ships 75+ documented components and primitives, WebAssembly support, AccessKit accessibility, UI integration testing, and an optional JavaScript extension runtime.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68419756?v=4"
+}

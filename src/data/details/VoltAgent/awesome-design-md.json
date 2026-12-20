@@ -1,0 +1,22 @@
+{
+  "fullName": "VoltAgent/awesome-design-md",
+  "fetchedAt": "2026-12-20T06:19:38.654Z",
+  "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+  ],
+  "openIssues": 312,
+  "homepage": "https://getdesign.md/design-md-pro",
+  "license": "MIT",
+  "createdAt": "2026-03-31T16:37:01Z",
+  "pushedAt": "2026-12-11T11:18:58Z",
+  "readmeExcerpt": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.\n\nBuilt with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4"
+}

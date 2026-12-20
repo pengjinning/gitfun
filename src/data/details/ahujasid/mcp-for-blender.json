@@ -1,0 +1,24 @@
+{
+  "fullName": "ahujasid/mcp-for-blender",
+  "fetchedAt": "2026-12-20T06:17:29.484Z",
+  "topics": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "blender-mcp",
+    "claude",
+    "generative-ai",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "python"
+  ],
+  "openIssues": 76,
+  "homepage": "https://www.mcp-for-blender.com/",
+  "license": "GPL-3.0",
+  "createdAt": "2025-03-07T09:58:58Z",
+  "pushedAt": "2026-12-16T09:56:15Z",
+  "readmeExcerpt": "Note: the PyPI package blender-mcp is now mcp-for-blender. Existing setups keep working — uvx blender-mcp still runs the server and no config change is required. New installs should use mcp-for-blender.\n\nOne command sets up your AI apps and the Blender addon:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11807284?v=4"
+}

@@ -1,0 +1,33 @@
+{
+  "fullName": "open-metadata/OpenMetadata",
+  "fetchedAt": "2026-12-20T06:17:53.409Z",
+  "topics": [
+    "context",
+    "context-layer",
+    "data-catalog",
+    "data-collaboration",
+    "data-contracts",
+    "data-discovery",
+    "data-governance",
+    "data-lineage",
+    "data-observability",
+    "data-profiling",
+    "data-quality",
+    "datadiscovery",
+    "dataquality",
+    "mcp",
+    "mcp-server",
+    "metadata",
+    "metadata-management",
+    "ontologies",
+    "ontologies-api",
+    "semantics"
+  ],
+  "openIssues": 890,
+  "homepage": "https://open-metadata.org",
+  "license": "Apache-2.0",
+  "createdAt": "2021-08-01T21:17:17Z",
+  "pushedAt": "2026-12-20T06:13:08Z",
+  "readmeExcerpt": "The Open Context Layer for AI\n\nThe largest and fastest-growing open-source project for AI context, data cataloging, and metadata management.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/86132257?v=4"
+}

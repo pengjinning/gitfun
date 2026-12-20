@@ -1,0 +1,23 @@
+{
+  "fullName": "DietrichGebert/ponytail",
+  "fetchedAt": "2026-12-20T06:18:30.320Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "openIssues": 445,
+  "homepage": "https://ponytail.dev",
+  "license": "MIT",
+  "createdAt": "2026-06-12T00:52:37Z",
+  "pushedAt": "2026-12-14T17:44:57Z",
+  "readmeExcerpt": "Already built with Ponytail\n\nYou know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4"
+}

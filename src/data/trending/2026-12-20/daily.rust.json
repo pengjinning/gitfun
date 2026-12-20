@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11129,
-      "forks": 907,
+      "totalStars": 11202,
+      "forks": 912,
       "starsToday": 595,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 234560,
-      "forks": 32264,
+      "totalStars": 234587,
+      "forks": 32275,
       "starsToday": 345,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 21627,
+      "totalStars": 21628,
       "forks": 2259,
       "starsToday": 144,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4930,
-      "forks": 644,
+      "totalStars": 4953,
+      "forks": 645,
       "starsToday": 130,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5214,
-      "forks": 445,
+      "totalStars": 5231,
+      "forks": 446,
       "starsToday": 117,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Open-source TradingView alternative with Pine Script & MT5 support",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 565,
-      "forks": 140,
+      "totalStars": 568,
+      "forks": 142,
       "starsToday": 44,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5897,
-      "forks": 327,
+      "totalStars": 5915,
+      "forks": 330,
       "starsToday": 199,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11440,
+      "totalStars": 11441,
       "forks": 1328,
       "starsToday": 12,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 44057,
-      "forks": 2017,
+      "totalStars": 44065,
+      "forks": 2018,
       "starsToday": 49,
       "rank": 9
     }

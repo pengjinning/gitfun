@@ -1,0 +1,25 @@
+{
+  "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+  "fetchedAt": "2026-12-20T06:18:55.599Z",
+  "topics": [
+    "bot",
+    "go",
+    "golang",
+    "golang-whatsapp",
+    "golang-whatsapp-api",
+    "rest",
+    "rest-api",
+    "whatsapp",
+    "whatsapp-api",
+    "whatsapp-api-go",
+    "whatsapp-multi-device",
+    "whatsapp-web-multi-device"
+  ],
+  "openIssues": 23,
+  "homepage": "https://gowaoss.dev",
+  "license": "MIT",
+  "createdAt": "2022-02-09T16:19:30Z",
+  "pushedAt": "2026-12-20T06:17:39Z",
+  "readmeExcerpt": "What's new in GOWA v10\n\nVoice and video calls (experimental) — Make and answer one-to-one calls in the dashboard. Use REST and WebSockets for custom clients. CSV Blast — Send or schedule personalized messages for people who opted in. Scoped MCP access — Choose which devices and actions each OAuth client can use.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14232125?v=4"
+}

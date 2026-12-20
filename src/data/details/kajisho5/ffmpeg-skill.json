@@ -1,0 +1,33 @@
+{
+  "fullName": "kajisho5/ffmpeg-skill",
+  "fetchedAt": "2026-12-20T06:19:39.587Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "ffmpeg",
+    "gemini-cli-extension",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "subtitles",
+    "transcoding",
+    "video",
+    "video-editing",
+    "whisper"
+  ],
+  "openIssues": 18,
+  "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+  "license": "MIT",
+  "createdAt": "2026-09-03T14:33:38Z",
+  "pushedAt": "2026-12-19T14:31:18Z",
+  "readmeExcerpt": "After an edit, ask your agent for the review page (\"show me the review page\"), or run npx ffmpeg-skill review project.json --result run.json yourself (python3 scripts/review.py from a checkout). It writes one local HTML file. It shows the sources, every step with its checks, the result in a phone frame with the platform's safe area, and a timeline. Press the number of a clip or a caption, write what should change, and copy the instruction it builds back to your agent. Nothing is uploaded; the page speaks English, Japanese, Korean and Chinese.\n\nOne round can carry many marks: each number you press becomes its own row of the same instruction, so you can mark every spot before you copy anything.…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?v=4"
+}

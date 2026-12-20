@@ -1,0 +1,31 @@
+{
+  "fullName": "google/adk-java",
+  "fetchedAt": "2026-12-20T06:17:51.957Z",
+  "topics": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "agents-sdk",
+    "ai",
+    "ai-agents",
+    "aiagentframework",
+    "genai",
+    "genai-chatbot",
+    "llm",
+    "llms",
+    "multi-agent",
+    "multi-agent-system",
+    "multi-agent-systems",
+    "multi-agents",
+    "multi-agents-collaboration"
+  ],
+  "openIssues": 130,
+  "homepage": "https://google.github.io/adk-docs/",
+  "license": "Apache-2.0",
+  "createdAt": "2025-05-05T17:16:25Z",
+  "pushedAt": "2026-12-18T16:03:03Z",
+  "readmeExcerpt": "Agent Development Kit (ADK) is designed for developers seeking fine-grained control and flexibility when building advanced AI agents that are tightly integrated with services in Google Cloud. It allows you to define agent behavior, orchestration, and tool use directly in code, enabling robust debugging, versioning, and deployment anywhere – from your laptop to the cloud.\n\nRich Tool Ecosystem: Utilize pre-built tools, custom functions, OpenAPI specs, or integrate existing tools to give agents diverse capabilities, all for tight integration with the Google ecosystem.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
+}

@@ -1,0 +1,16 @@
+{
+  "fullName": "MiniMax-AI/minimax-code",
+  "fetchedAt": "2026-12-20T06:18:32.302Z",
+  "topics": [
+    "coding-agents",
+    "harness",
+    "minimax"
+  ],
+  "openIssues": 255,
+  "homepage": "https://code.minimax.cn/about",
+  "license": "MIT",
+  "createdAt": "2026-06-01T12:39:40Z",
+  "pushedAt": "2026-12-18T12:31:09Z",
+  "readmeExcerpt": "MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.\n\nPillar What ships in this repository Bunny Coordinator (Preview) Long-lived \"AI Chief\" main conversation backed by a SQLite working-state ledger, segment compaction, parallel Spaces (/space), delegated Assignments, and a deliverable browser (/library). PTC & Context Engineering Default-on QuickJS WebAssembly tool orchestration (runcode), session…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/194880281?v=4"
+}

@@ -1,0 +1,28 @@
+{
+  "fullName": "aquasecurity/trivy",
+  "fetchedAt": "2026-12-20T06:17:34.451Z",
+  "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "iac",
+    "infrastructure-as-code",
+    "kubernetes",
+    "misconfiguration",
+    "security",
+    "security-tools",
+    "vulnerability",
+    "vulnerability-detection",
+    "vulnerability-scanners"
+  ],
+  "openIssues": 387,
+  "homepage": "https://trivy.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2019-04-11T01:01:07Z",
+  "pushedAt": "2026-12-18T12:14:29Z",
+  "readmeExcerpt": "Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n\nTargets (what Trivy can scan):",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12783832?v=4"
+}

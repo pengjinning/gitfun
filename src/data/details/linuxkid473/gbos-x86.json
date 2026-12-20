@@ -1,0 +1,19 @@
+{
+  "fullName": "linuxkid473/gbos-x86",
+  "fetchedAt": "2026-12-20T06:18:16.404Z",
+  "topics": [
+    "android",
+    "bootloader",
+    "googlebook",
+    "intel",
+    "linux-kernel",
+    "x86"
+  ],
+  "openIssues": 84,
+  "homepage": "https://gbos86.com",
+  "license": null,
+  "createdAt": "2026-10-15T08:59:03Z",
+  "pushedAt": "2026-12-19T09:49:37Z",
+  "readmeExcerpt": "Google's Googlebook OS (the lapis Android desktop build) running on an ordinary laptop: a Dell Latitude 5300 (Intel i5-8365U \"Whiskey Lake\", UHD 620, 16 GB). It boots from a USB stick or from the internal NVMe/eMMC, reaches the desktop, and runs Play Store apps.\n\nWebsite and community: https://gbos86.com (guides, hardware list, forum) Discord: https://discord.gg/h9AD9fSnDT",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/207131026?v=4"
+}

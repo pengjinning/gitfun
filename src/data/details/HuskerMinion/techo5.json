@@ -1,0 +1,30 @@
+{
+  "fullName": "HuskerMinion/techo5",
+  "fetchedAt": "2026-12-20T06:17:37.006Z",
+  "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5",
+    "esphome",
+    "firmware",
+    "home-assistant",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "mt8163",
+    "ota-updates",
+    "privacy",
+    "voice-assistant",
+    "wake-word"
+  ],
+  "openIssues": 62,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-14T23:30:01Z",
+  "pushedAt": "2026-12-20T02:03:15Z",
+  "readmeExcerpt": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.\n\nNew in v1.6.80: \"Alexa (Amazon's engine)\" on the Echo Shows, and your own wake word replaced in place. A Show can use Amazon's own wake engine from its own Fire OS backup or Amazon's update file for the model, Tessera tiles speak the screen's language, and the setup page gives three minutes to let yourself in. What's new.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4"
+}

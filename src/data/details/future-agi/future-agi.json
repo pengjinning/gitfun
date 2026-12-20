@@ -1,0 +1,33 @@
+{
+  "fullName": "future-agi/future-agi",
+  "fetchedAt": "2026-12-20T06:18:42.630Z",
+  "topics": [
+    "agent-evaluation",
+    "ai-agents",
+    "ai-evals",
+    "ai-gateway",
+    "ai-observability",
+    "evals",
+    "evaluation-framework",
+    "guardrails",
+    "hallucination-detection",
+    "llm-evaluation",
+    "llm-observability",
+    "llm-tracing",
+    "llmops",
+    "model-evaluation",
+    "observability",
+    "opentelemetry",
+    "rag-evaluation",
+    "simulation",
+    "telemetry",
+    "tracing"
+  ],
+  "openIssues": 1912,
+  "homepage": "https://futureagi.com",
+  "license": "Apache-2.0",
+  "createdAt": "2026-04-23T14:11:31Z",
+  "pushedAt": "2026-12-20T06:18:24Z",
+  "readmeExcerpt": "A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent.\n\nTrace every run of your agent, step by step.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4"
+}

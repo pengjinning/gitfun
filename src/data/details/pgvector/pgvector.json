@@ -1,0 +1,15 @@
+{
+  "fullName": "pgvector/pgvector",
+  "fetchedAt": "2026-12-20T06:20:28.110Z",
+  "topics": [
+    "approximate-nearest-neighbor-search",
+    "nearest-neighbor-search"
+  ],
+  "openIssues": 12,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2021-04-20T21:13:52Z",
+  "pushedAt": "2026-12-20T01:18:18Z",
+  "readmeExcerpt": "Open-source vector similarity search for Postgres\n\nStore your vectors with the rest of your data. Supports:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98363230?v=4"
+}

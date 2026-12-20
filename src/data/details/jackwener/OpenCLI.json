@@ -1,0 +1,29 @@
+{
+  "fullName": "jackwener/OpenCLI",
+  "fetchedAt": "2026-12-20T06:19:48.917Z",
+  "topics": [
+    "agent-browser",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "automation",
+    "browser-automation",
+    "browser-use",
+    "chrome-extension",
+    "claude-code",
+    "cli",
+    "cursor",
+    "developer-tools",
+    "mcp",
+    "opencli",
+    "playwright",
+    "web-automation"
+  ],
+  "openIssues": 191,
+  "homepage": "https://opencli.info/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-14T22:10:23Z",
+  "pushedAt": "2026-12-16T12:21:50Z",
+  "readmeExcerpt": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n\nOpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: npm install -g @jackwener/opencli · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30525741?v=4"
+}

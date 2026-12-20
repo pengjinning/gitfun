@@ -1,0 +1,21 @@
+{
+  "fullName": "uzairansaruzi/hermex",
+  "fetchedAt": "2026-12-20T06:19:27.405Z",
+  "topics": [
+    "hermes",
+    "hermes-agent",
+    "hermex",
+    "ios",
+    "llm",
+    "self-hosted",
+    "swift",
+    "swiftui"
+  ],
+  "openIssues": 59,
+  "homepage": "https://hermexapp.com/",
+  "license": "MIT",
+  "createdAt": "2026-07-02T12:47:31Z",
+  "pushedAt": "2026-12-20T04:12:52Z",
+  "readmeExcerpt": "Hermex is a native SwiftUI app for iPhone and iPad. It connects directly to a Hermes Agent host that you run. From your phone, you start and steer sessions, follow streaming work, answer the agent's questions, and review what it changed. Your server runs the agent and its tools, holds your data, and calls the model providers you configure.\n\nFree. Hermex has no subscriptions and no in-app purchases. Private. Hermex has no ads and no tracking. Agent traffic goes only to your server, except that an HTML report your agent sends can load images or scripts from the web when it shows, as a browser would. Push notifications are optional and off until you turn them on. They pass through an open-source…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/179570281?v=4"
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "thesysdev/openui",
+  "fetchedAt": "2026-12-20T06:19:41.974Z",
+  "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+  ],
+  "openIssues": 295,
+  "homepage": "https://www.openui.com",
+  "license": "MIT",
+  "createdAt": "2024-12-02T10:40:06Z",
+  "pushedAt": "2026-12-20T05:24:46Z",
+  "readmeExcerpt": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.\n\nImportant: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/155424887?v=4"
+}

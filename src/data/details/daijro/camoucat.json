@@ -1,0 +1,21 @@
+{
+  "fullName": "daijro/camoucat",
+  "fetchedAt": "2026-12-20T06:19:14.716Z",
+  "topics": [
+    "antidetect",
+    "antidetect-browser",
+    "fingerprint",
+    "firefox",
+    "networking",
+    "playwright",
+    "scraping",
+    "webscraping"
+  ],
+  "openIssues": 111,
+  "homepage": "https://camoubrowser.com",
+  "license": "MPL-2.0",
+  "createdAt": "2024-07-26T11:31:27Z",
+  "pushedAt": "2026-12-19T06:48:37Z",
+  "readmeExcerpt": "Camoucat (formerly Camoufox) is an open source anti-detect browser built for webscraping & AI agents. 🐈\n\nAll of the latest documentation is available at camoubrowser.com.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72637910?v=4"
+}

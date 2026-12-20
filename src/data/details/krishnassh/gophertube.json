@@ -1,0 +1,20 @@
+{
+  "fullName": "krishnassh/gophertube",
+  "fetchedAt": "2026-12-20T06:17:38.046Z",
+  "topics": [
+    "chafa",
+    "go",
+    "golang",
+    "terminal-based",
+    "terminal-ui",
+    "youtube",
+    "youtube-dl"
+  ],
+  "openIssues": 8,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2025-07-12T07:51:28Z",
+  "pushedAt": "2026-12-19T14:46:02Z",
+  "readmeExcerpt": "A simple terminal YouTube client for searching and watching videos using yt-dlp and mpv.\n\nGopherTube is a tui based youtube client. It scrapes and parses the youtube website to get the metadate and uses mpv to play videos. The ui is built on fzf, with thumbnail previews drawn by chafa, and is keyboard driven.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/125943937?v=4"
+}

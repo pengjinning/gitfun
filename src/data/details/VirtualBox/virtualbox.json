@@ -1,0 +1,19 @@
+{
+  "fullName": "VirtualBox/virtualbox",
+  "fetchedAt": "2026-12-20T06:18:04.998Z",
+  "topics": [
+    "emulation",
+    "networking",
+    "virtual-machine",
+    "virtualbox",
+    "virtualization",
+    "vm"
+  ],
+  "openIssues": 604,
+  "homepage": "https://www.virtualbox.org/",
+  "license": "GPL-3.0",
+  "createdAt": "2025-05-16T14:41:57Z",
+  "pushedAt": "2026-12-15T14:11:53Z",
+  "readmeExcerpt": "VirtualBox is a general-purpose full virtualization software for x8664 hardware (with version 7.1 additionally for macOS/Arm), targeted at laptop, desktop, server and embedded use.\n\nIt features a very user friendly graphical user interface and is available for many popular operating systems (Linux, Windows, macOS and Solaris). Flexible networking setup and interactive performance are the strong points.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/207759635?v=4"
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "netbirdio/netbird",
+  "fetchedAt": "2026-12-20T06:18:57.690Z",
+  "topics": [
+    "golang",
+    "mesh",
+    "mesh-networks",
+    "nat-traversal",
+    "netbird",
+    "vpn",
+    "wireguard",
+    "wireguard-vpn",
+    "wiretrustee",
+    "zero-trust-network-access"
+  ],
+  "openIssues": 818,
+  "homepage": "https://netbird.io",
+  "license": null,
+  "createdAt": "2021-04-14T12:27:20Z",
+  "pushedAt": "2026-12-20T05:55:30Z",
+  "readmeExcerpt": "Identity-aware access control for AI agents — keyless access to LLM APIs and private resources over the encrypted NetBird tunnel. See agent-network/ or read the docs at netbird.ai.\n\nNetBird combines a configuration-free peer-to-peer private network and a centralized access control system in a single platform, making it easy to create secure private networks for your organization or home.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/100464677?v=4"
+}

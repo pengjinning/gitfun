@@ -1,0 +1,33 @@
+{
+  "fullName": "meshery/meshery",
+  "fetchedAt": "2026-12-20T06:17:39.666Z",
+  "topics": [
+    "cloud-native",
+    "cncf",
+    "control-plane",
+    "gitops",
+    "golang",
+    "gsoc",
+    "hacktoberfest",
+    "infrastructure-as-code",
+    "internal-developer-platform",
+    "kanvas",
+    "kubernetes",
+    "kubernetes-operator",
+    "management-plane",
+    "meshery",
+    "opa",
+    "platform-engineering",
+    "reactjs",
+    "support-official",
+    "visualization",
+    "webassembly"
+  ],
+  "openIssues": 3250,
+  "homepage": "https://meshery.io",
+  "license": "Apache-2.0",
+  "createdAt": "2018-11-14T13:41:00Z",
+  "pushedAt": "2026-12-20T04:47:32Z",
+  "readmeExcerpt": "If you like Meshery, please ★ this repository to show your support! 🤩\n\nInfrastructure Lifecycle Management",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52376019?v=4"
+}

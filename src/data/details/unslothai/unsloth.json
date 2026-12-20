@@ -1,0 +1,33 @@
+{
+  "fullName": "unslothai/unsloth",
+  "fetchedAt": "2026-12-20T06:19:51.424Z",
+  "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama",
+    "llm",
+    "llms",
+    "openai",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "self-hosted",
+    "stable-diffusion",
+    "text-to-speech",
+    "tts",
+    "ui",
+    "unsloth"
+  ],
+  "openIssues": 912,
+  "homepage": "https://unsloth.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2023-11-29T16:50:09Z",
+  "pushedAt": "2026-12-20T06:15:24Z",
+  "readmeExcerpt": "⚡ Get started Download the native Unsloth Desktop app for your operating system:\n\nDownload from Unsloth or GitHub Releases.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4"
+}

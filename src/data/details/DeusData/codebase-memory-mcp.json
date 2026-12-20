@@ -1,0 +1,33 @@
+{
+  "fullName": "DeusData/codebase-memory-mcp",
+  "fetchedAt": "2026-12-20T06:18:09.957Z",
+  "topics": [
+    "aider",
+    "ast",
+    "claude-code",
+    "code-analysis",
+    "code-intelligence",
+    "codex",
+    "cursor",
+    "cypher",
+    "developer-tools",
+    "gemini-cli",
+    "graph-visualization",
+    "kilocode",
+    "knowledge-graph",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opencode",
+    "sqlite",
+    "tree-sitter",
+    "windsurf"
+  ],
+  "openIssues": 564,
+  "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
+  "license": "MIT",
+  "createdAt": "2026-02-24T22:01:00Z",
+  "pushedAt": "2026-12-20T03:16:01Z",
+  "readmeExcerpt": "Understand your repository, from source code to the systems around it. codebase-memory-mcp is an MCP server that connects code, documentation, configuration, and infrastructure in a persistent local knowledge graph. Use it to find an unfamiliar feature, follow a call across services, trace a deployment back to its source, or assess which parts of a project a change could affect.\n\nGive your coding agent structural context through Model Context Protocol (MCP), or query the graph directly from the CLI. The MCP server is the core of the project. Its optional visual companion, CBM Lens, is in open beta (v0.0.1), with a source reader, architecture maps, the Galaxy graph, coverage diagnostics,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/81762164?v=4"
+}

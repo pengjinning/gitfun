@@ -1,0 +1,12 @@
+{
+  "fullName": "meta/zstd",
+  "fetchedAt": "2026-12-20T06:18:05.583Z",
+  "topics": [],
+  "openIssues": 363,
+  "homepage": "http://www.zstd.net",
+  "license": null,
+  "createdAt": "2015-01-24T00:22:38Z",
+  "pushedAt": "2026-12-19T00:04:28Z",
+  "readmeExcerpt": "Zstandard, or zstd as short version, is a fast lossless compression algorithm, targeting real-time compression scenarios at zlib-level and better compression ratios. It's backed by a very fast entropy stage, provided by Huff0 and FSE library.\n\nZstandard's format is stable and documented in RFC8878. Multiple independent implementations are already available. This repository represents the reference implementation, provided as an open-source dual BSD OR GPLv2 licensed C library, and a command line utility producing and decoding .zst, .gz, .xz and .lz4 files. Should your project require another programming language, a list of known ports and bindings is provided on Zstandard homepage.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/69631?v=4"
+}

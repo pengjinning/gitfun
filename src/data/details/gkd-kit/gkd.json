@@ -1,0 +1,24 @@
+{
+  "fullName": "gkd-kit/gkd",
+  "fetchedAt": "2026-12-20T06:18:23.818Z",
+  "topics": [
+    "accessibility",
+    "android",
+    "auto",
+    "click",
+    "compose",
+    "compose-multiplatform",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-js",
+    "kotlin-multiplatform",
+    "webassembly"
+  ],
+  "openIssues": 15,
+  "homepage": "https://gkd.li",
+  "license": "GPL-3.0",
+  "createdAt": "2023-07-04T03:59:15Z",
+  "pushedAt": "2026-11-13T07:36:02Z",
+  "readmeExcerpt": "基于 高级选择器 + 订阅规则 + 快照审查 的自定义屏幕点击 Android 应用\n\n通过自定义规则，在指定界面，满足指定条件(如屏幕上存在特定文字)时，点击特定的节点或位置或执行其他操作",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/138121201?v=4"
+}

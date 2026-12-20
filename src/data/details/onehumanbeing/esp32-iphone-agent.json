@@ -1,0 +1,33 @@
+{
+  "fullName": "onehumanbeing/esp32-iphone-agent",
+  "fetchedAt": "2026-12-20T06:18:18.026Z",
+  "topics": [
+    "ai-agent",
+    "airplay",
+    "claude-code",
+    "computer-use",
+    "esp32",
+    "esp32-s3",
+    "ios",
+    "ios-automation",
+    "iphone",
+    "iphone-automation",
+    "llm",
+    "manina-ai",
+    "mcp",
+    "mcp-server",
+    "mobile-agent",
+    "phone-agent",
+    "screen-mirroring",
+    "seeed-xiao",
+    "usb-hid",
+    "xiao-esp32s3"
+  ],
+  "openIssues": 33,
+  "homepage": "https://manina.ai/llm?ref=github",
+  "license": "MIT",
+  "createdAt": "2026-10-11T19:10:25Z",
+  "pushedAt": "2026-12-19T14:52:01Z",
+  "readmeExcerpt": "Skydive for phones — Run manina skydive on your computer without an ESP32. Type or say “Open Settings” and watch your connected iPhone or Android phone. This independent Manina CLI experiment requires a ChatGPT account with Skydive access.\n\nDevelopers can start without a board. Try Manina-4B with a screenshot or call Locate for tap coordinates and Act for the next action.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20528382?v=4"
+}

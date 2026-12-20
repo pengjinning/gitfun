@@ -1,0 +1,29 @@
+{
+  "fullName": "yikart/AiToEarn",
+  "fetchedAt": "2026-12-20T06:17:17.630Z",
+  "topics": [
+    "agent-skills",
+    "auto-publish",
+    "codex-skills",
+    "douyin",
+    "douyin-api",
+    "dsh-plugin",
+    "electron-app",
+    "electron-react",
+    "kuaishou",
+    "kwai",
+    "mcp",
+    "mcp-server",
+    "published",
+    "shipinhao",
+    "tool",
+    "xiaohongshu"
+  ],
+  "openIssues": 7,
+  "homepage": "https://aitoearn.ai/",
+  "license": "MIT",
+  "createdAt": "2025-02-24T08:03:24Z",
+  "pushedAt": "2026-12-18T06:05:24Z",
+  "readmeExcerpt": "Monetize · Publish · Engage · Create —— 一站式 AI 内容变现平台。\n\nAiToEarn 通过 AI Agent 自动化，帮助一人公司、创作者、品牌与企业在全球主流平台上构建、分发并变现内容。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/194770693?v=4"
+}

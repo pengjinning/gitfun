@@ -1,0 +1,33 @@
+{
+  "fullName": "ghorbelhamdi/buddy-android",
+  "fetchedAt": "2026-12-20T06:19:03.704Z",
+  "topics": [
+    "accessibility",
+    "ai-agent",
+    "ai-assistant",
+    "android",
+    "android-app",
+    "android-automation",
+    "antigravity",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "gemini",
+    "grok",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "no-root",
+    "opencode",
+    "phone-automation"
+  ],
+  "openIssues": 43,
+  "homepage": "https://ghorbelhamdi.github.io/buddy-android/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-07T12:12:13Z",
+  "pushedAt": "2026-12-15T12:17:45Z",
+  "readmeExcerpt": "A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android phone.\n\nType or say what you want, like \"reply to Sam that I'm running late\" or \"add a Switch 2 to my Amazon cart\". Buddy reads the screen, taps and types to get it done, and asks you before anything is sent, posted, bought or deleted.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33120058?v=4"
+}

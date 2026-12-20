@@ -1,0 +1,21 @@
+{
+  "fullName": "bazelbuild/bazel",
+  "fetchedAt": "2026-12-20T06:17:50.925Z",
+  "topics": [
+    "bazel",
+    "build",
+    "build-system",
+    "correct",
+    "fast",
+    "multi-language",
+    "scalable",
+    "test"
+  ],
+  "openIssues": 2268,
+  "homepage": "https://bazel.build",
+  "license": "Apache-2.0",
+  "createdAt": "2014-06-12T16:00:38Z",
+  "pushedAt": "2026-12-19T05:15:52Z",
+  "readmeExcerpt": "{Fast, Correct} - Choose two\n\nBuild and test software of any size, quickly and reliably.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11684617?v=4"
+}

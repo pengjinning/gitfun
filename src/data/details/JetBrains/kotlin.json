@@ -1,0 +1,22 @@
+{
+  "fullName": "JetBrains/kotlin",
+  "fetchedAt": "2026-12-20T06:20:42.705Z",
+  "topics": [
+    "compiler",
+    "gradle-plugin",
+    "intellij-plugin",
+    "kotlin",
+    "kotlin-library",
+    "maven-plugin",
+    "programming-language",
+    "wasm",
+    "webassembly"
+  ],
+  "openIssues": 570,
+  "homepage": "https://kotlinlang.org",
+  "license": null,
+  "createdAt": "2012-02-13T17:29:58Z",
+  "pushedAt": "2026-12-20T05:54:41Z",
+  "readmeExcerpt": "Welcome to Kotlin! Kotlin is a concise multiplatform language developed by JetBrains and contributors.\n\nKotlin Multiplatform capabilities",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/878437?v=4"
+}

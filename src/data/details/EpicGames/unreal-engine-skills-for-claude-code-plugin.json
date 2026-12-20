@@ -1,0 +1,12 @@
+{
+  "fullName": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+  "fetchedAt": "2026-12-20T06:19:19.434Z",
+  "topics": [],
+  "openIssues": 18,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-06-08T19:59:22Z",
+  "pushedAt": "2026-10-27T21:36:42Z",
+  "readmeExcerpt": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets, Gameplay Ability System, automation testing, and more.\n\nunreal-mcp (skills/unreal-mcp) - instructions and workflows for driving the Unreal Editor via MCP.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6615685?v=4"
+}

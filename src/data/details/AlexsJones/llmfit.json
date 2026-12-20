@@ -1,0 +1,19 @@
+{
+  "fullName": "AlexsJones/llmfit",
+  "fetchedAt": "2026-12-20T06:18:47.610Z",
+  "topics": [
+    "gguf",
+    "llm",
+    "localai",
+    "mlx",
+    "skill",
+    "unsloth"
+  ],
+  "openIssues": 79,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-02-15T16:11:31Z",
+  "pushedAt": "2026-12-19T08:45:37Z",
+  "readmeExcerpt": "Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations.\n\n🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it. Point llmfit at a Kubernetes cluster (llmfit cluster init --kubernetes), a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate of concurrent sessions. Press K in the TUI,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1235925?v=4"
+}

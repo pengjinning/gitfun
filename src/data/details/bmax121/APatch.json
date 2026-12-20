@@ -1,0 +1,20 @@
+{
+  "fullName": "bmax121/APatch",
+  "fetchedAt": "2026-12-20T06:19:34.028Z",
+  "topics": [
+    "android",
+    "inline-hook",
+    "kernel",
+    "magisk",
+    "magisk-module",
+    "patch",
+    "root"
+  ],
+  "openIssues": 71,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2023-08-21T14:20:01Z",
+  "pushedAt": "2026-12-19T16:21:17Z",
+  "readmeExcerpt": "The patching of Android kernel and Android system.\n\nA new kernel-based root solution for Android devices. APM: Support for modules similar to Magisk. KPM: Support for modules that allow you to inject any code into the kernel (Provides kernel function inline-hook and syscall-table-hook). APatch relies on KernelPatch. The APatch UI and the APModule source code have been derived and modified from KernelSU.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12316019?v=4"
+}

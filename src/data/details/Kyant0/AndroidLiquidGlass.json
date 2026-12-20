@@ -1,0 +1,16 @@
+{
+  "fullName": "Kyant0/AndroidLiquidGlass",
+  "fetchedAt": "2026-12-20T06:20:42.131Z",
+  "topics": [
+    "compose-multiplatform",
+    "jetpack-compose",
+    "liquid-glass"
+  ],
+  "openIssues": 31,
+  "homepage": "https://kyant.gitbook.io/backdrop",
+  "license": "Apache-2.0",
+  "createdAt": "2025-06-18T10:15:31Z",
+  "pushedAt": "2026-12-12T05:08:12Z",
+  "readmeExcerpt": "A customizable Liquid Glass effect library for Compose Multiplatform.\n\nThe library does not include any high-level components; you will need to create your own. Below are some example components:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76829190?v=4"
+}

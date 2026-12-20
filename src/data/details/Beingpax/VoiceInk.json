@@ -1,0 +1,16 @@
+{
+  "fullName": "Beingpax/VoiceInk",
+  "fetchedAt": "2026-12-20T06:19:26.318Z",
+  "topics": [
+    "macos",
+    "macos-app",
+    "swift"
+  ],
+  "openIssues": 195,
+  "homepage": "https://tryvoiceink.com",
+  "license": null,
+  "createdAt": "2024-10-20T15:11:17Z",
+  "pushedAt": "2026-12-20T05:46:56Z",
+  "readmeExcerpt": "VoiceInk is a native macOS application that transcribes what you say to text almost instantly. You can find all the information and download the app from here.\n\nAfter dedicating the past 5 months to developing this app, I've decided to open source it for the greater good.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/101010368?v=4"
+}

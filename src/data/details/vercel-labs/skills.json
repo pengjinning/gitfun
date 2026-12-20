@@ -1,0 +1,12 @@
+{
+  "fullName": "vercel-labs/skills",
+  "fetchedAt": "2026-12-20T06:19:43.968Z",
+  "topics": [],
+  "openIssues": 880,
+  "homepage": "https://skills.sh",
+  "license": "MIT",
+  "createdAt": "2026-01-14T21:31:18Z",
+  "pushedAt": "2026-12-17T05:11:03Z",
+  "readmeExcerpt": "CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh.\n\nSupports OpenCode, Claude Code, Codex, Cursor, and 74 more.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4"
+}

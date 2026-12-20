@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "fetchedAt": "2026-12-20T06:16:06.804Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158603,
-      "forks": 14499,
+      "totalStars": 158617,
+      "forks": 14501,
       "starsToday": 1468,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2631,
+      "totalStars": 2643,
       "forks": 227,
       "starsToday": 555,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3339,
-      "forks": 820,
+      "totalStars": 3345,
+      "forks": 822,
       "starsToday": 156,
       "rank": 3
     },
@@ -64,7 +64,7 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 14939,
+      "totalStars": 14948,
       "forks": 1343,
       "starsToday": 543,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24880,
-      "forks": 2447,
+      "totalStars": 24908,
+      "forks": 2449,
       "starsToday": 255,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "build-once run-anywhere c library",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 22025,
+      "totalStars": 22028,
       "forks": 813,
       "starsToday": 314,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1708,
+      "totalStars": 1710,
       "forks": 386,
       "starsToday": 169,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5269,
+      "totalStars": 5271,
       "forks": 1379,
       "starsToday": 116,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29732,
-      "forks": 13735,
+      "totalStars": 29733,
+      "forks": 13738,
       "starsToday": 128,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3430,
+      "totalStars": 3442,
       "forks": 286,
       "starsToday": 396,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "FreeRDP is a free remote desktop protocol library and clients",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 14196,
+      "totalStars": 14199,
       "forks": 15638,
       "starsToday": 56,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": null,
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2750,
+      "totalStars": 2751,
       "forks": 449,
       "starsToday": 196,
       "rank": 13

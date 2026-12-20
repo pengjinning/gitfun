@@ -1,0 +1,33 @@
+{
+  "fullName": "mksglu/context-mode",
+  "fetchedAt": "2026-12-20T06:18:25.780Z",
+  "topics": [
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-plugins",
+    "claude-code-skill",
+    "codex",
+    "codex-cli",
+    "context-mode",
+    "copilot",
+    "cursor-plugin",
+    "kiro",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "openclaw",
+    "opencode",
+    "pi-agent",
+    "skills",
+    "zed-extension"
+  ],
+  "openIssues": 35,
+  "homepage": "https://contextmode.ai/engine",
+  "license": null,
+  "createdAt": "2026-02-23T05:56:28Z",
+  "pushedAt": "2026-12-20T03:25:46Z",
+  "readmeExcerpt": "A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.\n\nAgents installing this repo: read install.md.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6067714?v=4"
+}

@@ -1,0 +1,31 @@
+{
+  "fullName": "maxrave-dev/SimpMusic",
+  "fetchedAt": "2026-12-20T06:19:31.613Z",
+  "topics": [
+    "android",
+    "android-16",
+    "android-app",
+    "android-application",
+    "android-auto",
+    "compose-multiplatform",
+    "exoplayer",
+    "kotlin",
+    "linux",
+    "macos",
+    "media3",
+    "mp3",
+    "music",
+    "spotify",
+    "video-streaming",
+    "windows",
+    "youtube",
+    "youtube-music"
+  ],
+  "openIssues": 489,
+  "homepage": "https://simpmusic.org/",
+  "license": "GPL-3.0",
+  "createdAt": "2023-04-15T04:53:33Z",
+  "pushedAt": "2026-12-19T06:27:22Z",
+  "readmeExcerpt": "kotlin-footguns — the Kotlin, Compose Multiplatform and desktop JVM traps this project ran into the hard way. Star it if it saves you a night.\n\nDiscord · GitHub Issues · Reddit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/113747128?v=4"
+}

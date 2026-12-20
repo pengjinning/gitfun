@@ -1,0 +1,33 @@
+{
+  "fullName": "aleixrodriala/newtube",
+  "fetchedAt": "2026-12-20T06:17:46.873Z",
+  "topics": [
+    "android",
+    "android-app",
+    "background-playback",
+    "dearrow",
+    "innertube",
+    "material-design",
+    "media3",
+    "open-source",
+    "picture-in-picture",
+    "return-youtube-dislike",
+    "revanced-alternative",
+    "smarttube",
+    "smarttube-phone",
+    "sponsorblock",
+    "youtube",
+    "youtube-android",
+    "youtube-app",
+    "youtube-client",
+    "youtube-frontend",
+    "youtube-player"
+  ],
+  "openIssues": 49,
+  "homepage": "https://newtube.org/",
+  "license": "MIT",
+  "createdAt": "2026-07-09T16:19:20Z",
+  "pushedAt": "2026-12-19T20:52:31Z",
+  "readmeExcerpt": "NewTube is SmartTube's work underneath. The engine that talks to YouTube, the account sign-in and the SponsorBlock, DeArrow and Return YouTube Dislike integrations all come from SmartTube. NewTube adds a touch interface, its own player and offline saving. It is an independent project, not endorsed by SmartTube's developer. NewTube takes no donations: if you find it useful, support SmartTube.\n\nYour device File Almost every phone from the last 8 years NewTube arm64-v8a.apk Older 32-bit phones NewTube armeabi-v7a.apk Older x86 devices and emulators NewTube x86.apk",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11310358?v=4"
+}

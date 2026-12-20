@@ -1,0 +1,33 @@
+{
+  "fullName": "coreyhaines31/marketingskills",
+  "fetchedAt": "2026-12-20T06:19:47.071Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "content-marketing",
+    "conversion-rate-optimization",
+    "copywriting",
+    "cursor",
+    "email-marketing",
+    "generative-engine-optimization",
+    "growth-marketing",
+    "marketing",
+    "marketing-automation",
+    "saas-marketing",
+    "seo",
+    "skill-md"
+  ],
+  "openIssues": 53,
+  "homepage": "https://marketing-skills.com",
+  "license": "MIT",
+  "createdAt": "2026-01-15T19:45:23Z",
+  "pushedAt": "2026-12-17T20:00:15Z",
+  "readmeExcerpt": "A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the Agent Skills spec.\n\nBuilt by Corey Haines. Need hands-on help? Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing? Check out AI Marketing Training. Want an autonomous AI agent that uses these skills to be your CMO?…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34802794?v=4"
+}
