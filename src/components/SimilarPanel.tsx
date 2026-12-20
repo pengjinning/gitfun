@@ -1,8 +1,11 @@
+import { t, type Locale } from "../lib/i18n";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
+import { pickDescription } from "./RepoListRow";
 
 interface Props {
   current: RepoItem | null;
   similar: SimilarItem[];
+  locale: Locale;
   onSelect: (fullName: string) => void;
 }
 
@@ -11,11 +14,11 @@ interface Props {
  * its language and topics, with the shared topics shown under each one so the
  * "why is this here" is obvious.
  */
-export function SimilarPanel({ current, similar, onSelect }: Props) {
+export function SimilarPanel({ current, similar, locale, onSelect }: Props) {
   if (!current) {
     return (
       <div className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">
-        点击列表中的项目，这里会显示同语言、同 topics 的同类项目。
+        {t("similar.empty", locale)}
       </div>
     );
   }
@@ -23,8 +26,8 @@ export function SimilarPanel({ current, similar, onSelect }: Props) {
   if (similar.length === 0) {
     return (
       <div className="rounded-lg border border-dashed border-zinc-300 p-4 text-center text-xs text-zinc-500 dark:border-zinc-700">
-        当前榜单里没有找到与 <span className="font-medium text-zinc-700 dark:text-zinc-300">{current.fullName}</span> 相近的项目。
-        {current.details === null && <span className="mt-1 block">（该项目还没有 topics 数据，可能影响匹配。）</span>}
+        {t("similar.none", locale, { name: current.fullName })}
+        {current.details === null && <span className="mt-1 block">{t("similar.noTopics", locale)}</span>}
       </div>
     );
   }
@@ -32,7 +35,7 @@ export function SimilarPanel({ current, similar, onSelect }: Props) {
   return (
     <div>
       <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-        同类项目 <span className="font-normal text-zinc-400">({similar.length})</span>
+        {t("similar.title", locale)} <span className="font-normal text-zinc-400">({similar.length})</span>
       </h3>
       <ul className="space-y-2">
         {similar.map((s) => (
@@ -46,8 +49,8 @@ export function SimilarPanel({ current, similar, onSelect }: Props) {
                 <span className="text-zinc-500 dark:text-zinc-400">{s.repo.owner}/</span>
                 <span className="text-zinc-900 dark:text-white">{s.repo.name}</span>
               </div>
-              {s.repo.description && (
-                <p className="mt-0.5 line-clamp-2 text-xs text-zinc-600 dark:text-zinc-400">{s.repo.description}</p>
+              {pickDescription(s.repo, locale) && (
+                <p className="mt-0.5 line-clamp-2 text-xs text-zinc-600 dark:text-zinc-400">{pickDescription(s.repo, locale)}</p>
               )}
               <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-zinc-500">
                 {s.repo.language && (

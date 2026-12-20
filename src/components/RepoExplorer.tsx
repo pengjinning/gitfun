@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
+import { t } from "../lib/i18n";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { findSimilar } from "../lib/similar";
+import { useLocale } from "../lib/useLocale";
 import type { SortKey } from "./explorer-types";
 import { RepoDetailPanel } from "./RepoDetailPanel";
 import { RepoListRow } from "./RepoListRow";
@@ -10,10 +12,10 @@ import { SimilarPanel } from "./SimilarPanel";
 interface Props {
   repos: RepoItem[];
   periodLabel?: string;
-  /** Current period key. Required for the time-window nav in the sidebar. */
+  /** Current period key (`daily` | `weekly` | `monthly`). Also drives the "stars today/this week" label. */
   period?: string;
   /** Time-window navigation; each is its own static page. Omit to hide the group (e.g. archive pages). */
-  periods?: Array<{ key: string; label: string; href: string }>;
+  periods?: Array<{ key: string; href: string }>;
 }
 
 /**
@@ -26,7 +28,9 @@ interface Props {
  * Everything is client-side: the page is static, and similarity is computed
  * on the fly with the same `findSimilar` used at build time.
  */
-export default function RepoExplorer({ repos, periodLabel = "stars today", period, periods }: Props) {  const [query, setQuery] = useState("");
+export default function RepoExplorer({ repos, periodLabel, period, periods }: Props) {
+  const [locale] = useLocale();
+  const [query, setQuery] = useState("");
   const [language, setLanguage] = useState<string | null>(null);
   const [topic, setTopic] = useState<string | null>(null);
   const [sort, setSort] = useState<SortKey>("rank");
@@ -103,6 +107,10 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
   };
   const hasFilters = Boolean(query || language || topic);
 
+  const deltaKey =
+    period === "weekly" ? "period.delta.weekly" : period === "monthly" ? "period.delta.monthly" : "period.delta.daily";
+  const effectivePeriodLabel = periodLabel ?? t(deltaKey, locale);
+
   return (
     <div className="space-y-5">
       {/* Search spans the full width above the three columns. It lives in the
@@ -111,16 +119,20 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
         type="search"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="搜索名称、描述、语言或 topic…"
-        aria-label="搜索项目"
+        placeholder={t("toolbar.search", locale)}
+        aria-label={t("toolbar.searchLabel", locale)}
         className="mx-auto block w-full rounded-md border border-zinc-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 sm:w-2/3 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
       />
 
       <div className="grid gap-6 lg:grid-cols-[180px_minmax(0,1fr)_280px]">
         <aside className="lg:sticky lg:top-20 lg:self-start">
           <FilterSidebar
+            locale={locale}
             period={period}
-            periods={periods}
+            periods={periods?.map((p) => ({
+              ...p,
+              label: t(`period.${p.key}` as "period.daily", locale),
+            }))}
             language={language}
             onLanguage={setLanguage}
             topic={topic}
@@ -134,34 +146,39 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
 
         <section className="min-w-0" aria-label="项目列表">
           {current ? (
-            <RepoDetailPanel repo={current} periodLabel={periodLabel} onBack={() => setSelected(null)} />
+            <RepoDetailPanel
+              repo={current}
+              periodLabel={effectivePeriodLabel}
+              locale={locale}
+              onBack={() => setSelected(null)}
+            />
           ) : (
             <>
               <div className="mb-3 flex flex-wrap items-center gap-2">
                 <label className="inline-flex h-[34px] items-center gap-1.5 text-xs text-zinc-600 dark:text-zinc-400">
-                  排序
+                  {t("toolbar.sort", locale)}
                   <select
                     value={sort}
                     onChange={(e) => setSort(e.target.value as SortKey)}
                     className="rounded-md border border-zinc-300 bg-white px-2 py-1.5 text-xs dark:border-zinc-700 dark:bg-zinc-900"
                   >
-                    <option value="rank">trending 排名</option>
-                    <option value="stars">总 stars</option>
-                    <option value="delta">{periodLabel}</option>
+                    <option value="rank">{t("toolbar.sortRank", locale)}</option>
+                    <option value="stars">{t("toolbar.sortStars", locale)}</option>
+                    <option value="delta">{t("toolbar.sortDelta", locale)}</option>
                   </select>
                 </label>
                 <span className="text-xs text-zinc-500 tabular-nums sm:ml-auto">
-                  {filtered.length} / {repos.length} 个项目
+                  {filtered.length} / {repos.length} {t("toolbar.count", locale)}
                 {hasFilters && (
                   <button type="button" onClick={clearAll} className="ml-2 underline hover:text-zinc-900 dark:hover:text-white">
-                    清除过滤
+                    {t("toolbar.clear", locale)}
                   </button>
                 )}
               </span>
             </div>
             {filtered.length === 0 ? (
               <p className="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
-                没有匹配的项目。
+                {t("toolbar.empty", locale)}
               </p>
             ) : (
               <ol className="space-y-2">
@@ -169,7 +186,8 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
                   <li key={r.fullName}>
                     <RepoListRow
                       repo={r}
-                      periodLabel={periodLabel}
+                      periodLabel={effectivePeriodLabel}
+                      locale={locale}
                       onSelect={() => setSelected(r.fullName)}
                     />
                   </li>
@@ -181,7 +199,7 @@ export default function RepoExplorer({ repos, periodLabel = "stars today", perio
       </section>
 
       <aside className="min-w-0 lg:sticky lg:top-20 lg:self-start" aria-label="同类项目">
-        <SimilarPanel current={current} similar={similar} onSelect={setSelected} />
+        <SimilarPanel current={current} similar={similar} locale={locale} onSelect={setSelected} />
       </aside>
       </div>
     </div>

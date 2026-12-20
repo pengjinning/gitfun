@@ -1,0 +1,32 @@
+{
+  "fullName": "walidboulanouar/freefall",
+  "fetchedAt": "2026-12-20T10:52:11.147Z",
+  "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent",
+    "gemini",
+    "linux",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "screen-agent",
+    "skydive-alternative",
+    "swift",
+    "swiftui",
+    "voice-assistant",
+    "voice-control",
+    "windows"
+  ],
+  "openIssues": 2124,
+  "homepage": "freefall.run",
+  "license": "MIT",
+  "createdAt": "2026-12-15T00:03:35Z",
+  "pushedAt": "2026-12-18T07:10:27Z",
+  "readmeExcerpt": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.\n\nVersion 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported (see below). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the releases page.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72222865?v=4",
+  "descriptionZh": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。"
+}

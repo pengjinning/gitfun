@@ -308,6 +308,7 @@ export async function enrichRepos({
         pushedAt: repo.pushed_at ?? null,
         readmeExcerpt: readme ? extractReadmeExcerpt(readme) : null,
         avatarUrl: repo.owner?.avatar_url ?? null,
+        descriptionZh: null,
       };
       await saveDetails(details);
       result.fetched++;

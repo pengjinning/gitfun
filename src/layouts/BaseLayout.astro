@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import LocaleToggle from "../components/LocaleToggle";
 import { withBase } from "../lib/load";
 
 interface Props {
@@ -27,7 +28,7 @@ const updatedLabel = updatedAt
 ---
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-has-i18n>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -48,8 +49,8 @@ const updatedLabel = updatedAt
           <span class="text-lg">gitfun</span>
         </a>
         <div class="flex items-center gap-4 text-sm">
-          <a href={withBase()} class="hover:text-zinc-900 dark:hover:text-white">首页</a>
-          <a href={withBase("archive/")} class="hover:text-zinc-900 dark:hover:text-white">归档</a>
+          <a href={withBase()} data-i18n="nav.home" class="hover:text-zinc-900 dark:hover:text-white">首页</a>
+          <a href={withBase("archive/")} data-i18n="nav.archive" class="hover:text-zinc-900 dark:hover:text-white">归档</a>
           <a
             href="https://github.com/pengjinning/gitfun"
             target="_blank"
@@ -58,6 +59,7 @@ const updatedLabel = updatedAt
           >
             GitHub ↗
           </a>
+          <LocaleToggle client:load />
         </div>
       </nav>
     </header>
@@ -76,7 +78,8 @@ const updatedLabel = updatedAt
                 <span aria-hidden="true"> · </span>
               </>
             )}
-            本页数据更新于 <time datetime={updatedAt}>{updatedLabel} UTC</time>
+            <span data-i18n="footer.updated">本页数据更新于</span>{" "}
+            <time datetime={updatedAt}>{updatedLabel} UTC</time>
             {source === "api" && (
               <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
                 API 近似数据
@@ -86,10 +89,10 @@ const updatedLabel = updatedAt
         )
       }
       <p>
-        数据来源{" "}
+        <span data-i18n="footer.source">数据来源</span>{" "}
         <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer" class="underline">github.com/trending</a>
-        {" "}· 由 GitHub Actions 定时同步 · RSS:{" "}
-        <a href={withBase("rss.xml")} class="underline">订阅</a>
+        {" "}· <span data-i18n="footer.sync">由 GitHub Actions 定时同步</span> · RSS:{" "}
+        <a href={withBase("rss.xml")} class="underline" data-i18n="footer.rss">订阅</a>
       </p>
     </footer>
   </body>

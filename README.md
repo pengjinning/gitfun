@@ -11,6 +11,7 @@
 - **历史归档**：每次同步都保留，按日期浏览
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
 - 站内搜索 + 按 stars / 涨幅排序，全在客户端完成，页面依然是纯静态
+- **中英双语**：右上角切换 简体中文 / English。仓库描述在抓取时用免费翻译接口译成中文，英文原文保留；UI 文案跟随切换，选择记在 localStorage
 - 深色模式自适应
 
 线上地址：<https://pengjinning.github.io/gitfun>
@@ -48,6 +49,8 @@ GitHub Actions (cron 每 6 小时)
 
 **详情数据**（`RepoDetails`）是独立的一层：同一个仓库可能出现在今日 / 本周 / 本月 / 各语言榜单里，但 details 只存一份、按 `owner/name` 复用，所以 36 个快照去重后大约只需 enrich 200 个仓库。带 `GITHUB_TOKEN` 时限额 5000 次/小时（每仓库 2 次请求），绰绰有余；没有 token 时匿名限额只有 60 次/小时，脚本会在剩余额度不足时自动停止，等下次定时任务继续增量补齐。
 
+**翻译**只针对仓库描述（`description`），在 crawl 时完成并写进 details JSON，所以站点依然零客户端请求。接口优先级：Google 非官方端点（`translate.googleapis.com`，免费无 key，质量最好）→ 失败回退 MyMemory（正式免费 API，匿名每天 5000 字符）。任一失败都只让该条保持英文，不影响页面。每次请求 8 秒超时，Google 一旦不通后续直接走 MyMemory。用 `TRANSLATE_PROVIDER=google|mymemory|both` 覆盖默认的 `both`。本地若访问不了 Google 会自动落到 MyMemory；GitHub Actions 的 runner 在海外，走 Google。
+
 **同类项目**在浏览器里实时计算：同语言 +2 分，每个共享 topic +3 分，再按 topics 的 Jaccard 相似度加权；topics 缺失时退回到描述文本的词重叠。同一 owner 的项目会被轻微降权，避免一个组织霸占整列。
 
 ### 目录结构
@@ -57,6 +60,10 @@ scripts/fetch-trending.ts   # 抓取入口（CLI）：crawl → enrich → 写�
 src/lib/
   trending.ts               # 抓取器 + Search API 回退
   enrich.ts                 # GitHub REST API 补充元数据 + README 摘要提取
+  translate.ts              # 描述翻译：Google 非官方端点 → MyMemory 回退
+  translatePass.ts          # 翻译结果写回 details 缓存（增量）
+  i18n.ts                   # UI 文案字典（zh / en），Astro 与 React 共用
+  useLocale.ts              # 客户端 locale 状态：localStorage + 跨 island 事件
   similar.ts                # 「同类项目」打分（纯函数，构建/客户端共用）
   storage.ts                # 快照 & details 读写、latest.json 索引
   load.ts                   # 构建时用 import.meta.glob 读取 JSON，合并 details
@@ -67,6 +74,7 @@ src/components/
   RepoListRow.tsx            # 中栏列表行
   RepoDetailPanel.tsx       # 中栏详情（选中后原地替换列表）
   SimilarPanel.tsx           # 右栏同类项目
+  LocaleToggle.tsx           # 导航右侧 简体中文 / English 切换，同时替换 [data-i18n] 静态文案
   PeriodPage.astro           # 今日/本周/本月 页面（共用），把时间窗链接传给 island
 src/pages/
   index.astro               # / → 今日
@@ -75,7 +83,7 @@ src/pages/
   rss.xml.ts                # RSS
 src/data/
   trending/<date>/*.json    # 每次抓取的快照
-  details/<owner>/<name>.json # 仓库元数据缓存（24h 滚动刷新）
+  details/<owner>/<name>.json # 仓库元数据缓存（24h 滚动刷新）+ 描述的中文翻译
 ```
 
 ## 本地开发
@@ -91,6 +99,7 @@ pnpm dev          # http://localhost:4321/gitfun
 pnpm crawl                                   # 全部 period × (全部语言 + 精选语言) + enrich
 pnpm crawl --period=daily --language=python  # 只抓某一个
 pnpm crawl --no-enrich                       # 只抓榜单，跳过 GitHub API 补充
+pnpm crawl --no-translate                    # 跳过描述翻译
 pnpm crawl --dry-run                         # 只打印，不写文件
 ```
 

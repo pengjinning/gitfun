@@ -50,6 +50,12 @@ export interface RepoDetails {
   readmeExcerpt: string | null;
   /** Owner avatar URL, for the detail header. */
   avatarUrl: string | null;
+  /**
+   * Simplified Chinese translation of the repo description, or `null` when it
+   * was never translated (already Chinese, too short, or both providers
+   * failed). The English description stays on `TrendingRepo` untouched.
+   */
+  descriptionZh: string | null;
 }
 
 export interface Snapshot {

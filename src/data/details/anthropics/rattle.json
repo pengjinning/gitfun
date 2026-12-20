@@ -1,0 +1,13 @@
+{
+  "fullName": "anthropics/rattle",
+  "fetchedAt": "2026-12-20T10:52:12.061Z",
+  "topics": [],
+  "openIssues": 343,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-12-17T15:10:54Z",
+  "pushedAt": "2026-12-17T18:59:46Z",
+  "readmeExcerpt": "Research preview. Not maintained and not accepting contributions.\n\nRattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "descriptionZh": null
+}

@@ -61,6 +61,9 @@ export function toRepoItems(snapshot: Snapshot | null): RepoItem[] {
             avatarUrl: d.avatarUrl,
           }
         : null,
+      // Chinese translation lives on the details record; `undefined` on old
+      // records is normalised to null so the island can rely on `!== null`.
+      descriptionZh: d?.descriptionZh ?? null,
     };
   });
 }

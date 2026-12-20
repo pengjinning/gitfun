@@ -29,5 +29,6 @@
   "createdAt": "2025-07-10T17:53:18Z",
   "pushedAt": "2026-08-03T14:33:09Z",
   "readmeExcerpt": "AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\n\n&nbsp;&nbsp;\n\nHexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.\n\n1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol 2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies 3. Autonomous Execution - AI agents execut",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/127080303?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/127080303?v=4",
+  "descriptionZh": "HexStrike AI MCP Agent是一款先进的MCP服务器，可让AI代理（Claude、GPT、Copilot等）自主运行150多款网络安全工具，用于自动化渗透测试、漏洞发现、漏洞奖励自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。"
 }

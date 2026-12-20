@@ -26,35 +26,33 @@ const snapshot = data?.snapshot ?? null;
 const repos = toRepoItems(snapshot);
 const updatedAt = snapshot?.fetchedAt;
 
-const pageTitle = displayName
-  ? `${PERIOD_LABEL[period].title} · ${displayName}`
-  : PERIOD_LABEL[period].title;
+const titleKey = `page.title.${period}`;
+const pageTitle = `${PERIOD_LABEL[period].title}${displayName ? ` · ${displayName}` : ""}`;
 
 // Time windows are separate static pages; the daily tab lands on `/`.
 const periodLinks = [
-  { key: "daily", label: "今天", href: base },
-  { key: "weekly", label: "本周", href: withBase("weekly/") },
-  { key: "monthly", label: "本月", href: withBase("monthly/") },
+  { key: "daily", href: base },
+  { key: "weekly", href: withBase("weekly/") },
+  { key: "monthly", href: withBase("monthly/") },
 ];
 ---
 
 <BaseLayout title={`gitfun · ${pageTitle}`} updatedAt={updatedAt} source={snapshot?.source ?? null}>
   {/* Visually hidden: the left sidebar already says which period this is,
       but the page still needs an h1 for screen readers and SEO. */}
-  <h1 class="sr-only">{pageTitle}</h1>
+  <h1 class="sr-only">
+    <span data-i18n={titleKey}>{PERIOD_LABEL[period].title}</span>{displayName && ` · ${displayName}`}
+  </h1>
 
   {
     repos.length > 0 ? (
-      <RepoExplorer
-        client:visible
-        repos={repos}
-        periodLabel={PERIOD_LABEL[period].delta}
-        period={period}
-        periods={periodLinks}
-      />
+      <RepoExplorer client:visible repos={repos} period={period} periods={periodLinks} />
     ) : (
-      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
-        还没有 {pageTitle} 的数据。
+      <p
+        class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700"
+        data-i18n="page.emptyFor"
+      >
+        还没有数据。
       </p>
     )
   }

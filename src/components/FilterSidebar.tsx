@@ -4,7 +4,10 @@ interface PeriodLink {
   href: string;
 }
 
+import { t, type Locale } from "../lib/i18n";
+
 interface Props {
+  locale: Locale;
   /** Currently active period key. Omit to hide the time-window group. */
   period?: string;
   /** The three time windows as navigation links (each is its own static page). */
@@ -28,6 +31,7 @@ interface Props {
  * Search and sort live in the centre column so they sit right above the list.
  */
 export function FilterSidebar({
+  locale,
   period,
   periods,
   language,
@@ -43,7 +47,7 @@ export function FilterSidebar({
     <div className="space-y-5">
       {periods && period && (
         <div>
-          <p className="mb-2 text-xs font-semibold tracking-wide text-zinc-500 dark:text-zinc-400">时间窗</p>
+          <p className="mb-2 text-xs font-semibold tracking-wide text-zinc-500 dark:text-zinc-400">{t("sidebar.period", locale)}</p>
           <div className="flex flex-wrap gap-1.5">
             {periods.map((p) => (
               <a
@@ -63,16 +67,16 @@ export function FilterSidebar({
         </div>
       )}
 
-      <FilterGroup title="语言" count={languages.length} hint="当前榜单内">
-        <Chip label="全部" active={language === null} onClick={() => onLanguage(null)} />
+      <FilterGroup title={t("sidebar.language", locale)} count={languages.length} hint={t("sidebar.languageHint", locale)}>
+        <Chip label={t("sidebar.all", locale)} active={language === null} onClick={() => onLanguage(null)} />
         {languages.map(([l, n]) => (
           <Chip key={l} label={l} count={n} active={language === l} onClick={() => onLanguage(language === l ? null : l)} />
         ))}
       </FilterGroup>
 
       {topics.length > 0 && (
-        <FilterGroup title="Topics" count={topics.length}>
-          <Chip label="全部" active={topic === null} onClick={() => onTopic(null)} />
+        <FilterGroup title={t("sidebar.topics", locale)} count={topics.length}>
+          <Chip label={t("sidebar.all", locale)} active={topic === null} onClick={() => onTopic(null)} />
           {topics.map(([t, n]) => (
             <Chip key={t} label={t} count={n} active={topic === t} onClick={() => onTopic(topic === t ? null : t)} />
           ))}
@@ -85,7 +89,7 @@ export function FilterSidebar({
           onClick={onClear}
           className="w-full rounded-md border border-zinc-300 px-3 py-1.5 text-xs text-zinc-600 hover:border-zinc-500 hover:text-zinc-900 dark:border-zinc-700 dark:text-zinc-400 dark:hover:border-zinc-500 dark:hover:text-white"
         >
-          清除全部过滤
+          {t("sidebar.clear", locale)}
         </button>
       )}
     </div>

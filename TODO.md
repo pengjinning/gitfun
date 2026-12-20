@@ -16,6 +16,11 @@
     - [x] 去掉页面顶部标题；数据更新时间移到 footer（归档页附带日期上下文）
     - [x] 搜索框移到三列上方、导航下方，全宽
 - [x] 希望将gitfun作为 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 的一个子文件夹模块，访问路径为 <https://liangshibao.com/gitfun>，并在 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 上方导航和banner中增加链接，参考其 liangshibao/web/cicd 中脚本在当前gitfun创建cicd文件和脚本，将 gitfun 编译上传到liangshibao服务器
+- [x] 是否支持通过免费的翻译接口，将英语翻译成中文，并同时保留原先语言，并在导航右上角支持切换语言。支持简体中文和英语
+  - [x] 抓取时翻译描述：Google 非官方端点优先，MyMemory 回退；失败保持英文不影响页面
+  - [x] 导航右上角 简体中文 / English 切换，UI 文案跟随，选择存 localStorage
+  - [x] 中文模式下详情面板同时显示译文和英文原文；英文模式回到原文
+- [] 底部更新时间显示为：本页数据更新于 2026-12-20 10:58 UTC，能否修改为显示 北京时间
 
 ## 后续
 

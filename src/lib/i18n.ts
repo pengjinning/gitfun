@@ -1,0 +1,117 @@
+/**
+ * UI string dictionary, shared by Astro pages (via `data-i18n` swapping) and
+ * React islands (via `useLocale()`).
+ *
+ * Only *interface* strings live here. Repo descriptions are translated at
+ * crawl time and shipped as data (`descriptionZh`), not looked up here.
+ */
+
+export type Locale = "zh" | "en";
+
+export const DEFAULT_LOCALE: Locale = "zh";
+export const STORAGE_KEY = "gitfun.locale";
+
+/** Event fired on `window` whenever the locale changes. */
+export const LOCALE_EVENT = "gitfun:locale";
+
+const dict = {
+  "nav.home": { zh: "首页", en: "Home" },
+  "nav.archive": { zh: "归档", en: "Archive" },
+
+  "sidebar.period": { zh: "时间窗", en: "Period" },
+  "sidebar.language": { zh: "语言", en: "Language" },
+  "sidebar.languageHint": { zh: "当前榜单内", en: "in this list" },
+  "sidebar.topics": { zh: "Topics", en: "Topics" },
+  "sidebar.all": { zh: "全部", en: "All" },
+  "sidebar.clear": { zh: "清除全部过滤", en: "Clear filters" },
+
+  "period.daily": { zh: "今天", en: "Today" },
+  "period.weekly": { zh: "本周", en: "This week" },
+  "period.monthly": { zh: "本月", en: "This month" },
+
+  "toolbar.search": { zh: "搜索名称、描述、语言或 topic…", en: "Search name, description, language or topic…" },
+  "toolbar.searchLabel": { zh: "搜索项目", en: "Search repos" },
+  "toolbar.sort": { zh: "排序", en: "Sort" },
+  "toolbar.sortRank": { zh: "trending 排名", en: "Trending rank" },
+  "toolbar.sortStars": { zh: "总 stars", en: "Total stars" },
+  "toolbar.sortDelta": { zh: "涨幅", en: "Delta" },
+  "toolbar.count": { zh: "个项目", en: "repos" },
+  "toolbar.clear": { zh: "清除过滤", en: "Clear" },
+  "toolbar.empty": { zh: "没有匹配的项目。", en: "No matching repos." },
+  "toolbar.detailLabel": { zh: "查看 {name} 详情", en: "View {name}" },
+
+  "detail.back": { zh: "返回列表", en: "Back" },
+  "detail.stars": { zh: "Stars", en: "Stars" },
+  "detail.forks": { zh: "Forks", en: "Forks" },
+  "detail.delta": { zh: "涨幅", en: "Delta" },
+  "detail.issues": { zh: "Issues", en: "Issues" },
+  "detail.license": { zh: "许可", en: "License" },
+  "detail.created": { zh: "创建", en: "Created" },
+  "detail.pushed": { zh: "更新", en: "Updated" },
+  "detail.homepage": { zh: "主页", en: "Homepage" },
+  "detail.readme": { zh: "README 摘要", en: "README excerpt" },
+  "detail.noDetails": {
+    zh: "还没有这个项目的详细信息（topics、README 等）。下一次同步时会补充。",
+    en: "No extra details (topics, README…) for this repo yet. They will be added on the next sync.",
+  },
+  "detail.viewOnGithub": { zh: "在 GitHub 查看", en: "View on GitHub" },
+  "detail.today": { zh: "今天", en: "today" },
+  "detail.daysAgo": { zh: "{n} 天前", en: "{n}d ago" },
+  "detail.monthsAgo": { zh: "{n} 个月前", en: "{n}mo ago" },
+  "detail.yearsAgo": { zh: "{n} 年前", en: "{n}y ago" },
+
+  "similar.title": { zh: "同类项目", en: "Similar" },
+  "similar.empty": {
+    zh: "点击列表中的项目，这里会显示同语言、同 topics 的同类项目。",
+    en: "Select a repo to see similar ones by language and shared topics.",
+  },
+  "similar.none": {
+    zh: "当前榜单里没有找到与 {name} 相近的项目。",
+    en: "Nothing similar to {name} in this list.",
+  },
+  "similar.noTopics": {
+    zh: "（该项目还没有 topics 数据，可能影响匹配。）",
+    en: "(This repo has no topics yet, which limits matching.)",
+  },
+
+  "period.delta.daily": { zh: "stars today", en: "stars today" },
+  "period.delta.weekly": { zh: "stars this week", en: "stars this week" },
+  "period.delta.monthly": { zh: "stars this month", en: "stars this month" },
+
+  "archive.title": { zh: "历史归档", en: "Archive" },
+  "archive.intro": { zh: "每次同步的快照都会保留，按日期倒序排列。", en: "Every sync is kept, newest first." },
+  "archive.empty": { zh: "还没有归档数据。", en: "No archives yet." },
+  "archive.back": { zh: "← 返回归档", en: "← Back to archive" },
+  "archive.snapshotMissing": { zh: "该快照不存在。", en: "This snapshot does not exist." },
+
+  "footer.updated": { zh: "本页数据更新于", en: "This page was updated" },
+  "footer.source": { zh: "数据来源", en: "Data from" },
+  "footer.sync": { zh: "由 GitHub Actions 定时同步", en: "synced by GitHub Actions" },
+  "footer.rss": { zh: "订阅", en: "Subscribe" },
+
+  "page.emptyFor": { zh: "还没有数据。", en: "No data yet." },
+
+  "page.title.daily": { zh: "今日 Trending", en: "Today's Trending" },
+  "page.title.weekly": { zh: "本周 Trending", en: "This Week's Trending" },
+  "page.title.monthly": { zh: "本月 Trending", en: "This Month's Trending" },
+  "page.notFoundTitle": { zh: "页面不存在", en: "Page not found" },
+  "page.notFound": { zh: "页面不存在或已被移动。", en: "This page does not exist or has moved." },
+  "page.backHome": { zh: "返回首页", en: "Back to home" },
+} as const;
+
+export type I18nKey = keyof typeof dict;
+
+/** Simple `{name}` interpolation. */
+function fmt(template: string, params?: Record<string, string | number>): string {
+  if (!params) return template;
+  return template.replace(/\{(\w+)\}/g, (m, k) => (k in params ? String(params[k]) : m));
+}
+
+export function t(key: I18nKey, locale: Locale, params?: Record<string, string | number>): string {
+  const entry = dict[key];
+  return fmt(entry[locale], params);
+}
+
+export function allKeys(): I18nKey[] {
+  return Object.keys(dict) as I18nKey[];
+}

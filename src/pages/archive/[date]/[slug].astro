@@ -41,14 +41,14 @@ const title = `${date} · ${PERIOD_LABEL[periodTyped].title}${displayName ? ` ·
   <h1 class="sr-only">{title}</h1>
 
   <p class="mb-4 text-sm">
-    <a href={withBase("archive/")} class="text-zinc-500 hover:text-zinc-900 dark:hover:text-white">← 返回归档</a>
+    <a href={withBase("archive/")} data-i18n="archive.back" class="text-zinc-500 hover:text-zinc-900 dark:hover:text-white">← 返回归档</a>
   </p>
 
   {
     repos.length > 0 ? (
-      <RepoExplorer client:visible repos={repos} periodLabel={PERIOD_LABEL[periodTyped].delta} />
+      <RepoExplorer client:visible repos={repos} period={periodTyped} />
     ) : (
-      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
+      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700" data-i18n="archive.snapshotMissing">
         该快照不存在。
       </p>
     )

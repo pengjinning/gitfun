@@ -8,6 +8,8 @@ export interface RepoItem {
   name: string;
   url: string;
   description: string | null;
+  /** Simplified Chinese translation of `description`; null when unavailable (UI falls back to English). */
+  descriptionZh: string | null;
   language: string | null;
   languageColor: string | null;
   totalStars: number;

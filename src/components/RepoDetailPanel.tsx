@@ -1,9 +1,25 @@
+import { t, type Locale } from "../lib/i18n";
 import type { RepoItem } from "../lib/repoItem";
+import { pickDescription } from "./RepoListRow";
 
 interface Props {
   repo: RepoItem;
   periodLabel: string;
+  locale: Locale;
   onBack: () => void;
+}
+
+/** "3 days ago" etc., localised. */
+function timeAgo(iso: string | null, locale: Locale): string | null {
+  if (!iso) return null;
+  const ms = Date.now() - new Date(iso).getTime();
+  if (!Number.isFinite(ms) || ms < 0) return null;
+  const days = Math.floor(ms / 86_400_000);
+  if (days < 1) return t("detail.today", locale);
+  if (days < 30) return t("detail.daysAgo", locale, { n: days });
+  const months = Math.floor(days / 30);
+  if (months < 12) return t("detail.monthsAgo", locale, { n: months });
+  return t("detail.yearsAgo", locale, { n: Math.floor(months / 12) });
 }
 
 function formatDate(iso: string | null): string | null {
@@ -12,27 +28,16 @@ function formatDate(iso: string | null): string | null {
   return Number.isNaN(d.getTime()) ? null : d.toISOString().slice(0, 10);
 }
 
-/** Time-ago like "3 days ago" from an ISO date. */
-function timeAgo(iso: string | null): string | null {
-  if (!iso) return null;
-  const ms = Date.now() - new Date(iso).getTime();
-  if (!Number.isFinite(ms) || ms < 0) return null;
-  const days = Math.floor(ms / 86_400_000);
-  if (days < 1) return "今天";
-  if (days < 30) return `${days} 天前`;
-  const months = Math.floor(days / 30);
-  if (months < 12) return `${months} 个月前`;
-  return `${Math.floor(months / 12)} 年前`;
-}
-
 /**
  * Centre column when a repo is selected. Renders in place of the list;
  * "back" returns to the list (Escape works too).
  */
-export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
+export function RepoDetailPanel({ repo, periodLabel, locale, onBack }: Props) {
   const d = repo.details;
   const created = formatDate(d?.createdAt ?? null);
-  const pushed = timeAgo(d?.pushedAt ?? null);
+  const pushed = timeAgo(d?.pushedAt ?? null, locale);
+  const description = pickDescription(repo, locale);
+  const zh = locale === "zh" && repo.descriptionZh;
 
   return (
     <article className="rounded-lg border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-950">
@@ -41,7 +46,7 @@ export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
         onClick={onBack}
         className="mb-4 inline-flex items-center gap-1 text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-white"
       >
-        ‹ 返回列表 <kbd className="rounded border border-zinc-300 px-1 text-[10px] dark:border-zinc-700">Esc</kbd>
+        ‹ {t("detail.back", locale)} <kbd className="rounded border border-zinc-300 px-1 text-[10px] dark:border-zinc-700">Esc</kbd>
       </button>
 
       <header className="flex items-start gap-3">
@@ -55,17 +60,25 @@ export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
             </a>
             <span className="ml-2 align-middle text-xs font-normal text-zinc-400">#{repo.rank}</span>
           </h2>
-          {repo.description && <p className="mt-1 text-sm text-zinc-700 dark:text-zinc-300">{repo.description}</p>}
+          {description && (
+            <p className="mt-1 text-sm text-zinc-700 dark:text-zinc-300" lang={zh ? "zh-CN" : "en"}>
+              {description}
+              {/* Keep the original visible so the translation can be checked. */}
+              {zh && repo.description && (
+                <span className="mt-1 block text-xs text-zinc-500 dark:text-zinc-400" lang="en">{repo.description}</span>
+              )}
+            </p>
+          )}
         </div>
       </header>
 
       <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <Stat label="Stars" value={repo.totalStars.toLocaleString()} />
-        <Stat label="Forks" value={repo.forks.toLocaleString()} />
+        <Stat label={t("detail.stars", locale)} value={repo.totalStars.toLocaleString()} />
+        <Stat label={t("detail.forks", locale)} value={repo.forks.toLocaleString()} />
         {repo.starsToday !== null && (
-          <Stat label="涨幅" value={`+${repo.starsToday.toLocaleString()}`} sub={periodLabel} accent />
+          <Stat label={t("detail.delta", locale)} value={`+${repo.starsToday.toLocaleString()}`} sub={periodLabel} accent />
         )}
-        {d && <Stat label="Issues" value={d.openIssues.toLocaleString()} />}
+        {d && <Stat label={t("detail.issues", locale)} value={d.openIssues.toLocaleString()} />}
       </div>
 
       <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-zinc-500 dark:text-zinc-400">
@@ -75,12 +88,12 @@ export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
             {repo.language}
           </span>
         )}
-        {d?.license && <span>许可 {d.license}</span>}
-        {created && <span>创建 {created}</span>}
-        {pushed && <span>更新 {pushed}</span>}
+        {d?.license && <span>{t("detail.license", locale)} {d.license}</span>}
+        {created && <span>{t("detail.created", locale)} {created}</span>}
+        {pushed && <span>{t("detail.pushed", locale)} {pushed}</span>}
         {d?.homepage && (
           <a href={d.homepage} target="_blank" rel="noopener noreferrer" className="underline hover:text-zinc-900 dark:hover:text-white">
-            主页 ↗
+            {t("detail.homepage", locale)} ↗
           </a>
         )}
       </div>
@@ -97,14 +110,14 @@ export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
 
       {d?.readmeExcerpt && (
         <section className="mt-5">
-          <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">README 摘要</h3>
+          <h3 className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">{t("detail.readme", locale)}</h3>
           <p className="whitespace-pre-line text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">{d.readmeExcerpt}</p>
         </section>
       )}
 
       {!d && (
         <p className="mt-5 rounded-md border border-dashed border-zinc-300 px-3 py-2 text-xs text-zinc-500 dark:border-zinc-700">
-          还没有这个项目的详细信息（topics、README 等）。下一次同步时会补充。
+          {t("detail.noDetails", locale)}
         </p>
       )}
 
@@ -115,7 +128,7 @@ export function RepoDetailPanel({ repo, periodLabel, onBack }: Props) {
           rel="noopener noreferrer"
           className="inline-flex items-center rounded-md bg-zinc-900 px-3 py-1.5 text-xs font-medium text-white hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
         >
-          在 GitHub 查看 ↗
+          {t("detail.viewOnGithub", locale)} ↗
         </a>
       </div>
     </article>

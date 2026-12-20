@@ -22,5 +22,6 @@
   "createdAt": "2024-12-09T02:51:21Z",
   "pushedAt": "2026-12-20T03:06:36Z",
   "readmeExcerpt": "The local-first, open-source AI notepad for meetings.\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\nPlatform How to install Status -------------------------------------------- ---------------------------------------------------------------------------------------------------------------------",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
+  "descriptionZh": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。"
 }

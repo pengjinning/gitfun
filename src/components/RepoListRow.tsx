@@ -1,9 +1,17 @@
+import { t, type Locale } from "../lib/i18n";
 import type { RepoItem } from "../lib/repoItem";
 
 interface Props {
   repo: RepoItem;
   periodLabel: string;
+  locale: Locale;
   onSelect: () => void;
+}
+
+/** Show the Chinese description when available and the UI is in Chinese; otherwise the English original. */
+export function pickDescription(repo: RepoItem, locale: Locale): string | null {
+  if (locale === "zh" && repo.descriptionZh) return repo.descriptionZh;
+  return repo.description;
 }
 
 /**
@@ -11,14 +19,15 @@ interface Props {
  * reachable; the repo name is a real link so middle-click/open-in-new-tab
  * still goes to GitHub.
  */
-export function RepoListRow({ repo, periodLabel, onSelect }: Props) {
+export function RepoListRow({ repo, periodLabel, locale, onSelect }: Props) {
+  const description = pickDescription(repo, locale);
   return (
     <article className="group relative rounded-lg border border-zinc-200 bg-white transition-colors hover:border-zinc-400 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-zinc-600 dark:hover:bg-zinc-900/50">
       <button
         type="button"
         onClick={onSelect}
         className="flex w-full items-start gap-3 p-3 text-left"
-        aria-label={`查看 ${repo.fullName} 详情`}
+        aria-label={t("toolbar.detailLabel", locale, { name: repo.fullName })}
       >
         <div className="w-7 shrink-0 pt-0.5 text-right font-mono text-xs text-zinc-400 tabular-nums">{repo.rank}</div>
         <div className="min-w-0 flex-1">
@@ -34,8 +43,10 @@ export function RepoListRow({ repo, periodLabel, onSelect }: Props) {
               <span className="text-zinc-900 dark:text-white">{repo.name}</span>
             </a>
           </h3>
-          {repo.description && (
-            <p className="mt-0.5 line-clamp-2 text-xs text-zinc-600 dark:text-zinc-400">{repo.description}</p>
+          {description && (
+            <p className="mt-0.5 line-clamp-2 text-xs text-zinc-600 dark:text-zinc-400" lang={locale === "zh" && repo.descriptionZh ? "zh-CN" : "en"}>
+              {description}
+            </p>
           )}
           <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-zinc-500">
             {repo.language && (

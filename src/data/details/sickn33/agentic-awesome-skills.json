@@ -29,5 +29,6 @@
   "createdAt": "2026-01-14T17:48:09Z",
   "pushedAt": "2026-12-20T00:36:35Z",
   "readmeExcerpt": "Agentic Awesome Skills AI Skills & AAS Core\n\nAgentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nInstall AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog by topic or explore the full index on GitHub. Install individual skills with GitHub CLI and pin them to a release. Run AAS Core locally with Codex or Claude Code.\n\nCodex\n\nCursor\n\nGitHub Copilot\n\nKiro\n\nAutohand Code\n\nCapy\n\nAbout the project Name · A",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
+  "descriptionZh": "超过3,823项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。"
 }
