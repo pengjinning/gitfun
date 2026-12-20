@@ -15,6 +15,8 @@
     - [x] 时间窗（今天/本周/本月）、语言、topics 全部收进左栏；topics 默认展开
     - [x] 去掉页面顶部标题；数据更新时间移到 footer（归档页附带日期上下文）
     - [x] 搜索框移到三列上方、导航下方，全宽
+- [x] 希望将gitfun作为 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 的一个子文件夹模块，访问路径为 <https://liangshibao.com/gitfun>，并在 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 上方导航和banner中增加链接，参考其 liangshibao/web/cicd 中脚本在当前gitfun创建cicd文件和脚本，将 gitfun 编译上传到liangshibao服务器
+
 
 ## 后续
 
@@ -22,4 +24,3 @@
 - [ ] 仓库「归类整理」：给项目打标签（AI / 工具 / 教程……），不只按语言
 - [ ] 首页增加「本周涨幅最大」之类的聚合视图
 - [ ] 加入 `astro-og-canvas` 生成分享卡片
-- [ ] 参考 [良师宝](/Users/ningjinpeng/Desktop/Git/Github/private/bytedesk-mobile/liangshibao/web) 中
