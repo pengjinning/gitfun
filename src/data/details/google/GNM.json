@@ -1,0 +1,17 @@
+{
+  "fullName": "google/GNM",
+  "fetchedAt": "2026-12-20T02:49:12.214Z",
+  "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+  ],
+  "openIssues": 42,
+  "homepage": "https://google.github.io/GNM/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-23T14:54:38Z",
+  "pushedAt": "2026-12-19T22:03:04Z",
+  "readmeExcerpt": "GNM: Generative aNthropometric Model and Ecosystem\n\nWelcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and\n\nOur roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently includes GNM Head, our high-fidelity statistical 3D model o",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
+}

@@ -1,0 +1,21 @@
+---
+/** /<period>/ — all languages for that period. */
+import PeriodPage from "../../components/PeriodPage.astro";
+import { allSnapshots } from "../../lib/load";
+import type { Period } from "../../lib/types";
+
+export function getStaticPaths() {
+  const seen = new Set<Period>();
+  const paths: Array<{ params: { period: Period } }> = [];
+  for (const s of allSnapshots()) {
+    if (seen.has(s.period)) continue;
+    seen.add(s.period);
+    paths.push({ params: { period: s.period } });
+  }
+  return paths;
+}
+
+const { period } = Astro.params as { period: Period };
+---
+
+<PeriodPage period={period} language={null} />

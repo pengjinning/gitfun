@@ -1,0 +1,25 @@
+---
+import PeriodPage from "../../../components/PeriodPage.astro";
+import { allSnapshots } from "../../../lib/load";
+import type { Period } from "../../../lib/types";
+
+export function getStaticPaths() {
+  const seen = new Set<string>();
+  const paths: Array<{ params: { period: Period; lang: string } }> = [];
+  for (const s of allSnapshots()) {
+    if (!s.languageSlug) continue;
+    const key = `${s.period}/${s.languageSlug}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    paths.push({ params: { period: s.period, lang: s.languageSlug } });
+  }
+  return paths;
+}
+
+const { period, lang } = Astro.params as { period: Period; lang: string };
+// Resolve the URL slug to the canonical display name (e.g. `rust` → `Rust`).
+const found = allSnapshots().find((s) => s.languageSlug === lang);
+const displayName = found?.language ?? lang;
+---
+
+<PeriodPage period={period} language={displayName} />

@@ -1,0 +1,26 @@
+{
+  "fullName": "NVIDIA/physicsnemo",
+  "fetchedAt": "2026-12-20T03:07:40.884Z",
+  "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+  ],
+  "openIssues": 160,
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "license": "Apache-2.0",
+  "createdAt": "2023-01-26T20:34:45Z",
+  "pushedAt": "2026-12-19T18:06:23Z",
+  "readmeExcerpt": "Build, train, and scale physics AI models with PyTorch.\n\nExamples ·\n\nBlog ·\n\nContributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes. For CUDA 12, a basic install, optional features, or source setup, refer to\n\nPhysicsNeMo in Action\n\nWeather Forecasting Unified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting\n\nStructural mechanics Underfill dispensing : transient epoxy-interface prediction with GeoTransolver Crash dyna",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4"
+}

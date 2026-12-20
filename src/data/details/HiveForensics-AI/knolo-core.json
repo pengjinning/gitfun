@@ -1,0 +1,30 @@
+{
+  "fullName": "HiveForensics-AI/knolo-core",
+  "fetchedAt": "2026-12-20T03:06:58.129Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension",
+    "knolo",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering",
+    "verifiable-ai"
+  ],
+  "openIssues": 1120,
+  "homepage": "https://knolo.org",
+  "license": "Apache-2.0",
+  "createdAt": "2025-08-24T20:27:08Z",
+  "pushedAt": "2026-12-19T19:53:41Z",
+  "readmeExcerpt": "Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount\n\nOne agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is\n\nKnowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application. V6 · KAR · V5 K",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/55617133?v=4"
+}

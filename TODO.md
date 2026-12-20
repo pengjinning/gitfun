@@ -1,3 +1,21 @@
 # TODO
 
-- [] 使用 astro + react 框架 帮我生成静态网站，用于定期同步 [github trending](https://github.com/trending) 数据
+- [x] 使用 astro + react 框架 帮我生成静态网站，用于定期同步 [github trending](https://github.com/trending) 数据
+  - [x] Astro 7 + React 19 + Tailwind v4 脚手架
+  - [x] 抓取 `github.com/trending`（cheerio）+ Search API 回退
+  - [x] 今日 / 本周 / 本月 + 按语言筛选 + 历史归档
+  - [x] RSS 订阅
+  - [x] GitHub Actions：每 6 小时抓取 → 提交 JSON → 构建部署 Pages
+  - [ ] 在仓库 Settings → Pages 里把 Source 切到 **GitHub Actions**（需手动操作一次）
+  - [ ] 首次推送后到 Actions 页面确认工作流跑通
+  - [x] 页面分三栏，左侧用于快速过滤，中间显示项目列表或项目详情，右侧显示同类项目
+    - [x] 抓取时用 GitHub API 补充 topics / README / license 等（增量、24h 缓存、限额保护）
+    - [x] 同类项目：同语言 + 共享 topics 打分，topics 缺失时退回描述词重叠
+    - [x] 详情在中间栏原地展开，Esc / 返回按钮回到列表，右栏可链式跳转
+
+## 后续
+
+- [ ] 自动推送：公众号、邮箱、X.com 等社媒（README 目标里的第二项）
+- [ ] 仓库「归类整理」：给项目打标签（AI / 工具 / 教程……），不只按语言
+- [ ] 首页增加「本周涨幅最大」之类的聚合视图
+- [ ] 加入 `astro-og-canvas` 生成分享卡片

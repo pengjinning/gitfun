@@ -1,0 +1,80 @@
+---
+import RepoExplorer from "./RepoExplorer.tsx";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { latestSnapshot, languagesFor, langSlug, PERIOD_LABEL, toRepoItems, withBase } from "../lib/load";
+import type { Period } from "../lib/types";
+
+interface Props {
+  period: Period;
+  /** language slug from the URL (no extension) or null for all-languages */
+  language: string | null;
+}
+
+const { period, language } = Astro.props;
+const base = withBase();
+
+// `language` is normally already a display name (`Rust`) because the dynamic
+// route resolves slugs, but accept a slug (`rust`) too so the component is
+// safe to reuse from anywhere.
+const langs = languagesFor(period);
+const displayName = language
+  ? langs.find((l) => l === language || langSlug(l) === language) ?? language
+  : null;
+
+const data = latestSnapshot(period, displayName);
+const snapshot = data?.snapshot ?? null;
+const repos = toRepoItems(snapshot);
+const updatedAt = snapshot?.fetchedAt;
+
+const pageTitle = displayName
+  ? `${PERIOD_LABEL[period].title} · ${displayName}`
+  : PERIOD_LABEL[period].title;
+
+// Time windows are separate static pages; the daily tab lands on `/`.
+const periodLinks = [
+  { key: "daily", label: "今天", href: base },
+  { key: "weekly", label: "本周", href: withBase("weekly/") },
+  { key: "monthly", label: "本月", href: withBase("monthly/") },
+];
+---
+
+<BaseLayout title={`gitfun · ${pageTitle}`}>
+  <section class="mb-6">
+    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{pageTitle}</h1>
+    <p class="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
+      定期同步自
+      <a
+        href={`https://github.com/trending?since=${period}${displayName ? `&language=${encodeURIComponent(displayName.toLowerCase())}` : ""}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="underline"
+      >
+        github.com/trending
+      </a>
+      {updatedAt && (
+        <>· 上次更新 <time datetime={updatedAt}>{new Date(updatedAt).toISOString().slice(0, 16).replace("T", " ")} UTC</time></>
+      )}
+      {snapshot && snapshot.source === "api" && (
+        <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+          API 近似数据
+        </span>
+      )}
+    </p>
+  </section>
+
+  {
+    repos.length > 0 ? (
+      <RepoExplorer
+        client:visible
+        repos={repos}
+        periodLabel={PERIOD_LABEL[period].delta}
+        period={period}
+        periods={periodLinks}
+      />
+    ) : (
+      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
+        还没有 {pageTitle} 的数据。
+      </p>
+    )
+  }
+</BaseLayout>

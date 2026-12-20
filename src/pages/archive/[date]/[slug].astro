@@ -1,0 +1,57 @@
+---
+/**
+ * /archive/<date>/<period>[-<lang>]/ — a frozen snapshot from a specific date.
+ */
+import RepoExplorer from "../../../components/RepoExplorer.tsx";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { allSnapshots, PERIOD_LABEL, toRepoItems, withBase } from "../../../lib/load";
+import type { Period } from "../../../lib/types";
+
+export function getStaticPaths() {
+  const paths: Array<{ params: { date: string; slug: string } }> = [];
+  for (const s of allSnapshots()) {
+    paths.push({
+      params: { date: s.date, slug: s.languageSlug ? `${s.period}-${s.languageSlug}` : s.period },
+    });
+  }
+  return paths;
+}
+
+const { date, slug } = Astro.params as { date: string; slug: string };
+const [period, langPart] = slug.split("-");
+const periodTyped = period as Period;
+const langSlugPart = langPart ?? null;
+
+const found = allSnapshots().find(
+  (s) => s.date === date && s.period === periodTyped && s.languageSlug === langSlugPart,
+);
+const snapshot = found?.snapshot ?? null;
+const repos = toRepoItems(snapshot);
+const displayName = found?.language ?? null;
+const title = `${date} · ${PERIOD_LABEL[periodTyped].title}${displayName ? ` · ${displayName}` : ""}`;
+---
+
+<BaseLayout title={`gitfun · ${title}`}>
+  <section class="mb-8">
+    <p class="mb-2 text-sm">
+      <a href={withBase("archive/")} class="text-zinc-500 hover:text-zinc-900 dark:hover:text-white">← 返回归档</a>
+    </p>
+    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{title}</h1>
+    <p class="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
+      抓取于 <time datetime={snapshot?.fetchedAt ?? date}>{snapshot?.fetchedAt?.slice(0, 16).replace("T", " ")} UTC</time>
+      {snapshot && snapshot.source === "api" && (
+        <span class="ml-2 rounded bg-amber-100 px-1.5 py-0.5 text-xs text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">API 近似数据</span>
+      )}
+    </p>
+  </section>
+
+  {
+    repos.length > 0 ? (
+      <RepoExplorer client:visible repos={repos} periodLabel={PERIOD_LABEL[periodTyped].delta} />
+    ) : (
+      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
+        该快照不存在。
+      </p>
+    )
+  }
+</BaseLayout>

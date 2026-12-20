@@ -1,0 +1,65 @@
+---
+/**
+ * /archive/ — every date that has at least one snapshot, linking to a
+ * per-date view so users can browse historical trending.
+ */
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { allSnapshots, withBase } from "../../lib/load";
+import type { Period } from "../../lib/types";
+import { languageSlug } from "../../lib/storage";
+
+const base = withBase();
+const byDate = new Map<string, { period: Period; language: string | null; count: number }[]>();
+for (const s of allSnapshots()) {
+  const list = byDate.get(s.date) ?? [];
+  list.push({ period: s.period, language: s.language, count: s.snapshot.repos.length });
+  byDate.set(s.date, list);
+}
+
+const PERIOD_LABEL: Record<Period, string> = {
+  daily: "今日",
+  weekly: "本周",
+  monthly: "本月",
+};
+---
+
+<BaseLayout title="gitfun · 历史归档">
+  <h1 class="mb-2 text-2xl font-bold tracking-tight sm:text-3xl">历史归档</h1>
+  <p class="mb-8 text-sm text-zinc-500 dark:text-zinc-400">每次同步的快照都会保留，按日期倒序排列。</p>
+
+  {
+    byDate.size === 0 ? (
+      <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700">
+        还没有归档数据。
+      </p>
+    ) : (
+      <div class="space-y-6">
+        {[...byDate.entries()]
+          .sort((a, b) => (a[0] < b[0] ? 1 : -1))
+          .map(([date, items]) => (
+            <section>
+              <h2 class="mb-2 font-mono text-sm font-semibold text-zinc-700 dark:text-zinc-300">{date}</h2>
+              <ul class="flex flex-wrap gap-2">
+                {items.map((it) => {
+                  const slug = languageSlug(it.language);
+                  const href = `${base}archive/${date}/${it.period}${slug ? `-${slug}` : ""}/`;
+                  return (
+                    <li>
+                      <a
+                        href={href}
+                        class="inline-flex items-center gap-1.5 rounded-md border border-zinc-200 px-3 py-1.5 text-sm transition-colors hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600"
+                      >
+                        <span>{PERIOD_LABEL[it.period]}</span>
+                        {it.language && <span class="text-zinc-500 dark:text-zinc-400">· {it.language}</span>}
+                        <span class="text-xs text-zinc-400 tabular-nums">{it.count}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))}
+      </div>
+    )
+  }
+</BaseLayout>

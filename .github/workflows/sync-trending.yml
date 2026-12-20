@@ -1,0 +1,153 @@
+name: Sync GitHub Trending
+
+# Runs on a schedule (and on demand), crawls github.com/trending, commits the
+# refreshed JSON snapshots back to the repo, then builds and deploys the site
+# to GitHub Pages.
+#
+# Permissions:
+#   contents: write   — commit the refreshed src/data/*.json
+#   pages: write      — deploy to GitHub Pages
+#   id-token: write   — OIDC token for the Pages deploy action
+
+on:
+  schedule:
+    # Every 6 hours at :00 (UTC). GitHub cron can drift by a few minutes.
+    # 17:00 UTC ≈ 01:00 Beijing time, which captures the "daily" reset.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "scripts/**"
+      - "astro.config.*"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/sync-trending.yml"
+
+# Cancel any in-progress run when a new one starts on the same ref.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync:
+    name: Crawl trending & commit snapshots
+    runs-on: ubuntu-latest
+    # Scheduled runs always crawl; push runs only crawl if data is stale (>6h).
+    outputs:
+      committed: ${{ steps.commit.outputs.committed }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          # Needed so the commit in the next steps is attributed correctly
+          # and so we can push back to main.
+          persist-credentials: true
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Should crawl?
+        id: should
+        # `push` events: skip if the newest snapshot is fresh so a docs-only
+        # push (or the bot's own data commit) doesn't re-crawl and loop.
+        # Uses Node for date math so it works on any runner (no GNU `date -d`).
+        if: github.event_name == 'push'
+        run: |
+          LATEST=$(find src/data/trending -name '*.json' 2>/dev/null | sort | tail -1)
+          if [ -z "$LATEST" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "no snapshots yet → crawling"; exit 0
+          fi
+          RUN=$(node -e "
+            const s = require('./${LATEST}');
+            const age = (Date.now() - new Date(s.fetchedAt).getTime()) / 1000;
+            console.log(age > 21600 ? 'true' : 'false');
+          " 2>/dev/null || echo true)
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          [ "$RUN" = "true" ] && echo "snapshot stale → crawling" || echo "snapshot fresh → skipping crawl"
+
+      - name: Crawl trending
+        if: steps.should.outputs.run != 'false'
+        env:
+          # Required for enrichment (topics/README per repo: ~2 requests ×
+          # ~200 repos). Anonymous limit is 60/h and would stop early.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: pnpm crawl
+
+      - name: Commit refreshed snapshots
+        id: commit
+        if: steps.should.outputs.run != 'false'
+        run: |
+          if git diff --quiet -- src/data; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # `trending/` holds the per-run snapshots; `details/` holds the
+          # enrichment cache that is refreshed on a 24h rolling basis.
+          git add src/data
+          # `[skip ci]` prevents this commit from re-triggering this workflow.
+          git commit -m "chore(data): sync trending $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+
+  build-deploy:
+    name: Build & deploy to GitHub Pages
+    needs: sync
+    runs-on: ubuntu-latest
+    # Only deploy from main; feature branches can still run the crawl job.
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Type check
+        run: pnpm check
+
+      - name: Build
+        run: pnpm build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

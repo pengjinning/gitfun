@@ -1,0 +1,26 @@
+{
+  "fullName": "fastrepl/anarlog",
+  "fetchedAt": "2026-12-20T03:07:40.056Z",
+  "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+  ],
+  "openIssues": 19,
+  "homepage": "https://anarlog.so",
+  "license": "MIT",
+  "createdAt": "2024-12-09T02:51:21Z",
+  "pushedAt": "2026-12-20T03:06:36Z",
+  "readmeExcerpt": "The local-first, open-source AI notepad for meetings.\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\n&nbsp;•&nbsp;\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\nPlatform How to install Status -------------------------------------------- ---------------------------------------------------------------------------------------------------------------------",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4"
+}

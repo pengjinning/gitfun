@@ -1,0 +1,65 @@
+---
+import "../styles/global.css";
+import { withBase } from "../lib/load";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = "gitfun — 定期同步 GitHub Trending，归档每日、每周、每月最热门的开源项目。",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="alternate" type="application/rss+xml" title="gitfun" href={withBase("rss.xml")} />
+    <link
+      rel="sitemap"
+      href={withBase("sitemap-index.xml")}
+    />
+  </head>
+  <body class="min-h-screen">
+    <header class="sticky top-0 z-10 border-b border-zinc-200 bg-white/80 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/80">
+      <nav class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+        <a href={withBase()} class="flex items-center gap-2 font-bold tracking-tight">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-md bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900">★</span>
+          <span class="text-lg">gitfun</span>
+        </a>
+        <div class="flex items-center gap-4 text-sm">
+          <a href={withBase()} class="hover:text-zinc-900 dark:hover:text-white">首页</a>
+          <a href={withBase("archive/")} class="hover:text-zinc-900 dark:hover:text-white">归档</a>
+          <a
+            href="https://github.com/pengjinning/gitfun"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:text-zinc-900 dark:hover:text-white"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl px-4 py-8">
+      <slot />
+    </main>
+
+    <footer class="border-t border-zinc-200 py-6 text-center text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-500">
+      <p>
+        数据来源：
+        <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer" class="underline">github.com/trending</a>
+        · 由 GitHub Actions 定时同步 · RSS:
+        <a href={withBase("rss.xml")} class="underline">订阅</a>
+      </p>
+    </footer>
+  </body>
+</html>

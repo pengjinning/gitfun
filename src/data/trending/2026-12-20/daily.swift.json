@@ -1,0 +1,73 @@
+{
+  "fetchedAt": "2026-12-20T02:32:36.163Z",
+  "period": "daily",
+  "language": "Swift",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 14986,
+      "forks": 754,
+      "starsToday": 128,
+      "rank": 1
+    },
+    {
+      "fullName": "modelcontextprotocol/swift-sdk",
+      "owner": "modelcontextprotocol",
+      "name": "swift-sdk",
+      "url": "https://github.com/modelcontextprotocol/swift-sdk",
+      "description": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1654,
+      "forks": 292,
+      "starsToday": 16,
+      "rank": 2
+    },
+    {
+      "fullName": "onehumanbeing/esp32-iphone-agent",
+      "owner": "onehumanbeing",
+      "name": "esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6287,
+      "forks": 866,
+      "starsToday": 30,
+      "rank": 3
+    },
+    {
+      "fullName": "abue-ammar/tinycast",
+      "owner": "abue-ammar",
+      "name": "tinycast",
+      "url": "https://github.com/abue-ammar/tinycast",
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 10611,
+      "forks": 697,
+      "starsToday": 22,
+      "rank": 4
+    },
+    {
+      "fullName": "ronitsingh10/FineTune",
+      "owner": "ronitsingh10",
+      "name": "FineTune",
+      "url": "https://github.com/ronitsingh10/FineTune",
+      "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 10532,
+      "forks": 456,
+      "starsToday": 5,
+      "rank": 5
+    }
+  ]
+}

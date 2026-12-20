@@ -1,0 +1,33 @@
+{
+  "fullName": "0x4m4/hexstrike-ai",
+  "fetchedAt": "2026-12-20T03:07:42.565Z",
+  "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "hexstrike",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools"
+  ],
+  "openIssues": 138,
+  "homepage": "https://www.hexstrike.com/",
+  "license": "MIT",
+  "createdAt": "2025-07-10T17:53:18Z",
+  "pushedAt": "2026-08-03T14:33:09Z",
+  "readmeExcerpt": "AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\n\n&nbsp;&nbsp;\n\nHexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.\n\n1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol 2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies 3. Autonomous Execution - AI agents execut",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/127080303?v=4"
+}
