@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState } from "react";
 import { t } from "../lib/i18n";
 import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { findSimilar } from "../lib/similar";
-import { RateLimitedError, searchByTopic, type TopicResult } from "../lib/githubTopic";
+import { RateLimitedError, searchByTopic, searchGitHub, type TopicResult } from "../lib/githubTopic";
 import { useLocale } from "../lib/useLocale";
 import type { SortKey } from "./explorer-types";
 import { RepoDetailPanel } from "./RepoDetailPanel";
 import { RepoListRow } from "./RepoListRow";
 import { FilterSidebar } from "./FilterSidebar";
+import { GitHubResults } from "./GitHubResults";
 import { SimilarPanel } from "./SimilarPanel";
 
 interface Props {
@@ -41,6 +42,15 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
   const [topicResult, setTopicResult] = useState<TopicResult | null>(null);
   const [topicError, setTopicError] = useState<string | null>(null);
   const [topicLoading, setTopicLoading] = useState(false);
+
+  /** Search scope: "local" filters the snapshot as you type; "github" queries the
+   *  Search API on Enter (it has a rate limit, so it must not fire per keystroke). */
+  const [searchMode, setSearchMode] = useState<"local" | "github">("local");
+  const [ghQuery, setGhQuery] = useState("");
+  const [ghResult, setGhResult] = useState<TopicResult | null>(null);
+  const [ghLoading, setGhLoading] = useState(false);
+  const [ghError, setGhError] = useState<string | null>(null);
+  const [ghSubmitted, setGhSubmitted] = useState<string | null>(null);
 
   // Languages/topics available in *this* snapshot, for the filter column.
   const { languages, topics } = useMemo(() => {
@@ -149,6 +159,39 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     setLanguage(null);
     setTopic(null);
   };
+
+  const runGitHubSearch = async () => {
+    const q = ghQuery.trim();
+    if (q.length < 2) {
+      setGhError(t("search.tooShort", locale));
+      return;
+    }
+    setActiveTopic(null);
+    setSelected(null);
+    setGhSubmitted(q);
+    setGhLoading(true);
+    setGhError(null);
+    setGhResult(null);
+    try {
+      setGhResult(await searchGitHub(q));
+    } catch (e: unknown) {
+      setGhError(
+        e instanceof RateLimitedError
+          ? t("topic.rateLimited", locale, { n: e.retryAfterSec })
+          : t("topic.error", locale, { msg: e instanceof Error ? e.message : String(e) }),
+      );
+    } finally {
+      setGhLoading(false);
+    }
+  };
+
+  const exitGitHubSearch = () => {
+    setSearchMode("local");
+    setGhQuery("");
+    setGhResult(null);
+    setGhError(null);
+    setGhSubmitted(null);
+  };
   const hasFilters = Boolean(query || language || topic);
 
   const deltaKey =
@@ -159,14 +202,71 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
     <div className="space-y-5">
       {/* Search spans the full width above the three columns. It lives in the
           same React tree as the list so it can drive filtering directly. */}
-      <input
-        type="search"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        placeholder={t("toolbar.search", locale)}
-        aria-label={t("toolbar.searchLabel", locale)}
-        className="mx-auto block w-full rounded-md border border-zinc-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 sm:w-2/3 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
-      />
+      <div className="mx-auto flex w-full items-center gap-2 sm:w-2/3">
+        <div
+          role="group"
+          aria-label={t("search.modeLabel", locale)}
+          className="inline-flex shrink-0 rounded-md border border-zinc-300 p-0.5 text-xs dark:border-zinc-700"
+        >
+          {(["local", "github"] as const).map((m) => (
+            <button
+              key={m}
+              type="button"
+              onClick={() => (m === "local" ? exitGitHubSearch() : setSearchMode("github"))}
+              aria-pressed={searchMode === m}
+              className={
+                searchMode === m
+                  ? "rounded px-2 py-1 font-medium bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900"
+                  : "rounded px-2 py-1 text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800"
+              }
+            >
+              {m === "local" ? t("search.modeLocal", locale) : t("search.modeGithub", locale)}
+            </button>
+          ))}
+        </div>
+
+        {searchMode === "local" ? (
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={t("toolbar.search", locale)}
+            aria-label={t("toolbar.searchLabel", locale)}
+            className="min-w-0 flex-1 rounded-md border border-zinc-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
+          />
+        ) : (
+          <>
+            <input
+              type="search"
+              value={ghQuery}
+              onChange={(e) => setGhQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  void runGitHubSearch();
+                }
+              }}
+              placeholder={t("search.githubPlaceholder", locale)}
+              aria-label={t("toolbar.searchLabel", locale)}
+              className="min-w-0 flex-1 rounded-md border border-zinc-300 bg-white px-4 py-2.5 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10 dark:border-zinc-700 dark:bg-zinc-900 dark:focus:border-zinc-100"
+            />
+            <button
+              type="button"
+              onClick={() => void runGitHubSearch()}
+              disabled={ghLoading}
+              className="shrink-0 rounded-md bg-zinc-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-zinc-700 disabled:opacity-60 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+            >
+              {ghLoading ? "…" : t("search.run", locale)}
+            </button>
+          </>
+        )}
+      </div>
+
+      {searchMode === "github" && !ghSubmitted && ghError && (
+        <p role="alert" className="-mt-3 text-center text-xs text-amber-700 dark:text-amber-400">
+          {ghError}
+        </p>
+      )}
 
       <div className="grid gap-6 lg:grid-cols-[180px_minmax(0,1fr)_280px]">
         <aside className="lg:sticky lg:top-20 lg:self-start">
@@ -189,7 +289,16 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
         </aside>
 
         <section className="min-w-0" aria-label="项目列表">
-          {current ? (
+          {ghSubmitted ? (
+            <GitHubResults
+              query={ghSubmitted}
+              result={ghResult}
+              loading={ghLoading}
+              error={ghError}
+              locale={locale}
+              onBack={exitGitHubSearch}
+            />
+          ) : current ? (
             <RepoDetailPanel
               repo={current}
               periodLabel={effectivePeriodLabel}

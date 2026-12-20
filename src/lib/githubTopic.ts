@@ -1,5 +1,5 @@
 /**
- * Look up repos on GitHub by topic, from the browser.
+ * Search repos on GitHub from the browser — by keyword or by topic.
  *
  * Uses the Search API anonymously: no token, so the limit is 10 requests
  * per minute (per IP) and 60/h for the core API. That's plenty for a user
@@ -29,6 +29,8 @@ export class RateLimitedError extends Error {
 const CACHE_KEY = "gitfun_topic_cache";
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const PER_PAGE = 8;
+/** Keyword search fills the centre column, so show more. */
+const SEARCH_PER_PAGE = 12;
 const MAX_CACHE_ENTRIES = 60;
 
 interface CacheEntry {
@@ -73,14 +75,30 @@ export function isValidTopic(topic: string): boolean {
   return /^[a-z0-9-]{1,50}$/.test(topic);
 }
 
+/**
+ * Free-text keyword search (`q=<terms>`), sorted by stars.
+ * The query is trimmed and capped in length; GitHub's own qualifiers
+ * (`language:`, `stars:>1000`, …) are passed through untouched so power users
+ * can use them. Results are cached per normalised query.
+ */
+export async function searchGitHub(query: string, fetchImpl: typeof fetch = fetch): Promise<TopicResult> {
+  const q = query.trim().replace(/\s+/g, " ").slice(0, 200);
+  if (q.length < 2) throw new Error("query too short");
+  return runSearch(q, `q:${q.toLowerCase()}`, SEARCH_PER_PAGE, fetchImpl);
+}
+
+/** All repos tagged with `topic`, sorted by stars. */
 export async function searchByTopic(topic: string, fetchImpl: typeof fetch = fetch): Promise<TopicResult> {
   if (!isValidTopic(topic)) throw new Error(`invalid topic: ${topic}`);
+  return runSearch(`topic:${topic}`, `t:${topic}`, PER_PAGE, fetchImpl);
+}
 
+async function runSearch(q: string, cacheKey: string, perPage: number, fetchImpl: typeof fetch): Promise<TopicResult> {
   const cache = readCache();
-  const hit = cache[topic];
+  const hit = cache[cacheKey];
   if (hit && Date.now() - hit.at < CACHE_TTL_MS) return hit.data;
 
-  const params = new URLSearchParams({ q: `topic:${topic}`, sort: "stars", order: "desc", per_page: String(PER_PAGE) });
+  const params = new URLSearchParams({ q, sort: "stars", order: "desc", per_page: String(perPage) });
   const res = await fetchImpl(`https://api.github.com/search/repositories?${params}`, {
     headers: { Accept: "application/vnd.github+json", "User-Agent": "gitfun" },
   });
@@ -124,7 +142,7 @@ export async function searchByTopic(topic: string, fetchImpl: typeof fetch = fet
   }));
 
   const result: TopicResult = { repos, total: data.total_count ?? repos.length };
-  cache[topic] = { at: Date.now(), data: result };
+  cache[cacheKey] = { at: Date.now(), data: result };
   writeCache(cache);
   return result;
 }
