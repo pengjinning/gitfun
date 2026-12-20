@@ -13,5 +13,6 @@
   "createdAt": "2020-06-21T09:21:05Z",
   "pushedAt": "2026-12-19T09:44:51Z",
   "readmeExcerpt": "An open source, self-hosted implementation of the Tailscale control server.\n\nJoin our Discord server for a chat.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/181059?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/181059?v=4",
+  "descriptionZh": "Tailscale 控制服务器的开源自托管实现"
 }

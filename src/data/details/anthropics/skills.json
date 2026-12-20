@@ -10,5 +10,6 @@
   "createdAt": "2025-09-22T15:53:31Z",
   "pushedAt": "2026-12-17T21:38:31Z",
   "readmeExcerpt": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io.\n\nAbout This Repository",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "descriptionZh": "客服代表技能的公共存储库"
 }

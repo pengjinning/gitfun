@@ -1,0 +1,25 @@
+{
+  "fullName": "TranslucentTB/TranslucentTB",
+  "fetchedAt": "2026-12-20T18:13:56.078Z",
+  "topics": [
+    "acrylic",
+    "aero",
+    "blur",
+    "customization",
+    "discord",
+    "fluent-design",
+    "gitter",
+    "taskbar",
+    "undocumented",
+    "windows",
+    "windows-10"
+  ],
+  "openIssues": 326,
+  "homepage": "https://translucenttb.github.io",
+  "license": "GPL-3.0",
+  "createdAt": "2017-01-10T00:53:17Z",
+  "pushedAt": "2026-12-10T02:55:13Z",
+  "readmeExcerpt": "A lightweight (uses a few MB of RAM and almost no CPU) utility that makes the Windows taskbar translucent/transparent on Windows 10 and Windows 11.\n\nAdvanced color picker supporting alpha and live preview to change the taskbar's color. Taskbar states (choose one - color can be customized on every state except Normal): - Opaque: Tinted taskbar, without transparency. - Clear: Tinted taskbar. - Blur: Will make the taskbar slightly blurred. Windows 10 and Windows 11 build 22000 only. - Acrylic: Will give the taskbar an appearance similar to Microsoft's Fluent Design guidelines. Dynamic modes (these can be used together and each of them provides a taskbar state and color you can customize): -…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25557326?v=4",
+  "descriptionZh": "一款轻量级实用工具，可使 Windows 任务栏变为半透明/透明。"
+}

@@ -1,0 +1,28 @@
+{
+  "fullName": "ZimengXiong/PancakeSlicer",
+  "fetchedAt": "2026-12-20T18:13:54.553Z",
+  "topics": [
+    "3d-printing",
+    "bambu-lab",
+    "browser",
+    "docker",
+    "gcode",
+    "homelab",
+    "klipper",
+    "non-planar-printing",
+    "non-planar-slicing",
+    "octoprint",
+    "orcaslicer",
+    "self-hosted",
+    "slicer",
+    "web-slicer"
+  ],
+  "openIssues": 114,
+  "homepage": "https://pancake.cooking/",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-05-11T16:47:50Z",
+  "pushedAt": "2026-12-17T18:45:13Z",
+  "readmeExcerpt": "PancakeSlicer is a Self-hostable and Non-planar 3D Printer Slicer with a native web UI built on the OrcaSlicer C++ engine. Try the demo (pre-sliced sample, no backend engine attached), watch the video explainer (yt), or read the docs and blog at pancake.cooking.\n\nRun it in a single Docker container (linux/amd64 and linux/arm64, no VNC streaming) or as a desktop app on Windows, macOS, and Linux, with direct send to Bambu Lab (LAN), Klipper (Moonraker), OctoPrint, PrusaLink, Duet, Flashforge, Elegoo Link (Centauri), and Repetier Server. Licensed under AGPL-3.0.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83783148?v=4",
+  "descriptionZh": "基于 OrcaSlicer 引擎构建的自托管 3D 打印切片软件，具有 Web 用户界面和非平面切片功能。Docker (amd64/arm64) + 桌面版。"
+}

@@ -1,0 +1,17 @@
+{
+  "fullName": "google-ai-edge/LiteRT-LM",
+  "fetchedAt": "2026-12-20T18:13:55.058Z",
+  "topics": [
+    "edge-ai",
+    "on-device-ai",
+    "on-device-llm"
+  ],
+  "openIssues": 599,
+  "homepage": "https://ai.google.dev/edge/litert-lm",
+  "license": "Apache-2.0",
+  "createdAt": "2025-04-14T21:00:20Z",
+  "pushedAt": "2026-12-20T05:06:36Z",
+  "readmeExcerpt": "LiteRT-LM is Google's production-ready orchestration layer to run LLMs with LiteRT, engineered for high-performance, cross-platform execution.\n\n🔗 Product Website 💬✨ Chat Demo 🔎✨ Embedding Demo 🚀✨ Qwen 4 Demo",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4",
+  "descriptionZh": "LiteRT-LM 是 Google 推出的、可投入生产的高性能开源推理框架，用于在边缘设备上部署大型语言模型。"
+}

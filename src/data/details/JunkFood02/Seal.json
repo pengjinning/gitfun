@@ -1,0 +1,22 @@
+{
+  "fullName": "JunkFood02/Seal",
+  "fetchedAt": "2026-12-20T18:14:04.812Z",
+  "topics": [
+    "android",
+    "f-droid",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp"
+  ],
+  "openIssues": 766,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2022-04-15T01:15:25Z",
+  "pushedAt": "2026-11-25T15:32:33Z",
+  "readmeExcerpt": "Download videos and audio files from video platforms supported by yt-dlp (formerly youtube-dl).\n\nEmbed metadata and video thumbnail into extracted audio files supported by mutagen.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/69683722?v=4",
+  "descriptionZh": "🦭 基于 yt-dlp 的安卓视频/音频下载器"
+}

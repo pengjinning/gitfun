@@ -1,0 +1,21 @@
+{
+  "fullName": "papers-we-love/papers-we-love",
+  "fetchedAt": "2026-12-20T18:13:59.407Z",
+  "topics": [
+    "awesome",
+    "computer-science",
+    "meetup",
+    "papers",
+    "programming",
+    "read-papers",
+    "theory"
+  ],
+  "openIssues": 5,
+  "homepage": "http://paperswelove.org/",
+  "license": null,
+  "createdAt": "2013-12-15T14:31:41Z",
+  "pushedAt": "2026-12-20T16:13:28Z",
+  "readmeExcerpt": "Papers We Love (PWL) is a community built around reading, discussing and learning more about academic computer science papers. This repository serves as a directory of some of the best papers the community can find, bringing together documents scattered across the web. You can also visit the Papers We Love site for more info.\n\nDue to licenses we cannot always host the papers themselves (when we do, you will see a :scroll: emoji next to its title in the directory README) but we can provide links to their locations.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6187757?v=4",
+  "descriptionZh": "来自计算机科学界的论文，供阅读和讨论。"
+}

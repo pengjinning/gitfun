@@ -1,0 +1,32 @@
+{
+  "fullName": "argoproj/argo-workflows",
+  "fetchedAt": "2026-12-20T18:14:11.084Z",
+  "topics": [
+    "airflow",
+    "argo",
+    "argo-workflows",
+    "batch-processing",
+    "cloud-native",
+    "cncf",
+    "dag",
+    "data-engineering",
+    "gitops",
+    "hacktoberfest",
+    "k8s",
+    "knative",
+    "kubernetes",
+    "machine-learning",
+    "mlops",
+    "pipelines",
+    "workflow",
+    "workflow-engine"
+  ],
+  "openIssues": 1416,
+  "homepage": "https://argo-workflows.readthedocs.io/",
+  "license": "Apache-2.0",
+  "createdAt": "2017-08-21T18:50:44Z",
+  "pushedAt": "2026-12-20T08:19:16Z",
+  "readmeExcerpt": "What is Argo Workflows?\n\nArgo Workflows is an open source container-native workflow engine for orchestrating parallel jobs on Kubernetes. Argo Workflows is implemented as a Kubernetes CRD (Custom Resource Definition).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30269780?v=4",
+  "descriptionZh": "适用于 Kubernetes 的工作流引擎"
+}

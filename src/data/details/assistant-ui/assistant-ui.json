@@ -1,0 +1,24 @@
+{
+  "fullName": "assistant-ui/assistant-ui",
+  "fetchedAt": "2026-12-20T18:13:31.088Z",
+  "topics": [
+    "ai-chatbot",
+    "base-ui",
+    "chatbot",
+    "conversational-ai",
+    "copilot",
+    "radix-ui",
+    "react-chatbot",
+    "shadcn",
+    "ui-components",
+    "vercel-ai-sdk"
+  ],
+  "openIssues": 36,
+  "homepage": "https://www.assistant-ui.com",
+  "license": "MIT",
+  "createdAt": "2023-11-22T16:01:17Z",
+  "pushedAt": "2026-12-20T09:31:46Z",
+  "readmeExcerpt": "The UX of ChatGPT in your React app 💬🚀\n\nassistant-ui is an open-source TypeScript/React library to build production-grade AI chat experiences fast.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189563271?v=4",
+  "descriptionZh": "用于 AI 聊天的 Typescript/React 库 💬🚀"
+}

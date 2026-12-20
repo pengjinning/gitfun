@@ -1,0 +1,31 @@
+{
+  "fullName": "NoFxAiOS/nofx",
+  "fetchedAt": "2026-12-20T18:13:41.904Z",
+  "topics": [
+    "agentictrading",
+    "ai",
+    "ai-trading",
+    "arbitrage",
+    "binance",
+    "bitcoin",
+    "commodities",
+    "exchange",
+    "forex",
+    "hyperliquid",
+    "metals",
+    "perp-dex",
+    "stocks",
+    "trading",
+    "us-stocks",
+    "x402",
+    "x402-agent"
+  ],
+  "openIssues": 571,
+  "homepage": "https://vergex.trade/explore",
+  "license": "AGPL-3.0",
+  "createdAt": "2025-10-28T07:17:53Z",
+  "pushedAt": "2026-12-18T04:24:49Z",
+  "readmeExcerpt": "NOFX is an open-source trading system you run on your own machine. Use Frontier to work through a trade with AI, compare entries on a chart and approve the order yourself. Use Autopilot to run a strategy continuously. Both use your configured models and exchange accounts.\n\nBuilt with Vergex. AI and data access through Claw402.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/241546879?v=4",
+  "descriptionZh": "您的美国股票、大宗商品、外汇和加密货币人工智能交易终端助手。"
+}

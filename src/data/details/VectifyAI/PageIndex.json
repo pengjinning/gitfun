@@ -1,0 +1,26 @@
+{
+  "fullName": "VectifyAI/PageIndex",
+  "fetchedAt": "2026-12-20T18:14:09.546Z",
+  "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "context-engineering",
+    "information-retrieval",
+    "llm",
+    "rag",
+    "reasoning",
+    "retrieval",
+    "retrieval-augmented-generation",
+    "vector-database"
+  ],
+  "openIssues": 203,
+  "homepage": "https://pageindex.ai",
+  "license": "MIT",
+  "createdAt": "2025-04-01T10:53:54Z",
+  "pushedAt": "2026-12-17T11:11:00Z",
+  "readmeExcerpt": "Are you frustrated with vector database retrieval accuracy for long and complex documents? Vector-based RAG retrieves by semantic similarity. But similarity ≠ relevance — what retrieval actually needs is relevance, and relevance requires reasoning. On professional documents that demand contextual understanding, domain expertise, and multi-step reasoning, similarity search misses what is relevant but not similar, and returns what is similar but not relevant.\n\nInspired by AlphaGo, PageIndex replaces the vector index with a hierarchical tree index and lets an LLM reason its way through it, the way a human expert turns to and reads the right section of a long report. Retrieval happens in two…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/133959746?v=4",
+  "descriptionZh": "📑 PageIndex：用于无向量、基于推理的RAG的文档索引"
+}

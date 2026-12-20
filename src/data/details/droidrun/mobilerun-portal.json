@@ -1,0 +1,18 @@
+{
+  "fullName": "droidrun/mobilerun-portal",
+  "fetchedAt": "2026-12-20T18:14:03.292Z",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "android-automation",
+    "mobile-automation"
+  ],
+  "openIssues": 8,
+  "homepage": "https://mobilerun.ai/framework",
+  "license": null,
+  "createdAt": "2025-04-12T22:05:45Z",
+  "pushedAt": "2026-12-19T22:42:39Z",
+  "readmeExcerpt": "Mobilerun Portal is an Android accessibility service that provides real-time visual feedback and data collection for UI elements on the screen. It creates an interactive overlay that highlights clickable, checkable, editable, scrollable, and focusable elements, making it an invaluable tool for UI testing, automation development, and accessibility assessment.\n\nInteractive overlay that highlights clickable, checkable, editable, scrollable, and focusable elements Reverse WebSocket connection for cloud control WebRTC screen streaming with auto-accept support APK install from URLs (including split APKs) with optional auto-accept Notification event streaming with per-event toggles",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/207381488?v=4",
+  "descriptionZh": "使用自然语言命令实现移动设备的自动化——mobilerun框架的Android版应用程序"
+}

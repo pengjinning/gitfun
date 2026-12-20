@@ -1,0 +1,20 @@
+{
+  "fullName": "TauricResearch/TradingAgents",
+  "fetchedAt": "2026-12-20T18:13:31.646Z",
+  "topics": [
+    "agent",
+    "finance",
+    "investment",
+    "llm",
+    "multiagent",
+    "trading"
+  ],
+  "openIssues": 193,
+  "homepage": "https://tauric.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2024-12-28T03:31:08Z",
+  "pushedAt": "2026-12-15T21:48:11Z",
+  "readmeExcerpt": "TradingAgents: Towards Agentic Finance Research\n\nSign up at Tauric Research. Create your Tauric API key.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/192884433?v=4",
+  "descriptionZh": "TradingAgents：迈向代理金融研究"
+}

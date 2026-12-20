@@ -1,0 +1,19 @@
+{
+  "fullName": "kaishi00/hermes-conduit",
+  "fetchedAt": "2026-12-20T18:14:18.791Z",
+  "topics": [
+    "ai-agent",
+    "hermes-agent",
+    "ios",
+    "self-hosted",
+    "swiftui"
+  ],
+  "openIssues": 80,
+  "homepage": "https://hermesconduit.app",
+  "license": "MIT",
+  "createdAt": "2026-07-22T01:36:52Z",
+  "pushedAt": "2026-12-20T18:13:41Z",
+  "readmeExcerpt": "Qwen Live is an independently selectable provider alongside Gemini Live. See setup and validation limits.\n\nA native iPhone, iPad and Apple Watch app for Hermes Agent. Free, no ads, no tracking.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6590895?v=4",
+  "descriptionZh": null
+}

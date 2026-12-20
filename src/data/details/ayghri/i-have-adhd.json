@@ -1,0 +1,20 @@
+{
+  "fullName": "ayghri/i-have-adhd",
+  "fetchedAt": "2026-12-20T18:14:15.909Z",
+  "topics": [
+    "adhd",
+    "claude-",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "productivity"
+  ],
+  "openIssues": 50,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-05-13T20:42:06Z",
+  "pushedAt": "2026-12-10T06:09:59Z",
+  "readmeExcerpt": "Copy/paste into your CLI prompt:\n\nOr 🔗 check the installation instructions.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32200675?v=4",
+  "descriptionZh": "一种让您的编码代理不再掩盖答案的技巧。适合多动症患者的输出。"
+}

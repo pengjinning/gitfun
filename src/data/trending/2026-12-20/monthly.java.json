@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:13:00.217Z",
+  "fetchedAt": "2026-12-20T18:12:18.433Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38465,
-      "forks": 9381,
+      "totalStars": 38470,
+      "forks": 9382,
       "starsToday": 561,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34514,
+      "totalStars": 34518,
       "forks": 15774,
       "starsToday": 441,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5724,
+      "totalStars": 5737,
       "forks": 528,
       "starsToday": 770,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67482,
-      "forks": 8788,
+      "totalStars": 67513,
+      "forks": 8793,
       "starsToday": 2380,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30743,
-      "forks": 11117,
+      "totalStars": 30751,
+      "forks": 11121,
       "starsToday": 457,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 820,
-      "forks": 255,
+      "forks": 256,
       "starsToday": 101,
       "rank": 6
     },
@@ -90,23 +90,10 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4892,
-      "forks": 1081,
+      "totalStars": 4896,
+      "forks": 1082,
       "starsToday": 229,
       "rank": 7
-    },
-    {
-      "fullName": "RikkaApps/Shizuku-API",
-      "owner": "RikkaApps",
-      "name": "Shizuku-API",
-      "url": "https://github.com/RikkaApps/Shizuku-API",
-      "description": "The API and the developer guide for Shizuku and Sui.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 2968,
-      "forks": 1425,
-      "starsToday": 177,
-      "rank": 8
     },
     {
       "fullName": "halo-dev/halo",
@@ -116,23 +103,10 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40767,
+      "totalStars": 40773,
       "forks": 10312,
       "starsToday": 482,
-      "rank": 9
-    },
-    {
-      "fullName": "ReChronoRain/HyperCeiler",
-      "owner": "ReChronoRain",
-      "name": "HyperCeiler",
-      "url": "https://github.com/ReChronoRain/HyperCeiler",
-      "description": "HyperOS enhancement module - Make HyperOS Great Again!",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 6009,
-      "forks": 517,
-      "starsToday": 256,
-      "rank": 10
+      "rank": 8
     },
     {
       "fullName": "TGX-Android/Telegram-X",
@@ -142,10 +116,49 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6357,
+      "totalStars": 6360,
       "forks": 1271,
       "starsToday": 159,
+      "rank": 9
+    },
+    {
+      "fullName": "RikkaApps/Shizuku-API",
+      "owner": "RikkaApps",
+      "name": "Shizuku-API",
+      "url": "https://github.com/RikkaApps/Shizuku-API",
+      "description": "The API and the developer guide for Shizuku and Sui.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 2970,
+      "forks": 1426,
+      "starsToday": 177,
+      "rank": 10
+    },
+    {
+      "fullName": "TeamNewPipe/NewPipe",
+      "owner": "TeamNewPipe",
+      "name": "NewPipe",
+      "url": "https://github.com/TeamNewPipe/NewPipe",
+      "description": "A libre lightweight streaming front-end for Android.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 41516,
+      "forks": 4129,
+      "starsToday": 779,
       "rank": 11
+    },
+    {
+      "fullName": "zalexdev/strykerapp",
+      "owner": "zalexdev",
+      "name": "strykerapp",
+      "url": "https://github.com/zalexdev/strykerapp",
+      "description": "Magic tool for pentest from your android device!",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 2501,
+      "forks": 368,
+      "starsToday": 391,
+      "rank": 12
     },
     {
       "fullName": "LawnchairLauncher/lawnchair",
@@ -156,9 +169,9 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 14235,
-      "forks": 1929,
+      "forks": 1933,
       "starsToday": 320,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "quarkusio/quarkus",
@@ -168,10 +181,10 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16042,
+      "totalStars": 16043,
       "forks": 3438,
       "starsToday": 80,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "hxreborn/morphe-patches",
@@ -181,48 +194,35 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 798,
+      "totalStars": 802,
       "forks": 48,
       "starsToday": 392,
-      "rank": 14
-    },
-    {
-      "fullName": "zalexdev/strykerapp",
-      "owner": "zalexdev",
-      "name": "strykerapp",
-      "url": "https://github.com/zalexdev/strykerapp",
-      "description": "Magic tool for pentest from your android device!",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 2497,
-      "forks": 367,
-      "starsToday": 391,
       "rank": 15
     },
     {
-      "fullName": "SysAdminDoc/HushGram",
-      "owner": "SysAdminDoc",
-      "name": "HushGram",
-      "url": "https://github.com/SysAdminDoc/HushGram",
-      "description": "HushGram v0.0.26: Morphe patches for Instagram that hide ads, suggested posts and much more. 217 patches for Instagram 459.0.0.47.68.",
+      "fullName": "microsoft/copilot-sdk",
+      "owner": "microsoft",
+      "name": "copilot-sdk",
+      "url": "https://github.com/microsoft/copilot-sdk",
+      "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 643,
-      "forks": 51,
-      "starsToday": 213,
+      "totalStars": 10800,
+      "forks": 1564,
+      "starsToday": 153,
       "rank": 16
     },
     {
-      "fullName": "traccar/traccar",
-      "owner": "traccar",
-      "name": "traccar",
-      "url": "https://github.com/traccar/traccar",
-      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+      "fullName": "microg/GmsCore",
+      "owner": "microg",
+      "name": "GmsCore",
+      "url": "https://github.com/microg/GmsCore",
+      "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8370,
-      "forks": 3567,
-      "starsToday": 228,
+      "totalStars": 15822,
+      "forks": 3480,
+      "starsToday": 488,
       "rank": 17
     }
   ]

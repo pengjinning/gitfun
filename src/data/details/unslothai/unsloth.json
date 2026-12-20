@@ -29,5 +29,6 @@
   "createdAt": "2023-11-29T16:50:09Z",
   "pushedAt": "2026-12-20T06:15:24Z",
   "readmeExcerpt": "⚡ Get started Download the native Unsloth Desktop app for your operating system:\n\nDownload from Unsloth or GitHub Releases.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
+  "descriptionZh": "在本地运行和训练大语言模型（LLM）和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
 }

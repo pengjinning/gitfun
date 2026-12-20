@@ -1,0 +1,26 @@
+{
+  "fullName": "supermemoryai/supermemory",
+  "fetchedAt": "2026-12-20T18:13:33.130Z",
+  "topics": [
+    "agent-memory",
+    "ai-memory",
+    "cloudflare-kv",
+    "cloudflare-pages",
+    "cloudflare-workers",
+    "drizzle-orm",
+    "memory",
+    "postgres",
+    "remix",
+    "tailwindcss",
+    "typescript",
+    "vite"
+  ],
+  "openIssues": 98,
+  "homepage": "https://supermemory.ai/docs",
+  "license": "MIT",
+  "createdAt": "2024-02-27T20:10:04Z",
+  "pushedAt": "2026-12-18T19:09:34Z",
+  "readmeExcerpt": "Supermemory is the memory and context layer for AI. #1 on LongMemEval, LoCoMo, and ConvoMem — the three major benchmarks for AI memory.\n\nWe are a research lab building the engine, plugins and tools around it.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/171979587?v=4",
+  "descriptionZh": "内存和上下文引擎+应用程序速度极快，可扩展，并且可以完全在本地运行。 AI时代的内存API。"
+}

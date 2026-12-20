@@ -1,0 +1,29 @@
+{
+  "fullName": "ohmyzsh/ohmyzsh",
+  "fetchedAt": "2026-12-20T18:14:00.381Z",
+  "topics": [
+    "cli",
+    "cli-app",
+    "oh-my-zsh",
+    "oh-my-zsh-plugin",
+    "oh-my-zsh-theme",
+    "ohmyzsh",
+    "plugin-framework",
+    "plugins",
+    "productivity",
+    "shell",
+    "terminal",
+    "theme",
+    "themes",
+    "zsh",
+    "zsh-configuration"
+  ],
+  "openIssues": 86,
+  "homepage": "https://ohmyz.sh",
+  "license": "MIT",
+  "createdAt": "2009-08-28T18:15:37Z",
+  "pushedAt": "2026-12-20T12:52:08Z",
+  "readmeExcerpt": "Sounds boring. Let's try again.\n\nOh My Zsh will not make you a 10x developer...but you may feel like one.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/22552083?v=4",
+  "descriptionZh": "🙃 一个令人愉悦的、由社区驱动的框架，用于管理您的 zsh 配置。由 2,600 多名贡献者打造，拥有数百款插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、让您的终端更具特色的主题，以及让您的命令行始终如一的自动更新功能。"
+}

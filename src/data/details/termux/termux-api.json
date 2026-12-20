@@ -11,5 +11,6 @@
   "createdAt": "2015-07-03T00:57:59Z",
   "pushedAt": "2026-12-07T06:57:06Z",
   "readmeExcerpt": "This is an app exposing Android API to command line usage and scripts or programs.\n\nWhen developing or packaging, note that this app needs to be signed with the same key as the main Termux app for permissions to work (only the main Termux app are allowed to call the API methods in this app).",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4",
+  "descriptionZh": "Termux 附加组件应用，将设备功能作为 API 暴露给命令行程序。"
 }

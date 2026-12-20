@@ -1,0 +1,13 @@
+{
+  "fullName": "libjpeg-turbo/libjpeg-turbo",
+  "fetchedAt": "2026-12-20T18:13:56.973Z",
+  "topics": [],
+  "openIssues": 31,
+  "homepage": "https://libjpeg-turbo.org",
+  "license": null,
+  "createdAt": "2015-07-27T07:11:54Z",
+  "pushedAt": "2026-12-18T17:24:32Z",
+  "readmeExcerpt": "libjpeg-turbo is a JPEG image codec that uses SIMD instructions to accelerate baseline and progressive JPEG compression and decompression on systems with common CPU architectures. On such systems, libjpeg-turbo is generally 2-6x as fast as libjpeg, all else being equal. On other types of systems, libjpeg-turbo can still outperform libjpeg by a significant amount, by virtue of its highly-optimized Huffman coding routines. In many cases, the performance of libjpeg-turbo rivals that of proprietary high-speed JPEG codecs.\n\nlibjpeg-turbo implements both the traditional libjpeg API as well as the less powerful but more straightforward TurboJPEG API. libjpeg-turbo also features colorspace extensions…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13406820?v=4",
+  "descriptionZh": "主 libjpeg-turbo 存储库"
+}

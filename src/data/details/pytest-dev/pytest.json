@@ -1,0 +1,19 @@
+{
+  "fullName": "pytest-dev/pytest",
+  "fetchedAt": "2026-12-20T18:13:36.538Z",
+  "topics": [
+    "hacktoberfest",
+    "python",
+    "test",
+    "testing",
+    "unit-testing"
+  ],
+  "openIssues": 1009,
+  "homepage": "https://pytest.org",
+  "license": "MIT",
+  "createdAt": "2015-06-15T20:28:27Z",
+  "pushedAt": "2026-12-20T13:19:13Z",
+  "readmeExcerpt": ".. image:: https://github.com/pytest-dev/pytest/raw/main/doc/en/img/pytestlogocurves.svg :target: https://docs.pytest.org/en/stable/ :align: center :alt: pytest\n\n.. image:: https://img.shields.io/pypi/v/pytest.svg :target: https://pypi.org/project/pytest/",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8897583?v=4",
+  "descriptionZh": "pytest 框架可以轻松编写小型测试，并可扩展以支持复杂的功能测试"
+}

@@ -15,5 +15,6 @@
   "createdAt": "2020-01-31T22:00:03Z",
   "pushedAt": "2026-12-19T01:25:33Z",
   "readmeExcerpt": "https://tailscale.com\n\nPrivate WireGuard® networks made easy",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4",
+  "descriptionZh": "使用 WireGuard 和双重身份验证 (2FA) 的最简单、最安全方式。"
 }

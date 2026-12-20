@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:13:00.217Z",
+  "fetchedAt": "2026-12-20T18:12:18.433Z",
   "period": "monthly",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 197873,
-      "forks": 12812,
+      "totalStars": 198526,
+      "forks": 12846,
       "starsToday": 67271,
       "rank": 1
     },
@@ -25,23 +25,10 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 106161,
-      "forks": 17758,
+      "totalStars": 106461,
+      "forks": 17779,
       "starsToday": 40427,
       "rank": 2
-    },
-    {
-      "fullName": "google-labs-code/stitch-skills",
-      "owner": "google-labs-code",
-      "name": "stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 18531,
-      "forks": 1810,
-      "starsToday": 8057,
-      "rank": 3
     },
     {
       "fullName": "cursor/plugins",
@@ -51,9 +38,22 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 26542,
-      "forks": 3035,
+      "totalStars": 26623,
+      "forks": 3045,
       "starsToday": 9069,
+      "rank": 3
+    },
+    {
+      "fullName": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 18560,
+      "forks": 1812,
+      "starsToday": 8057,
       "rank": 4
     },
     {
@@ -64,36 +64,10 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 110788,
-      "forks": 10354,
+      "totalStars": 110916,
+      "forks": 10364,
       "starsToday": 24103,
       "rank": 5
-    },
-    {
-      "fullName": "arjun988/blender-skills",
-      "owner": "arjun988",
-      "name": "blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 8746,
-      "forks": 736,
-      "starsToday": 4322,
-      "rank": 6
-    },
-    {
-      "fullName": "firecrawl/firecrawl",
-      "owner": "firecrawl",
-      "name": "firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 222150,
-      "forks": 11690,
-      "starsToday": 18992,
-      "rank": 7
     },
     {
       "fullName": "thesysdev/openui",
@@ -103,9 +77,35 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 24605,
-      "forks": 1637,
+      "totalStars": 24636,
+      "forks": 1640,
       "starsToday": 9295,
+      "rank": 6
+    },
+    {
+      "fullName": "arjun988/blender-skills",
+      "owner": "arjun988",
+      "name": "blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 8786,
+      "forks": 737,
+      "starsToday": 4322,
+      "rank": 7
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 222283,
+      "forks": 11692,
+      "starsToday": 18992,
       "rank": 8
     },
     {
@@ -116,8 +116,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 48092,
-      "forks": 7382,
+      "totalStars": 48154,
+      "forks": 7388,
       "starsToday": 4215,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 102958,
-      "forks": 7249,
+      "totalStars": 102981,
+      "forks": 7250,
       "starsToday": 2524,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 95822,
-      "forks": 14666,
+      "totalStars": 95854,
+      "forks": 14667,
       "starsToday": 5037,
       "rank": 11
     },
@@ -155,23 +155,10 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 28481,
-      "forks": 3566,
+      "totalStars": 28497,
+      "forks": 3570,
       "starsToday": 4194,
       "rank": 12
-    },
-    {
-      "fullName": "vercel-labs/skills",
-      "owner": "vercel-labs",
-      "name": "skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "description": "The open agent skills tool - npx skills",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 44365,
-      "forks": 4011,
-      "starsToday": 4350,
-      "rank": 13
     },
     {
       "fullName": "motiondivision/motion",
@@ -181,9 +168,22 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 37022,
-      "forks": 1779,
+      "totalStars": 37040,
+      "forks": 1783,
       "starsToday": 1704,
+      "rank": 13
+    },
+    {
+      "fullName": "vercel-labs/skills",
+      "owner": "vercel-labs",
+      "name": "skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "The open agent skills tool - npx skills",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 44416,
+      "forks": 4016,
+      "starsToday": 4350,
       "rank": 14
     },
     {
@@ -194,23 +194,10 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 54935,
+      "totalStars": 54952,
       "forks": 6464,
       "starsToday": 2976,
       "rank": 15
-    },
-    {
-      "fullName": "upstash/context7",
-      "owner": "upstash",
-      "name": "context7",
-      "url": "https://github.com/upstash/context7",
-      "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 66717,
-      "forks": 3416,
-      "starsToday": 1710,
-      "rank": 16
     },
     {
       "fullName": "a2ui-project/a2ui",
@@ -220,23 +207,10 @@
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 19948,
+      "totalStars": 19960,
       "forks": 1586,
       "starsToday": 2332,
-      "rank": 17
-    },
-    {
-      "fullName": "tashfeenahmed/freellmapi",
-      "owner": "tashfeenahmed",
-      "name": "freellmapi",
-      "url": "https://github.com/tashfeenahmed/freellmapi",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 67349,
-      "forks": 10229,
-      "starsToday": 12464,
-      "rank": 18
+      "rank": 16
     },
     {
       "fullName": "yc-software/qm",
@@ -247,8 +221,34 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "totalStars": 16688,
-      "forks": 2066,
+      "forks": 2067,
       "starsToday": 979,
+      "rank": 17
+    },
+    {
+      "fullName": "tashfeenahmed/freellmapi",
+      "owner": "tashfeenahmed",
+      "name": "freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 67447,
+      "forks": 10248,
+      "starsToday": 12464,
+      "rank": 18
+    },
+    {
+      "fullName": "upstash/context7",
+      "owner": "upstash",
+      "name": "context7",
+      "url": "https://github.com/upstash/context7",
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 66730,
+      "forks": 3416,
+      "starsToday": 1710,
       "rank": 19
     }
   ]

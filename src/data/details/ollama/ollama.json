@@ -23,5 +23,6 @@
   "createdAt": "2023-06-26T19:39:32Z",
   "pushedAt": "2026-12-19T20:14:55Z",
   "readmeExcerpt": "Start building with open models. Access the latest releases locally or in the cloud with complete privacy.\n\nThe official Ollama Docker image ollama/ollama is available on Docker Hub.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4",
+  "descriptionZh": "使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。"
 }

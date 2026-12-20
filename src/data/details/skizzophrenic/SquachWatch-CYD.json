@@ -1,0 +1,26 @@
+{
+  "fullName": "skizzophrenic/SquachWatch-CYD",
+  "fetchedAt": "2026-12-20T18:13:53.573Z",
+  "topics": [
+    "airtag-detector",
+    "bluetooth-le",
+    "cheap-yellow-display",
+    "esp32",
+    "esp32-arduino",
+    "firmware",
+    "flock-safety",
+    "platformio",
+    "privacy",
+    "surveillance-detection",
+    "tft-display",
+    "wardriving"
+  ],
+  "openIssues": 105,
+  "homepage": "https://squachwatch.com",
+  "license": "GPL-3.0",
+  "createdAt": "2026-08-27T12:04:22Z",
+  "pushedAt": "2026-12-20T16:59:47Z",
+  "readmeExcerpt": "Surveillance-device detector for the ESP32-2432S028R (\"Cheap Yellow Display\"), and a growing list of other ESP32 boards.\n\nSquachWatch-CYD sniffs WiFi and Bluetooth for known wireless signatures of Flock Safety cameras, Axon body cameras, recording glasses, card skimmers, AirTags, drones, proximity beacons and pentest hardware. On the 2.8\" CYD it listens on 2.4 GHz and runs standalone on the bare board — no PC, no extras, just plug it into USB. A few other boards hear more: the ESP32-C5 boards scan 5 GHz as well, the T-Watch S3 and the T-Deck Plus listen to LoRa, and some boards have GPS (see Boards).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16942638?v=4",
+  "descriptionZh": "SquachWatch是一款适用于廉价黄色显示屏的固件，它将检测Flock摄像头、跟踪器、Meta眼镜等众多设备的过程游戏化！"
+}

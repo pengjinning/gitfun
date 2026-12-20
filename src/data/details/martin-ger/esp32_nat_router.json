@@ -1,0 +1,26 @@
+{
+  "fullName": "martin-ger/esp32_nat_router",
+  "fetchedAt": "2026-12-20T18:13:57.926Z",
+  "topics": [
+    "dhcp-server",
+    "esp-idf",
+    "esp32",
+    "firewall",
+    "home-assistant-integration",
+    "mcp-server",
+    "nat",
+    "pcap",
+    "router",
+    "vpn",
+    "wireguard",
+    "wt32-eth01"
+  ],
+  "openIssues": 158,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2020-02-17T07:39:08Z",
+  "pushedAt": "2026-12-13T12:37:50Z",
+  "readmeExcerpt": "This is a firmware to use the ESP32 as WiFi NAT router. It routes between the network of the AP interface and the STA or ETH interface as uplink network. It can also work as a VPN router using WireGuard as uplink.\n\nA video introduction to the project is on YouTube:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24463755?v=4",
+  "descriptionZh": "适用于 ESP32 的 AI 支持的 NAT 路由器/防火墙"
+}

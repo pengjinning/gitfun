@@ -1,0 +1,30 @@
+{
+  "fullName": "zzet/gortex",
+  "fetchedAt": "2026-12-20T18:13:39.803Z",
+  "topics": [
+    "ai-tools",
+    "claude-code",
+    "code-analysis",
+    "code-assistant",
+    "codex",
+    "context-window",
+    "context-window-optimization",
+    "context-window-optimizer",
+    "copilot",
+    "developer-tools",
+    "graphrag",
+    "knowledge-graph",
+    "local-first",
+    "mcp-server",
+    "pi",
+    "tokens"
+  ],
+  "openIssues": 308,
+  "homepage": "https://gortex.dev/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-04-06T13:47:15Z",
+  "pushedAt": "2026-12-20T17:39:37Z",
+  "readmeExcerpt": "Gortex has no cryptocurrency token or coin. We have not issued, authorized, or endorsed any cryptocurrency token, coin, token sale, or airdrop. Any claims of an official Gortex token or an affiliation with such projects are false. Verify announcements through the official Gortex repository.\n\nHigh-quality parsing 258 languages/grammars through tree-sitter AST analysis, in-process resolvers, enhanced with compiler-grade resolution for Python, TypeScript / JavaScript, PHP, C#, Go, C, C++, Java, Kotlin, Swift, Zig, Rust, Ruby, Elixir, Ocaml, Haskell, and others - producing a persistent provenance-tiered knowledge graph of functions, classes, call chains, HTTP routes, and cross-service contracts…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/510788?v=4",
+  "descriptionZh": "面向 AI 代理和 IDE 的高性能代码智能引擎，支持 257 种语言、多个代码仓库，基于图谱，可通过 CLI、MCP 服务器和 API 进行访问。AI 编码代理队友 - 仅显示所需信息，将 token 用量最多降低 50 倍。100% 本地化。Discord：https://discord.gg/39MFHu3J5d"
+}

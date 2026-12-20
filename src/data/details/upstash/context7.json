@@ -13,5 +13,6 @@
   "createdAt": "2025-03-26T23:40:39Z",
   "pushedAt": "2026-12-18T21:17:19Z",
   "readmeExcerpt": "LLMs rely on outdated or generic information about the libraries you use. You get:\n\n❌ Code examples are outdated and based on year-old training data ❌ Hallucinated APIs that don't even exist ❌ Generic answers for old package versions",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/74989412?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/74989412?v=4",
+  "descriptionZh": "Context7平台 -- AI代理的最新文档"
 }

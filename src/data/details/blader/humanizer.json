@@ -22,5 +22,6 @@
   "createdAt": "2026-01-18T05:30:15Z",
   "pushedAt": "2026-12-19T23:47:48Z",
   "readmeExcerpt": "An agent skill that rewrites AI-sounding English prose so it reads like you wrote it.\n\nClaude Code · Codex · Cursor · Claude Desktop · More ways to install",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1672?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1672?v=4",
+  "descriptionZh": "可从文本中去除 AI 生成写作迹象的代理技能"
 }

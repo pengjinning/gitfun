@@ -1,0 +1,13 @@
+{
+  "fullName": "ARMSX2/ARMSX3",
+  "fetchedAt": "2026-12-20T18:13:54.034Z",
+  "topics": [],
+  "openIssues": 8,
+  "homepage": null,
+  "license": "GPL-2.0",
+  "createdAt": "2026-08-06T12:53:26Z",
+  "pushedAt": "2026-12-19T23:34:27Z",
+  "readmeExcerpt": "Uses the latest RPCS3 upstream code (the recent ARM64 improvements included).\n\narm64-v8a and armv8.2 is supported. You need the Android SDK with NDK r27 or newer, CMake 3.30 or newer, and a JDK 17. Android Studio ships all of these.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/225954912?v=4",
+  "descriptionZh": "适用于 ARM64 设备的 RPCS3 的 Android 移植版。来自ARMSX2的创始人之一：jpolo1224"
+}

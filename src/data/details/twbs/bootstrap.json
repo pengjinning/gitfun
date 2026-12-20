@@ -1,0 +1,21 @@
+{
+  "fullName": "twbs/bootstrap",
+  "fetchedAt": "2026-12-20T18:13:34.033Z",
+  "topics": [
+    "bootstrap",
+    "css",
+    "css-framework",
+    "html",
+    "javascript",
+    "sass",
+    "scss"
+  ],
+  "openIssues": 333,
+  "homepage": "https://getbootstrap.com",
+  "license": "MIT",
+  "createdAt": "2011-07-29T21:19:00Z",
+  "pushedAt": "2026-12-20T12:30:15Z",
+  "readmeExcerpt": "Our default branch is for development of our Bootstrap 6 release. Head to the v5-dev branch to view the readme, documentation, and source code for Bootstrap 5.\n\nSeveral quick start options are available:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2918581?v=4",
+  "descriptionZh": "最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。"
+}

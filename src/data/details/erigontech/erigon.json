@@ -1,0 +1,16 @@
+{
+  "fullName": "erigontech/erigon",
+  "fetchedAt": "2026-12-20T18:13:46.698Z",
+  "topics": [
+    "blockchain",
+    "ethereum"
+  ],
+  "openIssues": 884,
+  "homepage": "https://docs.erigon.tech",
+  "license": "LGPL-3.0",
+  "createdAt": "2019-05-27T12:12:40Z",
+  "pushedAt": "2026-12-20T17:49:43Z",
+  "readmeExcerpt": "Erigon is an implementation of Ethereum (execution layer with embeddable consensus layer), on the efficiency\n\nThis README is for people working on the repository. Everything about operating a node — install methods, flags, pruning modes, ports, monitoring, staking — is on the documentation site.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66788158?v=4",
+  "descriptionZh": "以太坊在效率前沿的实施"
+}

@@ -24,5 +24,6 @@
   "createdAt": "2026-08-25T18:34:47Z",
   "pushedAt": "2026-12-20T04:59:24Z",
   "readmeExcerpt": "The free, open-source, cross-platform video editor.\n\nThe official Concat website is concatapp.com. Official builds come only from there and from GitHub Releases. Concat is free and has no ads, so a copy that costs money or shows ads is not from us.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/57962439?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/57962439?v=4",
+  "descriptionZh": "开源的 CapCut 替代品（带 MCP）。"
 }

@@ -1,0 +1,19 @@
+{
+  "fullName": "Azure/AgentBaker",
+  "fetchedAt": "2026-12-20T18:13:44.754Z",
+  "topics": [
+    "agent",
+    "cloud-init",
+    "k8s",
+    "os",
+    "vhd"
+  ],
+  "openIssues": 311,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2020-02-07T18:57:33Z",
+  "pushedAt": "2026-12-20T00:58:37Z",
+  "readmeExcerpt": "AgentBaker provides components that build VM images and provision Kubernetes nodes in Azure.\n\nAgentBaker includes:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6844498?v=4",
+  "descriptionZh": "Agent Baker旨在提供一个集中式、可移植的k8s代理节点配置库，以及对不同操作系统镜像的丰富支持，并提供优化的k8s二进制文件。"
+}

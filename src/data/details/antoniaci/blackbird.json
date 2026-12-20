@@ -1,0 +1,18 @@
+{
+  "fullName": "antoniaci/blackbird",
+  "fetchedAt": "2026-12-20T18:14:10.544Z",
+  "topics": [
+    "cybersecurity",
+    "osint",
+    "pentesting",
+    "python"
+  ],
+  "openIssues": 22,
+  "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+  "license": null,
+  "createdAt": "2022-05-06T14:25:44Z",
+  "pushedAt": "2026-11-03T19:14:38Z",
+  "readmeExcerpt": "Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.\n\nClone the repository",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/57546870?v=4",
+  "descriptionZh": "一款OSINT工具，用于在社交网络中按用户名和电子邮箱搜索账户。"
+}

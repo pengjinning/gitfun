@@ -1,0 +1,13 @@
+{
+  "fullName": "impin2rex/Laya",
+  "fetchedAt": "2026-12-20T18:14:02.810Z",
+  "topics": [],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-19T09:12:48Z",
+  "pushedAt": "2026-12-19T10:55:33Z",
+  "readmeExcerpt": "Laya is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.\n\nThe iOS build is an unsigned .ipa, so it has to be signed with your own Apple ID. SideStore does this on the device and refreshes the app by itself, no computer needed after setup.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53005904?v=4",
+  "descriptionZh": null
+}

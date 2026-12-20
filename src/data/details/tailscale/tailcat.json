@@ -8,5 +8,6 @@
   "createdAt": "2024-10-29T17:21:12Z",
   "pushedAt": "2026-12-12T03:35:57Z",
   "readmeExcerpt": "Tailcat is a remix of Tailscale open source pieces to act like netcat, but over Tailscale's data plane, without Tailscale's control plane. Tailscale's data plane (magicsock, internally) gives you point-to-point WireGuard®-encrypted tunnels between two machines with DERP as the NAT-hole-punching communication side channel and the ultimate relay-of-last-resort if NAT traversal fails. Instead of using the Tailscale control plane, all tailcat connection metadata is exchanged out of band, however you want.\n\nThe tailcat CLI (in cmd/tailcat) is built on the tailcat Go library (importable as github.com/tailscale/tailcat).",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4",
+  "descriptionZh": "类似于 netcat，但通过 Tailscale 的数据面，不使用 Tailscale 的控制面"
 }

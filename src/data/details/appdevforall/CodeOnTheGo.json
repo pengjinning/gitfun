@@ -1,0 +1,22 @@
+{
+  "fullName": "appdevforall/CodeOnTheGo",
+  "fetchedAt": "2026-12-20T18:13:49.173Z",
+  "topics": [
+    "android",
+    "build-tools",
+    "developer-tools",
+    "ide",
+    "java",
+    "kotlin",
+    "mobile-development",
+    "offline-first"
+  ],
+  "openIssues": 219,
+  "homepage": "https://www.appdevforall.org/",
+  "license": "GPL-3.0",
+  "createdAt": "2024-12-11T18:16:32Z",
+  "pushedAt": "2026-12-20T04:27:21Z",
+  "readmeExcerpt": "Code on the Go and AndroidIDE\n\nCode on the Go is the successor to AndroidIDE, a popular mobile IDE that was archived in 2024. Code on the Go is actively maintained and updated weekly by App Dev for All.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/149946481?v=4",
+  "descriptionZh": "Code on the Go是一款集成开发环境（IDE），让您无需笔记本电脑，也无需联网，即可在Android手机上构建Android应用程序。Code on the Go是App Dev for All的一个项目。"
+}

@@ -1,0 +1,24 @@
+{
+  "fullName": "Anuken/Mindustry",
+  "fetchedAt": "2026-12-20T18:13:49.660Z",
+  "topics": [
+    "android",
+    "desktop",
+    "game",
+    "java",
+    "mindustry",
+    "mobile-game",
+    "multiplatform",
+    "rts",
+    "sandbox-game",
+    "tower-defense"
+  ],
+  "openIssues": 107,
+  "homepage": "https://mindustrygame.github.io",
+  "license": "GPL-3.0",
+  "createdAt": "2017-04-30T01:24:29Z",
+  "pushedAt": "2026-11-18T20:23:09Z",
+  "readmeExcerpt": "The automation tower defense RTS, written in Java.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10100000?v=4",
+  "descriptionZh": "自动化塔防RTS游戏"
+}

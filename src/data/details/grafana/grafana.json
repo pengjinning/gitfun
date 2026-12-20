@@ -24,5 +24,6 @@
   "createdAt": "2013-12-11T15:59:56Z",
   "pushedAt": "2026-12-20T05:50:38Z",
   "readmeExcerpt": "The open-source platform for monitoring and observability\n\nGrafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data-driven culture:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/7195757?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7195757?v=4",
+  "descriptionZh": "开放且可组合的可观测性与数据可视化平台。可视化来自Prometheus、Loki、Elasticsearch、InfluxDB、Postgres等多个来源的指标、日志和跟踪。"
 }

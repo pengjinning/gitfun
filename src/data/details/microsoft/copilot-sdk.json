@@ -1,0 +1,13 @@
+{
+  "fullName": "microsoft/copilot-sdk",
+  "fetchedAt": "2026-12-20T18:14:16.859Z",
+  "topics": [],
+  "openIssues": 187,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-01-14T00:23:22Z",
+  "pushedAt": "2026-12-18T16:43:06Z",
+  "readmeExcerpt": "GitHub Copilot SDK is becoming Microsoft Copilot SDK, the programmable interface for the Microsoft Copilot harness, the shared agent foundation used across Microsoft and GitHub products. The SDK repository will move to the Microsoft organization as part of a phased transition. Existing package names, namespaces, and some documentation may continue to reference GitHub Copilot SDK during the transition. No immediate changes are required for existing users. Learn more about the transition. Support for the Copilot SDK remains the same. For more information: SUPPORT.md\n\nAgents for every app.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "用于将 GitHub Copilot Agent 集成到应用程序和服务中的多平台 SDK"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "cline/cline",
+  "fetchedAt": "2026-12-20T18:13:30.153Z",
+  "topics": [],
+  "openIssues": 1923,
+  "homepage": "https://cline.bot",
+  "license": "Apache-2.0",
+  "createdAt": "2024-07-06T07:28:10Z",
+  "pushedAt": "2026-12-18T12:41:03Z",
+  "readmeExcerpt": "Product Description Location CHANGELOG SDK Node.js programmatic agent API and extension exports. sdk/ CHANGELOG.md CLI Terminal UI, headless mode, shell commands, and CLI-specific flows. apps/cli/ CHANGELOG.md VS Code Extension The Marketplace extension and extension host integration. apps/vscode/ CHANGELOG.md Desktop App Native macOS and Windows app (Tauri shell, Bun sidecar, Next.js UI). apps/examples/desktop-app/ CHANGELOG.md JetBrains Plugin JetBrains-hosted client that talks to the shared agent core. Currently we are not open-sourcing JetBrains plugins - Docs site Public documentation pages. docs/ -\n\nEdits Code Across Your Project",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/184127137?v=4",
+  "descriptionZh": "作为 SDK、IDE 扩展或 CLI 助手的自主编码代理。"
+}

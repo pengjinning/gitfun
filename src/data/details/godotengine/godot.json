@@ -16,5 +16,6 @@
   "createdAt": "2014-01-04T16:05:36Z",
   "pushedAt": "2026-12-18T21:57:18Z",
   "readmeExcerpt": "2D and 3D cross-platform game engine\n\nGodot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface. It provides a comprehensive set of common tools, so that users can focus on making games without having to reinvent the wheel. Games can be exported with one click to a number of platforms, including the major desktop platforms (Linux, macOS, Windows), mobile platforms (Android, iOS), as well as Web-based platforms and consoles.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4",
+  "descriptionZh": "Godot引擎 – 多平台2D和3D游戏引擎"
 }

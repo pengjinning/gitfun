@@ -1,0 +1,13 @@
+{
+  "fullName": "google-research/harness2",
+  "fetchedAt": "2026-12-20T18:13:27.047Z",
+  "topics": [],
+  "openIssues": 231,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-06T21:48:11Z",
+  "pushedAt": "2026-11-02T02:17:27Z",
+  "readmeExcerpt": "Recursive Agent Harnessing for an Open World\n\nA harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/43830688?v=4",
+  "descriptionZh": null
+}

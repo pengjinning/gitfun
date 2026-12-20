@@ -1,0 +1,13 @@
+{
+  "fullName": "mistralai/mistral-vibe",
+  "fetchedAt": "2026-12-20T18:13:37.031Z",
+  "topics": [],
+  "openIssues": 433,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2025-12-08T18:56:59Z",
+  "pushedAt": "2026-12-18T17:12:53Z",
+  "readmeExcerpt": "Mistral Vibe is an open-source coding agent for your terminal. Describe what you want, and it reads your code, edits files and runs commands, asking before it does anything risky.\n\nRead the documentation to learn more.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/132372032?v=4",
+  "descriptionZh": "Mistral 的最小 CLI 编码代理"
+}

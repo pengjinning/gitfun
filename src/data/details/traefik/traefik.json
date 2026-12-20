@@ -23,5 +23,6 @@
   "createdAt": "2015-09-13T19:04:02Z",
   "pushedAt": "2026-12-18T15:16:07Z",
   "readmeExcerpt": "Traefik (pronounced traffic) is a modern HTTP reverse proxy and load balancer that makes deploying microservices easy. Traefik integrates with your existing infrastructure components (Docker, Swarm mode, Kubernetes, Consul, Etcd, Rancher v2, Amazon ECS, ...) and configures itself automatically and dynamically. Pointing Traefik at your orchestrator should be the only configuration step you need.\n\n:warning: When migrating to a new major version of Traefik, please refer to the migration guide to ensure a smooth transition and to be aware of any breaking changes.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/14280338?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14280338?v=4",
+  "descriptionZh": "云原生应用程序代理"
 }

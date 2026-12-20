@@ -1,0 +1,13 @@
+{
+  "fullName": "dnshe/DNSHE-FreeDomains",
+  "fetchedAt": "2026-12-20T18:14:07.949Z",
+  "topics": [],
+  "openIssues": 18,
+  "homepage": "https://www.dnshe.com/",
+  "license": "MIT",
+  "createdAt": "2026-04-26T10:27:09Z",
+  "pushedAt": "2026-11-02T08:10:49Z",
+  "readmeExcerpt": "DNSHE is a non-profit domain distribution platform driven by a Singapore youth team. We aim to lower the barrier to creating content on the internet by providing free, accessible domain infrastructure for developers, students, and open-source enthusiasts worldwide.\n\nThe basic domain service is free forever, with no credit card or payment information required and no forced advertising on your domain or website. Use it for a personal blog, portfolio, open-source project, API endpoint, or automation service.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/234883652?v=4",
+  "descriptionZh": "🌐 DNSHE — 为开发者提供免费子域名，配备任播 DNS、REST API，并在到期前 180 天内免费续期。可用后缀：us.ci、cc.cd、de5.net、ccwu.cc。"
+}

@@ -1,0 +1,20 @@
+{
+  "fullName": "SnailSploit/Claude-Red",
+  "fetchedAt": "2026-12-20T18:13:27.468Z",
+  "topics": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills"
+  ],
+  "openIssues": 50,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-03-04T05:52:35Z",
+  "pushedAt": "2026-11-17T14:13:12Z",
+  "readmeExcerpt": "claude-red is a curated library of offensive security skills for the Claude Skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse.\n\nDrop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on demand based on conversational triggers — you don't pay context for skills you aren't using.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/95986478?v=4",
+  "descriptionZh": "claude-red 是一个专为 Claude 技能系统设计的进攻性安全技能库。每项技能都是一个结构化的 SKILL.md 文件，为 Claude 提供针对特定攻击面的专家级方法——从 SQLi 到 shellcode，从 EDR 规避到漏洞利用开发。"
+}

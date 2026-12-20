@@ -1,0 +1,20 @@
+{
+  "fullName": "adobe/react-spectrum",
+  "fetchedAt": "2026-12-20T18:13:32.163Z",
+  "topics": [
+    "accessibility",
+    "design-systems",
+    "react",
+    "react-components",
+    "ui-components",
+    "wai-aria"
+  ],
+  "openIssues": 681,
+  "homepage": "https://react-spectrum.adobe.com",
+  "license": "Apache-2.0",
+  "createdAt": "2019-09-13T23:32:51Z",
+  "pushedAt": "2026-12-20T08:50:40Z",
+  "readmeExcerpt": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.\n\nA React implementation of Spectrum, Adobe’s design system. Spectrum provides adaptive, accessible, and cohesive experiences for all Adobe applications.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/476009?v=4",
+  "descriptionZh": "一系列库和工具，可帮助您构建自适应、可访问且强大的用户体验。"
+}

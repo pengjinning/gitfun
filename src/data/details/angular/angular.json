@@ -1,0 +1,21 @@
+{
+  "fullName": "angular/angular",
+  "fetchedAt": "2026-12-20T18:13:29.653Z",
+  "topics": [
+    "angular",
+    "javascript",
+    "pwa",
+    "typescript",
+    "web",
+    "web-framework",
+    "web-performance"
+  ],
+  "openIssues": 772,
+  "homepage": "https://angular.dev",
+  "license": "MIT",
+  "createdAt": "2014-09-18T16:12:01Z",
+  "pushedAt": "2026-12-19T01:33:54Z",
+  "readmeExcerpt": "Angular - The modern web developer's platform\n\nGet started with Angular, learn the fundamentals and explore advanced topics on our documentation website.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/139426?v=4",
+  "descriptionZh": "充满信心地交付 Web 应用程序 🚀"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "yuliskov/SmartTube",
+  "fetchedAt": "2026-12-20T18:13:47.699Z",
+  "topics": [
+    "android",
+    "android-tv",
+    "android-tv-box",
+    "java",
+    "kotlin",
+    "retrofit2",
+    "rxjava-android"
+  ],
+  "openIssues": 902,
+  "homepage": "https://smarttubeapp.github.io",
+  "license": "MIT",
+  "createdAt": "2020-07-28T12:53:52Z",
+  "pushedAt": "2026-12-20T17:16:47Z",
+  "readmeExcerpt": "My development environment was infected by unknown malicious software, as a result of which a few builds may have been affected. Once the issue was detected, I secured everything with a full disk wipe, restored a clean setup, and now all builds are scanned with VirusTotal. The F-Droid version will also be verified before release.\n\nPublic keys may have been compromised, which is why I am sharing this issue. You can download the new version and the new public key below, and instructions for restoring backups are provided.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5897464?v=4",
+  "descriptionZh": "在安卓电视上按照自己的规则浏览媒体内容"
+}

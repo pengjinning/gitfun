@@ -1,0 +1,21 @@
+{
+  "fullName": "getopenpost/openpost",
+  "fetchedAt": "2026-12-20T18:14:11.550Z",
+  "topics": [
+    "automation",
+    "content-creation",
+    "golang",
+    "mcp-server",
+    "self-hosted",
+    "social-media-scheduler",
+    "svelte"
+  ],
+  "openIssues": 5,
+  "homepage": "https://openpo.st",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-03-21T11:12:13Z",
+  "pushedAt": "2026-12-20T14:51:37Z",
+  "readmeExcerpt": "Open-source social media scheduling with built-in image and video editors\n\nEdit images and video",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/316708436?v=4",
+  "descriptionZh": "创建、调整、安排和跟踪社交媒体帖子。开源、托管或自托管。"
+}

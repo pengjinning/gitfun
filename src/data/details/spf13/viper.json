@@ -8,5 +8,6 @@
   "createdAt": "2014-04-02T14:33:33Z",
   "pushedAt": "2026-12-12T16:32:12Z",
   "readmeExcerpt": "\"github.com/spf13/viper\"\n\nfunc main() { viper.SetDefault(\"log.level\", \"info\") // weakest layer viper.SetConfigName(\"config\") // config.{yaml,json,toml,…} viper.SetEnvPrefix(\"app\") // APPLOGLEVEL viper.SetEnvKeyReplacer(strings.NewReplacer(\".\", \"\")) = viper.ReadInConfig() // a missing file is not fatal fmt.Println(viper.GetString(\"log.level\"))",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/173412?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173412?v=4",
+  "descriptionZh": "使用 fangs 进行配置"
 }

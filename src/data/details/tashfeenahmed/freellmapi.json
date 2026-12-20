@@ -8,5 +8,6 @@
   "createdAt": "2026-04-21T13:38:59Z",
   "pushedAt": "2026-12-19T23:22:55Z",
   "readmeExcerpt": "Guides: Install & deploy · API reference · Clients & coding agents · Prompt compression · Architecture & internals · Documentation index · Contributor guide\n\nEvery serious AI lab now offers a free tier, a few million tokens a month, a few thousand requests a day. On its own each tier is a toy. Stacked together, they add up to roughly 10.1 billion tokens per month of working inference capacity, across 736 model families / 1,313 provider endpoints from small-and-fast to reasonably capable.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/9307356?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9307356?v=4",
+  "descriptionZh": "每月 101 亿个代币。 87 个免费的法学硕士提供商。 1,313 个免费模型端点。所有这些都位于一个 /v1 端点以及任何自定义 OpenAI 兼容端点之后。智能路由、自动故障转移、加密密钥。仅个人实验。"
 }

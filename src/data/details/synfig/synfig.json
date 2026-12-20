@@ -1,0 +1,22 @@
+{
+  "fullName": "synfig/synfig",
+  "fetchedAt": "2026-12-20T18:13:55.586Z",
+  "topics": [
+    "2d",
+    "animation",
+    "c-plus-plus",
+    "gtkmm",
+    "hacktoberfest",
+    "synfig",
+    "vector",
+    "vector-graphics"
+  ],
+  "openIssues": 739,
+  "homepage": "https://synfig.org",
+  "license": "GPL-3.0",
+  "createdAt": "2011-05-02T16:04:01Z",
+  "pushedAt": "2026-12-19T18:15:00Z",
+  "readmeExcerpt": "Synfig Studio is a free and open-source 2D animation software, designed as powerful industrial-strength solution for creating film-quality animation using a vector and bitmap artwork. It eliminates the need to create animation frame-by frame, allowing you to produce 2D animation of a higher quality with fewer people and resources. Synfig Studio is available for Windows, Linux and\n\nThis project exists thanks to all the people who contribute. [Contribute].",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/750922?v=4",
+  "descriptionZh": "这是Synfig Studio动画软件的官方源代码仓库"
+}

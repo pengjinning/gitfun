@@ -1,0 +1,13 @@
+{
+  "fullName": "PrimeIntellect-ai/prime-agent",
+  "fetchedAt": "2026-12-20T18:13:38.422Z",
+  "topics": [],
+  "openIssues": 128,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-05-08T01:42:41Z",
+  "pushedAt": "2026-12-20T18:07:39Z",
+  "readmeExcerpt": "Prime Agent is an open-source coding and research agent for general and long-running work. It is designed around two core abstractions:\n\nThe Recursive Language Model (RLM) treats context as variables (prompt-as-a-variable) and tools like recursive subagents as function calls (programmatic tool /sub-agent calling) inside a persistent REPL. The Continual Harness stores supplemental prompts, memories, skill descriptions, and reusable subagent specifications as durable state that Prime Agent can refine through small, evidence-backed updates, local to the session by default.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/148051844?v=4",
+  "descriptionZh": "一种用于编码工作流程和长时间运行的自主任务的自我改进型RLM代理。"
+}

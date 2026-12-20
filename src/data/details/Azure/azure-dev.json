@@ -1,0 +1,20 @@
+{
+  "fullName": "Azure/azure-dev",
+  "fetchedAt": "2026-12-20T18:13:45.726Z",
+  "topics": [
+    "agents",
+    "ai",
+    "azure",
+    "cli",
+    "deployments",
+    "microsoft"
+  ],
+  "openIssues": 712,
+  "homepage": "https://aka.ms/azd",
+  "license": "MIT",
+  "createdAt": "2022-07-05T20:47:01Z",
+  "pushedAt": "2026-12-20T02:37:47Z",
+  "readmeExcerpt": "From code to cloud in minutes. A developer-centric CLI to build, deploy, and operate Azure applications.\n\n⚡ Get productive fast — Streamlined workflows to go from code to cloud in minutes 🏗️ Azure recommended practices built-in — Opinionated templates that follow Azure development standards 🧠 Learn as you build — Understand core Azure constructs through hands-on experience",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6844498?v=4",
+  "descriptionZh": "用于处理 Azure 资源以构建和部署 AI 应用程序的开发者 CLI。命令映射到关键工作流阶段：编码、构建、部署和监控。"
+}

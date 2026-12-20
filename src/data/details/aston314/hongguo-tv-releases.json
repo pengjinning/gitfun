@@ -1,0 +1,13 @@
+{
+  "fullName": "aston314/hongguo-tv-releases",
+  "fetchedAt": "2026-12-20T18:13:35.048Z",
+  "topics": [],
+  "openIssues": 23,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-10-07T13:47:09Z",
+  "pushedAt": "2026-12-20T08:37:05Z",
+  "readmeExcerpt": "此仓库提供各平台安装包、版本说明和校验文件。\n\nAndroid TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电视在同一局域网时，可以重复发送剧名。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2224932?v=4",
+  "descriptionZh": null
+}

@@ -1,0 +1,33 @@
+{
+  "fullName": "ClickHouse/ClickBench",
+  "fetchedAt": "2026-12-20T18:14:13.951Z",
+  "topics": [
+    "analytics",
+    "aws",
+    "benchmark",
+    "big-data",
+    "bigquery",
+    "chdb",
+    "clickhouse",
+    "databases",
+    "datafusion",
+    "datalake",
+    "doris",
+    "duckdb",
+    "iceberg",
+    "lakehouse",
+    "olap",
+    "parquet",
+    "rust",
+    "snowflake",
+    "sql"
+  ],
+  "openIssues": 49,
+  "homepage": "https://benchmark.clickhouse.com/",
+  "license": null,
+  "createdAt": "2022-07-11T20:36:51Z",
+  "pushedAt": "2026-12-20T11:03:09Z",
+  "readmeExcerpt": "https://benchmark.clickhouse.com/\n\nDiscussion on Hackernews: https://news.ycombinator.com/item?id=32084571",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4",
+  "descriptionZh": "ClickBench：分析型数据库的基准测试"
+}

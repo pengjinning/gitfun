@@ -1,0 +1,13 @@
+{
+  "fullName": "juewuy/ShellCrash",
+  "fetchedAt": "2026-12-20T18:13:58.886Z",
+  "topics": [],
+  "openIssues": 60,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2020-07-08T10:55:21Z",
+  "pushedAt": "2026-12-20T18:10:59Z",
+  "readmeExcerpt": ":rocket: Core Features\n\nMulti-Kernel Support: Easily manage and switch between mihomo and sing-box kernels directly within the Shell environment. Flexible Configuration Management: Supports online import of subscription links and configuration files to simplify the setup process. Automated Tasks: Configure scheduled tasks for automatic updates of configuration files and rules. Graphical Dashboard: Support for online installation and use of local Web Dashboards to intuitively manage built-in rules and traffic. Multiple Operation Modes: Supports switching between various traffic forwarding modes, including Router mode and Local mode. One-Click Maintenance: Built-in online update functionality…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/61367819?v=4",
+  "descriptionZh": "在 Shell 中以客户端身份运行 sing-box/mihomo"
+}

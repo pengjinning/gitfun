@@ -1,0 +1,20 @@
+{
+  "fullName": "apache/nullaway",
+  "fetchedAt": "2026-12-20T18:13:50.504Z",
+  "topics": [
+    "android",
+    "java",
+    "nullability",
+    "nullability-analysis",
+    "static-analysis",
+    "static-code-analysis"
+  ],
+  "openIssues": 228,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2017-09-01T17:35:57Z",
+  "pushedAt": "2026-12-20T17:43:51Z",
+  "readmeExcerpt": "Apache NullAway (Incubating): Fast Annotation-Based Null Checking for Java\n\nApache NullAway (Incubating) is a tool to help eliminate NullPointerExceptions (NPEs) in your Java code. To use NullAway, first add @Nullable annotations in your code wherever a field, method parameter, or return value may be null. Given these annotations, NullAway performs a series of type-based, local checks to ensure that any pointer that gets dereferenced in your code cannot be null. NullAway is similar to the type-based nullability checking in the Kotlin and Swift languages, and the Checker Framework and Eradicate null checkers for Java.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "一款工具，可帮助您在 Java 代码中消除空指针异常 (NPE)，且构建时间开销较低"
+}

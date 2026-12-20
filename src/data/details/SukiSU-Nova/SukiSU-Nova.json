@@ -1,0 +1,13 @@
+{
+  "fullName": "SukiSU-Nova/SukiSU-Nova",
+  "fetchedAt": "2026-12-20T18:14:03.741Z",
+  "topics": [],
+  "openIssues": 35,
+  "homepage": "https://SukiSU.org",
+  "license": "GPL-3.0",
+  "createdAt": "2025-03-29T12:56:40Z",
+  "pushedAt": "2026-12-19T08:48:13Z",
+  "readmeExcerpt": "A kernel-based root solution for Android, evolved from tiann/KernelSU with some interesting changes added.\n\nKernel-based su and permission management. App Profile: keep root access in a cage. KPM support. Built-in Zygisk (NyaZygisk) — no separate Zygisk module needed; running status is shown right on the home screen. Theme Store: browse, install and submit themes, with multi-source mirrors, author authorization and review. Kernel Extension Center: CPU/vvar spoofing, AVC log spoofing, version spoofing, SUSFS and mount view hiding — all in one place. Built-in SUSFS management tools with one-tap root hiding configuration. Dual UI: Miuix / Material 3 Expressive; supports Miuix splash screen,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/212476600?v=4",
+  "descriptionZh": "基于内核的安卓 Root 解决方案和 KPM"
+}

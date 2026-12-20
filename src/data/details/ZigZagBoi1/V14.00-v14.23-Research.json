@@ -1,0 +1,18 @@
+{
+  "fullName": "ZigZagBoi1/V14.00-v14.23-Research",
+  "fetchedAt": "2026-12-20T18:13:28.453Z",
+  "topics": [
+    "ps5",
+    "ps5-homebrew",
+    "ps5-jailbreak",
+    "ps5-tools"
+  ],
+  "openIssues": 11,
+  "homepage": "http://paypal.me/salwanstudios",
+  "license": null,
+  "createdAt": "2026-10-16T00:46:59Z",
+  "pushedAt": "2026-12-19T17:09:37Z",
+  "readmeExcerpt": "New here? Start with the proof-of-concept writeups in POCs/ and the retail 14.00 kernel R/W result. Older POCs describe earlier stages and retain their original evidence grades.\n\nWhat is in this drop",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66926735?v=4",
+  "descriptionZh": "开源PS5 14.00 Kernal R/W V14.00-14.23越狱研究。内核读/写已完成。克隆它并构建您自己的。"
+}

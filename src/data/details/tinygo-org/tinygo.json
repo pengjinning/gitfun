@@ -28,5 +28,6 @@
   "createdAt": "2018-06-07T16:39:19Z",
   "pushedAt": "2026-12-20T04:53:30Z",
   "readmeExcerpt": "TinyGo is a Go compiler intended for use in small places such as microcontrollers, WebAssembly (wasm/wasi), and command-line tools.\n\nIt reuses libraries used by the Go language tools alongside LLVM to provide an alternative way to compile programs written in the Go programming language.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/45223613?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45223613?v=4",
+  "descriptionZh": "适用于小环境的 Go 编译器。微控制器、WebAssembly (WASM/WASI) 和命令行工具。基于 LLVM。"
 }

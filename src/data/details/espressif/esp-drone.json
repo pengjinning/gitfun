@@ -1,0 +1,17 @@
+{
+  "fullName": "espressif/esp-drone",
+  "fetchedAt": "2026-12-20T18:14:13.428Z",
+  "topics": [
+    "drone",
+    "esp32",
+    "quadcopter"
+  ],
+  "openIssues": 36,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2020-06-22T07:14:49Z",
+  "pushedAt": "2026-10-26T04:02:16Z",
+  "readmeExcerpt": "ESP-Drone is an open-source drone solution for Espressif SoCs. The flight hardware can be controlled by a mobile app or gamepad over Wi-Fi. ESP-Drone has simple hardware and an extensible architecture, making it suitable for STEAM education and prototyping. The flight-control core is derived from the Crazyflie open-source project and is licensed under GPL-3.0.\n\nSupported ESP-IDF branches are release/v5.5 and release/v6.1 only. ESP32-S31 requires the 6.1 preview target. ESP32-P4 currently uses a no-radio diagnostic profile, and P4/S31 flight hardware still requires board-specific pin maps and validation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9460735?v=4",
+  "descriptionZh": "适用于 ESP32 和 ESP32-S 系列 SoC 的迷你无人机/四轴飞行器固件。"
+}

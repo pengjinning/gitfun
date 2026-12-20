@@ -15,5 +15,6 @@
   "createdAt": "2016-09-09T05:24:56Z",
   "pushedAt": "2026-12-13T06:57:00Z",
   "readmeExcerpt": "When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead.\n\nThe library provides a C and C++ interface for all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through meshoptimizer.js.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1106629?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1106629?v=4",
+  "descriptionZh": "网格优化库，可使网格更小，渲染速度更快"
 }

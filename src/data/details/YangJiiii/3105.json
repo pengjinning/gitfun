@@ -1,0 +1,21 @@
+{
+  "fullName": "YangJiiii/3105",
+  "fetchedAt": "2026-12-20T18:14:00.817Z",
+  "topics": [
+    "app-data",
+    "file-manager",
+    "gplv3",
+    "ios",
+    "mobilehousearrest",
+    "swift",
+    "swiftui"
+  ],
+  "openIssues": 105,
+  "homepage": "https://x.com/duongduong0908",
+  "license": "GPL-3.0",
+  "createdAt": "2026-08-14T02:51:55Z",
+  "pushedAt": "2026-09-14T06:54:05Z",
+  "readmeExcerpt": "3105 is research software for personal device management. Keep a backup and use it only on devices and data you own. Simulator screenshots demonstrate UI only; they do not verify device-level access.\n\nA new content marketplace — discover patches, wallpapers, dialer themes, and 3105 features from For You, New, or individual sources, with clear download progress and installation results. A simpler Installed library — manage every downloaded item in one place, with its name, icon, and content type. Update indicators appear when a newer package is available. More flexible patches — one patch can target multiple apps and App Groups, find the matching data on each device, and apply the portions…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66435047?v=4",
+  "descriptionZh": "原生 iOS 应用数据浏览器、便携式补丁管理器、有限清理工具和 PosterBoard 壁纸实验室。"
+}

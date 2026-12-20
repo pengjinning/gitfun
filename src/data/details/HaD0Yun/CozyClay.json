@@ -1,0 +1,33 @@
+{
+  "fullName": "HaD0Yun/CozyClay",
+  "fetchedAt": "2026-12-20T18:14:08.931Z",
+  "topics": [
+    "3d",
+    "3d-animation",
+    "ai",
+    "ai-video",
+    "animation",
+    "blender",
+    "camera-control",
+    "llm-agent",
+    "motion-generation",
+    "previs",
+    "previsualization",
+    "previz",
+    "python",
+    "react-three-fiber",
+    "storyboard",
+    "threejs",
+    "typescript",
+    "virtual-production",
+    "webgl"
+  ],
+  "openIssues": 9,
+  "homepage": "https://cozyclay.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-07-28T19:57:47Z",
+  "pushedAt": "2026-12-20T04:45:03Z",
+  "readmeExcerpt": "Block the shot in 3D, then generate it\n\nThis repository is the open source 3D Studio (block, pose, camera and cuts in the browser). CozyClay Desktop (the Mac app with the canvas, agent and AI video accounts) is a separate product and is not developed here. Desktop questions, bugs and Early Access: join the Discord.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/102889891?v=4",
+  "descriptionZh": "浏览器中的开源预演软件：搭建场景、摆放角色、设计镜头移动和剪辑，然后将相同的镜头导入 AI 视频模型。CozyClay Desktop（Mac 应用程序）是一个独立的产品：请在 Discord 上提问。"
+}

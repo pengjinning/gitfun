@@ -1,0 +1,23 @@
+{
+  "fullName": "mihonapp/mihon",
+  "fetchedAt": "2026-12-20T18:14:05.802Z",
+  "topics": [
+    "android",
+    "kotlin",
+    "manga",
+    "manga-downloader",
+    "manga-reader",
+    "mangadownloader",
+    "mangareader",
+    "tachiyomi",
+    "tachiyomi-alternative"
+  ],
+  "openIssues": 793,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2024-01-15T20:03:57Z",
+  "pushedAt": "2026-12-17T22:51:37Z",
+  "readmeExcerpt": "Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/156513628?v=4",
+  "descriptionZh": "适用于Android的免费开源漫画阅读器"
+}

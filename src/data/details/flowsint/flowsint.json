@@ -1,0 +1,18 @@
+{
+  "fullName": "flowsint/flowsint",
+  "fetchedAt": "2026-12-20T18:13:32.650Z",
+  "topics": [
+    "investigation",
+    "osint",
+    "python",
+    "recon"
+  ],
+  "openIssues": 75,
+  "homepage": "https://flowsint.io",
+  "license": "Apache-2.0",
+  "createdAt": "2025-01-31T15:10:41Z",
+  "pushedAt": "2026-12-12T22:02:21Z",
+  "readmeExcerpt": "Flowsint is an open-source OSINT graph exploration tool designed for ethical investigation, transparency, and verification.\n\nEthics: Please read ETHICS.md for responsible use guidelines.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182449807?v=4",
+  "descriptionZh": "一个用于可视化、灵活且可扩展的基于图形的调查的现代平台。适用于网络安全分析师和调查人员。"
+}

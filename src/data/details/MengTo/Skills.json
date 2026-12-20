@@ -8,5 +8,6 @@
   "createdAt": "2026-02-03T10:10:55Z",
   "pushedAt": "2026-12-20T06:07:18Z",
   "readmeExcerpt": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.\n\nSkills from the cover",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1065452?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1065452?v=4",
+  "descriptionZh": "面向使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能"
 }

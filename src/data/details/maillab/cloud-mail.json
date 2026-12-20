@@ -1,0 +1,19 @@
+{
+  "fullName": "maillab/cloud-mail",
+  "fetchedAt": "2026-12-20T18:13:33.595Z",
+  "topics": [
+    "cloudflare",
+    "cloudflare-email",
+    "cloudflare-workers",
+    "email",
+    "mail"
+  ],
+  "openIssues": 134,
+  "homepage": "https://docs.skymail.ink",
+  "license": "MIT",
+  "createdAt": "2025-04-24T11:36:56Z",
+  "pushedAt": "2026-12-10T04:42:06Z",
+  "readmeExcerpt": "只需要一个域名，就可以创建多个不同的邮箱，类似各大邮箱平台，本项目支持部署到 Cloudflare Workers ，降低服务器成本，搭建自己的邮箱服务\n\n💰 低成本使用： 可部署到 Cloudflare Workers 降低服务器成本",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/214576067?v=4",
+  "descriptionZh": null
+}

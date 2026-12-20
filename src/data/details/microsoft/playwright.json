@@ -24,5 +24,6 @@
   "createdAt": "2019-11-15T18:32:42Z",
   "pushedAt": "2026-12-20T05:18:38Z",
   "readmeExcerpt": "Documentation API reference\n\nPlaywright is a framework for web automation and testing. It drives Chromium, Firefox, and WebKit with a single API — in your tests, in your scripts, and as a tool for AI agents.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "Playwright 是一个用于 Web 测试和自动化的框架。它允许使用单个 API 测试 Chromium、Firefox 和 WebKit。"
 }

@@ -1,0 +1,21 @@
+{
+  "fullName": "gohugoio/hugo",
+  "fetchedAt": "2026-12-20T18:13:46.152Z",
+  "topics": [
+    "blog-engine",
+    "cms",
+    "content-management-system",
+    "documentation-tool",
+    "go",
+    "hugo",
+    "static-site-generator"
+  ],
+  "openIssues": 240,
+  "homepage": "https://gohugo.io",
+  "license": "Apache-2.0",
+  "createdAt": "2013-07-04T15:26:26Z",
+  "pushedAt": "2026-12-20T10:02:14Z",
+  "readmeExcerpt": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]: CONTRIBUTING.md [create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=featurerequest.md [details]: https://gohugo.io/host-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/ [features]: https://gohugo.io/about/features/ [forum]:…\n\nA fast and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/29385237?v=4",
+  "descriptionZh": "全球最快的网站构建框架。"
+}

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:13:00.217Z",
+  "fetchedAt": "2026-12-20T18:12:18.433Z",
   "period": "monthly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 39798,
-      "forks": 3661,
+      "totalStars": 39883,
+      "forks": 3665,
       "starsToday": 28307,
       "rank": 1
     },
@@ -25,23 +25,10 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 86013,
-      "forks": 7801,
+      "totalStars": 86115,
+      "forks": 7810,
       "starsToday": 15712,
       "rank": 2
-    },
-    {
-      "fullName": "HKUDS/CLI-Anything",
-      "owner": "HKUDS",
-      "name": "CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 74877,
-      "forks": 6871,
-      "starsToday": 14808,
-      "rank": 3
     },
     {
       "fullName": "p-e-w/heretic",
@@ -51,9 +38,22 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 48307,
-      "forks": 10578,
+      "totalStars": 48672,
+      "forks": 10694,
       "starsToday": 6031,
+      "rank": 3
+    },
+    {
+      "fullName": "HKUDS/CLI-Anything",
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 74947,
+      "forks": 6880,
+      "starsToday": 14808,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 210054,
-      "forks": 24579,
+      "totalStars": 210162,
+      "forks": 24590,
       "starsToday": 12795,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 18010,
-      "forks": 1368,
+      "totalStars": 18085,
+      "forks": 1374,
       "starsToday": 9770,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 77574,
-      "forks": 10083,
+      "totalStars": 77596,
+      "forks": 10086,
       "starsToday": 11171,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 26014,
-      "forks": 2497,
+      "totalStars": 26031,
+      "forks": 2500,
       "starsToday": 2332,
       "rank": 8
     },
@@ -116,10 +116,36 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 84747,
-      "forks": 7939,
+      "totalStars": 84772,
+      "forks": 7941,
       "starsToday": 5152,
       "rank": 9
+    },
+    {
+      "fullName": "openai/skills",
+      "owner": "openai",
+      "name": "skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 30551,
+      "forks": 2193,
+      "starsToday": 1779,
+      "rank": 10
+    },
+    {
+      "fullName": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "name": "sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 12000,
+      "forks": 2372,
+      "starsToday": 5327,
+      "rank": 11
     },
     {
       "fullName": "forcedotcom/sf-skills",
@@ -132,46 +158,7 @@
       "totalStars": 1782,
       "forks": 482,
       "starsToday": 620,
-      "rank": 10
-    },
-    {
-      "fullName": "ethanplusai/sellbird",
-      "owner": "ethanplusai",
-      "name": "sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 11965,
-      "forks": 2367,
-      "starsToday": 5327,
-      "rank": 11
-    },
-    {
-      "fullName": "openai/skills",
-      "owner": "openai",
-      "name": "skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 30528,
-      "forks": 2192,
-      "starsToday": 1779,
       "rank": 12
-    },
-    {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 165869,
-      "forks": 17379,
-      "starsToday": 14542,
-      "rank": 13
     },
     {
       "fullName": "NousResearch/hermes-agent",
@@ -181,23 +168,23 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 274712,
-      "forks": 62779,
+      "totalStars": 274808,
+      "forks": 62801,
       "starsToday": 11107,
-      "rank": 14
+      "rank": 13
     },
     {
-      "fullName": "blader/humanizer",
-      "owner": "blader",
-      "name": "humanizer",
-      "url": "https://github.com/blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 82677,
-      "forks": 6593,
-      "starsToday": 11605,
-      "rank": 15
+      "totalStars": 165992,
+      "forks": 17389,
+      "starsToday": 14542,
+      "rank": 14
     },
     {
       "fullName": "bradautomates/claude-video",
@@ -207,10 +194,10 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 23978,
-      "forks": 2659,
+      "totalStars": 24006,
+      "forks": 2661,
       "starsToday": 2720,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "ahujasid/mcp-for-blender",
@@ -220,10 +207,36 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 40219,
-      "forks": 3785,
+      "totalStars": 40276,
+      "forks": 3789,
       "starsToday": 5165,
+      "rank": 16
+    },
+    {
+      "fullName": "blader/humanizer",
+      "owner": "blader",
+      "name": "humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 82807,
+      "forks": 6604,
+      "starsToday": 11605,
       "rank": 17
+    },
+    {
+      "fullName": "ayghri/i-have-adhd",
+      "owner": "ayghri",
+      "name": "i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 67221,
+      "forks": 3974,
+      "starsToday": 5678,
+      "rank": 18
     },
     {
       "fullName": "yt-dlp/yt-dlp",
@@ -233,22 +246,9 @@
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 216935,
-      "forks": 19258,
+      "totalStars": 217029,
+      "forks": 19259,
       "starsToday": 8195,
-      "rank": 18
-    },
-    {
-      "fullName": "tradermonty/claude-trading-skills",
-      "owner": "tradermonty",
-      "name": "claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 11125,
-      "forks": 1624,
-      "starsToday": 3981,
       "rank": 19
     }
   ]

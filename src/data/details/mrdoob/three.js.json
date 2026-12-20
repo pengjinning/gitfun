@@ -21,5 +21,6 @@
   "createdAt": "2010-03-23T18:58:01Z",
   "pushedAt": "2026-12-20T03:32:10Z",
   "readmeExcerpt": "[![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url]\n\nJavaScript 3D library",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/97088?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97088?v=4",
+  "descriptionZh": "JavaScript 3D 库。"
 }
