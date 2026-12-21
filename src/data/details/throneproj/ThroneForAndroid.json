@@ -1,0 +1,25 @@
+{
+  "fullName": "throneproj/ThroneForAndroid",
+  "fetchedAt": "2026-12-21T12:18:07.580Z",
+  "topics": [
+    "android",
+    "anytls",
+    "mieru",
+    "nekobox",
+    "nekobox-for-android",
+    "proxy",
+    "reality",
+    "sing-box",
+    "vless",
+    "vpn",
+    "xhttp"
+  ],
+  "openIssues": 13,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-07-14T06:23:38Z",
+  "pushedAt": "2026-12-20T02:03:19Z",
+  "readmeExcerpt": "Throne for Android manages proxy profiles and subscriptions, routes traffic with rule-based routing profiles, and works either as a VPN or as a proxy-only service. It shares Throne desktop's core and data model, so profiles, share links, route profiles and .thrbackup backups move freely between the two. See the documentation for guides.\n\nAPKs for arm64-v8a, armeabi-v7a and x8664 are on GitHub Releases, with a SHA256SUMS file to verify them. Throne runs on Android 7.0 (API 24) or newer, including Android TV.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/220557208?v=4",
+  "descriptionZh": "Android 图形用户界面代理实用工具（由 sing-box 提供技术支持）"
+}

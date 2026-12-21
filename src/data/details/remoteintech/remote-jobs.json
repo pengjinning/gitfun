@@ -1,0 +1,23 @@
+{
+  "fullName": "remoteintech/remote-jobs",
+  "fetchedAt": "2026-12-21T12:17:18.910Z",
+  "topics": [
+    "distributed-companies",
+    "hacktoberfest",
+    "jobs-search",
+    "jobsearch",
+    "jobseeker",
+    "remote",
+    "remote-companies",
+    "remote-job",
+    "remote-work"
+  ],
+  "openIssues": 19,
+  "homepage": "https://remoteintech.company/?utm_campaign=GitHub+bio&utm_source=github&utm_medium=bio&utm_content=textlink",
+  "license": null,
+  "createdAt": "2015-10-13T03:49:25Z",
+  "pushedAt": "2026-12-18T10:13:17Z",
+  "readmeExcerpt": "remoteintech.company — A community-maintained directory of remote-friendly tech companies.\n\nThis repository is the source code for the site. To browse the directory, visit remoteintech.company.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31714327?v=4",
+  "descriptionZh": "Remoteintech.company 的来源 — 社区维护的远程友好科技公司目录"
+}

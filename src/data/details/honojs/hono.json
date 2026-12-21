@@ -1,0 +1,23 @@
+{
+  "fullName": "honojs/hono",
+  "fetchedAt": "2026-12-21T12:18:01.598Z",
+  "topics": [
+    "aws-lambda",
+    "bun",
+    "cloudflare",
+    "cloudflare-workers",
+    "deno",
+    "npm",
+    "router",
+    "typescript",
+    "web-framework"
+  ],
+  "openIssues": 408,
+  "homepage": "https://hono.dev",
+  "license": "MIT",
+  "createdAt": "2021-12-14T20:05:30Z",
+  "pushedAt": "2026-12-21T06:54:48Z",
+  "readmeExcerpt": "Hono - means flame🔥 in Japanese - is a small, simple, and ultrafast web framework built on Web Standards. It works on any JavaScript runtime: Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, AWS Lambda, Lambda@Edge, and Node.js.\n\nFast, but not only fast.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98495527?v=4",
+  "descriptionZh": "基于 Web 标准构建的 Web 框架"
+}

@@ -1,15 +1,16 @@
 {
   "fullName": "ReChronoRain/HyperCeiler",
-  "fetchedAt": "2026-12-20T06:20:13.276Z",
+  "fetchedAt": "2026-12-21T12:18:04.822Z",
   "topics": [
     "xposed",
     "xposed-module"
   ],
-  "openIssues": 251,
+  "openIssues": 306,
   "homepage": "https://hyperceiler.sevtinge.com",
   "license": "AGPL-3.0",
   "createdAt": "2023-10-27T17:17:42Z",
-  "pushedAt": "2026-12-20T06:11:09Z",
+  "pushedAt": "2026-12-20T14:11:44Z",
   "readmeExcerpt": "请在 LSPosed 中启用 HyperCeiler，然后在 HyperCeiler 应用内启用对应的功能，重启作用域（需要 Root 权限）。\n\n本模块 不支持 修改较多的第三方 Xiaomi HyperOS ROM、修改较多的系统软件，以及部分国际 Xiaomi HyperOS ROM。",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/132638304?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/132638304?v=4",
+  "descriptionZh": "HyperOS 增强模块 - 让 HyperOS 再次伟大！"
 }

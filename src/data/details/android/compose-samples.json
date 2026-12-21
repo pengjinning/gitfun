@@ -1,0 +1,17 @@
+{
+  "fullName": "android/compose-samples",
+  "fetchedAt": "2026-12-21T12:17:51.697Z",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "sample"
+  ],
+  "openIssues": 15,
+  "homepage": "https://developer.android.com/jetpack/compose",
+  "license": "Apache-2.0",
+  "createdAt": "2019-09-27T09:51:19Z",
+  "pushedAt": "2026-12-21T07:08:18Z",
+  "readmeExcerpt": "This repository contains a set of individual Android Studio projects to help you learn about Compose in Android. Each sample demonstrates different use cases, complexity levels and APIs.\n\nFor more information, please read the documentation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32689599?v=4",
+  "descriptionZh": "官方 Jetpack Compose 示例。"
+}

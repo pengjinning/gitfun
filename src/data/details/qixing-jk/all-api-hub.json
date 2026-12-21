@@ -1,0 +1,30 @@
+{
+  "fullName": "qixing-jk/all-api-hub",
+  "fetchedAt": "2026-12-21T12:17:13.842Z",
+  "topics": [
+    "ai",
+    "cc-switch",
+    "chatgpt",
+    "chatgpt-api",
+    "cherrystudio",
+    "claude",
+    "claude-code",
+    "cliproxyapi",
+    "codex",
+    "new-api",
+    "newapi",
+    "one-api",
+    "openai",
+    "openrouter",
+    "sub2api",
+    "voapi"
+  ],
+  "openIssues": 112,
+  "homepage": "https://all-api-hub.qixing1217.top/",
+  "license": "AGPL-3.0",
+  "createdAt": "2025-09-08T15:51:38Z",
+  "pushedAt": "2026-12-21T12:08:06Z",
+  "readmeExcerpt": "In simple terms: AI relay sites are like a marketplace for AI credits, giving you low-cost or even free access to models such as ChatGPT, Claude, and GPT Image.\n\nBut once you have multiple accounts, management quickly becomes painful:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/125447674?v=4",
+  "descriptionZh": null
+}

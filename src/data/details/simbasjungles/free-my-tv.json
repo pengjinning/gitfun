@@ -1,0 +1,25 @@
+{
+  "fullName": "simbasjungles/free-my-tv",
+  "fetchedAt": "2026-12-21T12:17:30.430Z",
+  "topics": [
+    "android-tv",
+    "claude-code",
+    "google-tv",
+    "home-screen",
+    "launcher",
+    "no-ads",
+    "open-source",
+    "samsung-tizen",
+    "tizen",
+    "tmdb",
+    "webos"
+  ],
+  "openIssues": 140,
+  "homepage": "https://freemytv.io",
+  "license": "MIT",
+  "createdAt": "2026-10-19T19:29:01Z",
+  "pushedAt": "2026-12-07T10:02:10Z",
+  "readmeExcerpt": "No ads. No sponsored rows, banners or autoplaying promos. Not one. Your apps, front and center. The streaming apps you actually use, on a glass shelf. Pick them and their order right on the TV, or (on Google TV and Android TV) let the one you opened last come first. There the shelf can also hold Live TV or an HDMI input (a console, a cable box): Free My TV → Shelf lists the TV's inputs after the apps, off until you pick one. Trending, not sponsored. Three fresh picks every hour (up to six, in Home Settings) from what's trending this week and the latest releases, only from apps you already have, and from the services you choose. The focused one opens wide and the others show their posters.…\n\nMe…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/192837953?v=4",
+  "descriptionZh": "适用于 Google TV、LG webOS 和 Samsung Tizen 的快速、无广告主屏幕。一键撤消。"
+}

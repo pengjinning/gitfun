@@ -1,0 +1,20 @@
+{
+  "fullName": "whovian64/pocket-native",
+  "fetchedAt": "2026-12-21T12:18:03.302Z",
+  "topics": [
+    "gaming",
+    "handheld-devices",
+    "linux",
+    "r36s",
+    "r36s-clone",
+    "recompiler"
+  ],
+  "openIssues": 19,
+  "homepage": "https://ko-fi.com/whovian64",
+  "license": null,
+  "createdAt": "2026-10-16T02:40:20Z",
+  "pushedAt": "2026-12-19T13:34:07Z",
+  "readmeExcerpt": "Nintendo 3DS games on cheap handhelds and Android, rebuilt for them instead of emulated.\n\nStart here to play · Which games work · Handhelds · Systems ·",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/86082882?v=4",
+  "descriptionZh": "为 R36S 和其他 Linux 手持设备重新编译的任天堂 3DS 游戏。扎库罗的叉子。"
+}

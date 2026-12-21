@@ -1,6 +1,6 @@
 {
   "fullName": "is-a-dev/register",
-  "fetchedAt": "2026-12-20T06:18:40.571Z",
+  "fetchedAt": "2026-12-21T12:17:18.469Z",
   "topics": [
     "cloudflare",
     "dev",
@@ -18,12 +18,12 @@
     "vercel",
     "website"
   ],
-  "openIssues": 519,
+  "openIssues": 389,
   "homepage": "https://is-a.dev",
   "license": "MIT",
   "createdAt": "2020-10-04T20:05:28Z",
-  "pushedAt": "2026-12-20T00:24:42Z",
+  "pushedAt": "2026-12-21T12:03:38Z",
   "readmeExcerpt": "Please join our Discord server for announcements, service updates, and downtime notifications regarding the service.\n\nOnly critical announcements are posted on GitHub, everything else is posted on our Discord server.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72358814?v=4",
-  "descriptionZh": "获取您专属的靓丽“.is-a.dev”子域名。"
+  "descriptionZh": "获取您自己的可爱的“.is-a.dev”子域。"
 }

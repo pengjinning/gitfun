@@ -1,0 +1,18 @@
+{
+  "fullName": "ClassicOldSong/Apollo",
+  "fetchedAt": "2026-12-21T12:17:36.158Z",
+  "topics": [
+    "gaming",
+    "remote-control",
+    "remote-desktop",
+    "streaming"
+  ],
+  "openIssues": 363,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2024-07-29T13:51:23Z",
+  "pushedAt": "2026-05-21T10:31:13Z",
+  "readmeExcerpt": "Apollo is a self-hosted desktop stream host for Artemis(Moonlight Noir). Offering low latency, native client resolution, cloud gaming server capabilities with support for AMD, Intel, and Nvidia GPUs for hardware encoding. Software encoding is also available. A web UI is provided to allow configuration and client pairing from your favorite web browser. Pair from the local server or any mobile device.\n\nBuilt-in Virtual Display with HDR support that matches the resolution/framerate config of your client automatically Permission management for clients Clipboard sync Input only mode",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10512422?v=4",
+  "descriptionZh": "Sunshine fork - 以客户端设备的本机分辨率进行流传输的最简单方法"
+}

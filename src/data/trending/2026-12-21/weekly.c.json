@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:24:38.485Z",
+  "fetchedAt": "2026-12-21T12:15:11.001Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25126,
-      "forks": 2460,
+      "totalStars": 25178,
+      "forks": 2463,
       "starsToday": 385,
       "rank": 1
-    },
-    {
-      "fullName": "daijro/camoucat",
-      "owner": "daijro",
-      "name": "camoucat",
-      "url": "https://github.com/daijro/camoucat",
-      "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 14977,
-      "forks": 1348,
-      "starsToday": 554,
-      "rank": 2
     },
     {
       "fullName": "Genymobile/scrcpy",
@@ -38,10 +25,36 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158714,
-      "forks": 14507,
+      "totalStars": 158734,
+      "forks": 14514,
       "starsToday": 1421,
+      "rank": 2
+    },
+    {
+      "fullName": "daijro/camoucat",
+      "owner": "daijro",
+      "name": "camoucat",
+      "url": "https://github.com/daijro/camoucat",
+      "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 14980,
+      "forks": 1350,
+      "starsToday": 554,
       "rank": 3
+    },
+    {
+      "fullName": "espressif/esp-drone",
+      "owner": "espressif",
+      "name": "esp-drone",
+      "url": "https://github.com/espressif/esp-drone",
+      "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 2672,
+      "forks": 594,
+      "starsToday": 158,
+      "rank": 4
     },
     {
       "fullName": "Gamer92000/echo-dot-assist",
@@ -51,49 +64,10 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2726,
+      "totalStars": 2735,
       "forks": 241,
       "starsToday": 534,
-      "rank": 4
-    },
-    {
-      "fullName": "meta/muse-gadget-sdk",
-      "owner": "meta",
-      "name": "muse-gadget-sdk",
-      "url": "https://github.com/meta/muse-gadget-sdk",
-      "description": "Open source SDK to build Muse gadgets",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 3359,
-      "forks": 826,
-      "starsToday": 152,
       "rank": 5
-    },
-    {
-      "fullName": "henrypp/memreduct",
-      "owner": "henrypp",
-      "name": "memreduct",
-      "url": "https://github.com/henrypp/memreduct",
-      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 11787,
-      "forks": 662,
-      "starsToday": 197,
-      "rank": 6
-    },
-    {
-      "fullName": "ESPARGOS/esp-sdr",
-      "owner": "ESPARGOS",
-      "name": "esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 1760,
-      "forks": 248,
-      "starsToday": 216,
-      "rank": 7
     },
     {
       "fullName": "php/php-src",
@@ -104,8 +78,34 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 42021,
-      "forks": 8575,
+      "forks": 8576,
       "starsToday": 137,
+      "rank": 6
+    },
+    {
+      "fullName": "meta/muse-gadget-sdk",
+      "owner": "meta",
+      "name": "muse-gadget-sdk",
+      "url": "https://github.com/meta/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 3367,
+      "forks": 827,
+      "starsToday": 152,
+      "rank": 7
+    },
+    {
+      "fullName": "ESPARGOS/esp-sdr",
+      "owner": "ESPARGOS",
+      "name": "esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 1788,
+      "forks": 252,
+      "starsToday": 216,
       "rank": 8
     },
     {
@@ -116,10 +116,23 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5286,
+      "totalStars": 5289,
       "forks": 1381,
       "starsToday": 111,
       "rank": 9
+    },
+    {
+      "fullName": "henrypp/memreduct",
+      "owner": "henrypp",
+      "name": "memreduct",
+      "url": "https://github.com/henrypp/memreduct",
+      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 11803,
+      "forks": 663,
+      "starsToday": 197,
+      "rank": 10
     },
     {
       "fullName": "openwrt/openwrt",
@@ -129,49 +142,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29767,
+      "totalStars": 29779,
       "forks": 13748,
       "starsToday": 130,
-      "rank": 10
-    },
-    {
-      "fullName": "espressif/esp-drone",
-      "owner": "espressif",
-      "name": "esp-drone",
-      "url": "https://github.com/espressif/esp-drone",
-      "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 2670,
-      "forks": 594,
-      "starsToday": 158,
       "rank": 11
-    },
-    {
-      "fullName": "libsdl-org/SDL",
-      "owner": "libsdl-org",
-      "name": "SDL",
-      "url": "https://github.com/libsdl-org/SDL",
-      "description": "Simple DirectMedia Layer",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 17245,
-      "forks": 3251,
-      "starsToday": 53,
-      "rank": 12
-    },
-    {
-      "fullName": "jart/cosmopolitan",
-      "owner": "jart",
-      "name": "cosmopolitan",
-      "url": "https://github.com/jart/cosmopolitan",
-      "description": "build-once run-anywhere c library",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 22053,
-      "forks": 816,
-      "starsToday": 295,
-      "rank": 13
     },
     {
       "fullName": "PureDarwin/PureDarwin",
@@ -181,10 +155,23 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3481,
+      "totalStars": 3485,
       "forks": 293,
       "starsToday": 424,
-      "rank": 14
+      "rank": 12
+    },
+    {
+      "fullName": "aircrack-ng/aircrack-ng",
+      "owner": "aircrack-ng",
+      "name": "aircrack-ng",
+      "url": "https://github.com/aircrack-ng/aircrack-ng",
+      "description": "WiFi security auditing tools suite",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 8095,
+      "forks": 1438,
+      "starsToday": 47,
+      "rank": 13
     }
   ]
 }

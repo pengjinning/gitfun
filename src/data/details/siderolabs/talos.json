@@ -1,0 +1,23 @@
+{
+  "fullName": "siderolabs/talos",
+  "fetchedAt": "2026-12-21T12:17:56.816Z",
+  "topics": [
+    "cloud-native",
+    "containerd",
+    "go",
+    "grpc",
+    "kubernetes",
+    "kubernetes-distribution",
+    "linux",
+    "linux-distribution",
+    "musl"
+  ],
+  "openIssues": 300,
+  "homepage": "https://siderolabs.com/talos-linux",
+  "license": "MPL-2.0",
+  "createdAt": "2017-11-03T23:19:12Z",
+  "pushedAt": "2026-12-21T12:06:52Z",
+  "readmeExcerpt": "Talos is a modern OS for running Kubernetes: secure, immutable, and minimal. Talos is fully open source, production-ready, and supported by the people at Sidero Labs. All system management is done via an API - there is no shell or interactive console. Benefits include:\n\nSecurity: Talos reduces your attack surface: It's minimal, hardened, and immutable. All API access is secured with mutual TLS (mTLS) authentication. Predictability: Talos eliminates configuration drift, reduces unknown factors by employing immutable infrastructure ideology, and delivers atomic updates. Evolvability: Talos simplifies your architecture, increases your agility, and always delivers current stable Kubernetes and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13804887?v=4",
+  "descriptionZh": "Talos Linux 是专为 Kubernetes 构建的现代 Linux 发行版。"
+}

@@ -1,0 +1,19 @@
+{
+  "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+  "fetchedAt": "2026-12-21T12:17:26.674Z",
+  "topics": [
+    "xianyu",
+    "xianyu-assistant",
+    "xianyu-auto-reply",
+    "xianyu-bot",
+    "xianyu-tool"
+  ],
+  "openIssues": 10,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-10T02:12:00Z",
+  "pushedAt": "2026-12-21T07:13:08Z",
+  "readmeExcerpt": "An Xianyu multi-account management, messaging, and automated-delivery system built with Go and React.\n\nEnglish documentation · 中文 README · English Wiki · 中文 Wiki · Contributing · Security policy · Code of Conduct · License",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3616298?v=4",
+  "descriptionZh": null
+}

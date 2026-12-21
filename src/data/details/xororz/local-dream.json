@@ -1,0 +1,19 @@
+{
+  "fullName": "xororz/local-dream",
+  "fetchedAt": "2026-12-21T12:17:49.100Z",
+  "topics": [
+    "img2img",
+    "inpainting",
+    "stable-diffusion",
+    "stable-diffusion-android",
+    "txt2img"
+  ],
+  "openIssues": 127,
+  "homepage": "https://play.google.com/store/apps/details?id=io.github.xororz.localdream",
+  "license": null,
+  "createdAt": "2025-01-25T07:14:07Z",
+  "pushedAt": "2026-12-19T03:13:15Z",
+  "readmeExcerpt": "This project is now open sourced and completely free. Hope you enjoy it!\n\nIf you like it, please consider sponsor this project.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/157940664?v=4",
+  "descriptionZh": "使用 Snapdragon NPU 加速在 Android 设备上运行稳定的 Diffusion。还支持CPU/GPU推理。"
+}

@@ -1,0 +1,32 @@
+{
+  "fullName": "lingyired/status-trio",
+  "fetchedAt": "2026-12-21T12:17:48.558Z",
+  "topics": [
+    "appkit",
+    "battery",
+    "dock",
+    "duobar",
+    "iphone-duo",
+    "macos",
+    "macos-app",
+    "menu-bar",
+    "menubar",
+    "menubar-app",
+    "status-bar",
+    "statusbar",
+    "swift",
+    "swiftui",
+    "three-in-one",
+    "utility",
+    "volume",
+    "wifi"
+  ],
+  "openIssues": 45,
+  "homepage": "https://statustrio.lingai.net/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-09-12T12:52:21Z",
+  "pushedAt": "2026-12-21T11:07:03Z",
+  "readmeExcerpt": "Status Trio is a native macOS status app that combines Wi-Fi, battery, and volume into one compact, configurable icon, shown in the menu bar, in the Dock, or in both. Its popover goes deeper than the icon: a Wi-Fi panel for nearby networks and link details, a Bluetooth panel for paired devices, a Battery Details page, and the audio devices that are playing. It is inspired by the iPhone Duo's combined status bar icon for Wi-Fi, Battery, and Cellular Data, adapted for Mac with Volume instead of Cellular Data.\n\nStatus Trio is an independent project and is not affiliated with Apple.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/804785?v=4",
+  "descriptionZh": "Status Trio — 一款原生 macOS 应用程序，它将 Wi-Fi、电池和音量组合成一个紧凑的、可配置的状态图标，用于菜单栏、Dock 或两者，灵感来自 iPhone Duo 组合状态栏。"
+}

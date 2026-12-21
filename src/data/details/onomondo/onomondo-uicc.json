@@ -1,0 +1,21 @@
+{
+  "fullName": "onomondo/onomondo-uicc",
+  "fetchedAt": "2026-12-21T12:17:39.990Z",
+  "topics": [
+    "3gpp",
+    "etsi",
+    "gsm",
+    "iot",
+    "sim",
+    "uicc",
+    "usim"
+  ],
+  "openIssues": 10,
+  "homepage": "https://onomondo.com",
+  "license": "GPL-3.0",
+  "createdAt": "2024-02-14T13:46:56Z",
+  "pushedAt": "2026-12-10T11:51:32Z",
+  "readmeExcerpt": "Onomondo software SIM/USIM implementation\n\nThis repository contains a pure software implementation/emulation of the most relevant SIM/UICC/USIM functionalities.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13015261?v=4",
+  "descriptionZh": "Onomondo UICC - SIM/UICC/USIM 的软件实现"
+}

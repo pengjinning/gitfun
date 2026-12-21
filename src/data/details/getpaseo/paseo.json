@@ -25,5 +25,5 @@
   "pushedAt": "2026-12-21T06:26:28Z",
   "readmeExcerpt": "Paseo is an open source agentic development environment for desktop, mobile, web, and CLI. Open the desktop app and work: agents, editor, terminals, diffs, pull requests, and a browser in one window. Run many agents at once, each in its own worktree, on one machine or several. The mobile app is the full app, native on iOS and Android.\n\nParallel agents: Run many agents at once, each in its own worktree. Built-in orchestration: Agents in Paseo can create worktrees, launch other agents, and talk to them, across providers. Complete development workflow: Edit files, review diffs, open pull requests, and run terminals, in split panes you arrange how you want. Self-hosted: Agents run on your machine…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/259503569?v=4",
-  "descriptionZh": null
+  "descriptionZh": "从桌面和移动设备协调多个编码代理"
 }

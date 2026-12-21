@@ -29,5 +29,5 @@
   "pushedAt": "2026-12-20T21:05:26Z",
   "readmeExcerpt": "Knowledge infrastructure to make your agents smarter.\n\nFirecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
 }

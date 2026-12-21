@@ -1,0 +1,22 @@
+{
+  "fullName": "duixcom/Duix-Avatar",
+  "fetchedAt": "2026-12-21T12:17:42.454Z",
+  "topics": [
+    "ai-avatar",
+    "ai-avatars",
+    "cloning",
+    "cloning-tool",
+    "digital-human",
+    "multimodal-ai",
+    "video-generation",
+    "video-synthesis"
+  ],
+  "openIssues": 428,
+  "homepage": "https://www.duix.com/",
+  "license": null,
+  "createdAt": "2024-12-24T03:00:26Z",
+  "pushedAt": "2026-04-21T07:06:36Z",
+  "readmeExcerpt": "Duix.Avatar is a free and open-source AI avatar project developed by Duix.com.\n\nSeven years ago, a group of young pioneers chose an unconventional technical path, developing a method to train digital human models using real-person video data. Unlike traditional costly 3D digital human approaches, we leveraged AI-generated technology to create ultra-realistic digital humans, slashing production costs from hundreds of thousands of dollars to just $1,000. This innovation has empowered over 10,000 enterprises and generated over 500,000 personalized avatars for professionals across fields – educators, content creators, legal experts, medical practitioners, and entrepreneurs – dramatically…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/170155462?v=4",
+  "descriptionZh": "🚀 真正开源的人工智能头像（数字人）工具包，用于离线视频生成和数字人克隆。"
+}

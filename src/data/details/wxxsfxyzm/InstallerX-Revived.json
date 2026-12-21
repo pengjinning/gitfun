@@ -1,6 +1,6 @@
 {
   "fullName": "wxxsfxyzm/InstallerX-Revived",
-  "fetchedAt": "2026-12-20T06:20:45.606Z",
+  "fetchedAt": "2026-12-21T12:17:52.710Z",
   "topics": [
     "android",
     "apk",
@@ -12,11 +12,12 @@
     "root",
     "shizuku"
   ],
-  "openIssues": 51,
+  "openIssues": 43,
   "homepage": "https://wxxsfxyzm.github.io/InstallerX-Revived-Website",
   "license": "GPL-3.0",
   "createdAt": "2024-11-06T13:19:18Z",
-  "pushedAt": "2026-12-20T04:44:14Z",
+  "pushedAt": "2026-12-21T08:50:01Z",
   "readmeExcerpt": "English 简体中文 Español 日本語 Deutsch\n\nLooking for a better app installer? Try InstallerX!",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/65166044?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65166044?v=4",
+  "descriptionZh": "更具表现力的InstallerX！"
 }

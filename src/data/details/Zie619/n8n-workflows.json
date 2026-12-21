@@ -1,0 +1,13 @@
+{
+  "fullName": "Zie619/n8n-workflows",
+  "fetchedAt": "2026-12-21T12:17:22.537Z",
+  "topics": [],
+  "openIssues": 55,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-05-14T08:43:59Z",
+  "pushedAt": "2026-06-24T14:16:03Z",
+  "readmeExcerpt": "Enhanced Security: Full security audit completed, all CVEs resolved Docker Support: Multi-platform builds for linux/amd64 and linux/arm64 Performance: 100x faster search with SQLite FTS5 integration Modern UI: Completely redesigned interface with dark/light mode\n\nVisit zie619.github.io/n8n-workflows for instant access to: Smart Search — Find workflows instantly 15+ Categories — Browse by use case Mobile Ready — Works on any device Direct Downloads — Get workflow JSONs instantly",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54673680?v=4",
+  "descriptionZh": "我能找到的 n8n 的所有工作流程（也来自网站本身）"
+}

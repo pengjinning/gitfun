@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-20T08:30:52Z",
   "readmeExcerpt": "Supported programming languages\n\nIt also supports WebAssembly.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/71431748?v=4",
-  "descriptionZh": null
+  "descriptionZh": "使用下一代 Kaldi 和 onnxruntime 进行语音转文本、文本转语音、说话人分类、语音增强、源分离和 VAD，无需连接互联网。支持嵌入式系统、Android、iOS、HarmonyOS、Raspberry Pi、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64服务器、websocket服务器/客户端，支持12种编程语言"
 }

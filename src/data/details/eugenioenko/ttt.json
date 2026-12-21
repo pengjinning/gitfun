@@ -1,6 +1,6 @@
 {
   "fullName": "eugenioenko/ttt",
-  "fetchedAt": "2026-12-20T06:17:38.592Z",
+  "fetchedAt": "2026-12-21T12:17:57.320Z",
   "topics": [
     "cli",
     "code-editor",
@@ -23,11 +23,11 @@
     "tui",
     "vscode-alternative"
   ],
-  "openIssues": 84,
+  "openIssues": 76,
   "homepage": "http://tttedit.dev/",
   "license": "MIT",
   "createdAt": "2026-01-16T06:21:11Z",
-  "pushedAt": "2026-12-20T06:03:30Z",
+  "pushedAt": "2026-12-21T04:46:27Z",
   "readmeExcerpt": "The IDE that lives in your terminal. A TUI that feels like GUI. A real alternative to VS Code, Zed, and Sublime that happens to run in your terminal. Single Go binary, zero config.\n\nFull documentation lives in docs-web/src/content/docs/ (published at tttedit.dev).",
   "avatarUrl": "https://avatars.githubusercontent.com/u/17834212?v=4",
   "descriptionZh": "TTT 编辑器（终端文本工具）：在终端中运行的 VS Code、Zed 和 Sublime 的真正替代品。感觉像 GUI 的 TUI。单一二进制，零配置。"

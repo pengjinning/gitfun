@@ -1,0 +1,13 @@
+{
+  "fullName": "koush/scrypted",
+  "fetchedAt": "2026-12-21T12:17:54.271Z",
+  "topics": [],
+  "openIssues": 51,
+  "homepage": "https://scrypted.app",
+  "license": null,
+  "createdAt": "2021-08-21T05:30:24Z",
+  "pushedAt": "2026-12-19T18:44:31Z",
+  "readmeExcerpt": "Scrypted is a high performance home video integration platform and NVR with smart detections. Instant, low latency, streaming to HomeKit, Google Home, and Alexa. Supports most cameras. Learn more.\n\nInstallation and Documentation",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/73924?v=4",
+  "descriptionZh": "Scrypted 是一个高性能视频集成和自动化平台"
+}

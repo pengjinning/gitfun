@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-21T06:27:27Z",
   "readmeExcerpt": "You already run Antigravity, Claude Code, Codex, and other coding agents. Each one lives in its own terminal tab, forgets everything when the session ends, and leaves you re-explaining the same context for the fourth time today. The more agents you add, the more of your day goes to babysitting them.\n\nMultica puts those agents and your teammates in one workspace. An agent gets assigned an issue, picks it up on its own, works on a runtime you control, and posts the result in a comment for review. The intent, the run, the decisions, and the diff stay connected to the same issue — so nobody reconstructs context, and nothing ships without a human saying so.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/254743058?v=4",
-  "descriptionZh": null
+  "descriptionZh": "编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等连接到一个共享板上。可自行托管。"
 }

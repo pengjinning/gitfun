@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:24:38.485Z",
+  "fetchedAt": "2026-12-21T12:15:11.001Z",
   "period": "monthly",
   "language": "Go",
   "source": "scrape",
@@ -12,22 +12,22 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47963,
-      "forks": 17303,
+      "totalStars": 48257,
+      "forks": 17411,
       "starsToday": 34850,
       "rank": 1
     },
     {
-      "fullName": "multica-ai/multica",
-      "owner": "multica-ai",
-      "name": "multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "fullName": "google-gemini/gemini-api-cli",
+      "owner": "google-gemini",
+      "name": "gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61111,
-      "forks": 8035,
-      "starsToday": 4351,
+      "totalStars": 5565,
+      "forks": 403,
+      "starsToday": 5023,
       "rank": 2
     },
     {
@@ -38,10 +38,23 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 78642,
+      "totalStars": 78643,
       "forks": 15108,
       "starsToday": 973,
       "rank": 3
+    },
+    {
+      "fullName": "multica-ai/multica",
+      "owner": "multica-ai",
+      "name": "multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 61160,
+      "forks": 8037,
+      "starsToday": 4351,
+      "rank": 4
     },
     {
       "fullName": "cli/cli",
@@ -51,10 +64,10 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47669,
+      "totalStars": 47677,
       "forks": 9537,
       "starsToday": 886,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "tailscale/tailscale",
@@ -64,10 +77,23 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41275,
-      "forks": 3718,
+      "totalStars": 41310,
+      "forks": 3719,
       "starsToday": 2160,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "fullName": "syncthing/syncthing",
+      "owner": "syncthing",
+      "name": "syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 91939,
+      "forks": 5699,
+      "starsToday": 1652,
+      "rank": 7
     },
     {
       "fullName": "aquasecurity/trivy",
@@ -77,10 +103,10 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41250,
-      "forks": 1106,
+      "totalStars": 41256,
+      "forks": 1107,
       "starsToday": 1737,
-      "rank": 6
+      "rank": 8
     },
     {
       "fullName": "gofiber/fiber",
@@ -90,35 +116,9 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41122,
-      "forks": 2258,
+      "totalStars": 41128,
+      "forks": 2257,
       "starsToday": 1012,
-      "rank": 7
-    },
-    {
-      "fullName": "google-gemini/gemini-api-cli",
-      "owner": "google-gemini",
-      "name": "gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "totalStars": 5549,
-      "forks": 400,
-      "starsToday": 5023,
-      "rank": 8
-    },
-    {
-      "fullName": "RuoJi6/ARTEX",
-      "owner": "RuoJi6",
-      "name": "ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "totalStars": 4164,
-      "forks": 2393,
-      "starsToday": 1828,
       "rank": 9
     },
     {
@@ -129,10 +129,23 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66057,
-      "forks": 6388,
+      "totalStars": 66065,
+      "forks": 6389,
       "starsToday": 722,
       "rank": 10
+    },
+    {
+      "fullName": "RuoJi6/ARTEX",
+      "owner": "RuoJi6",
+      "name": "ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 4172,
+      "forks": 2400,
+      "starsToday": 1828,
+      "rank": 11
     },
     {
       "fullName": "grafana/loki",
@@ -143,9 +156,9 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 29625,
-      "forks": 4259,
+      "forks": 4260,
       "starsToday": 565,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "JuliusBrussee/caveman",
@@ -155,10 +168,10 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 127909,
+      "totalStars": 127976,
       "forks": 7504,
       "starsToday": 6667,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "spf13/viper",
@@ -169,9 +182,22 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 30607,
-      "forks": 2243,
+      "forks": 2242,
       "starsToday": 230,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "fullName": "fluxcd/flux2",
+      "owner": "fluxcd",
+      "name": "flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 8825,
+      "forks": 852,
+      "starsToday": 333,
+      "rank": 15
     },
     {
       "fullName": "avelino/awesome-go",
@@ -181,10 +207,10 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 200833,
-      "forks": 13877,
+      "totalStars": 200889,
+      "forks": 13880,
       "starsToday": 6302,
-      "rank": 14
+      "rank": 16
     },
     {
       "fullName": "k3s-io/k3s",
@@ -194,23 +220,10 @@
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 34759,
-      "forks": 2817,
+      "totalStars": 34758,
+      "forks": 2818,
       "starsToday": 424,
-      "rank": 15
-    },
-    {
-      "fullName": "goharbor/harbor",
-      "owner": "goharbor",
-      "name": "harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "totalStars": 30234,
-      "forks": 5510,
-      "starsToday": 514,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "tailscale/tailcat",
@@ -220,10 +233,10 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12594,
+      "totalStars": 12598,
       "forks": 602,
       "starsToday": 2522,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "tinygo-org/tinygo",
@@ -233,22 +246,9 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 18257,
+      "totalStars": 18258,
       "forks": 1165,
       "starsToday": 353,
-      "rank": 18
-    },
-    {
-      "fullName": "rclone/rclone",
-      "owner": "rclone",
-      "name": "rclone",
-      "url": "https://github.com/rclone/rclone",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "totalStars": 61824,
-      "forks": 5899,
-      "starsToday": 862,
       "rank": 19
     },
     {
@@ -259,35 +259,35 @@
       "description": "The universal proxy platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41138,
-      "forks": 5127,
+      "totalStars": 41146,
+      "forks": 5133,
       "starsToday": 1148,
       "rank": 20
     },
     {
-      "fullName": "juanfont/headscale",
-      "owner": "juanfont",
-      "name": "headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "fullName": "goharbor/harbor",
+      "owner": "goharbor",
+      "name": "harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47110,
-      "forks": 2702,
-      "starsToday": 1270,
+      "totalStars": 30236,
+      "forks": 5512,
+      "starsToday": 514,
       "rank": 21
     },
     {
-      "fullName": "ollama/ollama",
-      "owner": "ollama",
-      "name": "ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "fullName": "rancher/rancher",
+      "owner": "rancher",
+      "name": "rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 190906,
-      "forks": 19758,
-      "starsToday": 4075,
+      "totalStars": 26458,
+      "forks": 3260,
+      "starsToday": 442,
       "rank": 22
     }
   ]

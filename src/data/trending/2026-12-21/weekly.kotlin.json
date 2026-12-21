@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:24:38.485Z",
+  "fetchedAt": "2026-12-21T12:15:11.001Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9564,
-      "forks": 337,
+      "totalStars": 9617,
+      "forks": 339,
       "starsToday": 2246,
       "rank": 1
     },
@@ -25,36 +25,23 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4330,
-      "forks": 409,
+      "totalStars": 4362,
+      "forks": 413,
       "starsToday": 1019,
       "rank": 2
     },
     {
-      "fullName": "tiann/KernelSU",
-      "owner": "tiann",
-      "name": "KernelSU",
-      "url": "https://github.com/tiann/KernelSU",
-      "description": "A Kernel based root solution for Android",
+      "fullName": "impin2rex/Laya",
+      "owner": "impin2rex",
+      "name": "Laya",
+      "url": "https://github.com/impin2rex/Laya",
+      "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22369,
-      "forks": 5693,
-      "starsToday": 461,
+      "totalStars": 305,
+      "forks": 32,
+      "starsToday": 72,
       "rank": 3
-    },
-    {
-      "fullName": "d4rken-org/sdmaid-se",
-      "owner": "d4rken-org",
-      "name": "sdmaid-se",
-      "url": "https://github.com/d4rken-org/sdmaid-se",
-      "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 8752,
-      "forks": 871,
-      "starsToday": 226,
-      "rank": 4
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -64,9 +51,22 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37396,
-      "forks": 4087,
+      "totalStars": 37417,
+      "forks": 4092,
       "starsToday": 902,
+      "rank": 4
+    },
+    {
+      "fullName": "d4rken-org/sdmaid-se",
+      "owner": "d4rken-org",
+      "name": "sdmaid-se",
+      "url": "https://github.com/d4rken-org/sdmaid-se",
+      "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 8753,
+      "forks": 871,
+      "starsToday": 226,
       "rank": 5
     },
     {
@@ -77,22 +77,22 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1551,
-      "forks": 137,
+      "totalStars": 1561,
+      "forks": 139,
       "starsToday": 433,
       "rank": 6
     },
     {
-      "fullName": "impin2rex/Laya",
-      "owner": "impin2rex",
-      "name": "Laya",
-      "url": "https://github.com/impin2rex/Laya",
-      "description": null,
+      "fullName": "Mahmud0808/TeleDrive",
+      "owner": "Mahmud0808",
+      "name": "TeleDrive",
+      "url": "https://github.com/Mahmud0808/TeleDrive",
+      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 298,
-      "forks": 32,
-      "starsToday": 72,
+      "totalStars": 1238,
+      "forks": 133,
+      "starsToday": 363,
       "rank": 7
     },
     {
@@ -103,22 +103,22 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14998,
-      "forks": 906,
+      "totalStars": 15007,
+      "forks": 907,
       "starsToday": 352,
       "rank": 8
     },
     {
-      "fullName": "MorpheApp/morphe-manager",
-      "owner": "MorpheApp",
-      "name": "morphe-manager",
-      "url": "https://github.com/MorpheApp/morphe-manager",
-      "description": "Morphe app patcher for Android",
+      "fullName": "tiann/KernelSU",
+      "owner": "tiann",
+      "name": "KernelSU",
+      "url": "https://github.com/tiann/KernelSU",
+      "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11822,
-      "forks": 341,
-      "starsToday": 270,
+      "totalStars": 22392,
+      "forks": 5700,
+      "starsToday": 461,
       "rank": 9
     },
     {
@@ -129,23 +129,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2228,
+      "totalStars": 2232,
       "forks": 126,
       "starsToday": 120,
       "rank": 10
-    },
-    {
-      "fullName": "Mahmud0808/TeleDrive",
-      "owner": "Mahmud0808",
-      "name": "TeleDrive",
-      "url": "https://github.com/Mahmud0808/TeleDrive",
-      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1225,
-      "forks": 131,
-      "starsToday": 363,
-      "rank": 11
     },
     {
       "fullName": "ZalithLauncher/ZalithLauncher2",
@@ -156,9 +143,9 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2478,
-      "forks": 781,
+      "forks": 782,
       "starsToday": 53,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "ReVanced/revanced-manager",
@@ -168,23 +155,23 @@
       "description": "💊 Application to use ReVanced on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 30518,
+      "totalStars": 30520,
       "forks": 1204,
       "starsToday": 128,
-      "rank": 13
+      "rank": 12
     },
     {
-      "fullName": "kushagrasinghx/BitChord",
-      "owner": "kushagrasinghx",
-      "name": "BitChord",
-      "url": "https://github.com/kushagrasinghx/BitChord",
-      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "fullName": "open-telemetry/opentelemetry-kotlin",
+      "owner": "open-telemetry",
+      "name": "opentelemetry-kotlin",
+      "url": "https://github.com/open-telemetry/opentelemetry-kotlin",
+      "description": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8990,
-      "forks": 1190,
-      "starsToday": 447,
-      "rank": 14
+      "totalStars": 168,
+      "forks": 138,
+      "starsToday": 6,
+      "rank": 13
     },
     {
       "fullName": "shiaho777/web-to-app",
@@ -194,10 +181,10 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7632,
+      "totalStars": 7637,
       "forks": 1193,
       "starsToday": 135,
-      "rank": 15
+      "rank": 14
     }
   ]
 }

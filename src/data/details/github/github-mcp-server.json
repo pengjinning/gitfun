@@ -1,0 +1,17 @@
+{
+  "fullName": "github/github-mcp-server",
+  "fetchedAt": "2026-12-21T12:17:27.692Z",
+  "topics": [
+    "github",
+    "mcp",
+    "mcp-server"
+  ],
+  "openIssues": 543,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-03-04T16:42:04Z",
+  "pushedAt": "2026-12-21T05:31:39Z",
+  "readmeExcerpt": "The GitHub MCP Server connects AI tools directly to GitHub's platform. This gives AI agents, assistants, and chatbots the ability to read repositories and code files, manage issues and PRs, analyze code, and automate workflows. All through natural language interactions.\n\nRepository Management: Browse and query code, search files, analyze commits, and understand project structure across any repository you have access to. Issue & PR Automation: Create, update, and manage issues and pull requests. Let AI help triage bugs, review code changes, and maintain project boards. CI/CD & Workflow Intelligence: Monitor GitHub Actions workflow runs, analyze build failures, manage releases, and get insights…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
+  "descriptionZh": "GitHub 的官方 MCP 服务器"
+}

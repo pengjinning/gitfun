@@ -1,0 +1,23 @@
+{
+  "fullName": "defold/defold",
+  "fetchedAt": "2026-12-21T12:17:39.473Z",
+  "topics": [
+    "c-plus-plus",
+    "clojure",
+    "defold",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "hacktoberfest",
+    "lua",
+    "multi-platform"
+  ],
+  "openIssues": 880,
+  "homepage": "https://www.defold.com",
+  "license": null,
+  "createdAt": "2012-05-13T16:03:44Z",
+  "pushedAt": "2026-12-21T11:47:03Z",
+  "readmeExcerpt": "Repository for the Defold engine, editor and command line tools.\n\nbuildtools - Build configuration and build tools used by build scripts com.dynamo.cr - Bob engine - Engine editor - Editor external - External libraries that can be rebuilt using our build system packages - Prebuilt external packages scripts - Build and utility scripts share - Shared build configuration and support files used by other tools share/ext - External libraries that are built using custom build steps",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1090871?v=4",
+  "descriptionZh": "Defold 是一款完全免费的游戏引擎，用于开发桌面、游戏机、移动和网页游戏。"
+}

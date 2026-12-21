@@ -1,0 +1,17 @@
+{
+  "fullName": "SillyTavern/SillyTavern",
+  "fetchedAt": "2026-12-21T12:17:17.965Z",
+  "topics": [
+    "ai",
+    "chat",
+    "llm"
+  ],
+  "openIssues": 547,
+  "homepage": "https://sillytavern.app",
+  "license": "AGPL-3.0",
+  "createdAt": "2023-02-09T10:19:24Z",
+  "pushedAt": "2026-12-20T19:20:38Z",
+  "readmeExcerpt": "SillyTavern provides a single unified interface for many LLM APIs (KoboldAI/CPP, Horde, NovelAI, Ooba, Tabby, OpenAI, OpenRouter, Claude, Mistral and more), a mobile-friendly layout, Visual Novel Mode, Automatic1111 & ComfyUI API image generation integration, TTS, WorldInfo (lorebooks), customizable UI, auto-translate, more prompt options than you'd ever want or need, and endless growth potential via third-party extensions.\n\nWe have a Documentation website to answer most of your questions and help you get started.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134869877?v=4",
+  "descriptionZh": "面向高级用户的 LLM 前端。"
+}

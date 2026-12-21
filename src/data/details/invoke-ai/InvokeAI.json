@@ -1,0 +1,27 @@
+{
+  "fullName": "invoke-ai/InvokeAI",
+  "fetchedAt": "2026-12-21T12:17:12.837Z",
+  "topics": [
+    "ai-art",
+    "artificial-intelligence",
+    "generative-art",
+    "image-generation",
+    "img2img",
+    "inpainting",
+    "latent-diffusion",
+    "linux",
+    "macos",
+    "outpainting",
+    "stable-diffusion",
+    "txt2img",
+    "windows"
+  ],
+  "openIssues": 358,
+  "homepage": "https://invoke.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2022-08-17T01:04:27Z",
+  "pushedAt": "2026-12-21T05:32:46Z",
+  "readmeExcerpt": "What's new in Invoke 7\n\nPaint exactly where it matters",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/113954515?v=4",
+  "descriptionZh": "Invoke 是一款领先的创意引擎，它使用图像和视频生成模型，使专业人士、艺术家和爱好者能够使用最新的人工智能驱动技术生成和创建视觉媒体。该解决方案提供了业界领先的应用程序接口，并作为多个商业产品的基础。"
+}

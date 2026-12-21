@@ -1,0 +1,13 @@
+{
+  "fullName": "experientiallabs/experiential",
+  "fetchedAt": "2026-12-21T12:17:55.875Z",
+  "topics": [],
+  "openIssues": 238,
+  "homepage": "https://experientiallabs.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2026-06-24T22:40:57Z",
+  "pushedAt": "2026-12-21T10:54:29Z",
+  "readmeExcerpt": "Experiential is an open source gateway and router for agent workflows:\n\nUse hosted, BYOK, and local models through one OpenAI-compatible API. Control which users and agents can use which models, for which use cases, and how much they can spend. Turn production traffic into a custom router or model optimized for quality, speed, and cost.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/233532581?v=4",
+  "descriptionZh": "Experiential 是适用于 BYOK、自托管和 1000 多个市场模型的开源、零加价网关。它会从您的流量中学习，以降低成本、推荐更好的模型并训练您拥有的专用模型。"
+}

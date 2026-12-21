@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-21T06:09:42Z",
   "readmeExcerpt": "Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claude Code. That's why I built it.\n\nDownload the .dmg from Releases, drag to Applications, done. The app includes in-app auto-update, so future upgrades are just one click. The macOS app also installs a lightweight /.omlx/bin/omlx CLI shim so terminal…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/64250138?v=4",
-  "descriptionZh": null
+  "descriptionZh": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理"
 }

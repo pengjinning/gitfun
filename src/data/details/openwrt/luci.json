@@ -1,0 +1,13 @@
+{
+  "fullName": "openwrt/luci",
+  "fetchedAt": "2026-12-21T12:17:54.797Z",
+  "topics": [],
+  "openIssues": 598,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2014-10-09T16:02:20Z",
+  "pushedAt": "2026-12-21T10:38:08Z",
+  "readmeExcerpt": "This is the OpenWrt \"luci\"-feed containing LuCI - OpenWrt Configuration Interface.\n\nThis feed is enabled by default. Your feeds.conf.default (or feeds.conf) should contain a line like: src-git luci https://github.com/openwrt/luci.git",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2528830?v=4",
+  "descriptionZh": "LuCI - OpenWrt 配置界面"
+}

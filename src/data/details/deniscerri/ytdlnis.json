@@ -1,0 +1,26 @@
+{
+  "fullName": "deniscerri/ytdlnis",
+  "fetchedAt": "2026-12-21T12:17:50.635Z",
+  "topics": [
+    "android",
+    "audio",
+    "downloader",
+    "kotlin",
+    "material-design",
+    "mp3",
+    "video",
+    "youtube",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp",
+    "yt-dlp-gui"
+  ],
+  "openIssues": 56,
+  "homepage": "https://ytdlnis.org",
+  "license": "GPL-3.0",
+  "createdAt": "2022-05-27T20:46:51Z",
+  "pushedAt": "2026-12-21T02:12:54Z",
+  "readmeExcerpt": "Share a link to the app and download straight from the bottom card, no need to open the app Quick download mode to start instantly without waiting for data to load, plus an optional share menu entry that downloads right away Playlists and bulk downloads: edit every item separately or bulk edit type, format, path and filename template for all of them, sort by author, duration, title or date Feed a .txt file of links, playlists or search queries and the app processes them all Queue, schedule by date and time, and run multiple downloads at the same time, then search through what's queued Pause / resume, re-download failed or cancelled items with swipe gestures Observe sources: watch playlists…\n\n✂…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/64997243?v=4",
+  "descriptionZh": "使用 yt-dlp 的 Android 全功能音频/视频下载器"
+}

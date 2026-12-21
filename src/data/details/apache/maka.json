@@ -1,0 +1,28 @@
+{
+  "fullName": "apache/maka",
+  "fetchedAt": "2026-12-21T12:17:23.097Z",
+  "topics": [
+    "agent-runtime",
+    "ai",
+    "ai-agent",
+    "apache",
+    "cli",
+    "desktop",
+    "event-sourcing",
+    "incubator",
+    "llm",
+    "local-first",
+    "maka",
+    "rust",
+    "tool-use",
+    "tui"
+  ],
+  "openIssues": 342,
+  "homepage": "https://maka.apache.org",
+  "license": "Apache-2.0",
+  "createdAt": "2026-05-27T15:46:05Z",
+  "pushedAt": "2026-12-21T11:49:39Z",
+  "readmeExcerpt": "Baka in action — dispatch parallel workers and triage approvals from one Waiting-on-you action queue:\n\nhttps://github.com/user-attachments/assets/074b684d-0a70-4a21-8990-2184ce08be92",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Maka（孵化）是一个高性能代理工作区，可以完整记录其所做的一切。"
+}

@@ -1,0 +1,29 @@
+{
+  "fullName": "Mintplex-Labs/anything-llm",
+  "fetchedAt": "2026-12-21T12:17:55.348Z",
+  "topics": [
+    "agent-computer",
+    "agent-harness",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-agents",
+    "computer-use",
+    "hermes-agent",
+    "llm",
+    "local-ai",
+    "localai",
+    "multimodal",
+    "rag",
+    "self-hosted-ai",
+    "vector-database"
+  ],
+  "openIssues": 318,
+  "homepage": "https://anythingllm.com",
+  "license": "MIT",
+  "createdAt": "2023-06-04T02:29:14Z",
+  "pushedAt": "2026-12-21T00:04:26Z",
+  "readmeExcerpt": "Chat with your docs. Automate complex workflows with AI Agents. Hyper-configurable, multi-user ready, battle-tested—and runs locally by default with zero setup friction.\n\nAnythingLLM is the all-in-one AI application that lets you build a private, fully-featured ChatGPT—without compromises. Connect your favorite local or cloud LLM, ingest your documents, and start chatting in minutes. Out of the box you get built-in agents, multi-user support, vector databases, and document pipelines — no extra configuration required.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134426827?v=4",
+  "descriptionZh": "别再出租你的智力了。 AnythingLLM 拥有它。强大的本地优先代理体验所需的一切"
+}

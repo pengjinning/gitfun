@@ -1,0 +1,22 @@
+{
+  "fullName": "jamiepine/voicebox",
+  "fetchedAt": "2026-12-21T12:17:21.535Z",
+  "topics": [
+    "ai",
+    "cuda",
+    "mlx",
+    "qwen3-tts",
+    "qwen3-tts-ui",
+    "voice-ai",
+    "voice-clone",
+    "whisper"
+  ],
+  "openIssues": 528,
+  "homepage": "https://voicebox.sh",
+  "license": "MIT",
+  "createdAt": "2026-01-25T12:27:03Z",
+  "pushedAt": "2026-12-16T05:30:15Z",
+  "readmeExcerpt": "Voice design — describe a voice in words (\"a warm, gravelly older man with a slow Scottish lilt\") and get a profile back, via the new Qwen VoiceDesign engine OmniVoice — an opt-in ninth engine with zero-shot cloning and attribute-based voice design across 23 languages (non-commercial weights) OpenAI-compatible API — POST /v1/audio/speech and GET /v1/models, so any OpenAI TTS client works by changing only the base URL Bring your own LLM — send dictation refinement and personalities to any OpenAI-compatible chat endpoint instead of the bundled Qwen3 Native Linux GPU backends — the CUDA and ROCm backends download as native Linux binaries Audiobook export — export stories as chaptered M4B…\n\n0.7…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32987599?v=4",
+  "descriptionZh": "开源人工智能语音工作室。克隆、指令、创造。"
+}

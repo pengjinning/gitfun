@@ -1,0 +1,15 @@
+{
+  "fullName": "RikkaApps/Sui",
+  "fetchedAt": "2026-12-21T12:17:34.486Z",
+  "topics": [
+    "riru"
+  ],
+  "openIssues": 127,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2021-01-03T08:26:16Z",
+  "pushedAt": "2024-08-12T04:30:55Z",
+  "readmeExcerpt": "Modern super user interface (SUI) implementation on Android. The name, Sui, also comes from a character.\n\nSui provides Java APIs, Shizuku API, for root apps. It mainly provides the ability to use Android APIs directly (almost in Java as the identity of the root, and start app's own AIDL-style Java service under root. This will make root app development much more comfortable.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4",
+  "descriptionZh": "Android 上的现代超级用户界面实现。"
+}

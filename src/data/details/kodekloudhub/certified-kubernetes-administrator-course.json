@@ -1,0 +1,13 @@
+{
+  "fullName": "kodekloudhub/certified-kubernetes-administrator-course",
+  "fetchedAt": "2026-12-21T12:17:44.493Z",
+  "topics": [],
+  "openIssues": 5,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2020-06-16T00:34:36Z",
+  "pushedAt": "2026-12-21T11:01:39Z",
+  "readmeExcerpt": "The course notes for the Certified Kubernetes Administrator Course hosted on KodeKloud are now maintained at notes.kodekloud.com. This repository contains additional learning material to go alongside the course. None of it is required for the official certification exam.\n\n03-Cluster-Builds - Various kubeadm cluster configurations - Including for Apple Silicon!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/43662489?v=4",
+  "descriptionZh": "认证 Kubernetes 管理员 - CKA 课程"
+}

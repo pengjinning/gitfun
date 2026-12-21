@@ -1,0 +1,21 @@
+{
+  "fullName": "prometheus/prometheus",
+  "fetchedAt": "2026-12-21T12:17:27.200Z",
+  "topics": [
+    "alerting",
+    "graphing",
+    "hacktoberfest",
+    "metrics",
+    "monitoring",
+    "prometheus",
+    "time-series"
+  ],
+  "openIssues": 1295,
+  "homepage": "https://prometheus.io/",
+  "license": "Apache-2.0",
+  "createdAt": "2012-11-24T11:14:12Z",
+  "pushedAt": "2026-12-21T04:55:27Z",
+  "readmeExcerpt": "Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts when specified conditions are observed.\n\nThe features that distinguish Prometheus from other metrics and monitoring systems are:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3380462?v=4",
+  "descriptionZh": "Prometheus监控系统和时间序列数据库。"
+}

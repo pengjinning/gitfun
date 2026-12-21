@@ -1,0 +1,27 @@
+{
+  "fullName": "zeroclaw-labs/zeroclaw",
+  "fetchedAt": "2026-12-21T12:17:24.566Z",
+  "topics": [
+    "agent",
+    "agentic",
+    "ai",
+    "ai-assistant",
+    "hermes-agent",
+    "infra",
+    "llm",
+    "ml",
+    "openclaw",
+    "os",
+    "rust",
+    "self-hosted",
+    "zeroclaw"
+  ],
+  "openIssues": 1122,
+  "homepage": "https://www.zeroclaw.com/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-02-13T08:56:04Z",
+  "pushedAt": "2026-12-21T10:09:17Z",
+  "readmeExcerpt": "🦀 ZeroClaw — Personal AI Assistant\n\nZeroClaw is an agent runtime — a single Rust binary you configure and run. It talks to LLM providers (Anthropic, OpenAI, Ollama, and 20 others), reaches the world through 30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI), and acts through tools (shell, browser, HTTP, hardware, custom MCP servers). Everything runs on your machine, with your keys, in your workspace.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/261820148?v=4",
+  "descriptionZh": "快速、小型且完全自主的人工智能个人助理基础设施，任何操作系统、任何平台——部署在任何地方，交换任何东西🦀"
+}

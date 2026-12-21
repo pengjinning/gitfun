@@ -1,0 +1,20 @@
+{
+  "fullName": "google/oss-fuzz",
+  "fetchedAt": "2026-12-21T12:17:59.979Z",
+  "topics": [
+    "fuzz-testing",
+    "fuzzing",
+    "oss-fuzz",
+    "security",
+    "stability",
+    "vulnerabilities"
+  ],
+  "openIssues": 983,
+  "homepage": "https://google.github.io/oss-fuzz",
+  "license": "Apache-2.0",
+  "createdAt": "2016-07-20T19:39:50Z",
+  "pushedAt": "2026-12-21T11:09:47Z",
+  "readmeExcerpt": "[Fuzz testing] is a well-known technique for uncovering programming errors in software. Many of these detectable errors, like [buffer overflow], can have serious security implications. Google has found [thousands] of security vulnerabilities and stability bugs by deploying [guided in-process fuzzing of Chrome components], and we now want to share that service with the open source\n\n[Fuzz testing]: https://en.wikipedia.org/wiki/Fuzztesting [buffer overflow]: https://en.wikipedia.org/wiki/Bufferoverflow [thousands]: https://issues.chromium.org/issues?q=label:Stability-LibFuzzer%20-status:Duplicate,WontFix [guided in-process fuzzing of Chrome components]:…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "OSS-Fuzz - 开源软件的连续模糊测试。"
+}

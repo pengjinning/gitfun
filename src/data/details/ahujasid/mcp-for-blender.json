@@ -21,5 +21,5 @@
   "pushedAt": "2026-12-16T09:56:15Z",
   "readmeExcerpt": "Note: the PyPI package blender-mcp is now mcp-for-blender. Existing setups keep working — uvx blender-mcp still runs the server and no config change is required. New installs should use mcp-for-blender.\n\nOne command sets up your AI apps and the Blender addon:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11807284?v=4",
-  "descriptionZh": null
+  "descriptionZh": "社区插件，可使用您选择的任何法学硕士来控制 Blender 3D。不隶属于官方 Blender 基金会。"
 }

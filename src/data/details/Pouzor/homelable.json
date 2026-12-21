@@ -1,0 +1,23 @@
+{
+  "fullName": "Pouzor/homelable",
+  "fetchedAt": "2026-12-21T12:17:15.857Z",
+  "topics": [
+    "diagram",
+    "homelab",
+    "homelab-infrastructure-observability",
+    "network",
+    "proxmox-ve",
+    "self-hosted",
+    "zigbee",
+    "zwave",
+    "zwave-js"
+  ],
+  "openIssues": 31,
+  "homepage": "https://homelable.net",
+  "license": "MIT",
+  "createdAt": "2026-03-06T21:49:54Z",
+  "pushedAt": "2026-12-21T00:12:01Z",
+  "readmeExcerpt": "Homelable is a self-hosted infrastructure visualization solution. It provides a network/zigbee/zwave scanning feature to accelerate the identification of machines, devices and services deployed on your local infrastructure.\n\nHomelable also offers a healthcheck system through multiple methods (ping/TCP, /health API, etc.) to get a global overview of online/offline services.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/961315?v=4",
+  "descriptionZh": "自托管家庭实验室基础设施可视化工具 - 具有实时状态监控的交互式网络图"
+}

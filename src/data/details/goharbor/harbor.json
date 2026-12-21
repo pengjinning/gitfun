@@ -22,5 +22,5 @@
   "pushedAt": "2026-12-18T11:16:12Z",
   "readmeExcerpt": "Community Meeting The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting schedule.\n\nNote: The main branch may be in an unstable or even broken state during development. Please use releases instead of the main branch in order to get a stable set of binaries.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/40275816?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Harbor 是 CNCF 毕业的开源容器注册表，可通过策略、基于角色的访问控制、漏洞扫描和签名来安全地管理容器映像和其他 OCI 工件。"
 }

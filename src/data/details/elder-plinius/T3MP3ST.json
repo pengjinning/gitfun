@@ -1,0 +1,19 @@
+{
+  "fullName": "elder-plinius/T3MP3ST",
+  "fetchedAt": "2026-12-21T12:17:53.748Z",
+  "topics": [
+    "agents",
+    "ai",
+    "multi-agent",
+    "offensive-security",
+    "redteam"
+  ],
+  "openIssues": 22,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2026-07-02T17:53:55Z",
+  "pushedAt": "2026-09-08T16:37:44Z",
+  "readmeExcerpt": "Your AI coding agent is already a hacker — T3MP3ST hands it an arsenal.\n\nPoint it at an authorized target and the kill chain runs itself: recon → exploit → report, from a browser War Room or the CLI, driven by the agent you're already signed into — Claude Code, Codex, Hermes, OpenCode, Oh My Pi — or a model you run fully offline (Ollama, LM Studio, vLLM). No new API keys, no cloud tenant, no second bill. Your agent is the brain; T3MP3ST is the war machine bolted around it. Self-hosted storm. Keyless warfare. ⚡",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/133052465?v=4",
+  "descriptionZh": "自主红队平台；多代理攻击安全元工具"
+}

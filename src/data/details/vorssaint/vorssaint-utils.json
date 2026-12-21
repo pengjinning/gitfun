@@ -1,0 +1,30 @@
+{
+  "fullName": "vorssaint/vorssaint-utils",
+  "fetchedAt": "2026-12-21T12:17:47.594Z",
+  "topics": [
+    "alt-tab",
+    "app-uninstaller",
+    "appkit",
+    "finder",
+    "free",
+    "keep-awake",
+    "mac-os",
+    "menu-bar",
+    "menubar",
+    "open-source",
+    "swift",
+    "swift-ui",
+    "system-monitor",
+    "uninstaller",
+    "volume-mixer",
+    "window-switcher"
+  ],
+  "openIssues": 2256,
+  "homepage": "https://vorssaint.com",
+  "license": "GPL-3.0",
+  "createdAt": "2026-06-12T15:25:43Z",
+  "pushedAt": "2026-12-21T05:44:53Z",
+  "readmeExcerpt": "Per app volume, a real system monitor, a better app switcher, window snapping, Dock previews, clipboard history, text snippets, a file shelf, an uninstaller. The utilities Mac users usually buy one by one, together behind a single menu bar icon, with no account, no telemetry and no subscription.\n\nInstall only what you use",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/259901989?v=4",
+  "descriptionZh": "免费开源 macOS 菜单栏工具包。"
+}

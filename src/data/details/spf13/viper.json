@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-21T00:05:07Z",
   "readmeExcerpt": "\"github.com/spf13/viper\"\n\nfunc main() { viper.SetDefault(\"log.level\", \"info\") // weakest layer viper.SetConfigName(\"config\") // config.{yaml,json,toml,…} viper.SetEnvPrefix(\"app\") // APPLOGLEVEL viper.SetEnvKeyReplacer(strings.NewReplacer(\".\", \"\")) = viper.ReadInConfig() // a missing file is not fatal fmt.Println(viper.GetString(\"log.level\"))",
   "avatarUrl": "https://avatars.githubusercontent.com/u/173412?v=4",
-  "descriptionZh": null
+  "descriptionZh": "用尖牙去配置"
 }

@@ -13,5 +13,5 @@
   "pushedAt": "2026-12-18T23:14:36Z",
   "readmeExcerpt": "This is the complete source code and the build instructions for the official alternative Android client for the Telegram messenger, based on the Telegram API and the MTProto secure protocol via TDLib.\n\nRepository must be fetched via git At least 8GB of RAM At least 7,32GB of free disk space when cloning with --shallow-submodules --depth=1 At least 2-5x times more disk space for files generated during build process.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77549562?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Telegram X 的主要存储库 — Android 的官方替代 Telegram 客户端。"
 }

@@ -1,0 +1,19 @@
+{
+  "fullName": "nightscout/Trio",
+  "fetchedAt": "2026-12-21T12:17:48.056Z",
+  "topics": [
+    "closed-loop",
+    "diabetes",
+    "opensource",
+    "oref",
+    "t1d"
+  ],
+  "openIssues": 96,
+  "homepage": "https://triodocs.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2024-03-02T15:48:56Z",
+  "pushedAt": "2026-12-20T23:09:04Z",
+  "readmeExcerpt": "Trio is an open source automated insulin delivery (OS-AID) system for iOS based on the OpenAPS algorithm, with adaptations for Trio.\n\nTrio builds on years of work from the #WeAreNotWaiting diabetes community. Trio emerged from that broader body of work and is now developed as its own independent open-source project with the backing and support of the Nightscout Foundation. Since then, it has seen substantial contributions from many developers, resulting in a wide range of new features and enhancements.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7661012?v=4",
+  "descriptionZh": "Trio - 基于 OpenAPS 算法并进行了调整的 iOS 自动胰岛素输送系统。"
+}

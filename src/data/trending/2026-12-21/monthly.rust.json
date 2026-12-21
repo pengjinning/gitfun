@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:24:38.485Z",
+  "fetchedAt": "2026-12-21T12:15:11.001Z",
   "period": "monthly",
   "language": "Rust",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 72508,
+      "totalStars": 72539,
       "forks": 3498,
       "starsToday": 5531,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 136638,
-      "forks": 22570,
+      "totalStars": 136697,
+      "forks": 22587,
       "starsToday": 6462,
       "rank": 2
     },
@@ -38,23 +38,10 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5319,
-      "forks": 456,
+      "totalStars": 5338,
+      "forks": 458,
       "starsToday": 2164,
       "rank": 3
-    },
-    {
-      "fullName": "anomalyco/hex",
-      "owner": "anomalyco",
-      "name": "hex",
-      "url": "https://github.com/anomalyco/hex",
-      "description": "Local voice dictation for mac, windows and linux",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 11302,
-      "forks": 886,
-      "starsToday": 3659,
-      "rank": 4
     },
     {
       "fullName": "magnitudedev/magnitude",
@@ -64,10 +51,10 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23500,
-      "forks": 1980,
+      "totalStars": 23613,
+      "forks": 1990,
       "starsToday": 15408,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "Ray-lea/Argus",
@@ -77,10 +64,10 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 29799,
-      "forks": 996,
+      "totalStars": 30315,
+      "forks": 1010,
       "starsToday": 26573,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "FortoGraphy/prism-download-manager",
@@ -90,10 +77,10 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6138,
-      "forks": 338,
+      "totalStars": 6185,
+      "forks": 343,
       "starsToday": 5086,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "andrewyng/openworker",
@@ -103,9 +90,22 @@
       "description": null,
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24058,
-      "forks": 3406,
+      "totalStars": 24080,
+      "forks": 3408,
       "starsToday": 4635,
+      "rank": 7
+    },
+    {
+      "fullName": "CapSoftware/Cap",
+      "owner": "CapSoftware",
+      "name": "Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 26922,
+      "forks": 2690,
+      "starsToday": 1596,
       "rank": 8
     },
     {
@@ -116,36 +116,10 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1347,
-      "forks": 399,
+      "totalStars": 1352,
+      "forks": 401,
       "starsToday": 501,
       "rank": 9
-    },
-    {
-      "fullName": "lbjlaq/Antigravity-Manager",
-      "owner": "lbjlaq",
-      "name": "Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 35782,
-      "forks": 3714,
-      "starsToday": 2494,
-      "rank": 10
-    },
-    {
-      "fullName": "CapSoftware/Cap",
-      "owner": "CapSoftware",
-      "name": "Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 26903,
-      "forks": 2688,
-      "starsToday": 1596,
-      "rank": 11
     },
     {
       "fullName": "bevyengine/bevy",
@@ -155,23 +129,23 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 50657,
-      "forks": 5220,
+      "totalStars": 50666,
+      "forks": 5221,
       "starsToday": 864,
-      "rank": 12
+      "rank": 10
     },
     {
-      "fullName": "ardia-browser/ardia",
-      "owner": "ardia-browser",
-      "name": "ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "fullName": "lbjlaq/Antigravity-Manager",
+      "owner": "lbjlaq",
+      "name": "Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5166,
-      "forks": 673,
-      "starsToday": 2402,
-      "rank": 13
+      "totalStars": 35787,
+      "forks": 3714,
+      "starsToday": 2494,
+      "rank": 11
     },
     {
       "fullName": "jub0t/Concat",
@@ -181,10 +155,10 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 28793,
-      "forks": 3519,
+      "totalStars": 28856,
+      "forks": 3523,
       "starsToday": 9754,
-      "rank": 14
+      "rank": 12
     },
     {
       "fullName": "dmtrKovalenko/fframes",
@@ -194,10 +168,49 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7388,
+      "totalStars": 7400,
       "forks": 285,
       "starsToday": 4474,
+      "rank": 13
+    },
+    {
+      "fullName": "anomalyco/hex",
+      "owner": "anomalyco",
+      "name": "hex",
+      "url": "https://github.com/anomalyco/hex",
+      "description": "Local voice dictation for mac, windows and linux",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 11340,
+      "forks": 889,
+      "starsToday": 3659,
+      "rank": 14
+    },
+    {
+      "fullName": "whovian64/pocket-native",
+      "owner": "whovian64",
+      "name": "pocket-native",
+      "url": "https://github.com/whovian64/pocket-native",
+      "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 460,
+      "forks": 67,
+      "starsToday": 329,
       "rank": 15
+    },
+    {
+      "fullName": "clash-verge-rev/clash-verge-rev",
+      "owner": "clash-verge-rev",
+      "name": "clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 166415,
+      "forks": 11897,
+      "starsToday": 7217,
+      "rank": 16
     }
   ]
 }

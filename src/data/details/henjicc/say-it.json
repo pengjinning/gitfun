@@ -1,0 +1,33 @@
+{
+  "fullName": "henjicc/say-it",
+  "fetchedAt": "2026-12-21T12:17:25.689Z",
+  "topics": [
+    "ai",
+    "asr",
+    "chinese",
+    "cross-platform",
+    "dictation",
+    "funasr",
+    "local-llm",
+    "macos",
+    "offline-asr",
+    "qwen",
+    "rust",
+    "sensevoice",
+    "speech-to-text",
+    "subtitles",
+    "tauri",
+    "voice-assistant",
+    "voice-input",
+    "voice-typing",
+    "windows"
+  ],
+  "openIssues": 31,
+  "homepage": "https://sayit.henjihenji.com/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-07-01T15:30:22Z",
+  "pushedAt": "2026-12-20T22:11:34Z",
+  "readmeExcerpt": "说吧！ 是一款免费开源的桌面端 AI 语音工具。\n\n把语音听写与智能润色、晃鼠悬浮球、选区改写、智能助手、音视频字幕生成校对、实时双语字幕与会议记录集于一身——既可以完全离线使用本地模型，也可以随时接入主流在线模型，关掉主窗口后自动在托盘里安静待命。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/84775360?v=4",
+  "descriptionZh": null
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "omacom/omarchy-pkgs",
+  "fetchedAt": "2026-12-21T12:17:46.064Z",
+  "topics": [],
+  "openIssues": 989,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-08-24T18:00:31Z",
+  "pushedAt": "2026-12-21T12:05:03Z",
+  "readmeExcerpt": "Recipes and tooling for the packages Omarchy ships from https://pkgs.omarchy.org/ / .\n\nChannels: edge → rc → stable. Packages only move forward. Architectures: x8664 and aarch64. Recipes: one directory per package in pkgbuilds/ /, with a PKGBUILD and .omarchy/package.json.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/219015873?v=4",
+  "descriptionZh": null
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "AAswordman/Operit",
+  "fetchedAt": "2026-12-21T12:17:52.200Z",
+  "topics": [
+    "agent",
+    "ai",
+    "android",
+    "compose",
+    "kotlin",
+    "llama",
+    "llm",
+    "mnn",
+    "terminal"
+  ],
+  "openIssues": 228,
+  "homepage": "https://operit.app",
+  "license": null,
+  "createdAt": "2025-03-15T04:24:12Z",
+  "pushedAt": "2026-12-20T15:50:56Z",
+  "readmeExcerpt": "🚀 Operit 2: Operit's Cross-Platform Successor\n\nThis repository is Operit's Android edition. Operit 2 is a separate second-generation implementation centered on a shared Rust runtime, Flutter clients, and the operit2 CLI/TUI. It currently includes implementation or build paths for Android, iOS, Windows, macOS, Linux, and Web, with OpenHarmony support under active development. To follow the cross-platform version, visit Operit 2.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66207760?v=4",
+  "descriptionZh": null
+}

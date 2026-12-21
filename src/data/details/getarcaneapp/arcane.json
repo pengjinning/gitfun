@@ -1,0 +1,29 @@
+{
+  "fullName": "getarcaneapp/arcane",
+  "fetchedAt": "2026-12-21T12:17:28.727Z",
+  "topics": [
+    "always-free",
+    "bsd-3-clause",
+    "commercial-ready",
+    "compose",
+    "container-management",
+    "containers",
+    "docker",
+    "docker-compose",
+    "docker-management",
+    "enterprise",
+    "go",
+    "self-hosted",
+    "sveltekit",
+    "typescript",
+    "web-ui"
+  ],
+  "openIssues": 31,
+  "homepage": "https://getarcane.app",
+  "license": "BSD-3-Clause",
+  "createdAt": "2025-04-19T00:43:29Z",
+  "pushedAt": "2026-12-21T08:02:15Z",
+  "readmeExcerpt": "The main branch is the v3 version of Arcane See the release/2.x.x branch for the last 2.x release.\n\nFeature requests have moved to Discussions. Open new requests and upvote existing ones there; issues are only used for Bug reports now to help maintain priority on those issues.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/236685631?v=4",
+  "descriptionZh": "现代 Docker 管理，专为所有人设计"
+}

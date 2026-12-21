@@ -1,0 +1,22 @@
+{
+  "fullName": "doitsujin/dxvk",
+  "fetchedAt": "2026-12-21T12:17:38.397Z",
+  "topics": [
+    "d3d11",
+    "d3d9",
+    "dxbc",
+    "gaming",
+    "linux",
+    "spir-v",
+    "vulkan",
+    "wine"
+  ],
+  "openIssues": 265,
+  "homepage": null,
+  "license": "Zlib",
+  "createdAt": "2017-10-11T13:34:29Z",
+  "pushedAt": "2026-12-20T11:21:27Z",
+  "readmeExcerpt": "A Vulkan-based translation layer for Direct3D 8/9/10/11 which allows running 3D applications on Linux using Wine.\n\nFor the current status of the project, please refer to the project wiki.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25567304?v=4",
+  "descriptionZh": "针对 Linux / Wine 的 D3D8、9、10 和 11 基于 Vulkan 的实现"
+}

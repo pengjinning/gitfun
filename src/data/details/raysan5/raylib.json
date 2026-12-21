@@ -1,0 +1,33 @@
+{
+  "fullName": "raysan5/raylib",
+  "fetchedAt": "2026-12-21T12:17:40.988Z",
+  "topics": [
+    "android",
+    "c",
+    "embedded",
+    "esp32",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "graphics",
+    "iot",
+    "linux",
+    "macos",
+    "opengl",
+    "programming",
+    "raspberry-pi",
+    "raylib",
+    "riscv",
+    "wasm",
+    "webassembly",
+    "win32"
+  ],
+  "openIssues": 13,
+  "homepage": "http://www.raylib.com",
+  "license": "Zlib",
+  "createdAt": "2013-10-24T15:46:04Z",
+  "pushedAt": "2026-12-19T08:03:28Z",
+  "readmeExcerpt": "raylib is a simple and easy-to-use library to enjoy videogames programming.\n\nraylib is highly inspired by Borland BGI graphics lib and by XNA framework and it's especially well suited for prototyping, tooling, graphical applications, embedded systems and education.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5766837?v=4",
+  "descriptionZh": "一个简单易用的库，让您享受视频游戏编程的乐趣"
+}

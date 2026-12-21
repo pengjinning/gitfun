@@ -1,0 +1,13 @@
+{
+  "fullName": "anthropics/claude-code",
+  "fetchedAt": "2026-12-21T12:17:13.288Z",
+  "topics": [],
+  "openIssues": 12707,
+  "homepage": "https://code.claude.com/docs/en/overview",
+  "license": null,
+  "createdAt": "2025-02-22T17:41:21Z",
+  "pushedAt": "2026-12-21T04:34:57Z",
+  "readmeExcerpt": "[![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code)\n\n[npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "descriptionZh": "Claude Code 是一种代理编码工具，它位于您的终端中，了解您的代码库，并通过执行例行任务、解释复杂代码和处理 git 工作流程来帮助您更快地编码 - 所有这些都通过自然语言命令进行。"
+}

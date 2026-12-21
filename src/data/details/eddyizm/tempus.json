@@ -1,0 +1,28 @@
+{
+  "fullName": "eddyizm/tempus",
+  "fetchedAt": "2026-12-21T12:17:30.939Z",
+  "topics": [
+    "android",
+    "foss",
+    "java",
+    "kotlin-android",
+    "material3",
+    "materialyou",
+    "media3",
+    "music",
+    "music-player",
+    "offline",
+    "open-source",
+    "selfhosted",
+    "subsonic",
+    "subsonic-client"
+  ],
+  "openIssues": 212,
+  "homepage": "https://eddyizm.github.io/tempus/",
+  "license": "GPL-3.0",
+  "createdAt": "2025-07-31T14:28:25Z",
+  "pushedAt": "2026-12-21T05:57:57Z",
+  "readmeExcerpt": "Tempus is an open-source and privacy focused music client for Subsonic, designed and built natively for Android. It provides a seamless and intuitive music streaming experience, allowing you to access and play your Subsonic music library directly from your Android device.\n\nTempus does not rely on magic algorithms to decide what you should listen to. Instead, the interface is built around your listening history, randomness, and optionally integrates with services like Listenbrainz.org and Last.fm to personalize your music experience (These must be supported by your backend).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12236892?v=4",
+  "descriptionZh": "Subsonic 的开源轻量级音乐客户端，专为 Android 原生设计和构建。"
+}

@@ -1,0 +1,30 @@
+{
+  "fullName": "meshtastic/Meshtastic-Android",
+  "fetchedAt": "2026-12-21T12:17:51.141Z",
+  "topics": [
+    "android",
+    "bluetooth-low-energy",
+    "encrypted-messaging",
+    "esp32",
+    "gps",
+    "iot",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-multiplatform",
+    "lora",
+    "mapping",
+    "mesh-networking",
+    "meshtastic",
+    "off-grid",
+    "protobuf",
+    "radio"
+  ],
+  "openIssues": 38,
+  "homepage": "https://meshtastic.org",
+  "license": "GPL-3.0",
+  "createdAt": "2020-01-20T23:55:32Z",
+  "pushedAt": "2026-12-21T04:03:32Z",
+  "readmeExcerpt": "The Meshtastic client for Android and Compose Desktop — an app for communicating over open-source mesh radios. For more information see our webpage: meshtastic.org. The device-side code lives in the firmware repository.\n\nIf you have questions or feedback please Join our discussion forum or the Discord Group. We would love to hear from you!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/61627050?v=4",
+  "descriptionZh": "Meshtastic 的 Android 应用程序"
+}

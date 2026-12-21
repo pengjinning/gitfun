@@ -1,0 +1,18 @@
+{
+  "fullName": "danieldaeschle/rusty-teams",
+  "fetchedAt": "2026-12-21T12:17:56.344Z",
+  "topics": [
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
+  ],
+  "openIssues": 313,
+  "homepage": "http://rusty-teams.app/",
+  "license": "MIT",
+  "createdAt": "2026-10-07T16:00:48Z",
+  "pushedAt": "2026-12-21T12:14:40Z",
+  "readmeExcerpt": "Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time.\n\nNightly build of main curl -fsSL https://rusty-teams.app/install.sh sh -s -- --nightly",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30751516?v=4",
+  "descriptionZh": "快速、原生的 Microsoft Teams 聊天客户端。"
+}

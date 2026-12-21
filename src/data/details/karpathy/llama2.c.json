@@ -1,0 +1,13 @@
+{
+  "fullName": "karpathy/llama2.c",
+  "fetchedAt": "2026-12-21T12:18:05.436Z",
+  "topics": [],
+  "openIssues": 198,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2023-07-23T05:15:06Z",
+  "pushedAt": "2024-08-06T09:44:40Z",
+  "readmeExcerpt": "Have you ever wanted to inference a baby Llama 2 model in pure C? No? Well, now you can!\n\nTrain the Llama 2 LLM architecture in PyTorch then inference it with one simple 700-line C file (run.c). You might think that you need many billion parameter LLMs to do anything useful, but in fact very small LLMs can have surprisingly strong performance if you make the domain narrow enough (ref: TinyStories paper). This repo is a \"fullstack\" train + inference solution for Llama 2 LLM, with focus on minimalism and simplicity.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/241138?v=4",
+  "descriptionZh": "在一个纯 C 文件中推理 Llama 2"
+}

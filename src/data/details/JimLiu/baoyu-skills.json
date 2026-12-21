@@ -1,0 +1,18 @@
+{
+  "fullName": "JimLiu/baoyu-skills",
+  "fetchedAt": "2026-12-21T12:17:14.839Z",
+  "topics": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "openclaw-skills"
+  ],
+  "openIssues": 9,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-01-13T03:04:56Z",
+  "pushedAt": "2026-11-20T05:47:41Z",
+  "readmeExcerpt": "Skills shared by Baoyu for improving daily work efficiency with AI Agents (Claude Code, Codex, etc.).\n\nNode.js environment installed Ability to run npx bun commands",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/648674?v=4",
+  "descriptionZh": null
+}

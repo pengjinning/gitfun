@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:24:38.485Z",
+  "fetchedAt": "2026-12-21T12:15:11.001Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12499,
-      "forks": 1462,
+      "totalStars": 12552,
+      "forks": 1469,
       "starsToday": 3746,
       "rank": 1
     },
@@ -25,36 +25,10 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 43382,
-      "forks": 2857,
+      "totalStars": 43526,
+      "forks": 2870,
       "starsToday": 4725,
       "rank": 2
-    },
-    {
-      "fullName": "DietrichGebert/ponytail",
-      "owner": "DietrichGebert",
-      "name": "ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 217356,
-      "forks": 12812,
-      "starsToday": 5590,
-      "rank": 3
-    },
-    {
-      "fullName": "tt-a1i/archify",
-      "owner": "tt-a1i",
-      "name": "archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 112803,
-      "forks": 7767,
-      "starsToday": 3225,
-      "rank": 4
     },
     {
       "fullName": "juliangarnier/anime",
@@ -64,10 +38,10 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 76230,
+      "totalStars": 76245,
       "forks": 5204,
       "starsToday": 540,
-      "rank": 5
+      "rank": 3
     },
     {
       "fullName": "HiveForensics-AI/knolo-core",
@@ -77,10 +51,10 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 955,
-      "forks": 339,
+      "totalStars": 1063,
+      "forks": 348,
       "starsToday": 568,
-      "rank": 6
+      "rank": 4
     },
     {
       "fullName": "amElnagdy/delegate-skills",
@@ -90,10 +64,10 @@
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 2911,
+      "totalStars": 2915,
       "forks": 239,
       "starsToday": 157,
-      "rank": 7
+      "rank": 5
     },
     {
       "fullName": "maboloshi/github-chinese",
@@ -103,23 +77,10 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 41736,
-      "forks": 2277,
+      "totalStars": 41797,
+      "forks": 2278,
       "starsToday": 1095,
-      "rank": 8
-    },
-    {
-      "fullName": "Javis603/token-monitor",
-      "owner": "Javis603",
-      "name": "token-monitor",
-      "url": "https://github.com/Javis603/token-monitor",
-      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 4818,
-      "forks": 458,
-      "starsToday": 471,
-      "rank": 9
+      "rank": 6
     },
     {
       "fullName": "dnshe/DNSHE-FreeDomains",
@@ -129,9 +90,48 @@
       "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 26292,
-      "forks": 597,
+      "totalStars": 26332,
+      "forks": 599,
       "starsToday": 1214,
+      "rank": 7
+    },
+    {
+      "fullName": "Javis603/token-monitor",
+      "owner": "Javis603",
+      "name": "token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 4840,
+      "forks": 462,
+      "starsToday": 471,
+      "rank": 8
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 217516,
+      "forks": 12824,
+      "starsToday": 5590,
+      "rank": 9
+    },
+    {
+      "fullName": "openwrt/luci",
+      "owner": "openwrt",
+      "name": "luci",
+      "url": "https://github.com/openwrt/luci",
+      "description": "LuCI - OpenWrt Configuration Interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 8083,
+      "forks": 3049,
+      "starsToday": 25,
       "rank": 10
     },
     {
@@ -142,23 +142,49 @@
       "description": "⭐️ Companies that don't have a broken hiring process",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 54463,
+      "totalStars": 54469,
       "forks": 4037,
       "starsToday": 352,
       "rank": 11
     },
     {
-      "fullName": "HaD0Yun/CozyClay",
-      "owner": "HaD0Yun",
-      "name": "CozyClay",
-      "url": "https://github.com/HaD0Yun/CozyClay",
-      "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
+      "fullName": "tt-a1i/archify",
+      "owner": "tt-a1i",
+      "name": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1783,
-      "forks": 225,
-      "starsToday": 163,
+      "totalStars": 112887,
+      "forks": 7774,
+      "starsToday": 3225,
       "rank": 12
+    },
+    {
+      "fullName": "InukaAsith/TwinDesk",
+      "owner": "InukaAsith",
+      "name": "TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 7328,
+      "forks": 634,
+      "starsToday": 940,
+      "rank": 13
+    },
+    {
+      "fullName": "Mintplex-Labs/anything-llm",
+      "owner": "Mintplex-Labs",
+      "name": "anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 69463,
+      "forks": 7900,
+      "starsToday": 286,
+      "rank": 14
     }
   ]
 }

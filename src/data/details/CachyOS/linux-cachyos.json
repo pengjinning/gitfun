@@ -1,0 +1,24 @@
+{
+  "fullName": "CachyOS/linux-cachyos",
+  "fetchedAt": "2026-12-21T12:17:43.496Z",
+  "topics": [
+    "archlinux",
+    "baby-sched",
+    "cachy",
+    "cachy-scheduler",
+    "cachyos",
+    "cacule-sched",
+    "kernel",
+    "linux-kernel",
+    "performance",
+    "performance-tuning"
+  ],
+  "openIssues": 223,
+  "homepage": "https://cachyos.org",
+  "license": "GPL-3.0",
+  "createdAt": "2021-10-10T14:04:59Z",
+  "pushedAt": "2026-12-21T12:10:57Z",
+  "readmeExcerpt": "CachyOS provides a collection of enhanced Linux kernels designed for improved performance across different workloads. Kernels are built from the CachyOS Linux fork (currently based on Linux 7.1), which merges topic branches on top of upstream stable releases.\n\nOur kernels feature multiple CPU schedulers, advanced compiler optimizations, and carefully selected patches to deliver better responsiveness and throughput.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/85452089?v=4",
+  "descriptionZh": "Archlinux Kernel 基于不同的调度器和其他一些性能改进。"
+}

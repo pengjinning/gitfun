@@ -1,0 +1,21 @@
+{
+  "fullName": "dromara/fast-request",
+  "fetchedAt": "2026-12-21T12:17:32.926Z",
+  "topics": [
+    "code-generation",
+    "idea-plugin",
+    "intellij-idea",
+    "jax-rs",
+    "kotlin",
+    "spring-mvc",
+    "springboot"
+  ],
+  "openIssues": 18,
+  "homepage": "https://api-buddy.com/en",
+  "license": "AGPL-3.0",
+  "createdAt": "2021-06-10T03:53:55Z",
+  "pushedAt": "2026-12-11T08:14:37Z",
+  "readmeExcerpt": "Version before v2022.1.4\n\nRestful Fast Request is the IDEA version of Postman,it is a powerful restful api toolkit plugin(http client) help you quickly generate url and params by exist method.Plugin = API debug tool + API manager tool + API search tool",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/41095225?v=4",
+  "descriptionZh": "IntelliJ IDEA 插件快速请求"
+}

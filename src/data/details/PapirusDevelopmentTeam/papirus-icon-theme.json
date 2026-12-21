@@ -1,0 +1,21 @@
+{
+  "fullName": "PapirusDevelopmentTeam/papirus-icon-theme",
+  "fetchedAt": "2026-12-21T12:17:45.036Z",
+  "topics": [
+    "icon-theme",
+    "icons",
+    "linux",
+    "papirus",
+    "papirus-icon-theme",
+    "papirus-theme",
+    "theme"
+  ],
+  "openIssues": 632,
+  "homepage": "https://git.io/papirus-icon-theme",
+  "license": "GPL-3.0",
+  "createdAt": "2016-06-01T15:14:58Z",
+  "pushedAt": "2026-12-13T12:25:29Z",
+  "readmeExcerpt": "Papirus is a free and open source SVG icon theme for Linux, based on Paper Icon Set with a lot of new icons and a few extras, like Hardcode-Tray support, KDE colorscheme support, Folder Color support, and a few others.\n\nAndroid version available here.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19689649?v=4",
+  "descriptionZh": "Linux 的像素完美图标主题"
+}

@@ -1,0 +1,32 @@
+{
+  "fullName": "fabio-rovai/open-ontologies",
+  "fetchedAt": "2026-12-21T12:17:25.072Z",
+  "topics": [
+    "ai-native",
+    "description-logics",
+    "formal-verification",
+    "infrastructure-as-code",
+    "isabelle-language",
+    "knowledge-graph",
+    "lean",
+    "lean4",
+    "mcp",
+    "mcp-server",
+    "ontology",
+    "owl",
+    "owl2",
+    "reasoning",
+    "rust",
+    "shacl",
+    "sparql",
+    "theorem-proving"
+  ],
+  "openIssues": 7,
+  "homepage": "https://tesseractsemantics.com",
+  "license": "MIT",
+  "createdAt": "2026-03-09T09:08:58Z",
+  "pushedAt": "2026-12-20T09:02:21Z",
+  "readmeExcerpt": "See the engine at work\n\nThree triples go in, and three triples come out. A person asserted only that ex:Northwind is in a sanctioned jurisdiction, and the engine derived that it needs enhanced due diligence. Someone else can check that derivation without having to trust you or this engine, or even the model that wrote the ontology.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/146086869?v=4",
+  "descriptionZh": "计划、应用和回滚对生产本体的更改，并提供爆炸半径报告和审核员可以重新检查的证据。"
+}

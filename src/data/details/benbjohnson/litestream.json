@@ -1,0 +1,17 @@
+{
+  "fullName": "benbjohnson/litestream",
+  "fetchedAt": "2026-12-21T12:17:29.831Z",
+  "topics": [
+    "replication",
+    "s3",
+    "sqlite"
+  ],
+  "openIssues": 61,
+  "homepage": "https://litestream.io",
+  "license": "Apache-2.0",
+  "createdAt": "2020-10-06T19:16:01Z",
+  "pushedAt": "2026-12-20T00:36:42Z",
+  "readmeExcerpt": "Litestream is a standalone disaster recovery tool for SQLite. It runs in the background, tracks changes in the SQLite write-ahead log, and replicates them incrementally to a local file or a supported remote storage backend.\n\nIf you need support or have ideas for improving Litestream, please visit GitHub Issues. Please visit the Litestream web site for installation instructions and documentation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/118015?v=4",
+  "descriptionZh": "SQLite 的流式复制。"
+}
