@@ -29,6 +29,18 @@ const snapshot = found?.snapshot ?? null;
 const repos = toRepoItems(snapshot);
 const displayName = found?.language ?? null;
 const title = `${date} · ${PERIOD_LABEL[periodTyped].title}${displayName ? ` · ${displayName}` : ""}`;
+
+// Every snapshot of the same date + period (all-languages plus each language),
+// so the left column can link straight between them instead of filtering.
+const siblings = allSnapshots()
+  .filter((x) => x.date === date && x.period === periodTyped)
+  .map((x) => ({
+    key: x.languageSlug ?? "all",
+    label: x.language ?? "all",
+    href: withBase(`archive/${date}/${x.languageSlug ? `${x.period}-${x.languageSlug}` : x.period}/`),
+  }))
+  .sort((a, b) => (a.key === "all" ? -1 : b.key === "all" ? 1 : a.label.localeCompare(b.label)));
+const currentKey = langSlugPart ?? "all";
 ---
 
 <BaseLayout
@@ -46,7 +58,7 @@ const title = `${date} · ${PERIOD_LABEL[periodTyped].title}${displayName ? ` ·
 
   {
     repos.length > 0 ? (
-      <RepoExplorer client:visible repos={repos} period={periodTyped} />
+      <RepoExplorer client:visible repos={repos} period={periodTyped} languageLinks={siblings} currentLanguageKey={currentKey} />
     ) : (
       <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700" data-i18n="archive.snapshotMissing">
         该快照不存在。

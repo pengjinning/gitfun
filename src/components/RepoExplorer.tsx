@@ -19,6 +19,15 @@ interface Props {
   period?: string;
   /** Time-window navigation; each is its own static page. Omit to hide the group (e.g. archive pages). */
   periods?: Array<{ key: string; href: string }>;
+  /**
+   * Language navigation for archive pages: every snapshot of the same date +
+   * period, as links. When provided, the sidebar's language group becomes a
+   * link list instead of a client-side filter (a single-language snapshot has
+   * nothing to filter on anyway).
+   */
+  languageLinks?: Array<{ key: string; label: string; href: string }>;
+  /** Which entry of `languageLinks` is the current page. */
+  currentLanguageKey?: string;
 }
 
 /**
@@ -31,7 +40,7 @@ interface Props {
  * Everything is client-side: the page is static, and similarity is computed
  * on the fly with the same `findSimilar` used at build time.
  */
-export default function RepoExplorer({ repos, periodLabel, period, periods }: Props) {
+export default function RepoExplorer({ repos, periodLabel, period, periods, languageLinks, currentLanguageKey }: Props) {
   const [locale] = useLocale();
   const [query, setQuery] = useState("");
   const [language, setLanguage] = useState<string | null>(null);
@@ -295,6 +304,8 @@ export default function RepoExplorer({ repos, periodLabel, period, periods }: Pr
             topic={topic}
             onTopic={setTopic}
             languages={languages}
+            languageLinks={languageLinks}
+            currentLanguageKey={currentLanguageKey}
             topics={topics.slice(0, 40)}
             hasFilters={hasFilters}
             onClear={clearAll}

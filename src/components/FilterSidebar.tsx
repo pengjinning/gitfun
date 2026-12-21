@@ -17,6 +17,9 @@ interface Props {
   topic: string | null;
   onTopic: (v: string | null) => void;
   languages: Array<[string, number]>;
+  /** When set, the language group renders these as links (archive pages). */
+  languageLinks?: Array<{ key: string; label: string; href: string }>;
+  currentLanguageKey?: string;
   topics: Array<[string, number]>;
   hasFilters: boolean;
   onClear: () => void;
@@ -39,6 +42,8 @@ export function FilterSidebar({
   topic,
   onTopic,
   languages,
+  languageLinks,
+  currentLanguageKey,
   topics,
   hasFilters,
   onClear,
@@ -67,12 +72,31 @@ export function FilterSidebar({
         </div>
       )}
 
-      <FilterGroup title={t("sidebar.language", locale)} count={languages.length} hint={t("sidebar.languageHint", locale)}>
-        <Chip label={t("sidebar.all", locale)} active={language === null} onClick={() => onLanguage(null)} />
-        {languages.map(([l, n]) => (
-          <Chip key={l} label={l} count={n} active={language === l} onClick={() => onLanguage(language === l ? null : l)} />
-        ))}
-      </FilterGroup>
+      {languageLinks && languageLinks.length > 1 ? (
+        <FilterGroup title={t("sidebar.language", locale)} count={languageLinks.length} hint={t("sidebar.languageArchiveHint", locale)}>
+          {languageLinks.map((l) => (
+            <a
+              key={l.key}
+              href={l.href}
+              aria-current={l.key === currentLanguageKey ? "page" : undefined}
+              className={
+                l.key === currentLanguageKey
+                  ? "rounded-full border border-zinc-900 bg-zinc-900 px-2.5 py-0.5 text-xs text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
+                  : "rounded-full border border-zinc-300 px-2.5 py-0.5 text-xs text-zinc-700 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500"
+              }
+            >
+              {l.key === "all" ? t("sidebar.all", locale) : l.label}
+            </a>
+          ))}
+        </FilterGroup>
+      ) : (
+        <FilterGroup title={t("sidebar.language", locale)} count={languages.length} hint={t("sidebar.languageHint", locale)}>
+          <Chip label={t("sidebar.all", locale)} active={language === null} onClick={() => onLanguage(null)} />
+          {languages.map(([l, n]) => (
+            <Chip key={l} label={l} count={n} active={language === l} onClick={() => onLanguage(language === l ? null : l)} />
+          ))}
+        </FilterGroup>
+      )}
 
       {topics.length > 0 && (
         <FilterGroup title={t("sidebar.topics", locale)} count={topics.length}>
