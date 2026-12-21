@@ -20,5 +20,6 @@
   "createdAt": "2020-04-08T10:08:00Z",
   "pushedAt": "2022-10-12T09:34:43Z",
   "readmeExcerpt": "apt update apt install git -y git clone git://github.com/htr-tech/nexphisher.git SETUP : bash setup SETUP [TERMUX] : bash tmuxsetup Run : bash nexphisher\n\nSingle Command : apt update ; apt install git -y ; git clone git://github.com/htr-tech/nexphisher.git ; cd nexphisher ; bash setup ; bash nexphisher",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/56682134?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/56682134?v=4",
+  "descriptionZh": "高级网络钓鱼工具"
 }

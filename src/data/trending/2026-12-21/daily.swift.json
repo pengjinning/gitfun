@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "period": "daily",
+  "language": "Swift",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15238,
+      "forks": 789,
+      "starsToday": 444,
+      "rank": 1
+    },
+    {
+      "fullName": "simular-ai/Agent-S",
+      "owner": "simular-ai",
+      "name": "Agent-S",
+      "url": "https://github.com/simular-ai/Agent-S",
+      "description": "Agent S: the state-of-the-art open source computer use agents",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 13262,
+      "forks": 1557,
+      "starsToday": 9,
+      "rank": 2
+    },
+    {
+      "fullName": "YangJiiii/3105",
+      "owner": "YangJiiii",
+      "name": "3105",
+      "url": "https://github.com/YangJiiii/3105",
+      "description": "Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1062,
+      "forks": 233,
+      "starsToday": 3,
+      "rank": 3
+    },
+    {
+      "fullName": "swiftlang/swift",
+      "owner": "swiftlang",
+      "name": "swift",
+      "url": "https://github.com/swiftlang/swift",
+      "description": "The Swift Programming Language",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 70731,
+      "forks": 11053,
+      "starsToday": 6,
+      "rank": 4
+    },
+    {
+      "fullName": "cristipufu/strata-files",
+      "owner": "cristipufu",
+      "name": "strata-files",
+      "url": "https://github.com/cristipufu/strata-files",
+      "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 692,
+      "forks": 54,
+      "starsToday": 94,
+      "rank": 5
+    },
+    {
+      "fullName": "FrizzleM/SideInstaller",
+      "owner": "FrizzleM",
+      "name": "SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3071,
+      "forks": 243,
+      "starsToday": 44,
+      "rank": 6
+    },
+    {
+      "fullName": "omlahore/RemoveMacAI",
+      "owner": "omlahore",
+      "name": "RemoveMacAI",
+      "url": "https://github.com/omlahore/RemoveMacAI",
+      "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6833,
+      "forks": 192,
+      "starsToday": 113,
+      "rank": 7
+    },
+    {
+      "fullName": "github/CopilotForXcode",
+      "owner": "github",
+      "name": "CopilotForXcode",
+      "url": "https://github.com/github/CopilotForXcode",
+      "description": "AI coding assistant for Xcode",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6450,
+      "forks": 2147,
+      "starsToday": 2,
+      "rank": 8
+    }
+  ]
+}

@@ -19,5 +19,6 @@
   "createdAt": "2018-08-26T14:55:55Z",
   "pushedAt": "2026-12-19T20:36:06Z",
   "readmeExcerpt": "Fancyss is a project providing tools to across the GFW on asuswrt/merlin based router with software center. 此项目提供用于asuswrt、asuswrt-merlin为基础的，带软件中心固件（≥384）路由器的科学上网功能。\n\n多平台与双包型：面向华硕 Merlin / 官改固件软件中心环境的透明代理插件，覆盖 arm、hnd、hndv8、qca、mtk、ipq32、ipq64 七个平台，提供 full / lite 双包型并采用深度裁剪二进制，兼顾完整协议能力与 JFFS 空间占用 全协议与现代传输：支持 SS、SSR、VMess、VLESS（含 REALITY / XHTTP / XDRIVE）、Trojan、Hysteria2（含端口跳跃 / FinalMask）、AnyTLS、NaïveProxy、TUIC（v2.2 / ECH）共 9 种协议，以及自定义 Xray JSON 出站节点 节点管理与智能订阅：支持手动添加、URI / 本地导入、在线订阅（兼容 Base64、明文 URI 与全协议 Clash YAML），提供 UA 自动检测、机场专属 DNS 自动识别、关键词过滤、卡片 / 表格双视图拖拽排序、国旗字体展示与二维码分享 多模式与 Xray 节点分流：支持 gfwlist、大陆白名单、游戏、全局、回国以及 Xray 节点分流模式；节点分流支持多规则自定义路由（兼容 SSR / TUIC / AnyTLS 参与分流）、黑白名单强制接管，以及节点/分流变更…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/42712715?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42712715?v=4",
+  "descriptionZh": "fancyss 是一个为基于 asuswrt/merlin 的路由器提供翻墙工具的项目。"
 }

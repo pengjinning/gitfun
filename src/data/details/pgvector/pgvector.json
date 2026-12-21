@@ -11,5 +11,6 @@
   "createdAt": "2021-04-20T21:13:52Z",
   "pushedAt": "2026-12-20T01:18:18Z",
   "readmeExcerpt": "Open-source vector similarity search for Postgres\n\nStore your vectors with the rest of your data. Supports:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/98363230?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98363230?v=4",
+  "descriptionZh": "适用于Postgres的开源向量相似性搜索"
 }

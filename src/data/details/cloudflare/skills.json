@@ -13,5 +13,6 @@
   "createdAt": "2025-12-10T16:45:17Z",
   "pushedAt": "2026-12-17T18:34:58Z",
   "readmeExcerpt": "A collection of Agent Skills for building on Cloudflare, Workers, the Agents SDK, and the wider Cloudflare Developer Platform.\n\nUse the native plugin where supported to install both Cloudflare guidance and the Cloudflare MCP server. Agents that only support the Agent Skills standard can install the skills separately.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4",
+  "descriptionZh": "教授代理商如何在 Cloudflare 上构建的技能。"
 }

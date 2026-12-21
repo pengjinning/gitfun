@@ -12,5 +12,6 @@
   "createdAt": "2025-06-18T10:15:31Z",
   "pushedAt": "2026-12-12T05:08:12Z",
   "readmeExcerpt": "A customizable Liquid Glass effect library for Compose Multiplatform.\n\nThe library does not include any high-level components; you will need to create your own. Below are some example components:",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/76829190?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76829190?v=4",
+  "descriptionZh": "合成多平台液态玻璃效果"
 }

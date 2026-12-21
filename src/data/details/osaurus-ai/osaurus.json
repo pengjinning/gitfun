@@ -19,5 +19,6 @@
   "createdAt": "2025-08-17T15:05:39Z",
   "pushedAt": "2026-12-20T06:20:23Z",
   "readmeExcerpt": "Models are getting cheaper, better, and more interchangeable every month. The model you use today will not be the one you use next year.\n\nWhat doesn't get replaced is everything around the model: what your assistant knows about you, the tools it can use, the work it has learned to do, and the identity it acts under. That layer is what makes AI useful to you personally, and it compounds over time. Most AI products keep it on their servers, tied to their model.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/259953775?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/259953775?v=4",
+  "descriptionZh": "掌控您的 AI。适用于 macOS 的开源代理工具。运行具有持久性内存、技能、工具和自主执行能力的本地或云端模型。使用 Swift 构建。"
 }

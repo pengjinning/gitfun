@@ -20,5 +20,6 @@
   "createdAt": "2020-07-31T21:43:20Z",
   "pushedAt": "2026-12-16T11:38:01Z",
   "readmeExcerpt": "Flipper Zero Official Website - A simple way to explain to your friends what Flipper Zero can do. Flipper Zero Firmware Update - Improvements for your dolphin: latest firmware releases, upgrade tools for PC and mobile devices. User Documentation - Learn more about your dolphin: specs, usage guides, and anything you want to ask. Developer Documentation - Dive into the Flipper Zero Firmware source code: build system, firmware structure, and more.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/57576566?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/57576566?v=4",
+  "descriptionZh": "Flipper Zero固件源代码"
 }

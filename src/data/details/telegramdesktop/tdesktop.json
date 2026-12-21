@@ -14,5 +14,6 @@
   "createdAt": "2014-05-02T12:36:31Z",
   "pushedAt": "2026-12-19T21:49:22Z",
   "readmeExcerpt": "This is the complete source code and the build instructions for the official [Telegram][telegram] messenger desktop client, based on the [Telegram API][telegramapi] and the [MTProto][telegramproto] secure protocol.\n\n[![Preview of Telegram Desktop][previewimage]][previewimageurl]",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/6113871?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6113871?v=4",
+  "descriptionZh": "Telegram 桌面版消息应用"
 }

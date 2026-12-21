@@ -11,5 +11,6 @@
   "createdAt": "2025-10-09T19:25:35Z",
   "pushedAt": "2026-12-19T12:13:53Z",
   "readmeExcerpt": "A secure and fully open-source, Chromium-based web browser with support for extensions, based on Vanadium by GrapheneOS. This project was formerly known as Helium Browser for Android but was later renamed to avoid branding confusion. To maintain a fast and native experience for everyone, advanced features are modularized into Titanium Extension for Android.\n\nFor the latest builds, see Releases. You can also update between GitHub and Google Play releases seamlessly.",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/195176069?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/195176069?v=4",
+  "descriptionZh": "支持扩展的安全开源 Android 浏览器"
 }

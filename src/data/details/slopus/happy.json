@@ -18,5 +18,6 @@
   "createdAt": "2025-07-18T05:53:18Z",
   "pushedAt": "2026-12-20T06:12:40Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/deeeeaf5-e550-49bc-829f-1186898f441a\n\nAny model: Claude, Codex, Grok, Gemini, and more. Gemini runs through Antigravity, and OpenCode or any Agent Client Protocol agent plugs in as a harness. Give every task the model that fits, and delegate to subagents on any of them. Reuse your subscriptions. Sign in with the Claude, Codex, and Grok subscriptions you already pay for; Antigravity, OpenCode, and ACP agents keep their own logins. Happy adds a harness, not another bill. Open source MIT. It runs on your own hardware and your projects stay ordinary folders. Read the code, fork it, ship your own build. End-to-end encrypted mobile app. Left your desk? The…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/221431600?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/221431600?v=4",
+  "descriptionZh": "在一个应用程序中协调 Claude、Codex 和 Grok。开源（MIT），重复使用您已付费的订阅。"
 }

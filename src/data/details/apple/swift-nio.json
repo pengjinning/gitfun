@@ -20,5 +20,5 @@
   "pushedAt": "2026-12-17T11:52:32Z",
   "readmeExcerpt": "SwiftNIO is a cross-platform asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.\n\nIt's like Netty, but written for Swift.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10639145?v=4",
-  "descriptionZh": null
+  "descriptionZh": "面向高性能协议服务器和客户端的事件驱动型网络应用程序框架，非阻塞。"
 }
