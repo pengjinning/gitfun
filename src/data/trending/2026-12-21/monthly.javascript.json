@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12552,
-      "forks": 1469,
+      "totalStars": 12587,
+      "forks": 1473,
       "starsToday": 4445,
       "rank": 1
     },
@@ -25,10 +25,23 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 43526,
-      "forks": 2870,
+      "totalStars": 43626,
+      "forks": 2875,
       "starsToday": 8968,
       "rank": 2
+    },
+    {
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "owner": "lemomo-ai",
+      "name": "lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 31598,
+      "forks": 4233,
+      "starsToday": 12331,
+      "rank": 3
     },
     {
       "fullName": "mrdoob/three.js",
@@ -38,10 +51,10 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 121880,
-      "forks": 37400,
+      "totalStars": 121909,
+      "forks": 37404,
       "starsToday": 2986,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "coreyhaines31/marketingskills",
@@ -51,10 +64,10 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67529,
-      "forks": 10121,
+      "totalStars": 67586,
+      "forks": 10131,
       "starsToday": 5910,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "DietrichGebert/ponytail",
@@ -64,10 +77,10 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 217516,
-      "forks": 12824,
+      "totalStars": 217686,
+      "forks": 12836,
       "starsToday": 22408,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "tt-a1i/archify",
@@ -77,10 +90,10 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 112887,
-      "forks": 7774,
+      "totalStars": 112983,
+      "forks": 7778,
       "starsToday": 14814,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "Anil-matcha/Open-Generative-AI",
@@ -90,10 +103,10 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 39643,
-      "forks": 7630,
+      "totalStars": 39671,
+      "forks": 7634,
       "starsToday": 4193,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "citrolabs/ego-lite",
@@ -103,10 +116,10 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 29030,
-      "forks": 1644,
+      "totalStars": 29085,
+      "forks": 1648,
       "starsToday": 5142,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "affaan-m/ECC",
@@ -116,10 +129,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 326008,
-      "forks": 47643,
+      "totalStars": 326166,
+      "forks": 47641,
       "starsToday": 19132,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "jackwener/OpenCLI",
@@ -129,10 +142,10 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33685,
+      "totalStars": 33693,
       "forks": 3277,
       "starsToday": 2563,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "zarazhangrui/frontend-slides",
@@ -142,10 +155,10 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 34854,
-      "forks": 2628,
+      "totalStars": 34869,
+      "forks": 2629,
       "starsToday": 2225,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "serhii-londar/open-source-mac-os-apps",
@@ -155,10 +168,10 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 52460,
-      "forks": 3867,
+      "totalStars": 52456,
+      "forks": 3869,
       "starsToday": 1069,
-      "rank": 12
+      "rank": 13
     }
   ]
 }

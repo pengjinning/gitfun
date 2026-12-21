@@ -1,6 +1,6 @@
 {
   "fullName": "konvajs/konva",
-  "fetchedAt": "2026-12-20T18:14:06.846Z",
+  "fetchedAt": "2026-12-21T18:14:08.881Z",
   "topics": [
     "animation",
     "canvas",
@@ -15,12 +15,12 @@
     "shape",
     "whiteboard"
   ],
-  "openIssues": 7,
+  "openIssues": 9,
   "homepage": "https://konvajs.org/",
   "license": null,
   "createdAt": "2015-01-09T10:14:35Z",
   "pushedAt": "2026-12-20T15:03:24Z",
   "readmeExcerpt": "Konva is an open-source 2D canvas framework for interactive graphics. Its scene graph gives each shape its own events, drag behavior, transforms, animation, cache, and export controls.\n\nUse Konva for design editors, whiteboards, diagrams, annotations, maps, and other visual tools. Konva is MIT licensed and does not require a license key.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10717820?v=4",
-  "descriptionZh": "Konva.js 是一款 HTML5 Canvas JavaScript 框架，适用于交互式图形、设计编辑器、白板和图表。具有事件、拖放、变换、动画和导出功能的场景图。"
+  "descriptionZh": "Konva.js 是一个用于交互式图形、设计编辑器、白板和图表的 HTML5 Canvas JavaScript 框架。包含事件、拖放、变换、动画和导出的场景图。"
 }

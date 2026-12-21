@@ -1,6 +1,6 @@
 {
   "fullName": "milvus-io/milvus",
-  "fetchedAt": "2026-12-20T18:13:42.828Z",
+  "fetchedAt": "2026-12-21T18:14:10.783Z",
   "topics": [
     "anns",
     "cloud-native",
@@ -21,12 +21,12 @@
     "vector-similarity",
     "vector-store"
   ],
-  "openIssues": 1732,
+  "openIssues": 1781,
   "homepage": "https://milvus.io",
   "license": "Apache-2.0",
   "createdAt": "2019-09-16T06:43:43Z",
-  "pushedAt": "2026-12-20T14:40:32Z",
+  "pushedAt": "2026-12-21T16:23:10Z",
   "readmeExcerpt": "🐦 Milvus is a high-performance vector database built for scale. It powers AI applications by efficiently organizing and searching vast amounts of unstructured data, such as text, images, and multi-modal information.\n\n🧑‍💻 Written in Go and C++, Milvus implements hardware acceleration for CPU/GPU to achieve best-in-class vector search performance. Thanks to its fully-distributed and K8s-native architecture, Milvus can scale horizontally, handle tens of thousands of search queries on billions of vectors, and keep data fresh with real-time streaming updates. Milvus also supports Standalone mode for single machine deployment. Milvus Lite is a lightweight version good for quickstart in python…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/51735404?v=4",
-  "descriptionZh": "Milvus 是一个高性能的云原生向量数据库，专为可扩展的向量 ANN 搜索而打造"
+  "descriptionZh": "Milvus 是一个高性能的云原生矢量数据库，专为可扩展的矢量 ANN 搜索而构建"
 }

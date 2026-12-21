@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 12141,
-      "forks": 952,
+      "totalStars": 12366,
+      "forks": 961,
       "starsToday": 791,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23290,
-      "forks": 2745,
-      "starsToday": 180,
+      "totalStars": 23364,
+      "forks": 2752,
+      "starsToday": 454,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5214,
-      "forks": 682,
-      "starsToday": 174,
+      "totalStars": 5282,
+      "forks": 690,
+      "starsToday": 225,
       "rank": 3
     },
     {
@@ -51,7 +51,7 @@
       "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6100,
+      "totalStars": 6107,
       "forks": 608,
       "starsToday": 8,
       "rank": 4
@@ -64,9 +64,9 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1749,
-      "forks": 117,
-      "starsToday": 103,
+      "totalStars": 1775,
+      "forks": 121,
+      "starsToday": 183,
       "rank": 5
     },
     {
@@ -77,8 +77,8 @@
       "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 34096,
-      "forks": 3547,
+      "totalStars": 34106,
+      "forks": 3548,
       "starsToday": 35,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 129071,
-      "forks": 7910,
+      "totalStars": 129183,
+      "forks": 7916,
       "starsToday": 386,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 33857,
+      "totalStars": 33863,
       "forks": 5105,
       "starsToday": 27,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3375,
-      "forks": 383,
+      "totalStars": 3441,
+      "forks": 388,
       "starsToday": 81,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 526,
+      "totalStars": 546,
       "forks": 34,
       "starsToday": 86,
       "rank": 10
@@ -142,9 +142,9 @@
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 454,
-      "forks": 36,
-      "starsToday": 74,
+      "totalStars": 477,
+      "forks": 37,
+      "starsToday": 125,
       "rank": 11
     }
   ]

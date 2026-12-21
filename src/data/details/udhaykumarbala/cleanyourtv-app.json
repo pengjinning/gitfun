@@ -1,0 +1,20 @@
+{
+  "fullName": "udhaykumarbala/cleanyourtv-app",
+  "fetchedAt": "2026-12-21T18:14:07.277Z",
+  "topics": [
+    "adb",
+    "android-tv",
+    "debloat",
+    "fire-tv",
+    "google-tv",
+    "launcher"
+  ],
+  "openIssues": 15217,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-21T12:42:09Z",
+  "pushedAt": "2026-11-03T17:11:51Z",
+  "readmeExcerpt": "A community-built phone app for Clean Your TV .\n\nAnyone can clean up their TV: no laptop, no coding agent, no cables.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24606613?v=4",
+  "descriptionZh": "社区构建的用于清洁电视的手机应用程序：从手机中清理 Android 电视。没有笔记本电脑，没有编码代理，没有卸载任何东西。"
+}

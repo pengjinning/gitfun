@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70737,
+      "totalStars": 70739,
       "forks": 11053,
       "starsToday": 246,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121423,
-      "forks": 11585,
+      "totalStars": 121442,
+      "forks": 11599,
       "starsToday": 2664,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3084,
+      "totalStars": 3089,
       "forks": 242,
       "starsToday": 1584,
       "rank": 3
@@ -64,8 +64,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15264,
-      "forks": 794,
+      "totalStars": 15272,
+      "forks": 793,
       "starsToday": 1077,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9674,
-      "forks": 3594,
+      "totalStars": 9675,
+      "forks": 3595,
       "starsToday": 236,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44158,
+      "totalStars": 44162,
       "forks": 1714,
       "starsToday": 703,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4851,
-      "forks": 611,
+      "totalStars": 4857,
+      "forks": 614,
       "starsToday": 1451,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15726,
-      "forks": 1485,
+      "totalStars": 15740,
+      "forks": 1486,
       "starsToday": 1322,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47622,
-      "forks": 3044,
+      "totalStars": 47625,
+      "forks": 3046,
       "starsToday": 486,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8327,
+      "totalStars": 8330,
       "forks": 506,
       "starsToday": 175,
       "rank": 12
@@ -181,8 +181,8 @@
       "description": "AI coding assistant for Xcode",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6451,
-      "forks": 2148,
+      "totalStars": 6452,
+      "forks": 2149,
       "starsToday": 69,
       "rank": 14
     },
@@ -207,7 +207,7 @@
       "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 842,
+      "totalStars": 843,
       "forks": 224,
       "starsToday": 283,
       "rank": 16

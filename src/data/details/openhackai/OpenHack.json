@@ -1,6 +1,6 @@
 {
   "fullName": "openhackai/OpenHack",
-  "fetchedAt": "2026-12-20T18:13:27.970Z",
+  "fetchedAt": "2026-12-21T18:13:55.249Z",
   "topics": [
     "agents",
     "ai",
@@ -11,11 +11,11 @@
     "sast",
     "security"
   ],
-  "openIssues": 54,
+  "openIssues": 66,
   "homepage": "https://openhack.com",
   "license": "AGPL-3.0",
   "createdAt": "2026-05-23T06:52:21Z",
-  "pushedAt": "2026-12-20T03:40:21Z",
+  "pushedAt": "2026-12-21T13:11:00Z",
   "readmeExcerpt": "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\n\nOpenHack does two things:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/244944567?v=4",
   "descriptionZh": "#1 开源渗透测试工具"

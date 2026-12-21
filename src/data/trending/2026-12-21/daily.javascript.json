@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 326008,
-      "forks": 47643,
+      "totalStars": 326166,
+      "forks": 47641,
       "starsToday": 630,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1063,
-      "forks": 348,
+      "totalStars": 1121,
+      "forks": 358,
       "starsToday": 471,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7328,
-      "forks": 634,
+      "totalStars": 7387,
+      "forks": 637,
       "starsToday": 318,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "LLM Frontend for Power Users.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 36997,
-      "forks": 6891,
+      "totalStars": 37014,
+      "forks": 6894,
       "starsToday": 55,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12198,
-      "forks": 39266,
+      "totalStars": 12199,
+      "forks": 39311,
       "starsToday": 12,
       "rank": 5
     },
@@ -81,6 +81,19 @@
       "forks": 3992,
       "starsToday": 15,
       "rank": 6
+    },
+    {
+      "fullName": "mnfst/awesome-free-llm-apis",
+      "owner": "mnfst",
+      "name": "awesome-free-llm-apis",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "description": "List of Permanent Free LLM APIs (API Keys)",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 15611,
+      "forks": 2007,
+      "starsToday": 58,
+      "rank": 7
     }
   ]
 }

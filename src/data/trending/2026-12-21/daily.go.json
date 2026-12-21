@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1542,
-      "forks": 219,
+      "totalStars": 1630,
+      "forks": 221,
       "starsToday": 158,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12608,
-      "forks": 4582,
+      "totalStars": 12611,
+      "forks": 4588,
       "starsToday": 40,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 190928,
-      "forks": 19766,
-      "starsToday": 140,
+      "totalStars": 190957,
+      "forks": 19776,
+      "starsToday": 114,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2158,
-      "forks": 524,
+      "totalStars": 2169,
+      "forks": 523,
       "starsToday": 60,
       "rank": 4
     },
@@ -64,9 +64,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5565,
+      "totalStars": 5579,
       "forks": 403,
-      "starsToday": 120,
+      "starsToday": 74,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51990,
-      "forks": 13135,
-      "starsToday": 66,
+      "totalStars": 52002,
+      "forks": 13136,
+      "starsToday": 58,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2828,
-      "forks": 732,
+      "totalStars": 2856,
+      "forks": 736,
       "starsToday": 72,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51032,
+      "totalStars": 51046,
       "forks": 4721,
       "starsToday": 50,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 68480,
+      "totalStars": 68481,
       "forks": 11166,
       "starsToday": 24,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "GitHub's official MCP Server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 35446,
-      "forks": 5596,
+      "totalStars": 35450,
+      "forks": 5599,
       "starsToday": 30,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52789,
-      "forks": 10682,
+      "totalStars": 52793,
+      "forks": 10681,
       "starsToday": 17,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11178,
-      "forks": 538,
+      "totalStars": 11186,
+      "forks": 510,
       "starsToday": 31,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 127975,
-      "forks": 7504,
+      "totalStars": 128035,
+      "forks": 7507,
       "starsToday": 233,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 91939,
-      "forks": 5699,
+      "totalStars": 91952,
+      "forks": 5705,
       "starsToday": 57,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Streaming replication for SQLite.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 14832,
+      "totalStars": 14835,
       "forks": 479,
       "starsToday": 5,
       "rank": 15

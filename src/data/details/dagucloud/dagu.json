@@ -1,6 +1,6 @@
 {
   "fullName": "dagucloud/dagu",
-  "fetchedAt": "2026-12-20T18:13:40.324Z",
+  "fetchedAt": "2026-12-21T18:14:11.342Z",
   "topics": [
     "agentic-workflows",
     "ai-agents",
@@ -23,12 +23,12 @@
     "workflow-orchestration",
     "workflow-scheduler"
   ],
-  "openIssues": 287,
+  "openIssues": 262,
   "homepage": "https://dagu.sh",
   "license": "GPL-3.0",
   "createdAt": "2022-04-22T13:00:42Z",
-  "pushedAt": "2026-12-20T17:50:52Z",
+  "pushedAt": "2026-12-21T16:23:32Z",
   "readmeExcerpt": "Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: a single binary with a built-in Web UI, no external database or message broker, running on Linux, macOS, and Windows. Define DAGs in a declarative YAML format. It natively supports shell commands, Docker containers, Kubernetes Jobs, remote commands via SSH, and more through Dagu Actions.\n\nDagu turns existing scripts and runbooks into production workflows with scheduling, retries, human tasks, and run history. It runs where your data and credentials live: on-prem, air-gapped, edge, or cloud, and scales from a single node to a fleet of workers.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/131097250?v=4",
-  "descriptionZh": "适用于主要工作并非编排的团队的自托管工作流编排器。在您的脚本、SSH 命令、容器等之上使用声明式 YAML；将工作流与业务逻辑分开。一个二进制文件，无数据库，可在有限的硬件资源上运行。Airflow/Cron/作业调度程序的替代方案。"
+  "descriptionZh": "自托管工作流编排器，适用于主要工作不是编排的团队。脚本、SSH 命令、容器等上的声明性 YAML；将工作流程与业务逻辑分开。一个二进制文件，没有数据库，在有限的硬件资源上运行。 Airflow / Cron / Job Scheduler 的替代品。"
 }

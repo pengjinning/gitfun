@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 354279,
-      "forks": 30024,
+      "totalStars": 354500,
+      "forks": 30047,
       "starsToday": 7773,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27442,
-      "forks": 3148,
+      "totalStars": 27452,
+      "forks": 3149,
       "starsToday": 212,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177120,
-      "forks": 28964,
+      "totalStars": 177157,
+      "forks": 28971,
       "starsToday": 2140,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3660,
-      "forks": 363,
+      "totalStars": 3677,
+      "forks": 365,
       "starsToday": 224,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13083,
-      "forks": 431,
+      "totalStars": 13086,
+      "forks": 432,
       "starsToday": 1368,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30396,
-      "forks": 2997,
+      "totalStars": 30394,
+      "forks": 2999,
       "starsToday": 98,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2605,
+      "totalStars": 2610,
       "forks": 1454,
       "starsToday": 66,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28708,
-      "forks": 2371,
+      "totalStars": 28709,
+      "forks": 2370,
       "starsToday": 171,
       "rank": 8
     },
@@ -129,8 +129,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96497,
-      "forks": 10700,
+      "totalStars": 96495,
+      "forks": 10692,
       "starsToday": 192,
       "rank": 10
     },
@@ -155,7 +155,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7521,
+      "totalStars": 7523,
       "forks": 290,
       "starsToday": 70,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2883,
+      "totalStars": 2888,
       "forks": 356,
       "starsToday": 1148,
       "rank": 13

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25178,
+      "totalStars": 25184,
       "forks": 2463,
       "starsToday": 385,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158734,
+      "totalStars": 158759,
       "forks": 14514,
       "starsToday": 1421,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 14980,
-      "forks": 1350,
+      "totalStars": 14987,
+      "forks": 1351,
       "starsToday": 554,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2672,
+      "totalStars": 2674,
       "forks": 594,
       "starsToday": 158,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2735,
-      "forks": 241,
+      "totalStars": 2747,
+      "forks": 242,
       "starsToday": 534,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 42021,
-      "forks": 8576,
+      "forks": 8566,
       "starsToday": 137,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3367,
-      "forks": 827,
+      "totalStars": 3373,
+      "forks": 828,
       "starsToday": 152,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1788,
-      "forks": 252,
+      "totalStars": 1818,
+      "forks": 258,
       "starsToday": 216,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5289,
-      "forks": 1381,
+      "totalStars": 5297,
+      "forks": 1386,
       "starsToday": 111,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11803,
+      "totalStars": 11809,
       "forks": 663,
       "starsToday": 197,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29779,
-      "forks": 13748,
+      "totalStars": 29786,
+      "forks": 13751,
       "starsToday": 130,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3485,
-      "forks": 293,
+      "totalStars": 3498,
+      "forks": 294,
       "starsToday": 424,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 8095,
+      "totalStars": 8096,
       "forks": 1438,
       "starsToday": 47,
       "rank": 13

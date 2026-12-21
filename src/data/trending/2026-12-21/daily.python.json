@@ -1,22 +1,9 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
   "repos": [
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 53199,
-      "forks": 7668,
-      "starsToday": 752,
-      "rank": 1
-    },
     {
       "fullName": "google/GNM",
       "owner": "google",
@@ -25,10 +12,10 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5475,
-      "forks": 474,
+      "totalStars": 6242,
+      "forks": 553,
       "starsToday": 1826,
-      "rank": 2
+      "rank": 1
     },
     {
       "fullName": "debpalash/VoiceStudio",
@@ -38,10 +25,10 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 132400,
-      "forks": 14891,
-      "starsToday": 659,
-      "rank": 3
+      "totalStars": 132819,
+      "forks": 14938,
+      "starsToday": 1738,
+      "rank": 2
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -51,10 +38,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 41283,
-      "forks": 6658,
+      "totalStars": 41519,
+      "forks": 6685,
       "starsToday": 302,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "NVIDIA/garak",
@@ -64,10 +51,10 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11249,
-      "forks": 1773,
+      "totalStars": 11632,
+      "forks": 1801,
       "starsToday": 647,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "scenario-labs/skills",
@@ -77,10 +64,10 @@
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5382,
-      "forks": 535,
+      "totalStars": 5536,
+      "forks": 539,
       "starsToday": 102,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "ZhuLinsen/daily_stock_analysis",
@@ -90,10 +77,10 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 77859,
-      "forks": 60250,
+      "totalStars": 78028,
+      "forks": 60296,
       "starsToday": 110,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "kalil0321/reverse-api-engineer",
@@ -103,10 +90,10 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6586,
-      "forks": 676,
-      "starsToday": 277,
-      "rank": 8
+      "totalStars": 6659,
+      "forks": 684,
+      "starsToday": 337,
+      "rank": 7
     },
     {
       "fullName": "google-research/harness2",
@@ -116,10 +103,10 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 31472,
-      "forks": 3122,
-      "starsToday": 352,
-      "rank": 9
+      "totalStars": 31679,
+      "forks": 3141,
+      "starsToday": 935,
+      "rank": 8
     },
     {
       "fullName": "lcy362/agnes-video-generator",
@@ -129,10 +116,10 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 1212,
-      "forks": 411,
+      "totalStars": 1243,
+      "forks": 418,
       "starsToday": 75,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "p-e-w/heretic",
@@ -142,10 +129,10 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 49199,
-      "forks": 10968,
+      "totalStars": 49403,
+      "forks": 11059,
       "starsToday": 912,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "wilsonfreitas/awesome-quant",
@@ -155,10 +142,10 @@
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 31575,
-      "forks": 4620,
+      "totalStars": 31590,
+      "forks": 4622,
       "starsToday": 165,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "NVIDIA/NOCA",
@@ -168,10 +155,10 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 4723,
-      "forks": 470,
+      "totalStars": 5649,
+      "forks": 547,
       "starsToday": 3053,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "microsoft/agent-governance-toolkit",
@@ -181,10 +168,10 @@
       "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6805,
+      "totalStars": 6815,
       "forks": 1111,
       "starsToday": 128,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "jamiepine/voicebox",
@@ -194,10 +181,10 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 63367,
-      "forks": 8061,
+      "totalStars": 63384,
+      "forks": 8064,
       "starsToday": 116,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "RinDig/icm-architect",
@@ -207,10 +194,10 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14393,
-      "forks": 1192,
+      "totalStars": 14468,
+      "forks": 1193,
       "starsToday": 438,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "Zie619/n8n-workflows",
@@ -220,10 +207,10 @@
       "description": "all of the workflows of n8n i could find (also from the site itself)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 57663,
+      "totalStars": 57667,
       "forks": 7766,
       "starsToday": 31,
-      "rank": 17
+      "rank": 16
     }
   ]
 }

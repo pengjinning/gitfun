@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T12:15:11.001Z",
+  "fetchedAt": "2026-12-21T18:12:40.577Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9617,
-      "forks": 339,
+      "totalStars": 9712,
+      "forks": 345,
       "starsToday": 7440,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3770,
-      "forks": 382,
+      "totalStars": 3780,
+      "forks": 381,
       "starsToday": 1230,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1561,
-      "forks": 139,
+      "totalStars": 1573,
+      "forks": 140,
       "starsToday": 1204,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37417,
-      "forks": 4092,
+      "totalStars": 37438,
+      "forks": 4102,
       "starsToday": 3346,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2856,
-      "forks": 409,
+      "totalStars": 2863,
+      "forks": 410,
       "starsToday": 1459,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1238,
+      "totalStars": 1252,
       "forks": 133,
       "starsToday": 671,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5233,
+      "totalStars": 5239,
       "forks": 436,
       "starsToday": 526,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4947,
-      "forks": 185,
+      "totalStars": 4956,
+      "forks": 186,
       "starsToday": 682,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15007,
-      "forks": 907,
+      "totalStars": 15022,
+      "forks": 910,
       "starsToday": 1430,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29733,
+      "totalStars": 29731,
       "forks": 3625,
       "starsToday": 825,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12485,
+      "totalStars": 12492,
       "forks": 469,
       "starsToday": 475,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4163,
+      "totalStars": 4164,
       "forks": 163,
       "starsToday": 3439,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2232,
+      "totalStars": 2234,
       "forks": 126,
       "starsToday": 407,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53823,
+      "totalStars": 53821,
       "forks": 6518,
       "starsToday": 389,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11834,
+      "totalStars": 11847,
       "forks": 342,
       "starsToday": 1210,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1936,
+      "totalStars": 1940,
       "forks": 102,
       "starsToday": 1177,
       "rank": 16
@@ -220,7 +220,7 @@
       "description": "On-device, ComfyUI-style node graph for image, video and music generation on Android, on the Qualcomm Hexagon NPU with INT8. MiniMax H3, Wan 2.2 14B, SD1.5, SDXL, FLUX.2, Z-Image, Anima, Qwen Image 2.1, Krea 2, MOSS-Image; music with ACE-Step, YuE2 and ACE-Music Flash. Inpainting, ControlNet, LoRA, IP-Adapter. Fully offline, no account.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 492,
+      "totalStars": 497,
       "forks": 51,
       "starsToday": 220,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11692,
+      "totalStars": 11696,
       "forks": 1310,
       "starsToday": 359,
       "rank": 18
@@ -246,7 +246,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1436,
+      "totalStars": 1440,
       "forks": 117,
       "starsToday": 591,
       "rank": 19

@@ -1,6 +1,6 @@
 {
   "fullName": "InfinityLoop1308/PipePipe",
-  "fetchedAt": "2026-12-20T18:13:59.895Z",
+  "fetchedAt": "2026-12-21T18:14:03.255Z",
   "topics": [
     "android",
     "mediaplayer",
@@ -8,12 +8,12 @@
     "sponsorblock",
     "youtube"
   ],
-  "openIssues": 188,
+  "openIssues": 171,
   "homepage": "https://pipepipe.dev",
   "license": "GPL-3.0",
   "createdAt": "2022-05-11T06:30:25Z",
-  "pushedAt": "2026-12-18T01:22:57Z",
+  "pushedAt": "2026-12-21T06:07:28Z",
   "readmeExcerpt": "Enjoy the content, skip the distractions\n\nWatch ad-free and skip sponsored segments on YouTube and BiliBili with SponsorBlock Replace clickbait titles and thumbnails on YouTube with DeArrow See original, untranslated YouTube titles and bring back dislike counts with Return YouTube Dislike Sign in to watch age-restricted and members-only videos you have access to",
   "avatarUrl": "https://avatars.githubusercontent.com/u/96324692?v=4",
-  "descriptionZh": "一款开源的 Android 流媒体客户端，适用于 YouTube、哔哩哔哩、NicoNico 等平台，具备强大的自定义功能、内容过滤和插件支持。"
+  "descriptionZh": "适用于 YouTube、BiliBili、NicoNico 等的开源 Android 流媒体客户端，具有强大的自定义、内容过滤和插件支持。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "thedotmack/claude-mem",
-  "fetchedAt": "2026-12-20T18:13:30.636Z",
+  "fetchedAt": "2026-12-21T18:13:57.401Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -23,11 +23,11 @@
     "sqlite",
     "supermemory"
   ],
-  "openIssues": 100,
+  "openIssues": 105,
   "homepage": "https://claude-mem.ai",
   "license": "Apache-2.0",
   "createdAt": "2025-08-31T20:50:03Z",
-  "pushedAt": "2026-12-20T17:45:57Z",
+  "pushedAt": "2026-12-21T18:12:26Z",
   "readmeExcerpt": "Your coding agent forgets everything between sessions. Claude-Mem remembers for it.\n\nInstalling for someone as an AI agent? If the user is available, run npx claude-mem install --setup browser on their computer and keep it running. In an interactive terminal, they can enter a work email and an optional message, or press Enter to skip. An unattended terminal skips both prompts. The installer prepares the local runtime, then opens the browser for the user to choose agents, integrations, skills, model, and usage analytics. If the page doesn't open, give them the printed URL. If the user is away, run npx claude-mem install --setup defer to prepare the runtime and leave setup waiting for their…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
   "descriptionZh": "每个座席跨会话的持久上下文 – 捕获座席在会话期间所做的所有操作，使用 AI 对其进行压缩，并将相关上下文注入到未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等"

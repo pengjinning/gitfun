@@ -1,0 +1,26 @@
+{
+  "fullName": "mnfst/awesome-free-llm-apis",
+  "fetchedAt": "2026-12-21T18:13:57.960Z",
+  "topics": [
+    "ai",
+    "aion",
+    "api",
+    "awesome",
+    "awesome-list",
+    "cohere",
+    "free",
+    "gemini",
+    "llm",
+    "llm-api",
+    "mistral",
+    "openrouter"
+  ],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "CC0-1.0",
+  "createdAt": "2026-03-21T18:14:07Z",
+  "pushedAt": "2026-12-21T17:02:39Z",
+  "readmeExcerpt": "APIs run by the companies that train or fine-tune the models themselves.\n\nPermanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8403534?v=4",
+  "descriptionZh": "永久免费 LLM API（API 密钥）列表"
+}
