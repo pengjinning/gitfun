@@ -1,6 +1,6 @@
 {
   "fullName": "langbot-app/LangBot",
-  "fetchedAt": "2026-12-20T06:18:27.296Z",
+  "fetchedAt": "2026-12-21T06:26:23.518Z",
   "topics": [
     "agent",
     "coze",
@@ -23,11 +23,12 @@
     "telegram",
     "wechat"
   ],
-  "openIssues": 96,
+  "openIssues": 106,
   "homepage": "https://space.langbot.app/cloud",
   "license": "Apache-2.0",
   "createdAt": "2022-12-07T08:48:02Z",
-  "pushedAt": "2026-12-20T01:54:59Z",
+  "pushedAt": "2026-12-20T18:59:05Z",
   "readmeExcerpt": "Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform AI bot in 5 minutes and connect DeepSeek to WeChat, Discord, and Telegram. Help your team: Connect to Slack, Lark, DingTalk or WeCom so teammates can search internal docs, summarize discussions or handle routine requests inside chat. Already built an agent in Dify? Connect it straight to your channels by following run a Dify Agent in Discord, Telegram, and Slack. Automate routine tasks: Run scheduled reminders, event sign-ups and alert forwarding as workflows triggered…\n\nG…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/189527454?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/189527454?v=4",
+  "descriptionZh": null
 }

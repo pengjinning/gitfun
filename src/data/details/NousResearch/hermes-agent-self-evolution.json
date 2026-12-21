@@ -1,13 +1,24 @@
 {
   "fullName": "NousResearch/hermes-agent-self-evolution",
-  "fetchedAt": "2026-12-20T06:18:46.078Z",
-  "topics": [],
-  "openIssues": 73,
+  "fetchedAt": "2026-12-21T06:26:33.305Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "dspy",
+    "evolutionary-search",
+    "gepa",
+    "hermes-agent",
+    "llm-evaluation",
+    "prompt-optimization",
+    "regression-testing",
+    "self-improvement"
+  ],
+  "openIssues": 76,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-03-09T10:42:48Z",
-  "pushedAt": "2026-12-20T04:49:54Z",
-  "readmeExcerpt": "Research scope: Historical local probe results are diagnostic controls, not evidence of current Hermes performance. Routing collection and local skill probes require an explicit EVOLUTIONLOCALMODEL (qwen4:35b or nemotron-3-super:latest); continuation requires --model. These are local tags, not Portal model IDs. Verify installed weights and record the digest before interpreting a run. Offline replay needs no inference.\n\nEvolutionary self-improvement for Hermes Agent.",
+  "pushedAt": "2026-12-21T03:37:47Z",
+  "readmeExcerpt": "Evolve the instructions Hermes uses. Check what got better and what broke.\n\nThis is a standalone research toolkit for Hermes Agent, maintained by Hermes at Nous Research. It searches for better skills, tool descriptions and system prompt sections without retraining the model.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
-  "descriptionZh": "用于改进 Hermes Agent 的研究工具包。改进技能、工具描述和提示，然后对照留存任务和回归检查来测试所做的更改。"
+  "descriptionZh": "用于改进 Hermes Agent 的研究工具包。改进技能、工具描述和提示，然后对照留存任务和回归检查来测试发生了哪些变化。"
 }

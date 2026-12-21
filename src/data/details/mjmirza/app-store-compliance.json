@@ -1,6 +1,6 @@
 {
   "fullName": "mjmirza/app-store-compliance",
-  "fetchedAt": "2026-12-20T06:20:30.144Z",
+  "fetchedAt": "2026-12-21T06:27:53.636Z",
   "topics": [
     "accessibility",
     "ai-agents",
@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-05T11:51:35Z",
   "readmeExcerpt": "Pick one row. The time shown is for that first step.\n\nYou are Do this first Time About to submit, and you can open a terminal Run the two commands below 2 minutes Already rejected Open the appeal playbook 10 minutes Not a developer Open the checklist and do its first two checks 5 minutes Using an AI coding tool (Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor, Grok, Qwen, Kimi and more), and want this on every submit Go to the install 1 minute",
   "avatarUrl": "https://avatars.githubusercontent.com/u/34001140?v=4",
-  "descriptionZh": "避免常见的 App Store 和 Google Play 拒绝情况。开放式手册和提交前防护工具，包含 128 种有案可查的被拒模式及解决方案、隐私清单和数据安全检查、117 个受跟踪的截止日期（欧盟《人工智能法案》、DSA、《儿童在线隐私保护法案》(COPPA)、年龄相关法律）以及一项适用于人工智能编码代理的技能。"
+  "descriptionZh": null
 }

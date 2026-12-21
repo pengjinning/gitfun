@@ -1,6 +1,6 @@
 {
   "fullName": "netbirdio/netbird",
-  "fetchedAt": "2026-12-20T06:18:57.690Z",
+  "fetchedAt": "2026-12-21T06:26:41.228Z",
   "topics": [
     "golang",
     "mesh",
@@ -13,12 +13,12 @@
     "wiretrustee",
     "zero-trust-network-access"
   ],
-  "openIssues": 818,
+  "openIssues": 817,
   "homepage": "https://netbird.io",
   "license": null,
   "createdAt": "2021-04-14T12:27:20Z",
-  "pushedAt": "2026-12-20T05:55:30Z",
+  "pushedAt": "2026-12-21T06:21:50Z",
   "readmeExcerpt": "Identity-aware access control for AI agents — keyless access to LLM APIs and private resources over the encrypted NetBird tunnel. See agent-network/ or read the docs at netbird.ai.\n\nNetBird combines a configuration-free peer-to-peer private network and a centralized access control system in a single platform, making it easy to create secure private networks for your organization or home.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/100464677?v=4",
-  "descriptionZh": "NetBird 通过一个基于身份的零信任平台，安全地将人员、机器和 AI 代理连接到任何网络。由点对点 WireGuard® 提供技术支持"
+  "descriptionZh": "NetBird 通过一个基于身份的零信任平台，在任何网络中安全地连接人员、机器和 AI 代理。由点对点 WireGuard® 提供技术支持"
 }

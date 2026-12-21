@@ -1,6 +1,6 @@
 {
   "fullName": "libsdl-org/SDL",
-  "fetchedAt": "2026-12-20T06:20:26.501Z",
+  "fetchedAt": "2026-12-21T06:26:56.805Z",
   "topics": [
     "sdl",
     "sdl2",
@@ -10,7 +10,7 @@
   "homepage": "https://libsdl.org",
   "license": "Zlib",
   "createdAt": "2021-01-15T19:55:54Z",
-  "pushedAt": "2026-12-20T02:38:04Z",
+  "pushedAt": "2026-12-20T21:27:22Z",
   "readmeExcerpt": "Simple DirectMedia Layer (SDL for short) is a cross-platform library designed to make it easy to write multi-media software, such as games and emulators.\n\nYou can find the latest release and additional information at: https://www.libsdl.org/",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77683370?v=4",
   "descriptionZh": "简单 DirectMedia 媒体层"

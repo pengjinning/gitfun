@@ -1,6 +1,6 @@
 {
   "fullName": "rawfilejson/awesome-osint-arsenal",
-  "fetchedAt": "2026-12-20T06:20:30.672Z",
+  "fetchedAt": "2026-12-21T06:27:54.079Z",
   "topics": [
     "cybersecurity",
     "data-breach",
@@ -22,12 +22,12 @@
     "reconnaissance",
     "security-tools"
   ],
-  "openIssues": 63,
+  "openIssues": 64,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-04-12T20:32:23Z",
   "pushedAt": "2026-08-29T03:14:19Z",
   "readmeExcerpt": "## 🙏 A note before you fork This repo has 753 tools across 50 categories. Keeping that current — links, install commands, new tools every week — is a lot for one person. If nobody helps, parts of this list will go stale. That's just real talk. How you can help in 30 seconds: 🐛 Spotted a dead link? Open an issue, takes 1 minute 🧩 Adding a tool? Skim CONTRIBUTING.md first — keeps your PR from getting closed ☕ Buy me a coffee so weekends keep going to this 📢 Share it — tweet, Discord, wherever the security crowd hangs out If something's broken: don't just complain — open an issue or PR. That's how this stays useful.\n\nDISCLAIMER: This repository is for educational and authorized security…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/68239032?v=4",
-  "descriptionZh": "OSINT 和侦察工具包// 100 多种工具、一键式安装程序、SOCMINT、GEOINT、网络侦察、暗网、取证等。"
+  "descriptionZh": null
 }

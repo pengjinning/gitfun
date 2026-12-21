@@ -1,6 +1,6 @@
 {
   "fullName": "JuliusBrussee/caveman",
-  "fetchedAt": "2026-12-20T06:17:40.143Z",
+  "fetchedAt": "2026-12-21T06:27:36.055Z",
   "topics": [
     "ai",
     "anthropic",
@@ -13,12 +13,12 @@
     "skill",
     "tokens"
   ],
-  "openIssues": 193,
+  "openIssues": 195,
   "homepage": "https://docs.caveman.so/caveman",
   "license": "Apache-2.0",
   "createdAt": "2026-04-04T10:03:00Z",
   "pushedAt": "2026-12-16T05:14:27Z",
   "readmeExcerpt": "Same fix. 63 token become 20. Brain still big.\n\nSkill Same answer Tokens /caveman New object ref each render, so React re-renders. Wrap the prop in useMemo. 20 /ultracave Inline object prop, new ref, re-render. useMemo. 14 /megacave 新參照致重繪。useMemo。 13",
   "avatarUrl": "https://avatars.githubusercontent.com/u/104168679?v=4",
-  "descriptionZh": "当很少的令牌可以欺骗时为什么要使用很多令牌。编码代理的技能+本地代理：更短的答案，更小的工具输出，每个原始可恢复。"
+  "descriptionZh": null
 }

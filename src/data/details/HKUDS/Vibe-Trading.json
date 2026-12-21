@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2026-12-20T03:07:46.039Z",
+  "fetchedAt": "2026-12-21T06:25:59.892Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -13,12 +13,12 @@
     "quantitative-finance",
     "trading"
   ],
-  "openIssues": 27,
+  "openIssues": 60,
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2026-12-19T05:01:04Z",
-  "readmeExcerpt": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities\n\nGitHub topic rankings by stars · Nov 4, 2026\n\n#3 Algorithmic Trading &nbsp;·&nbsp;\n\nWebsite &nbsp;&middot;&nbsp;\n\nNews &nbsp;&middot;&nbsp;\n\nShadow Account &nbsp;&middot;&nbsp;\n\nQuick Start &nbsp;&middot;&nbsp;\n\nAPI / MCP &nbsp;&middot;&nbsp;\n\nContributors 🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything .\n\n2026-12-19 🚀 v0.1.21 — A rebuilt research and trading engine. pip install -U vibe-trading-ai==0.1.21 - The cleanup is",
+  "pushedAt": "2026-12-20T15:57:57Z",
+  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-20 🎨 Web redesign — a new home page, sidebar and chat interface. Start a research question in the centered message box, try a sample prompt, or find a past conversation in the collapsible sidebar. You can switch models mid-chat without changing your default. Direct links respect your saved language, charts update when you switch languages, and your time zone preference stays in sync across tabs. Token usage tables in backtest reports are easier to read on phones.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"
 }

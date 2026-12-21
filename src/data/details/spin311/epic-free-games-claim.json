@@ -1,6 +1,6 @@
 {
   "fullName": "spin311/epic-free-games-claim",
-  "fetchedAt": "2026-12-20T06:18:36.457Z",
+  "fetchedAt": "2026-12-21T06:26:28.159Z",
   "topics": [
     "auto-claim",
     "browser-extension",
@@ -19,11 +19,11 @@
     "typescript",
     "wxt"
   ],
-  "openIssues": 40,
+  "openIssues": 51,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2025-06-28T15:26:55Z",
-  "pushedAt": "2026-12-19T14:08:46Z",
+  "pushedAt": "2026-12-20T16:04:03Z",
   "readmeExcerpt": "A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.\n\nChrome Web Store · Firefox Add-ons",
   "avatarUrl": "https://avatars.githubusercontent.com/u/79504899?v=4",
   "descriptionZh": "浏览器扩展程序，可自动从 Epic Games Store、Steam、GOG、IndieGala 和 Prime Gaming 领取免费游戏。Chrome 和 Firefox。免费且开源 (GPL-3.0)。"

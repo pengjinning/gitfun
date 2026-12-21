@@ -1,6 +1,6 @@
 {
   "fullName": "NORMAL-EX/LetRecovery",
-  "fetchedAt": "2026-12-20T06:18:51.370Z",
+  "fetchedAt": "2026-12-21T06:26:36.809Z",
   "topics": [],
   "openIssues": 6,
   "homepage": "letrecovery.net",
@@ -8,5 +8,6 @@
   "createdAt": "2026-01-02T15:58:14Z",
   "pushedAt": "2026-12-12T15:33:28Z",
   "readmeExcerpt": "### 🚨 安全警告：有人仿冒本项目分发木马 GitHub 组织 letrecovery 及其仓库 github.com/letrecovery/LetRecovery 是仿冒的，与本项目没有任何关系。该仓库 Releases 中提供的 LetRecoveryx64.exe 经静态分析确认是木马下载器：会削弱 Windows Defender 防护、在防火墙中放行端口、下载并运行其他程序，还会专门检测 Ledger 加密货币钱包。请勿下载；已经下载的请直接删除。 LetRecovery 的官方渠道只有本仓库 github.com/NORMAL-EX/LetRecovery（下载请到 Releases）和官网 letrecovery.net。 如果你已经运行过仿冒程序，请展开下方说明，尽快按步骤处理。\n\n### 📢 关于后续更新 接下来本仓库可能会很长一段时间没有更新。项目没有停更，我们正在准备一次大版本更新 LetRecovery (Next)： 全新 Fluent 界面：基于我们自研的 Rust 界面库重写，与 WinUI 3（Fluent 2）几乎 1:1 一致； 兼容性不打折：依然支持 Windows 7 – 11，并可在 WinPE 中运行； 许可证变更：Next 将改用 Apache License 2.0 及附加条款（以新版本附带的 LICENSE 为准）。已发布的版本仍按原有许可证（PolyForm Noncommercial 1.0.0 及用户协议）授权。 Next 正式发布后会在本仓库公布。在此之前，在其他地方看到以「LetRecovery Next /…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/198231480?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/198231480?v=4",
+  "descriptionZh": null
 }

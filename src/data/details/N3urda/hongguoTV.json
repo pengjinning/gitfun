@@ -1,12 +1,13 @@
 {
   "fullName": "N3urda/hongguoTV",
-  "fetchedAt": "2026-12-20T06:20:41.138Z",
+  "fetchedAt": "2026-12-21T06:28:00.757Z",
   "topics": [],
-  "openIssues": 87,
+  "openIssues": 88,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-09-21T01:04:31Z",
   "pushedAt": "2026-12-16T13:46:16Z",
   "readmeExcerpt": "非官方红果短剧电视客户端。Kotlin 原生 APK，安装后联网使用，仅提供 APK 安装包。\n\n本项目是个人开发和维护的非官方客户端，用于学习研究与个人技术交流，与红果短剧及其运营主体不存在隶属、合作、代言或官方授权关系。项目名称及文中涉及的第三方名称、商标，仅用于说明适配对象，不代表官方认可。",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/66735949?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66735949?v=4",
+  "descriptionZh": null
 }

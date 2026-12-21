@@ -1,6 +1,6 @@
 {
   "fullName": "PaperMC/Paper",
-  "fetchedAt": "2026-12-20T06:19:01.718Z",
+  "fetchedAt": "2026-12-21T06:26:45.093Z",
   "topics": [
     "bukkit",
     "java",
@@ -13,12 +13,12 @@
     "papermc",
     "tacos"
   ],
-  "openIssues": 678,
+  "openIssues": 675,
   "homepage": "https://papermc.io/software/paper",
   "license": null,
   "createdAt": "2016-01-22T05:40:19Z",
-  "pushedAt": "2026-12-19T21:21:34Z",
+  "pushedAt": "2026-12-20T21:38:35Z",
   "readmeExcerpt": "The most widely used, high-performance Minecraft server that aims to fix gameplay and mechanics inconsistencies.\n\nSupport and Project Discussion: Our forums or Discord",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7608950?v=4",
-  "descriptionZh": "使用最广泛的高性能《我的世界》服务器，旨在解决游戏玩法和机制不一致的问题"
+  "descriptionZh": "使用最广泛的高性能《我的世界》服务器，旨在解决游戏玩法和机制的不一致性"
 }

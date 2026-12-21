@@ -1,6 +1,6 @@
 {
   "fullName": "helloyanis/age-verification-bypass",
-  "fetchedAt": "2026-12-20T06:17:25.397Z",
+  "fetchedAt": "2026-12-21T06:25:59.036Z",
   "topics": [
     "age-verification",
     "ageverif",
@@ -8,7 +8,7 @@
     "firefox-addon",
     "webextension"
   ],
-  "openIssues": 25,
+  "openIssues": 23,
   "homepage": "https://addons.mozilla.org/addon/age-verification-bypass?utm_source=github_about_link",
   "license": "MIT",
   "createdAt": "2026-06-23T12:57:58Z",

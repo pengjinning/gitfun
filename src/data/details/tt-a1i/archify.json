@@ -1,6 +1,6 @@
 {
   "fullName": "tt-a1i/archify",
-  "fetchedAt": "2026-12-20T06:18:38.610Z",
+  "fetchedAt": "2026-12-21T06:26:29.493Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,11 +23,11 @@
     "system-design",
     "visualization"
   ],
-  "openIssues": 409,
+  "openIssues": 403,
   "homepage": "https://archify.si",
   "license": "Apache-2.0",
   "createdAt": "2026-04-15T05:27:37Z",
-  "pushedAt": "2026-12-20T04:47:06Z",
+  "pushedAt": "2026-12-21T05:20:11Z",
   "readmeExcerpt": "Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.\n\nSee Archify in action",
   "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4",
   "descriptionZh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"

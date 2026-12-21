@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12439,
-      "forks": 1459,
+      "totalStars": 12499,
+      "forks": 1462,
       "starsToday": 4445,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 43234,
-      "forks": 2846,
+      "totalStars": 43382,
+      "forks": 2857,
       "starsToday": 8968,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67449,
-      "forks": 10106,
+      "totalStars": 67487,
+      "forks": 10112,
       "starsToday": 5910,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 121826,
-      "forks": 37392,
+      "totalStars": 121848,
+      "forks": 37396,
       "starsToday": 2986,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 217196,
-      "forks": 12795,
+      "totalStars": 217356,
+      "forks": 12813,
       "starsToday": 22408,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 39597,
-      "forks": 7622,
+      "totalStars": 39617,
+      "forks": 7629,
       "starsToday": 4193,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 112728,
-      "forks": 7758,
+      "totalStars": 112803,
+      "forks": 7767,
       "starsToday": 14814,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 28890,
-      "forks": 1629,
+      "totalStars": 28970,
+      "forks": 1637,
       "starsToday": 5142,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 325781,
-      "forks": 47616,
+      "totalStars": 325863,
+      "forks": 47627,
       "starsToday": 19132,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33654,
-      "forks": 3275,
+      "totalStars": 33671,
+      "forks": 3276,
       "starsToday": 2563,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 34829,
+      "totalStars": 34840,
       "forks": 2626,
       "starsToday": 2225,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 74957,
-      "forks": 12220,
+      "totalStars": 74967,
+      "forks": 12221,
       "starsToday": 2946,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 6964,
+      "totalStars": 6967,
       "forks": 429,
       "starsToday": 1916,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 42296,
-      "forks": 5617,
+      "totalStars": 42300,
+      "forks": 5618,
       "starsToday": 1048,
       "rank": 14
     }

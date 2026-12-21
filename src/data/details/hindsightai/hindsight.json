@@ -1,13 +1,13 @@
 {
   "fullName": "hindsightai/hindsight",
-  "fetchedAt": "2026-12-20T06:18:43.625Z",
+  "fetchedAt": "2026-12-21T06:26:33.773Z",
   "topics": [
     "agentic-ai",
     "agents",
     "ai-memory",
     "memory"
   ],
-  "openIssues": 183,
+  "openIssues": 187,
   "homepage": "https://hindsight.ai/oss",
   "license": "MIT",
   "createdAt": "2025-10-30T11:49:48Z",

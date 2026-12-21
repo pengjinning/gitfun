@@ -1,6 +1,6 @@
 {
   "fullName": "yt-dlp/yt-dlp",
-  "fetchedAt": "2026-12-20T06:19:53.871Z",
+  "fetchedAt": "2026-12-21T06:27:28.654Z",
   "topics": [
     "cli",
     "downloader",
@@ -10,12 +10,12 @@
     "youtube-downloader",
     "yt-dlp"
   ],
-  "openIssues": 2742,
+  "openIssues": 2745,
   "homepage": "https://discord.gg/H5MNcFW63r",
   "license": "Unlicense",
   "createdAt": "2020-10-26T04:22:55Z",
   "pushedAt": "2026-12-18T23:20:38Z",
   "readmeExcerpt": "yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites. The project is a fork of youtube-dl based on the now inactive youtube-dlc.\n\nYou can install yt-dlp using the binaries, pip or one using a third-party package manager. See the wiki for detailed instructions",
   "avatarUrl": "https://avatars.githubusercontent.com/u/79589310?v=4",
-  "descriptionZh": "功能丰富的命令行音频/视频下载器"
+  "descriptionZh": null
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "monthly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 92508,
-      "forks": 39655,
+      "totalStars": 92510,
+      "forks": 39654,
       "starsToday": 1993,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9583,
+      "totalStars": 9589,
       "forks": 807,
       "starsToday": 713,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 56298,
+      "totalStars": 56302,
       "forks": 6432,
       "starsToday": 1164,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13359,
-      "forks": 1168,
+      "totalStars": 13369,
+      "forks": 1169,
       "starsToday": 1045,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4614,
-      "forks": 480,
+      "totalStars": 4625,
+      "forks": 484,
       "starsToday": 2027,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 8890,
-      "forks": 1490,
+      "totalStars": 8945,
+      "forks": 1502,
       "starsToday": 7284,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 14521,
-      "forks": 1573,
+      "totalStars": 14551,
+      "forks": 1579,
       "starsToday": 9258,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 66882,
-      "forks": 7471,
+      "totalStars": 66999,
+      "forks": 7494,
       "starsToday": 20891,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 140011,
-      "forks": 27512,
+      "totalStars": 140026,
+      "forks": 27521,
       "starsToday": 5164,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2004,
+      "totalStars": 2008,
       "forks": 574,
       "starsToday": 701,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9118,
+      "totalStars": 9121,
       "forks": 655,
       "starsToday": 1193,
       "rank": 11
@@ -156,7 +156,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 13903,
-      "forks": 4005,
+      "forks": 4004,
       "starsToday": 2283,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51634,
-      "forks": 9492,
+      "totalStars": 51640,
+      "forks": 9495,
       "starsToday": 777,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1698,
+      "totalStars": 1700,
       "forks": 176,
       "starsToday": 653,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 7298,
-      "forks": 560,
+      "totalStars": 7306,
+      "forks": 561,
       "starsToday": 2966,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 45180,
-      "forks": 2598,
+      "totalStars": 45186,
+      "forks": 2600,
       "starsToday": 1658,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 122562,
-      "forks": 28063,
+      "totalStars": 122584,
+      "forks": 28067,
       "starsToday": 2385,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9051,
-      "forks": 615,
+      "totalStars": 9071,
+      "forks": 617,
       "starsToday": 1844,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16735,
-      "forks": 2041,
+      "totalStars": 16747,
+      "forks": 2042,
       "starsToday": 701,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 33955,
-      "forks": 7928,
+      "totalStars": 33961,
+      "forks": 7930,
       "starsToday": 437,
       "rank": 20
     },
@@ -272,7 +272,7 @@
       "description": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1326,
+      "totalStars": 1328,
       "forks": 80,
       "starsToday": 609,
       "rank": 21

@@ -1,12 +1,12 @@
 {
   "fullName": "Niko1221/Strata",
-  "fetchedAt": "2026-12-20T06:19:07.630Z",
+  "fetchedAt": "2026-12-21T06:26:49.922Z",
   "topics": [],
-  "openIssues": 3071,
+  "openIssues": 3140,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-24T16:40:20Z",
-  "pushedAt": "2026-12-19T12:55:29Z",
+  "pushedAt": "2026-12-20T23:42:34Z",
   "readmeExcerpt": "Run powerful AI on your own computer.\n\nFree, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/86886444?v=4",
   "descriptionZh": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。"

@@ -1,6 +1,6 @@
 {
   "fullName": "google-gemini/gemini-skills",
-  "fetchedAt": "2026-12-20T03:07:45.094Z",
+  "fetchedAt": "2026-12-21T06:26:00.357Z",
   "topics": [
     "gemini",
     "gemini-api",
@@ -11,7 +11,7 @@
   "license": "Apache-2.0",
   "createdAt": "2026-02-06T04:17:28Z",
   "pushedAt": "2026-12-18T16:38:38Z",
-  "readmeExcerpt": "A library of skills for the Gemini API, SDK and model interactions.\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day\n\nThis leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought\n\nchanges. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building\n\nPerformance Our evaluations found that adding this skill improved an agent's ability to generate correct A",
+  "readmeExcerpt": "A library of skills for the Gemini API, SDK and model interactions.\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?v=4",
-  "descriptionZh": "适用于 Gemini API、SDK 和模型/代理交互的技能"
+  "descriptionZh": "Gemini API、SDK 和模型/代理交互的技能"
 }

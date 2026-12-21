@@ -1,6 +1,6 @@
 {
   "fullName": "qbittorrent/qBittorrent",
-  "fetchedAt": "2026-12-20T06:19:11.251Z",
+  "fetchedAt": "2026-12-21T06:26:51.975Z",
   "topics": [
     "bittorrent",
     "bittorrent-client",
@@ -9,7 +9,7 @@
     "torrent",
     "torrent-client"
   ],
-  "openIssues": 2832,
+  "openIssues": 2831,
   "homepage": "https://www.qbittorrent.org",
   "license": null,
   "createdAt": "2012-02-04T09:37:46Z",

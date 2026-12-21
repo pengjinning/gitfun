@@ -1,10 +1,11 @@
 {
   "fullName": "BitterSecurity/Decepticon",
-  "fetchedAt": "2026-12-20T06:18:24.830Z",
+  "fetchedAt": "2026-12-21T06:26:19.571Z",
   "topics": [
     "agent",
     "ai",
     "ai-penetration-testing",
+    "aof",
     "autonomous-exploit-testing",
     "cybersecurity",
     "generative-ai",
@@ -15,11 +16,11 @@
     "pentest",
     "pentesting"
   ],
-  "openIssues": 85,
+  "openIssues": 82,
   "homepage": "https://decepticon.red",
   "license": "Apache-2.0",
   "createdAt": "2025-06-06T12:55:02Z",
-  "pushedAt": "2026-12-20T05:26:22Z",
+  "pushedAt": "2026-12-21T05:00:30Z",
   "readmeExcerpt": "Decepticon — Autonomous Red Team Agent\n\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
   "descriptionZh": "用于红队的自主黑客代理"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 43865,
-      "forks": 5818,
+      "totalStars": 43889,
+      "forks": 5823,
       "starsToday": 108,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 353844,
-      "forks": 29985,
+      "totalStars": 354029,
+      "forks": 30008,
       "starsToday": 940,
       "rank": 2
     },
@@ -51,8 +51,8 @@
       "description": "Run sing-box/mihomo as client in shell",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13759,
-      "forks": 1898,
+      "totalStars": 13761,
+      "forks": 1899,
       "starsToday": 5,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13076,
-      "forks": 429,
+      "totalStars": 13077,
+      "forks": 430,
       "starsToday": 187,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 7509,
-      "forks": 289,
+      "forks": 290,
       "starsToday": 15,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96490,
+      "totalStars": 96493,
       "forks": 10699,
       "starsToday": 15,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 360,
-      "forks": 84,
+      "totalStars": 364,
+      "forks": 87,
       "starsToday": 8,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 341328,
-      "forks": 30365,
+      "totalStars": 341434,
+      "forks": 30376,
       "starsToday": 467,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 191422,
+      "totalStars": 191426,
       "forks": 26495,
       "starsToday": 38,
       "rank": 10

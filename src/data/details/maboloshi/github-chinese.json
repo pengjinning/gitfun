@@ -1,6 +1,6 @@
 {
   "fullName": "maboloshi/github-chinese",
-  "fetchedAt": "2026-12-20T06:18:41.085Z",
+  "fetchedAt": "2026-12-21T06:26:30.762Z",
   "topics": [
     "github",
     "greasyfork",
@@ -9,11 +9,12 @@
     "userscript",
     "violentmonkey"
   ],
-  "openIssues": 75,
+  "openIssues": 74,
   "homepage": "https://maboloshi.github.io/github-chinese/",
   "license": "GPL-3.0",
   "createdAt": "2021-09-27T08:47:55Z",
-  "pushedAt": "2026-12-17T14:17:31Z",
+  "pushedAt": "2026-12-20T16:03:00Z",
   "readmeExcerpt": "本项目从未发布至 GitCode，如您发现请截图并保留证据\n\n全面中文化 GitHub 界面元素（菜单栏、标题、按钮等） 智能正则匹配功能 支持项目描述的人机翻译 自动本地化时间元素 持续更新词库",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/7850715?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7850715?v=4",
+  "descriptionZh": null
 }

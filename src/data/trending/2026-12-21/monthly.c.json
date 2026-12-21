@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158685,
-      "forks": 14505,
+      "totalStars": 158714,
+      "forks": 14507,
       "starsToday": 3640,
       "rank": 1
     },
@@ -38,7 +38,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7445,
+      "totalStars": 7446,
       "forks": 2961,
       "starsToday": 210,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142618,
-      "forks": 8782,
+      "totalStars": 142629,
+      "forks": 8784,
       "starsToday": 1740,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 34557,
+      "totalStars": 34562,
       "forks": 8538,
       "starsToday": 2209,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17244,
-      "forks": 3250,
+      "totalStars": 17245,
+      "forks": 3251,
       "starsToday": 249,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2714,
-      "forks": 236,
+      "totalStars": 2726,
+      "forks": 241,
       "starsToday": 1357,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29759,
-      "forks": 13744,
+      "totalStars": 29767,
+      "forks": 13748,
       "starsToday": 516,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3107,
-      "forks": 219,
+      "totalStars": 3113,
+      "forks": 221,
       "starsToday": 1635,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1719,
-      "forks": 395,
+      "totalStars": 1724,
+      "forks": 397,
       "starsToday": 219,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 14971,
-      "forks": 1346,
+      "totalStars": 14977,
+      "forks": 1348,
       "starsToday": 1526,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28098,
-      "forks": 1582,
+      "totalStars": 28099,
+      "forks": 1581,
       "starsToday": 453,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11597,
+      "totalStars": 11598,
       "forks": 652,
       "starsToday": 547,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 741,
+      "totalStars": 744,
       "forks": 111,
       "starsToday": 222,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24073,
+      "totalStars": 24074,
       "forks": 1444,
       "starsToday": 351,
       "rank": 15
@@ -220,7 +220,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25456,
+      "totalStars": 25460,
       "forks": 1797,
       "starsToday": 436,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 14320,
-      "forks": 3047,
+      "totalStars": 14323,
+      "forks": 3049,
       "starsToday": 314,
       "rank": 18
     }

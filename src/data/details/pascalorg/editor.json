@@ -1,6 +1,6 @@
 {
   "fullName": "pascalorg/editor",
-  "fetchedAt": "2026-12-20T06:17:16.456Z",
+  "fetchedAt": "2026-12-21T06:25:55.997Z",
   "topics": [
     "3d",
     "3d-scanning",
@@ -23,7 +23,7 @@
     "threejs",
     "webgpu"
   ],
-  "openIssues": 74,
+  "openIssues": 76,
   "homepage": "https://editor.pascal.app",
   "license": "MIT",
   "createdAt": "2025-10-16T19:35:06Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "halo-dev/halo",
-  "fetchedAt": "2026-12-20T06:17:48.847Z",
+  "fetchedAt": "2026-12-21T06:26:46.904Z",
   "topics": [
     "blog",
     "blog-engine",
@@ -10,11 +10,12 @@
     "halocms",
     "website-builder"
   ],
-  "openIssues": 92,
+  "openIssues": 87,
   "homepage": "https://www.halo.run",
   "license": "GPL-3.0",
   "createdAt": "2018-03-21T12:56:52Z",
-  "pushedAt": "2026-12-18T10:42:22Z",
+  "pushedAt": "2026-12-20T15:49:50Z",
   "readmeExcerpt": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。\n\n如果你的设备有 Docker 环境，可以使用以下命令快速启动一个 Halo 的体验环境：",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/48195280?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48195280?v=4",
+  "descriptionZh": null
 }

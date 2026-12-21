@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 804,
-      "forks": 316,
+      "totalStars": 955,
+      "forks": 339,
       "starsToday": 327,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17126,
-      "forks": 25331,
+      "totalStars": 17137,
+      "forks": 25354,
       "starsToday": 35,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4798,
-      "forks": 456,
+      "totalStars": 4818,
+      "forks": 458,
       "starsToday": 39,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "totalStars": 175218,
-      "forks": 78682,
+      "forks": 78694,
       "starsToday": 13,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 325781,
-      "forks": 47616,
+      "totalStars": 325863,
+      "forks": 47627,
       "starsToday": 630,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Low-code programming for event-driven applications",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 24001,
+      "totalStars": 24000,
       "forks": 4009,
       "starsToday": 8,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 2185,
-      "forks": 151,
+      "totalStars": 2189,
+      "forks": 153,
       "starsToday": 21,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Extension to bypass age verification on some websites",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1829,
+      "totalStars": 1832,
       "forks": 62,
       "starsToday": 27,
       "rank": 8

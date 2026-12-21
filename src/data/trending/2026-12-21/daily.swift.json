@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15238,
-      "forks": 789,
+      "totalStars": 15249,
+      "forks": 790,
       "starsToday": 444,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13262,
-      "forks": 1557,
+      "totalStars": 13261,
+      "forks": 1558,
       "starsToday": 9,
       "rank": 2
     },
@@ -39,7 +39,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 1062,
-      "forks": 233,
+      "forks": 234,
       "starsToday": 3,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70731,
+      "totalStars": 70734,
       "forks": 11053,
       "starsToday": 6,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 692,
+      "totalStars": 701,
       "forks": 54,
       "starsToday": 94,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3071,
+      "totalStars": 3080,
       "forks": 243,
       "starsToday": 44,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6833,
-      "forks": 192,
+      "totalStars": 6837,
+      "forks": 193,
       "starsToday": 113,
       "rank": 7
     },

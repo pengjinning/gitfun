@@ -1,16 +1,16 @@
 {
   "fullName": "MorpheApp/morphe-patches",
-  "fetchedAt": "2026-12-20T06:20:10.568Z",
+  "fetchedAt": "2026-12-21T06:27:39.823Z",
   "topics": [
     "android",
     "morphe"
   ],
-  "openIssues": 628,
+  "openIssues": 647,
   "homepage": "https://Morphe.software",
   "license": "GPL-3.0",
   "createdAt": "2025-11-26T12:06:53Z",
-  "pushedAt": "2026-12-20T01:02:16Z",
+  "pushedAt": "2026-12-21T00:21:32Z",
   "readmeExcerpt": "Morphe Patches are based off the prior work of ReVanced. All modifications made by Morphe, along with their dates, can be found in the Git history.\n\nv2.6.0&nbsp;&nbsp;•&nbsp;&nbsp;main&nbsp;&nbsp;•&nbsp;&nbsp;311 patches total",
   "avatarUrl": "https://avatars.githubusercontent.com/u/246280111?v=4",
-  "descriptionZh": "Morphe贴片"
+  "descriptionZh": null
 }

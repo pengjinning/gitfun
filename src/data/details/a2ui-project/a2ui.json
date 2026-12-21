@@ -1,6 +1,6 @@
 {
   "fullName": "a2ui-project/a2ui",
-  "fetchedAt": "2026-12-20T06:19:45.465Z",
+  "fetchedAt": "2026-12-21T06:27:19.972Z",
   "topics": [
     "a2a",
     "a2ui",
@@ -15,12 +15,12 @@
     "react",
     "swiftui"
   ],
-  "openIssues": 558,
+  "openIssues": 562,
   "homepage": "https://a2ui.org/",
   "license": "Apache-2.0",
   "createdAt": "2025-09-24T23:14:02Z",
-  "pushedAt": "2026-12-19T05:56:49Z",
+  "pushedAt": "2026-12-21T05:19:34Z",
   "readmeExcerpt": "Build delightful, fast, reliable agentic experiences\n\nA2UI (Agent-to-User Interface) is an open-source generative UI framework, complete with a protocol optimized for streaming dynamic user interfaces at low latency, native renderers for web and mobile frameworks, and agent SDKs in several popular languages. With A2UI, your agents can communicate with your users using natively rendered widgets, in addition to text.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/265316950?v=4",
-  "descriptionZh": "开源生成式UI框架：代理传输布局数据，应用程序使用React、Angular、Lit、Flutter、SwiftUI和Jetpack Compose中的原生组件进行渲染。"
+  "descriptionZh": null
 }

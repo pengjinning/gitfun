@@ -1,6 +1,6 @@
 {
   "fullName": "sudiptacmd/homedroid",
-  "fetchedAt": "2026-12-20T06:19:29.037Z",
+  "fetchedAt": "2026-12-21T06:27:06.719Z",
   "topics": [
     "android",
     "android-server",
@@ -15,7 +15,7 @@
     "self-hosted",
     "tailscale"
   ],
-  "openIssues": 58,
+  "openIssues": 65,
   "homepage": "https://sudiptacmd.github.io/homedroid/",
   "license": "GPL-3.0",
   "createdAt": "2026-09-29T16:59:42Z",

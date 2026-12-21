@@ -1,6 +1,6 @@
 {
   "fullName": "Cyletix/CyIME",
-  "fetchedAt": "2026-12-20T06:20:44.677Z",
+  "fetchedAt": "2026-12-21T06:28:04.286Z",
   "topics": [
     "android-keyboard",
     "chinese-input-method",
@@ -13,11 +13,12 @@
     "rime",
     "t9"
   ],
-  "openIssues": 466,
+  "openIssues": 475,
   "homepage": "https://cyletix.github.io/CyIME/",
   "license": "GPL-3.0",
   "createdAt": "2026-09-22T07:39:33Z",
-  "pushedAt": "2026-12-18T14:02:20Z",
+  "pushedAt": "2026-12-21T05:27:27Z",
   "readmeExcerpt": "CyIME 是 Cyletix 开发的 Android 输入法，基于 Rime 引擎，fork自Xime。中文拼音九键双拼五笔笔画仓颉注音英日西俄法德意越，离线语音手写拍照OCR识别，另有给听障人士用的实时字幕。\n\n我想做出世界上最好用的开源输入法：最好的词库、最好的算法、最好的性能优化、最全面的多模态辅助输入、最好看的主题、音效、震动，最合理的排布，最全面的输入法，以及离线语音手写拍照识别。",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/45289906?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45289906?v=4",
+  "descriptionZh": null
 }

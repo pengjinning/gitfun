@@ -1,6 +1,6 @@
 {
   "fullName": "OthmanAdi/planning-with-files",
-  "fetchedAt": "2026-12-20T06:19:20.984Z",
+  "fetchedAt": "2026-12-21T06:26:59.782Z",
   "topics": [
     "agent-skills",
     "autonomous-agents",
@@ -23,12 +23,12 @@
     "planning",
     "session-recovery"
   ],
-  "openIssues": 11,
+  "openIssues": 13,
   "homepage": "https://planningwithfiles.tech/",
   "license": "MIT",
   "createdAt": "2026-01-03T07:37:28Z",
   "pushedAt": "2026-12-19T11:42:01Z",
   "readmeExcerpt": "Planning with Files for coding agents\n\nThis open-source planning skill helps Claude Code, Codex and Cursor avoid context drift and plan drift. It saves your goal, corrections and test results in three Markdown files so your agent can pick up the same task after a context reset, a crash or a handoff.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78882424?v=4",
-  "descriptionZh": "Planning with Files (PWF) 是一种面向 AI 编程代理的 Markdown 规划技能。在上下文重置后恢复工作，将并行任务分开，并记录已测试的内容。可与 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Hermes Agent 和 Pi 配合使用。"
+  "descriptionZh": "基于文件的规划（PWF）是一种面向 AI 编程代理的 Markdown 规划技能。在上下文重置后恢复工作，将并行任务分开，并记录已测试的内容。可与 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Hermes Agent 和 Pi 配合使用。"
 }

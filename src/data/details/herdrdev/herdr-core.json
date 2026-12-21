@@ -1,13 +1,13 @@
 {
   "fullName": "herdrdev/herdr-core",
-  "fetchedAt": "2026-12-20T06:19:56.322Z",
+  "fetchedAt": "2026-12-21T06:27:30.722Z",
   "topics": [],
-  "openIssues": 469,
+  "openIssues": 475,
   "homepage": "https://herdr.dev/core",
   "license": "Apache-2.0",
   "createdAt": "2026-10-16T20:36:32Z",
   "pushedAt": "2026-12-18T02:15:52Z",
   "readmeExcerpt": "hc runs programs and coding agents in terminals that stay alive after you leave. Agents can start other agents, send them work, and hear back; you can attach to any terminal and take over.\n\nCore draws nothing. Use it from your shell, an agent, or your own app.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/309108654?v=4",
-  "descriptionZh": "herdr-core：用于编码代理的终端"
+  "descriptionZh": null
 }

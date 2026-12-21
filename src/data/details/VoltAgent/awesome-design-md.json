@@ -1,6 +1,6 @@
 {
   "fullName": "VoltAgent/awesome-design-md",
-  "fetchedAt": "2026-12-20T06:19:38.654Z",
+  "fetchedAt": "2026-12-21T06:27:14.529Z",
   "topics": [
     "awesome-list",
     "design-md",
@@ -19,5 +19,5 @@
   "pushedAt": "2026-12-11T11:18:58Z",
   "readmeExcerpt": "Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.\n\nBuilt with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
-  "descriptionZh": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。"
+  "descriptionZh": null
 }

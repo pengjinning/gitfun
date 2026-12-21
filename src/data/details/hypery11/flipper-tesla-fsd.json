@@ -1,6 +1,6 @@
 {
   "fullName": "hypery11/flipper-tesla-fsd",
-  "fetchedAt": "2026-12-20T06:20:19.157Z",
+  "fetchedAt": "2026-12-21T06:27:45.226Z",
   "topics": [
     "automotive",
     "autopilot",
@@ -30,5 +30,5 @@
   "pushedAt": "2026-11-24T03:30:43Z",
   "readmeExcerpt": "Open-source Tesla CAN bus toolkit for Flipper Zero and ESP32. FSD region-gate bypass, TLSSC Restore for VIN-banned cars, nag killer with organic torque variation, GTW Config Replay, live BMS dashboard, and 30+ CAN handlers across Model 3, Model Y, Model S, and Model X. Supports HW3, HW4, and Legacy HW1/HW2. Free alternative to the $200+ S3XY Commander — total cost from $14 with the ESP32 port.\n\nAn active FSD package is required for FSD features — either purchased or subscribed. This tool enables FSD functionality at the CAN bus level, but the vehicle still needs a valid FSD entitlement from Tesla. Non-FSD features (nag killer, BMS dashboard, diagnostics) work without any subscription.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4160414?v=4",
-  "descriptionZh": "特斯拉改装 — Flipper Zero 和 ESP32。烦人提示消除器、FSD 区域解锁、赛道模式、BMS 仪表板、盲点警报、远光灯闪烁、CAN 捕获、转向模式等。通过OBD-II或X179接口工作。"
+  "descriptionZh": null
 }

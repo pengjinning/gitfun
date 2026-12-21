@@ -1,6 +1,6 @@
 {
   "fullName": "heygen-com/hyperframes",
-  "fetchedAt": "2026-12-20T06:18:34.972Z",
+  "fetchedAt": "2026-12-21T06:26:27.271Z",
   "topics": [
     "agent-skills",
     "ai",
@@ -23,12 +23,12 @@
     "video-editor",
     "video-generation"
   ],
-  "openIssues": 292,
+  "openIssues": 303,
   "homepage": "https://hyperframes.studio",
   "license": "Apache-2.0",
   "createdAt": "2026-03-10T01:51:06Z",
-  "pushedAt": "2026-12-20T06:16:35Z",
+  "pushedAt": "2026-12-21T06:01:09Z",
   "readmeExcerpt": "HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.\n\nUnderneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65394575?v=4",
-  "descriptionZh": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
+  "descriptionZh": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创作和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。"
 }

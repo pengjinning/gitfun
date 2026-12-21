@@ -1,6 +1,6 @@
 {
   "fullName": "Leonxlnx/cinetic",
-  "fetchedAt": "2026-12-20T03:06:56.196Z",
+  "fetchedAt": "2026-12-21T06:25:52.254Z",
   "topics": [
     "agent-skills",
     "claude-code",
@@ -9,12 +9,12 @@
     "motion-design",
     "remotion"
   ],
-  "openIssues": 15,
+  "openIssues": 22,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-28T22:57:22Z",
   "pushedAt": "2026-12-19T21:40:49Z",
-  "readmeExcerpt": "Watch with sound · 60 seconds · 1080p60 ·\n\nCredits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it. This one-minute showcase was made with Studio. The clips are examples of films you can make.\n\nTry the edit ·\n\nField guide\n\nChoose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the fo",
+  "readmeExcerpt": "Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4",
-  "descriptionZh": "由您的编码代理执导，从代码中衍生出电影级发布影片和动态设计。"
+  "descriptionZh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
 }

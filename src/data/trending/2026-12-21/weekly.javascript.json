@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12439,
-      "forks": 1459,
+      "totalStars": 12499,
+      "forks": 1462,
       "starsToday": 3746,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 43233,
-      "forks": 2846,
+      "totalStars": 43382,
+      "forks": 2857,
       "starsToday": 4725,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 217196,
-      "forks": 12795,
+      "totalStars": 217356,
+      "forks": 12812,
       "starsToday": 5590,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 112728,
-      "forks": 7758,
+      "totalStars": 112803,
+      "forks": 7767,
       "starsToday": 3225,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 76217,
-      "forks": 5203,
+      "totalStars": 76230,
+      "forks": 5204,
       "starsToday": 540,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 804,
-      "forks": 316,
+      "totalStars": 955,
+      "forks": 339,
       "starsToday": 568,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 2910,
+      "totalStars": 2911,
       "forks": 239,
       "starsToday": 157,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 41679,
-      "forks": 2273,
+      "totalStars": 41736,
+      "forks": 2277,
       "starsToday": 1095,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4798,
-      "forks": 456,
+      "totalStars": 4818,
+      "forks": 458,
       "starsToday": 471,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 26265,
+      "totalStars": 26292,
       "forks": 597,
       "starsToday": 1214,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "⭐️ Companies that don't have a broken hiring process",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 54453,
+      "totalStars": 54463,
       "forks": 4037,
       "starsToday": 352,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1779,
-      "forks": 224,
+      "totalStars": 1783,
+      "forks": 225,
       "starsToday": 163,
       "rank": 12
     }

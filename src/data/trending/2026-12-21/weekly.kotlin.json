@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9488,
-      "forks": 336,
+      "totalStars": 9564,
+      "forks": 337,
       "starsToday": 2246,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4300,
-      "forks": 404,
+      "totalStars": 4330,
+      "forks": 409,
       "starsToday": 1019,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22356,
-      "forks": 5683,
+      "totalStars": 22369,
+      "forks": 5693,
       "starsToday": 461,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8748,
+      "totalStars": 8752,
       "forks": 871,
       "starsToday": 226,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37359,
-      "forks": 4081,
+      "totalStars": 37396,
+      "forks": 4087,
       "starsToday": 902,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1543,
+      "totalStars": 1551,
       "forks": 137,
       "starsToday": 433,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 288,
+      "totalStars": 298,
       "forks": 32,
       "starsToday": 72,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14993,
-      "forks": 905,
+      "totalStars": 14998,
+      "forks": 906,
       "starsToday": 352,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11815,
+      "totalStars": 11822,
       "forks": 341,
       "starsToday": 270,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2222,
+      "totalStars": 2228,
       "forks": 126,
       "starsToday": 120,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1208,
+      "totalStars": 1225,
       "forks": 131,
       "starsToday": 363,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2477,
-      "forks": 778,
+      "totalStars": 2478,
+      "forks": 781,
       "starsToday": 53,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "💊 Application to use ReVanced on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 30514,
+      "totalStars": 30518,
       "forks": 1204,
       "starsToday": 128,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8976,
-      "forks": 1187,
+      "totalStars": 8990,
+      "forks": 1190,
       "starsToday": 447,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 7632,
-      "forks": 1192,
+      "forks": 1193,
       "starsToday": 135,
       "rank": 15
     }

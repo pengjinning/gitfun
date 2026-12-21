@@ -1,6 +1,6 @@
 {
   "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-  "fetchedAt": "2026-12-20T06:19:52.426Z",
+  "fetchedAt": "2026-12-21T06:27:26.981Z",
   "topics": [
     "ai-skills",
     "antigravity",
@@ -22,12 +22,12 @@
     "uikit",
     "windsurf-ai"
   ],
-  "openIssues": 103,
+  "openIssues": 104,
   "homepage": "https://www.uupm.cc/",
   "license": "MIT",
   "createdAt": "2025-11-30T11:36:31Z",
-  "pushedAt": "2026-12-20T04:07:37Z",
+  "pushedAt": "2026-12-20T22:05:12Z",
   "readmeExcerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.\n\nIntelligent Design System Generation",
   "avatarUrl": "https://avatars.githubusercontent.com/u/246974152?v=4",
-  "descriptionZh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。"
+  "descriptionZh": null
 }

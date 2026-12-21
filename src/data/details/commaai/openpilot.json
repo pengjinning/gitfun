@@ -1,17 +1,17 @@
 {
   "fullName": "commaai/openpilot",
-  "fetchedAt": "2026-12-20T03:07:39.187Z",
+  "fetchedAt": "2026-12-21T06:26:31.212Z",
   "topics": [
     "advanced-driver-assistance-systems",
     "driver-assistance-systems",
     "robotics"
   ],
-  "openIssues": 234,
+  "openIssues": 233,
   "homepage": "https://comma.ai/openpilot",
   "license": "MIT",
   "createdAt": "2016-11-24T01:33:30Z",
-  "pushedAt": "2026-12-20T02:51:57Z",
-  "readmeExcerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars.\n\n·\n\n·\n\n·\n\n·\n\nQuick start: bash\n\nTo use openpilot in a car, you need four things: 1. Supported Device: a comma four, available at comma.ai/shop/comma-four. 2. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also need a car harness to connect your comma four to your car. We have detailed instructions for how to install the harness and device in a car. Note that it's p",
+  "pushedAt": "2026-12-21T04:51:18Z",
+  "readmeExcerpt": "Using openpilot in a car\n\nTo use openpilot in a car, you need four things: Supported Device: a comma four, available at comma.ai/shop/comma-four. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. Supported Car: Ensure that you have one of the 325+ supported cars. Car Harness: You will also need a car harness to connect your comma four to your car.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16128714?v=4",
-  "descriptionZh": "openpilot是一款机器人操作系统。目前，它为300多款受支持的车型升级了驾驶辅助系统。"
+  "descriptionZh": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。"
 }

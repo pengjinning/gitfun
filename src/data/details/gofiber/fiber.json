@@ -1,6 +1,6 @@
 {
   "fullName": "gofiber/fiber",
-  "fetchedAt": "2026-12-20T06:17:41.173Z",
+  "fetchedAt": "2026-12-21T06:26:39.011Z",
   "topics": [
     "express",
     "expressjs",
@@ -18,12 +18,12 @@
     "rest-api",
     "web"
   ],
-  "openIssues": 24,
+  "openIssues": 26,
   "homepage": "https://gofiber.io",
   "license": "MIT",
   "createdAt": "2020-01-16T03:59:20Z",
-  "pushedAt": "2026-12-20T00:51:31Z",
+  "pushedAt": "2026-12-21T05:41:31Z",
   "readmeExcerpt": "Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:\n\nTo learn more about Go modules and how they work, you can check out the Using Go Modules blog post.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/59947262?v=4",
-  "descriptionZh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架"
+  "descriptionZh": "⚡️ 以 Express 为灵感的 Web 框架，用 Go 编写"
 }

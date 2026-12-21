@@ -1,6 +1,6 @@
 {
   "fullName": "subhra74/xdm",
-  "fetchedAt": "2026-12-20T06:18:20.650Z",
+  "fetchedAt": "2026-12-21T06:26:18.265Z",
   "topics": [
     "batch",
     "batchdownloading",
@@ -21,12 +21,12 @@
     "video-downloader",
     "windows"
   ],
-  "openIssues": 123,
+  "openIssues": 124,
   "homepage": "https://xtremedownloadmanager.com/",
   "license": "GPL-3.0",
   "createdAt": "2018-02-25T13:09:15Z",
   "pushedAt": "2026-12-16T07:31:36Z",
   "readmeExcerpt": "Xtreme Download Manager\n\nXtreme Download Manager (XDM) speeds up downloads by splitting them across multiple connections, saves videos from streaming sites, downloads torrents and magnet links, and picks up broken downloads exactly where they left off. A companion browser extension hands downloads and detected videos straight to the app, so you never have to copy a link by hand.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8403090?v=4",
-  "descriptionZh": "自 2013 年以来一直提供快速可靠的下载加速器和视频下载器"
+  "descriptionZh": "自 2013 年以来一直提供快速、可靠的下载加速器和视频下载器"
 }

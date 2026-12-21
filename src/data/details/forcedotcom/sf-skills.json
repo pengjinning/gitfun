@@ -1,6 +1,6 @@
 {
   "fullName": "forcedotcom/sf-skills",
-  "fetchedAt": "2026-12-20T06:18:42.117Z",
+  "fetchedAt": "2026-12-21T06:27:26.521Z",
   "topics": [],
   "openIssues": 121,
   "homepage": null,
@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-15T01:59:40Z",
   "readmeExcerpt": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.\n\nThe skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills. For guided Salesforce development,…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/464563?v=4",
-  "descriptionZh": "Salesforce 精选的用于构建应用程序的代理技能合集。针对 Agentforce Vibes 进行了优化，兼容所有 AI 工具。"
+  "descriptionZh": null
 }

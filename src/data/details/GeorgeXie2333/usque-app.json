@@ -1,6 +1,6 @@
 {
   "fullName": "GeorgeXie2333/usque-app",
-  "fetchedAt": "2026-12-20T06:18:50.914Z",
+  "fetchedAt": "2026-12-21T06:26:38.188Z",
   "topics": [
     "android-application",
     "android-tv",
@@ -23,11 +23,11 @@
     "wireguard",
     "zero-trust"
   ],
-  "openIssues": 14,
+  "openIssues": 17,
   "homepage": "https://github.com/GeorgeXie2333/usque-app/wiki",
   "license": "MIT",
   "createdAt": "2026-07-30T02:47:06Z",
-  "pushedAt": "2026-12-19T22:52:17Z",
+  "pushedAt": "2026-12-21T03:57:16Z",
   "readmeExcerpt": "Performance — a Rust MASQUE engine over HTTP/3 with automatic HTTP/2 fallback, batched UDP I/O and segmentation offload (Linux/Android GSO, Windows send offload), larger UDP send and receive buffers on Windows and Android, and selectable congestion control including BBRv2 and experimental BBRv3. VPN and local proxies — system VPN (TUN), SOCKS5 and HTTP proxy share one WARP connection and can run together. Chain proxy — leave WARP through OpenVPN, WireGuard, Proton VPN, VPN Gate, HTTP or SOCKS5. Routing and ad blocking — DIRECT / REJECT / PROXY rules for domains and CIDRs, Ads rules and country-based direct routing. Encrypted DNS — DoH or DoT for the WARP exit and for direct-rule queries.…\n\nApp…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65408965?v=4",
   "descriptionZh": "适用于 Windows、macOS、Linux 和 Android 的非官方 Cloudflare WARP MASQUE 客户端：基于 MASQUE 的系统 VPN、SOCKS5 和 HTTP 代理，支持链式代理和路由规则。"

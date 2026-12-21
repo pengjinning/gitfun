@@ -1,6 +1,6 @@
 {
   "fullName": "yuaotian/antigravity-proxy",
-  "fetchedAt": "2026-12-20T06:19:49.801Z",
+  "fetchedAt": "2026-12-21T06:27:23.857Z",
   "topics": [
     "antigravity",
     "dll-injection",
@@ -13,11 +13,12 @@
     "transparent-proxy",
     "windows-proxy"
   ],
-  "openIssues": 14,
+  "openIssues": 15,
   "homepage": null,
   "license": null,
   "createdAt": "2026-01-08T10:23:46Z",
   "pushedAt": "2026-12-18T16:28:58Z",
   "readmeExcerpt": "Antigravity-Proxy 是一个放进 Antigravity 安装目录即可生效的代理补丁（DLL）：\n\n只代理 Antigravity 相关进程，不接管系统其他流量； 不需要 TUN 模式，也不需要管理员权限； 支持 SOCKS5 / HTTP 代理（含账号密码认证）； 支持 Antigravity IDE、Antigravity（桌面版）与 Antigravity CLI（agy）； 支持在 JetBrains / Zed / VS Code 等编辑器里经 ACP 使用 Antigravity（agy acp 与 ACP Registry 的 agyacpserver）时走代理； Antigravity IDE 附带配套插件：状态栏代理状态、可视化设置、实时日志、出口 IP/Gemini 检测、聊天框会话摘要、插件自更新，IDE 更新后自动恢复补丁。",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/50616060?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/50616060?v=4",
+  "descriptionZh": null
 }

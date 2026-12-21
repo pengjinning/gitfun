@@ -1,6 +1,6 @@
 {
   "fullName": "immich-app/immich",
-  "fetchedAt": "2026-12-20T03:07:44.210Z",
+  "fetchedAt": "2026-12-21T06:25:54.641Z",
   "topics": [
     "backup-tool",
     "flutter",
@@ -19,12 +19,12 @@
     "typescript",
     "videos"
   ],
-  "openIssues": 649,
+  "openIssues": 654,
   "homepage": "https://immich.app",
   "license": "AGPL-3.0",
   "createdAt": "2022-02-03T15:56:27Z",
-  "pushedAt": "2026-12-20T00:08:36Z",
-  "readmeExcerpt": "High performance self-hosted photo and video management solution\n\nEspañol\n\nItaliano\n\n한국어\n\nNederlands\n\n简体中文\n\nУкраїнська\n\nБългарски\n\nPortuguês Brasileiro\n\nالعربية\n\nภาษาไทย\n\n[!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos!\n\nYou can find the main documentation, including installation guides, at https://immich.app/.\n\nDocumentation\n\nInstallation\n\nDemo\n\nTranslations\n\nDemo Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpoint URL.\n\nEmail Password\n\ndemo@immich.app demo\n\nFeatures Mobile Web :------------------------------------------- ------ --- Upload and view videos and photos Yes Yes Auto backup when the app is opened",
+  "pushedAt": "2026-12-21T05:52:57Z",
+  "readmeExcerpt": "High performance self-hosted photo and video management solution\n\nYou can find the main documentation, including installation guides, at https://immich.app/.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/109746326?v=4",
-  "descriptionZh": "高性能的自托管照片和视频管理解决方案。"
+  "descriptionZh": "高性能自托管照片和视频管理解决方案。"
 }

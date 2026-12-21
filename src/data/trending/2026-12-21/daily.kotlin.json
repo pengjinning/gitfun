@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:31:37.822Z",
+  "fetchedAt": "2026-12-21T06:24:38.485Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 288,
+      "totalStars": 298,
       "forks": 32,
       "starsToday": 34,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1208,
+      "totalStars": 1225,
       "forks": 131,
       "starsToday": 162,
       "rank": 2
@@ -51,7 +51,7 @@
       "description": "Fast, reliable download accelerator and video downloader since 2013",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9358,
+      "totalStars": 9368,
       "forks": 1259,
       "starsToday": 25,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7923,
+      "totalStars": 7931,
       "forks": 1510,
       "starsToday": 25,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2477,
-      "forks": 778,
+      "totalStars": 2478,
+      "forks": 781,
       "starsToday": 6,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 590,
-      "forks": 34,
+      "totalStars": 591,
+      "forks": 35,
       "starsToday": 5,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 31818,
+      "totalStars": 31826,
       "forks": 1676,
       "starsToday": 39,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "A UI library for Compose Multiplatform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2056,
+      "totalStars": 2067,
       "forks": 162,
       "starsToday": 36,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22356,
-      "forks": 5683,
+      "totalStars": 22369,
+      "forks": 5693,
       "starsToday": 69,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 26378,
-      "forks": 2013,
+      "totalStars": 26389,
+      "forks": 2015,
       "starsToday": 37,
       "rank": 11
     },

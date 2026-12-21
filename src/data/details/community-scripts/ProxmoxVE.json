@@ -1,6 +1,6 @@
 {
   "fullName": "community-scripts/ProxmoxVE",
-  "fetchedAt": "2026-12-20T06:19:17.900Z",
+  "fetchedAt": "2026-12-21T06:26:58.507Z",
   "topics": [
     "alpine",
     "authentification",
@@ -23,11 +23,11 @@
     "ubuntu",
     "vm"
   ],
-  "openIssues": 14,
+  "openIssues": 18,
   "homepage": "https://community-scripts.org/",
   "license": "MIT",
   "createdAt": "2024-11-01T14:06:43Z",
-  "pushedAt": "2026-12-20T02:02:51Z",
+  "pushedAt": "2026-12-21T02:03:04Z",
   "readmeExcerpt": "The canonical application scripts. More than 700 of them, covering home automation, media, networking, databases, monitoring, security and developer tooling. Paste one command into your Proxmox shell and the container or VM is built, configured and running.\n\nA script only describes what to install. Creating the container, asking the questions and handling the errors is the job of the shared engine in core, which every script loads at start-up. The same scripts run unchanged on an Incus host through the Incus repository.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/187033296?v=4",
   "descriptionZh": "Proxmox VE 帮助脚本（社区版）"

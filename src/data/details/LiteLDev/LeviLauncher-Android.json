@@ -1,18 +1,18 @@
 {
   "fullName": "LiteLDev/LeviLauncher-Android",
-  "fetchedAt": "2026-12-20T06:20:11.681Z",
+  "fetchedAt": "2026-12-21T06:27:40.640Z",
   "topics": [
     "mcpe",
     "minecraft",
     "minecraft-bedrock-edition",
     "minecraft-launcher"
   ],
-  "openIssues": 53,
+  "openIssues": 50,
   "homepage": "https://levimc.org/LeviLauncher/",
   "license": "Apache-2.0",
   "createdAt": "2025-03-31T16:34:30Z",
   "pushedAt": "2026-12-15T06:02:20Z",
   "readmeExcerpt": "This repository is the Android version of LeviLauncher; the Windows version is developed in LiteLDev/LeviLauncher. Both share one guide at levimc.org/LeviLauncher (Windows / Android tabs); native mod development is documented in the LeviLamina docs. There is no iOS version, and none is planned.\n\nLeviLauncher is a lightweight, open-source Android launcher specifically designed for legitimate players of Minecraft Bedrock Edition (MCBE). It works alongside your Google Play installation of Minecraft, allowing you to manage multiple game versions and extend functionality with native mods.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78095377?v=4",
-  "descriptionZh": "适用于Android的《我的世界：基岩版》启动器"
+  "descriptionZh": null
 }

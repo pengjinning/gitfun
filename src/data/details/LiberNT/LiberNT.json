@@ -1,6 +1,6 @@
 {
   "fullName": "LiberNT/LiberNT",
-  "fetchedAt": "2026-12-20T06:20:25.991Z",
+  "fetchedAt": "2026-12-21T06:27:51.430Z",
   "topics": [
     "amd64",
     "arm64",
@@ -10,12 +10,12 @@
     "riscv64",
     "windows-nt"
   ],
-  "openIssues": 660,
+  "openIssues": 664,
   "homepage": "https://libernt.com/",
   "license": "GPL-3.0",
   "createdAt": "2026-05-04T23:37:05Z",
-  "pushedAt": "2026-12-20T06:13:01Z",
+  "pushedAt": "2026-12-21T06:25:12Z",
   "readmeExcerpt": "English 中文 Français Español 日本語 العربية Українська\n\nLiberNT is in active development. The builds on the LiberNT download and Releases page are pre-releases for testing: run them in a virtual machine or on spare hardware, not on a computer you depend on.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/334665906?v=4",
-  "descriptionZh": "一款与Windows兼容的免费操作系统"
+  "descriptionZh": null
 }

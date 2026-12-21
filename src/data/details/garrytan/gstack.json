@@ -1,6 +1,6 @@
 {
   "fullName": "garrytan/gstack",
-  "fetchedAt": "2026-12-20T06:18:36.984Z",
+  "fetchedAt": "2026-12-21T06:26:26.456Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -8,12 +8,12 @@
     "code-review",
     "codex"
   ],
-  "openIssues": 70,
+  "openIssues": 73,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-03-11T21:22:45Z",
-  "pushedAt": "2026-12-20T06:15:27Z",
+  "pushedAt": "2026-12-21T06:25:39Z",
   "readmeExcerpt": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose.\n\nInside Claude Code, Codex CLI ($ mentions), and other coding agents, gstack gives you slash-command roles: /office-hours pushes back on your idea, /review catches production bugs in your diff, /qa tests in a real browser, and /gstack-ship runs the review panel, tests, and opens the PR.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4",
-  "descriptionZh": "您可以信赖的由代理编写的代码：针对Claude Code和其他编码代理的审核、QA、破坏性命令防护以及附带自身证据的PR。"
+  "descriptionZh": "您可以信赖的由代理编写的代码：审核、QA、破坏性命令防护以及附带自身证据的PR，适用于Claude Code和其他编码代理。"
 }

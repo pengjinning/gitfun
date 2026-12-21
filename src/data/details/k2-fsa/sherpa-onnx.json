@@ -1,6 +1,6 @@
 {
   "fullName": "k2-fsa/sherpa-onnx",
-  "fetchedAt": "2026-12-20T06:20:20.672Z",
+  "fetchedAt": "2026-12-21T06:27:48.357Z",
   "topics": [
     "aarch64",
     "android",
@@ -23,12 +23,12 @@
     "vits",
     "windows"
   ],
-  "openIssues": 717,
+  "openIssues": 718,
   "homepage": "https://k2-fsa.github.io/sherpa/onnx/index.html",
   "license": "Apache-2.0",
   "createdAt": "2022-09-01T05:47:33Z",
-  "pushedAt": "2026-12-20T02:25:36Z",
+  "pushedAt": "2026-12-20T08:30:52Z",
   "readmeExcerpt": "Supported programming languages\n\nIt also supports WebAssembly.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/71431748?v=4",
-  "descriptionZh": "使用下一代 Kaldi 和 onnxruntime，无需互联网连接即可实现语音转文本、文本转语音、说话人分割、语音增强、声源分离和 VAD。支持嵌入式系统、Android、iOS、HarmonyOS、Raspberry Pi、RISC-V、RK NPU、Axera NPU、Ascend NPU、x86_64 服务器、WebSocket 服务器/客户端，支持 12 种编程语言"
+  "descriptionZh": null
 }

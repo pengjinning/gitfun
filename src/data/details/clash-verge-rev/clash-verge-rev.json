@@ -1,6 +1,6 @@
 {
   "fullName": "clash-verge-rev/clash-verge-rev",
-  "fetchedAt": "2026-12-20T06:18:50.324Z",
+  "fetchedAt": "2026-12-21T06:26:35.456Z",
   "topics": [
     "clash",
     "clash-meta",
@@ -11,11 +11,11 @@
     "tauri-app",
     "windows"
   ],
-  "openIssues": 610,
+  "openIssues": 619,
   "homepage": "https://www.clashverge.dev",
   "license": "GPL-3.0",
   "createdAt": "2023-11-21T18:24:03Z",
-  "pushedAt": "2026-12-20T05:01:01Z",
+  "pushedAt": "2026-12-21T06:13:52Z",
   "readmeExcerpt": "Continuation of Clash Verge\n\nGo to the Release page to download the corresponding installation package",
   "avatarUrl": "https://avatars.githubusercontent.com/u/152534467?v=4",
   "descriptionZh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验"

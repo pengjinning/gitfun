@@ -1,6 +1,6 @@
 {
   "fullName": "nginx/nginx",
-  "fetchedAt": "2026-12-20T06:20:24.876Z",
+  "fetchedAt": "2026-12-21T06:27:51.008Z",
   "topics": [
     "content-cache",
     "http",
@@ -25,5 +25,5 @@
   "pushedAt": "2026-12-17T18:11:14Z",
   "readmeExcerpt": "NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\n\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1412239?v=4",
-  "descriptionZh": "官方 NGINX 开源代码仓库。"
+  "descriptionZh": null
 }

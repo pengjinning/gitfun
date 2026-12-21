@@ -1,6 +1,6 @@
 {
   "fullName": "AienTech/dossier",
-  "fetchedAt": "2026-12-20T06:17:20.231Z",
+  "fetchedAt": "2026-12-21T06:25:55.425Z",
   "topics": [
     "caprover",
     "cover-letter",
@@ -16,7 +16,7 @@
     "self-hosted",
     "typescript"
   ],
-  "openIssues": 20,
+  "openIssues": 24,
   "homepage": "https://dossier.aien.me",
   "license": "AGPL-3.0",
   "createdAt": "2026-10-03T21:26:15Z",
