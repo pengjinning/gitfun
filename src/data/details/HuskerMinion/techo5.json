@@ -1,6 +1,6 @@
 {
   "fullName": "HuskerMinion/techo5",
-  "fetchedAt": "2026-12-21T06:26:42.749Z",
+  "fetchedAt": "2026-12-22T12:16:28.138Z",
   "topics": [
     "alexa-alternative",
     "alpine-linux",
@@ -20,12 +20,12 @@
     "voice-assistant",
     "wake-word"
   ],
-  "openIssues": 54,
+  "openIssues": 47,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-14T23:30:01Z",
-  "pushedAt": "2026-12-21T00:14:23Z",
-  "readmeExcerpt": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.\n\nNew in v1.6.80: \"Alexa (Amazon's engine)\" on the Echo Shows, and your own wake word replaced in place. A Show can use Amazon's own wake engine from its own Fire OS backup or Amazon's update file for the model, Tessera tiles speak the screen's language, and the setup page gives three minutes to let yourself in. What's new.",
+  "pushedAt": "2026-12-22T12:09:06Z",
+  "readmeExcerpt": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.\n\nTECHO5 turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices. It replaces Fire OS and Alexa with a small Alpine Linux system and one program that runs the whole device. Your voice goes to your own Home Assistant, not to Amazon.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4",
-  "descriptionZh": "适用于第 1 代和第 2 代 Echo Show 5 的开源固件：使用 Alpine Linux 取代 Android，不含 Alexa。一款本地 Home Assistant 语音卫星，配备专属触摸屏、设备内置唤醒词、SSH 和 A/B 无线更新。"
+  "descriptionZh": "Echo Show 5 第一代和第二代的开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地 Home Assistant 语音卫星，带有自己的触摸屏、设备唤醒词、SSH 和 A/B 无线更新。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "mw00/project-maya",
-  "fetchedAt": "2026-12-21T06:26:50.753Z",
+  "fetchedAt": "2026-12-22T12:17:54.273Z",
   "topics": [
     "anthropic-api",
     "cuda",
@@ -23,12 +23,12 @@
     "strix-halo",
     "windows"
   ],
-  "openIssues": 456,
-  "homepage": "https://huggingface.co/peasantsmith",
+  "openIssues": 522,
+  "homepage": "https://mayaengine.dev",
   "license": "MIT",
   "createdAt": "2026-10-06T22:55:13Z",
-  "pushedAt": "2026-12-21T03:23:09Z",
+  "pushedAt": "2026-12-22T03:20:35Z",
   "readmeExcerpt": "Models this size usually need a datacenter. Maya runs eight of them on the hardware you already have: GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214 and -1017, MiniMax-M3.1-Flash, Hy4-Flash, Ling-3.2-air, Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview) and Inkling 2 Small - and the smaller Qwen4-35B-A3B and Inkling 2 Mini. Each model has an engine built for it. It keeps the experts your conversation uses most on the GPU, the next ones in RAM and the rest on your NVMe SSD, and moves them as you chat. It measures your GPUs, CPU, RAM and SSD and tunes itself to them. Nothing leaves your machine.\n\nFast: up to 149 tokens/s on two RTX 5090s and an RTX 4090, 124 on two H100s, 118 on four RTX…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14845178?v=4",
-  "descriptionZh": "在您的 GPU 上运行 GLM-5.3 (744B)、DeepSeek-V4.1-Flash-1214 (748B)、Inkling 2 Small (594B)、MiniMax-M3.1-Flash (428B)、GLM-5.3-Flash (321B)、Hy4-Flash (220B)、Ling-3.2-air (128B)、在您自己的 GPU 上运行 Mistral 5 Nano (95B)、Qwen4-35B-A3B (35B) 和 Inkling 2 Mini (26B)——支持 8 GB 及以上的 VRAM、NVIDIA、AMD 和 Intel Arc，一个仪表板，兼容 OpenAI 和 Anthropic 的 API。"
+  "descriptionZh": null
 }

@@ -1,0 +1,19 @@
+{
+  "fullName": "guardianproject/orbot-android",
+  "fetchedAt": "2026-12-22T12:17:11.533Z",
+  "topics": [
+    "anonymity",
+    "anticensorship",
+    "censorship-circumvention",
+    "security",
+    "tor"
+  ],
+  "openIssues": 99,
+  "homepage": "https://gitlab.com/guardianproject/orbot",
+  "license": null,
+  "createdAt": "2014-05-21T05:03:06Z",
+  "pushedAt": "2026-12-22T04:00:51Z",
+  "readmeExcerpt": "Orbot is a crucial component of the Guardian Project, an initiative that leads an effort to develop a secure and anonymous smartphone. This platform is designed for use by human rights activists, journalists and others around the world. Learn more:\n\nTor protects your privacy on the internet by hiding the connection between your Internet address and the services you use. We believe that Tor is reasonably secure, but please ensure you read the usage instructions and learn to configure it properly. Learn more:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/218109?v=4",
+  "descriptionZh": "Orbot：Android 版 Tor 的 Github 主页（也提供 GitLab 版本！）"
+}

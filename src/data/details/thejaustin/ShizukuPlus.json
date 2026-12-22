@@ -1,6 +1,6 @@
 {
   "fullName": "thejaustin/ShizukuPlus",
-  "fetchedAt": "2026-12-21T06:27:09.411Z",
+  "fetchedAt": "2026-12-22T12:18:19.595Z",
   "topics": [
     "adb",
     "android",
@@ -11,12 +11,12 @@
     "root",
     "shizuku"
   ],
-  "openIssues": 79,
+  "openIssues": 80,
   "homepage": "https://github.com/thejaustin/ShizukuPlus/wiki",
   "license": "Apache-2.0",
   "createdAt": "2026-02-24T04:39:18Z",
-  "pushedAt": "2026-12-21T02:25:37Z",
+  "pushedAt": "2026-12-21T15:38:46Z",
   "readmeExcerpt": "Contributors welcome! If you've found a bug or want to improve the codebase, please open an issue or pull request — the project is actively looking for contributors and collaborators. Need help instead? See SUPPORT.md.\n\nGet the latest release from GitHub Releases. Each release's notes start with what changed for you. New builds go out as pre-releases first (labelled Pre-release on GitHub); stable releases follow.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10579902?v=4",
-  "descriptionZh": "Shizuku+ 带来 Root/ADB/Dhizuku 统一、Plus API 套件、OneUI/Android 16+ 支持、M3E 主题、TCP 连接、改进的自定义功能等。"
+  "descriptionZh": null
 }

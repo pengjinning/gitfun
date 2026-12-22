@@ -1,18 +1,18 @@
 {
   "fullName": "upstash/context7",
-  "fetchedAt": "2026-12-21T06:27:20.880Z",
+  "fetchedAt": "2026-12-22T12:18:31.675Z",
   "topics": [
     "llm",
     "mcp",
     "mcp-server",
     "vibe-coding"
   ],
-  "openIssues": 183,
+  "openIssues": 176,
   "homepage": "https://context7.com",
   "license": "MIT",
   "createdAt": "2025-03-26T23:40:39Z",
-  "pushedAt": "2026-12-20T21:22:21Z",
+  "pushedAt": "2026-12-22T11:44:41Z",
   "readmeExcerpt": "LLMs rely on outdated or generic information about the libraries you use. You get:\n\n❌ Code examples are outdated and based on year-old training data ❌ Hallucinated APIs that don't even exist ❌ Generic answers for old package versions",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74989412?v=4",
-  "descriptionZh": "Context7 Platform——人工智能代理的最新文档"
+  "descriptionZh": null
 }

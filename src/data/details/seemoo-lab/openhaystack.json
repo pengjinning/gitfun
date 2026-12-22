@@ -1,6 +1,6 @@
 {
   "fullName": "seemoo-lab/openhaystack",
-  "fetchedAt": "2026-12-21T06:26:16.223Z",
+  "fetchedAt": "2026-12-22T12:18:08.860Z",
   "topics": [
     "airtag",
     "apple",
@@ -19,5 +19,5 @@
   "pushedAt": "2026-08-17T12:23:59Z",
   "readmeExcerpt": "OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks.\n\nWhat is OpenHaystack?",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7370084?v=4",
-  "descriptionZh": "立即打造您专属的“AirTag”🏷！通过苹果庞大的“查找”网络跟踪个人蓝牙设备的框架。"
+  "descriptionZh": null
 }

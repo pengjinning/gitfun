@@ -1,6 +1,6 @@
 {
   "fullName": "linuxkid473/gbos-x86",
-  "fetchedAt": "2026-12-21T06:26:14.901Z",
+  "fetchedAt": "2026-12-22T12:17:00.589Z",
   "topics": [
     "android",
     "bootloader",
@@ -9,7 +9,7 @@
     "linux-kernel",
     "x86"
   ],
-  "openIssues": 83,
+  "openIssues": 85,
   "homepage": "https://gbos86.com",
   "license": null,
   "createdAt": "2026-10-15T08:59:03Z",

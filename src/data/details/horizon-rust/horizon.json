@@ -1,6 +1,6 @@
 {
   "fullName": "horizon-rust/horizon",
-  "fetchedAt": "2026-12-21T06:26:34.185Z",
+  "fetchedAt": "2026-12-22T12:17:18.939Z",
   "topics": [
     "game-engine",
     "gamedev",
@@ -13,11 +13,11 @@
     "vulkan",
     "wgpu"
   ],
-  "openIssues": 789,
+  "openIssues": 530,
   "homepage": "https://playhorizon.dev",
   "license": null,
   "createdAt": "2026-10-03T17:08:48Z",
-  "pushedAt": "2026-12-21T06:23:44Z",
+  "pushedAt": "2026-12-22T12:17:09Z",
   "readmeExcerpt": "Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are. Multiplayer: play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can host a server too. Mods: Horizon's own mod system, with mods like zoom and a minimap, and shader packs. Browse the catalogue or make a mod. Beyond vanilla: terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights. Dedicated server: Server software for high performance, low memory usage, and near instant startup. See the server benchmark.\n\nYour own copy of Minecraft: Java Edition. Horizon…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/349008135?v=4",
   "descriptionZh": "用 Rust 重写的 Minecraft 26.3。"

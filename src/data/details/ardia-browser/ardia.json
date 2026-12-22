@@ -1,6 +1,6 @@
 {
   "fullName": "ardia-browser/ardia",
-  "fetchedAt": "2026-12-21T06:26:01.725Z",
+  "fetchedAt": "2026-12-22T12:16:23.913Z",
   "topics": [
     "arc-alternative",
     "browser",
@@ -15,11 +15,11 @@
     "ublock-origin",
     "windows"
   ],
-  "openIssues": 2209,
+  "openIssues": 2732,
   "homepage": "https://ardia.dev",
   "license": "GPL-3.0",
   "createdAt": "2026-06-19T19:56:08Z",
-  "pushedAt": "2026-12-21T06:25:47Z",
+  "pushedAt": "2026-12-22T12:16:21Z",
   "readmeExcerpt": "Pin your everyday tabs, keep work and personal profiles separate, and drag a tab onto the page to open up to three panes. Switch tabs during a video and it floats into the corner. Install extensions from the Chrome Web Store.\n\nThe desktop app uses Rust and GPUI. Builds fetch a matching ArdiaCore engine. Engine changes build on Engine CI. Install the pinned Rust toolchain with rustup, plus Node 24 and pnpm 12. For a local macOS build, install Xcode 26+ and run these commands from the repository root.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/355555179?v=4",
   "descriptionZh": "免费、开源的 Chromium 浏览器，带有 Arc 的侧边栏、Dia 的 Polish、uBlock Origin 以及供您自己的代理使用的 CLI。 Mac、Windows、Linux、iOS 和 Android。"

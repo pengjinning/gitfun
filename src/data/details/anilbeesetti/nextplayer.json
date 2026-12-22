@@ -1,6 +1,6 @@
 {
   "fullName": "anilbeesetti/nextplayer",
-  "fetchedAt": "2026-12-20T06:18:22.203Z",
+  "fetchedAt": "2026-12-22T12:17:10.380Z",
   "topics": [
     "android",
     "exoplayer",
@@ -16,11 +16,11 @@
     "room-database",
     "video-player"
   ],
-  "openIssues": 541,
+  "openIssues": 548,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2023-02-08T05:34:22Z",
-  "pushedAt": "2026-12-18T16:23:58Z",
+  "pushedAt": "2026-12-22T05:38:37Z",
   "readmeExcerpt": "Next Player is an Android native video player written in Kotlin. It provides a simple and easy-to-use interface for users to play videos on their Android devices\n\nThis project is still in development and is expected to have bugs. Please report any bugs you find in the Issues section.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/66936649?v=4",
   "descriptionZh": "Android 原生视频播放器"

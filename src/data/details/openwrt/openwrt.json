@@ -1,12 +1,12 @@
 {
   "fullName": "openwrt/openwrt",
-  "fetchedAt": "2026-12-21T06:26:56.411Z",
+  "fetchedAt": "2026-12-22T12:16:56.479Z",
   "topics": [],
-  "openIssues": 5199,
+  "openIssues": 5213,
   "homepage": "https://openwrt.org",
   "license": null,
   "createdAt": "2015-11-09T07:13:55Z",
-  "pushedAt": "2026-12-20T22:44:58Z",
+  "pushedAt": "2026-12-22T11:45:16Z",
   "readmeExcerpt": "OpenWrt Project is a Linux operating system targeting embedded devices. Instead of trying to create a single, static firmware, OpenWrt provides a fully writable filesystem with package management. This frees you from the application selection and configuration provided by the vendor and allows you to customize the device through the use of packages to suit any application. For developers, OpenWrt is the framework to build an application without having to build a complete firmware around it; for users this means the ability for full customization, to use the device in ways never envisioned.\n\nBuilt firmware images are available for many architectures and come with a package selection to be used…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2528830?v=4",
   "descriptionZh": "此代码仓库是 https://git.openwrt.org/openwrt/openwrt.git 的镜像。它仅供参考，不用于提交代码。我们将继续在此处接受拉取请求。它们将通过暂存树合并，然后合并到 openwrt.git 中。"

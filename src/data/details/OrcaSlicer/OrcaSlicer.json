@@ -1,0 +1,20 @@
+{
+  "fullName": "OrcaSlicer/OrcaSlicer",
+  "fetchedAt": "2026-12-22T12:19:13.821Z",
+  "topics": [
+    "3d-printer",
+    "3d-printing",
+    "makers",
+    "orca",
+    "orcaslicer",
+    "slicer"
+  ],
+  "openIssues": 1584,
+  "homepage": "https://www.orcaslicer.com",
+  "license": "AGPL-3.0",
+  "createdAt": "2022-07-16T11:01:21Z",
+  "pushedAt": "2026-12-22T11:56:53Z",
+  "readmeExcerpt": "Advanced Calibration Tools Comprehensive suite: temperature towers, flow rate, retraction & more for optimal performance. Precise Wall and Seam Control Adjust outer wall spacing and apply scarf seams to enhance print accuracy. Sandwich Mode and Polyholes Support Use varied infill patterns and accurate hole shapes for improved clarity. Overhang and Support Optimization Modify geometry for printable overhangs with precise support placement. Granular Controls and Customization Fine-tune print speed, layer height, pressure, and temperature with precision. Network Printer Support Seamless integration with Klipper, PrusaLink, and OctoPrint for remote control. Mouse Ear Brims & Adaptive Bed Mesh…\n\nTh…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/134699248?v=4",
+  "descriptionZh": null
+}

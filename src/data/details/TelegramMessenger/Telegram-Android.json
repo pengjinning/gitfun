@@ -1,15 +1,15 @@
 {
   "fullName": "TelegramMessenger/Telegram-Android",
-  "fetchedAt": "2026-12-21T06:27:40.263Z",
+  "fetchedAt": "2026-12-22T12:19:00.733Z",
   "topics": [
     "telegram"
   ],
-  "openIssues": 739,
+  "openIssues": 742,
   "homepage": null,
   "license": "GPL-2.0",
   "createdAt": "2013-10-25T14:08:10Z",
   "pushedAt": "2026-12-08T14:01:55Z",
   "readmeExcerpt": "Telegram messenger for Android\n\nTelegram is a messaging app with a focus on speed and security. It’s superfast, simple and free. This repo contains the official source code for Telegram App for Android.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/22377696?v=4",
-  "descriptionZh": "Android 版 Telegram 源码"
+  "descriptionZh": null
 }

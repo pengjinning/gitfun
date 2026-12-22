@@ -1,0 +1,13 @@
+{
+  "fullName": "06066060606060/t2can-universal-unlock",
+  "fetchedAt": "2026-12-22T12:19:18.046Z",
+  "topics": [],
+  "openIssues": 17,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-09T16:37:17Z",
+  "pushedAt": "2026-11-30T13:28:23Z",
+  "readmeExcerpt": "⚠️ Research / educational firmware only This project interacts with a Tesla vehicle CAN bus. It is intended for controlled bench testing, code review, and research environments only. It sends signals directly to vehicle controllers; it is not a physical steering-wheel command. Do not use it on public roads or in any situation where unsafe behavior could put people or property at risk. You are responsible for your own testing, wiring, configuration, and compliance with local laws.\n\nMajor Universal Release for Lilygo T2CAN Release date: 20 11 2026 Dashboard view",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10818228?v=4",
+  "descriptionZh": null
+}

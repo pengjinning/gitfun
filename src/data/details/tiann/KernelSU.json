@@ -1,6 +1,6 @@
 {
   "fullName": "tiann/KernelSU",
-  "fetchedAt": "2026-12-21T06:26:19.138Z",
+  "fetchedAt": "2026-12-22T12:18:16.619Z",
   "topics": [
     "android",
     "kernel",
@@ -8,12 +8,12 @@
     "root",
     "su"
   ],
-  "openIssues": 92,
+  "openIssues": 96,
   "homepage": "https://kernelsu.org",
   "license": "GPL-3.0",
   "createdAt": "2022-12-09T14:03:54Z",
-  "pushedAt": "2026-12-21T05:05:55Z",
+  "pushedAt": "2026-12-21T09:38:58Z",
   "readmeExcerpt": "English Español 简体中文 繁體中文 日本語 한국어 Polski Português (Brasil) Türkçe Русский Tiếng Việt Indonesia עברית हिंदी Italiano\n\nA kernel-based root solution for Android devices.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
-  "descriptionZh": "基于内核的安卓Root解决方案"
+  "descriptionZh": null
 }

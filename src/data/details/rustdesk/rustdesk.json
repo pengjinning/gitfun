@@ -1,6 +1,6 @@
 {
   "fullName": "rustdesk/rustdesk",
-  "fetchedAt": "2026-12-21T06:27:29.033Z",
+  "fetchedAt": "2026-12-22T12:18:44.928Z",
   "topics": [
     "android",
     "anydesk",
@@ -22,12 +22,12 @@
     "wayland",
     "windows"
   ],
-  "openIssues": 276,
+  "openIssues": 278,
   "homepage": "https://rustdesk.com",
   "license": "AGPL-3.0",
   "createdAt": "2020-09-28T15:36:08Z",
-  "pushedAt": "2026-12-21T03:45:12Z",
+  "pushedAt": "2026-12-22T12:15:18Z",
   "readmeExcerpt": "The developers of RustDesk do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized access, control or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application.\n\nChat with us: Discord Twitter Reddit YouTube",
   "avatarUrl": "https://avatars.githubusercontent.com/u/71636191?v=4",
-  "descriptionZh": "一款专为自托管而设计的开源远程桌面应用程序，作为 TeamViewer 的替代品。"
+  "descriptionZh": null
 }

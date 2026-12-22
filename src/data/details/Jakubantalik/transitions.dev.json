@@ -1,0 +1,22 @@
+{
+  "fullName": "Jakubantalik/transitions.dev",
+  "fetchedAt": "2026-12-22T12:15:59.707Z",
+  "topics": [
+    "design",
+    "motion",
+    "motionskill",
+    "product",
+    "skill",
+    "ui-design",
+    "ux",
+    "ux-design"
+  ],
+  "openIssues": 21,
+  "homepage": "https://transitions.dev/",
+  "license": null,
+  "createdAt": "2026-04-21T21:01:08Z",
+  "pushedAt": "2026-12-20T10:36:07Z",
+  "readmeExcerpt": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\nLive site: https://transitions.dev/",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14873517?v=4",
+  "descriptionZh": "UI 动作代理，一个包含 43 多个精心设计的过渡的库，是一项适合您的工作流程的技能。"
+}

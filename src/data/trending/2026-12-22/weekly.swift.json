@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T06:18:35.524Z",
+  "fetchedAt": "2026-12-22T12:14:37.175Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19258,
-      "forks": 1354,
+      "totalStars": 19298,
+      "forks": 1362,
       "starsToday": 1050,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13277,
-      "forks": 1561,
+      "totalStars": 13281,
+      "forks": 1562,
       "starsToday": 95,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15285,
+      "totalStars": 15293,
       "forks": 793,
       "starsToday": 915,
       "rank": 3
@@ -51,10 +51,49 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7121,
+      "totalStars": 7125,
       "forks": 559,
       "starsToday": 234,
       "rank": 4
+    },
+    {
+      "fullName": "open-meteo/open-meteo",
+      "owner": "open-meteo",
+      "name": "open-meteo",
+      "url": "https://github.com/open-meteo/open-meteo",
+      "description": "Free Weather Forecast API for non-commercial use",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6862,
+      "forks": 516,
+      "starsToday": 50,
+      "rank": 5
+    },
+    {
+      "fullName": "jaywcjlove/awesome-mac",
+      "owner": "jaywcjlove",
+      "name": "awesome-mac",
+      "url": "https://github.com/jaywcjlove/awesome-mac",
+      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 121494,
+      "forks": 11642,
+      "starsToday": 535,
+      "rank": 6
+    },
+    {
+      "fullName": "openclaw/Peekaboo",
+      "owner": "openclaw",
+      "name": "Peekaboo",
+      "url": "https://github.com/openclaw/Peekaboo",
+      "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 5654,
+      "forks": 435,
+      "starsToday": 44,
+      "rank": 7
     },
     {
       "fullName": "Beingpax/VoiceInk",
@@ -67,7 +106,20 @@
       "totalStars": 7432,
       "forks": 1066,
       "starsToday": 72,
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "fullName": "robbietilton/Compositor",
+      "owner": "robbietilton",
+      "name": "Compositor",
+      "url": "https://github.com/robbietilton/Compositor",
+      "description": "The Photoshop alternative for Mac",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 19361,
+      "forks": 1930,
+      "starsToday": 197,
+      "rank": 9
     },
     {
       "fullName": "omlahore/RemoveMacAI",
@@ -77,62 +129,36 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6885,
-      "forks": 194,
+      "totalStars": 6894,
+      "forks": 195,
       "starsToday": 287,
-      "rank": 6
-    },
-    {
-      "fullName": "openclaw/Peekaboo",
-      "owner": "openclaw",
-      "name": "Peekaboo",
-      "url": "https://github.com/openclaw/Peekaboo",
-      "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 5653,
-      "forks": 435,
-      "starsToday": 44,
-      "rank": 7
-    },
-    {
-      "fullName": "FluidInference/FluidAudio",
-      "owner": "FluidInference",
-      "name": "FluidAudio",
-      "url": "https://github.com/FluidInference/FluidAudio",
-      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 3445,
-      "forks": 578,
-      "starsToday": 35,
-      "rank": 8
-    },
-    {
-      "fullName": "jaywcjlove/awesome-mac",
-      "owner": "jaywcjlove",
-      "name": "awesome-mac",
-      "url": "https://github.com/jaywcjlove/awesome-mac",
-      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 121476,
-      "forks": 11627,
-      "starsToday": 535,
-      "rank": 9
-    },
-    {
-      "fullName": "open-meteo/open-meteo",
-      "owner": "open-meteo",
-      "name": "open-meteo",
-      "url": "https://github.com/open-meteo/open-meteo",
-      "description": "Free Weather Forecast API for non-commercial use",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 6861,
-      "forks": 515,
-      "starsToday": 50,
       "rank": 10
+    },
+    {
+      "fullName": "kaishi00/hermes-conduit",
+      "owner": "kaishi00",
+      "name": "hermes-conduit",
+      "url": "https://github.com/kaishi00/hermes-conduit",
+      "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 921,
+      "forks": 144,
+      "starsToday": 69,
+      "rank": 11
+    },
+    {
+      "fullName": "l984-451/Rivulet",
+      "owner": "l984-451",
+      "name": "Rivulet",
+      "url": "https://github.com/l984-451/Rivulet",
+      "description": "A native Apple TV app for Plex, Jellyfin, and Live TV",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 447,
+      "forks": 91,
+      "starsToday": 28,
+      "rank": 12
     }
   ]
 }

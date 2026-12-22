@@ -1,6 +1,6 @@
 {
   "fullName": "aquasecurity/trivy",
-  "fetchedAt": "2026-12-21T06:26:38.591Z",
+  "fetchedAt": "2026-12-22T12:17:34.908Z",
   "topics": [
     "containers",
     "devsecops",
@@ -18,12 +18,12 @@
     "vulnerability-detection",
     "vulnerability-scanners"
   ],
-  "openIssues": 395,
+  "openIssues": 390,
   "homepage": "https://trivy.dev",
   "license": "Apache-2.0",
   "createdAt": "2019-04-11T01:01:07Z",
-  "pushedAt": "2026-12-18T12:14:29Z",
+  "pushedAt": "2026-12-22T11:50:42Z",
   "readmeExcerpt": "Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n\nTargets (what Trivy can scan):",
   "avatarUrl": "https://avatars.githubusercontent.com/u/12783832?v=4",
-  "descriptionZh": "在容器、Kubernetes、代码仓库、云端等处查找漏洞、配置错误、密钥、SBOM"
+  "descriptionZh": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、密钥、SBOM"
 }

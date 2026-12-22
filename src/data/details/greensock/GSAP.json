@@ -1,0 +1,25 @@
+{
+  "fullName": "greensock/GSAP",
+  "fetchedAt": "2026-12-22T12:18:35.867Z",
+  "topics": [
+    "animation",
+    "canvas",
+    "gsap",
+    "javascript",
+    "javascript-library",
+    "react",
+    "scroll",
+    "scrolltrigger",
+    "spring",
+    "svg",
+    "web-animations"
+  ],
+  "openIssues": 12,
+  "homepage": "https://gsap.com",
+  "license": null,
+  "createdAt": "2012-09-21T18:03:25Z",
+  "pushedAt": "2026-11-04T00:56:41Z",
+  "readmeExcerpt": "GSAP is a 100% free framework-agnostic JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in every major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths, generic objects... anything JavaScript can touch! GSAP's ScrollTrigger plugin delivers jaw-dropping scroll-based animations with minimal code. gsap.matchMedia() makes building responsive, accessibility-friendly animations a breeze.\n\nNo other library delivers such advanced sequencing, reliability, and tight control while solving real-world problems on over 12 million sites. GSAP works around countless browser inconsistencies; your…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2386673?v=4",
+  "descriptionZh": null
+}

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T06:18:35.524Z",
+  "fetchedAt": "2026-12-22T12:14:37.175Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38503,
-      "forks": 9395,
+      "totalStars": 38523,
+      "forks": 9398,
       "starsToday": 561,
       "rank": 1
+    },
+    {
+      "fullName": "yashoncode/meetube",
+      "owner": "yashoncode",
+      "name": "meetube",
+      "url": "https://github.com/yashoncode/meetube",
+      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 764,
+      "forks": 79,
+      "starsToday": 468,
+      "rank": 2
     },
     {
       "fullName": "apache/kafka",
@@ -25,22 +38,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34539,
+      "totalStars": 34548,
       "forks": 15785,
       "starsToday": 449,
-      "rank": 2
-    },
-    {
-      "fullName": "MorpheApp/morphe-patches",
-      "owner": "MorpheApp",
-      "name": "morphe-patches",
-      "url": "https://github.com/MorpheApp/morphe-patches",
-      "description": "Morphe Patches",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 5765,
-      "forks": 534,
-      "starsToday": 739,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30765,
-      "forks": 11146,
+      "totalStars": 30766,
+      "forks": 11148,
       "starsToday": 462,
       "rank": 4
     },
@@ -64,10 +64,49 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67614,
-      "forks": 8807,
+      "totalStars": 67630,
+      "forks": 8811,
       "starsToday": 2397,
       "rank": 5
+    },
+    {
+      "fullName": "MorpheApp/morphe-patches",
+      "owner": "MorpheApp",
+      "name": "morphe-patches",
+      "url": "https://github.com/MorpheApp/morphe-patches",
+      "description": "Morphe Patches",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 5775,
+      "forks": 536,
+      "starsToday": 739,
+      "rank": 6
+    },
+    {
+      "fullName": "AbdurazaaqMohammed/MP-Manager",
+      "owner": "AbdurazaaqMohammed",
+      "name": "MP-Manager",
+      "url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
+      "description": "Dual pane Android file manager with focus on APKs",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 1145,
+      "forks": 155,
+      "starsToday": 492,
+      "rank": 7
+    },
+    {
+      "fullName": "halo-dev/halo",
+      "owner": "halo-dev",
+      "name": "halo",
+      "url": "https://github.com/halo-dev/halo",
+      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 40817,
+      "forks": 10309,
+      "starsToday": 510,
+      "rank": 8
     },
     {
       "fullName": "LiteLDev/LeviLauncher-Android",
@@ -77,48 +116,9 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 825,
-      "forks": 256,
+      "totalStars": 828,
+      "forks": 257,
       "starsToday": 105,
-      "rank": 6
-    },
-    {
-      "fullName": "TGX-Android/Telegram-X",
-      "owner": "TGX-Android",
-      "name": "Telegram-X",
-      "url": "https://github.com/TGX-Android/Telegram-X",
-      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 6369,
-      "forks": 1272,
-      "starsToday": 161,
-      "rank": 7
-    },
-    {
-      "fullName": "termux/termux-api",
-      "owner": "termux",
-      "name": "termux-api",
-      "url": "https://github.com/termux/termux-api",
-      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 4907,
-      "forks": 1083,
-      "starsToday": 228,
-      "rank": 8
-    },
-    {
-      "fullName": "yashoncode/meetube",
-      "owner": "yashoncode",
-      "name": "meetube",
-      "url": "https://github.com/yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 753,
-      "forks": 77,
-      "starsToday": 468,
       "rank": 9
     },
     {
@@ -129,23 +129,36 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2980,
+      "totalStars": 2981,
       "forks": 1430,
       "starsToday": 184,
       "rank": 10
     },
     {
-      "fullName": "ReChronoRain/HyperCeiler",
-      "owner": "ReChronoRain",
-      "name": "HyperCeiler",
-      "url": "https://github.com/ReChronoRain/HyperCeiler",
-      "description": "HyperOS enhancement module - Make HyperOS Great Again!",
+      "fullName": "termux/termux-api",
+      "owner": "termux",
+      "name": "termux-api",
+      "url": "https://github.com/termux/termux-api",
+      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6019,
-      "forks": 518,
-      "starsToday": 258,
+      "totalStars": 4909,
+      "forks": 1086,
+      "starsToday": 228,
       "rank": 11
+    },
+    {
+      "fullName": "TGX-Android/Telegram-X",
+      "owner": "TGX-Android",
+      "name": "Telegram-X",
+      "url": "https://github.com/TGX-Android/Telegram-X",
+      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 6372,
+      "forks": 1272,
+      "starsToday": 161,
+      "rank": 12
     },
     {
       "fullName": "TeamNewPipe/NewPipe",
@@ -155,10 +168,23 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41549,
+      "totalStars": 41553,
       "forks": 4131,
       "starsToday": 790,
-      "rank": 12
+      "rank": 13
+    },
+    {
+      "fullName": "microg/GmsCore",
+      "owner": "microg",
+      "name": "GmsCore",
+      "url": "https://github.com/microg/GmsCore",
+      "description": "Free implementation of Play Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 15864,
+      "forks": 3482,
+      "starsToday": 501,
+      "rank": 14
     },
     {
       "fullName": "zalexdev/strykerapp",
@@ -171,7 +197,7 @@
       "totalStars": 2516,
       "forks": 372,
       "starsToday": 401,
-      "rank": 13
+      "rank": 15
     },
     {
       "fullName": "microsoft/copilot-sdk",
@@ -181,23 +207,23 @@
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10802,
-      "forks": 1565,
+      "totalStars": 10801,
+      "forks": 1564,
       "starsToday": 150,
-      "rank": 14
+      "rank": 16
     },
     {
-      "fullName": "LawnchairLauncher/lawnchair",
-      "owner": "LawnchairLauncher",
-      "name": "lawnchair",
-      "url": "https://github.com/LawnchairLauncher/lawnchair",
-      "description": "No clever tagline needed.",
+      "fullName": "NotHarshhaa/DevOps-Projects",
+      "owner": "NotHarshhaa",
+      "name": "DevOps-Projects",
+      "url": "https://github.com/NotHarshhaa/DevOps-Projects",
+      "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14238,
-      "forks": 1941,
-      "starsToday": 309,
-      "rank": 15
+      "totalStars": 5862,
+      "forks": 5200,
+      "starsToday": 246,
+      "rank": 17
     },
     {
       "fullName": "hxreborn/morphe-patches",
@@ -207,10 +233,23 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 827,
+      "totalStars": 835,
       "forks": 48,
       "starsToday": 402,
-      "rank": 16
+      "rank": 18
+    },
+    {
+      "fullName": "beemdevelopment/Aegis",
+      "owner": "beemdevelopment",
+      "name": "Aegis",
+      "url": "https://github.com/beemdevelopment/Aegis",
+      "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 13894,
+      "forks": 653,
+      "starsToday": 325,
+      "rank": 19
     },
     {
       "fullName": "quarkusio/quarkus",
@@ -220,23 +259,10 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16050,
-      "forks": 3448,
+      "totalStars": 16053,
+      "forks": 3452,
       "starsToday": 83,
-      "rank": 17
-    },
-    {
-      "fullName": "microg/GmsCore",
-      "owner": "microg",
-      "name": "GmsCore",
-      "url": "https://github.com/microg/GmsCore",
-      "description": "Free implementation of Play Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 15859,
-      "forks": 3481,
-      "starsToday": 501,
-      "rank": 18
+      "rank": 20
     }
   ]
 }

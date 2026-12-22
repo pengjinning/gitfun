@@ -1,0 +1,24 @@
+{
+  "fullName": "ashishps1/awesome-system-design-resources",
+  "fetchedAt": "2026-12-22T12:16:43.434Z",
+  "topics": [
+    "awesome",
+    "backend",
+    "computer-science",
+    "distributed-systems",
+    "high-level-design",
+    "hld",
+    "interview",
+    "interview-questions",
+    "scalability",
+    "system-design"
+  ],
+  "openIssues": 25,
+  "homepage": "https://algomaster.io/learn/system-design",
+  "license": "GPL-3.0",
+  "createdAt": "2023-10-25T01:50:42Z",
+  "pushedAt": "2026-12-05T13:09:00Z",
+  "readmeExcerpt": "This repository contains free resources to learn System Design concepts and prepare for interviews.\n\n👉 Subscribe to my AlgoMaster Newsletter and get a FREE System Design Interview Handbook in your inbox.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8646889?v=4",
+  "descriptionZh": "学习系统设计概念，并使用免费资源为面试做好准备。"
+}

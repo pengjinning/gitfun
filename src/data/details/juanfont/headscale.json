@@ -1,18 +1,18 @@
 {
   "fullName": "juanfont/headscale",
-  "fetchedAt": "2026-12-21T06:27:38.994Z",
+  "fetchedAt": "2026-12-22T12:16:32.251Z",
   "topics": [
     "tailscale",
     "tailscale-control-server",
     "tailscale-server",
     "wireguard"
   ],
-  "openIssues": 83,
+  "openIssues": 77,
   "homepage": null,
   "license": "BSD-3-Clause",
   "createdAt": "2020-06-21T09:21:05Z",
-  "pushedAt": "2026-12-21T04:29:33Z",
+  "pushedAt": "2026-12-22T09:09:16Z",
   "readmeExcerpt": "An open source, self-hosted implementation of the Tailscale control server.\n\nJoin our Discord server for a chat.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/181059?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Tailscale 控制服务器的开源、自托管实现"
 }

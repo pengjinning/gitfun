@@ -1,0 +1,21 @@
+{
+  "fullName": "freestylefly/WeChatBridge",
+  "fetchedAt": "2026-12-22T12:17:09.727Z",
+  "topics": [
+    "ai-agent",
+    "chat-history",
+    "macos",
+    "obsidian",
+    "share-extension",
+    "swift",
+    "wechat"
+  ],
+  "openIssues": 28,
+  "homepage": "https://render.qmuse.pub/p/muse/2413870555736078/index.html",
+  "license": "MIT",
+  "createdAt": "2026-09-21T02:54:51Z",
+  "pushedAt": "2026-12-17T01:09:55Z",
+  "readmeExcerpt": "超过 100 条也不怕：微信一次最多转发 100 条，用「分批收集到微信流」分几批选，收齐后一次发出去。\n\n安装：从下面的蓝奏云链接下载，macOS 把「微信流」拖进「应用程序」。 打开入口：在「微信流 → 设置 → 入口」里勾选要用的目标，例如「发给 Codex」「沉淀到 Obsidian」。 转发：在微信里多选聊天记录 →「合并转发」→「转发到其他应用」→ 选择微信流的入口。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/43960064?v=4",
+  "descriptionZh": null
+}

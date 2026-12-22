@@ -1,6 +1,6 @@
 {
   "fullName": "aldinokemal/go-whatsapp-web-multidevice",
-  "fetchedAt": "2026-12-21T06:26:04.873Z",
+  "fetchedAt": "2026-12-22T12:17:36.037Z",
   "topics": [
     "bot",
     "go",
@@ -19,8 +19,8 @@
   "homepage": "https://gowaoss.dev",
   "license": "MIT",
   "createdAt": "2022-02-09T16:19:30Z",
-  "pushedAt": "2026-12-21T04:18:48Z",
+  "pushedAt": "2026-12-22T09:34:26Z",
   "readmeExcerpt": "What's new in GOWA v10\n\nVoice and video calls (experimental) — Make and answer one-to-one calls in the dashboard. Use REST and WebSockets for custom clients. CSV Blast — Send or schedule personalized messages for people who opted in. Scoped MCP access — Choose which devices and actions each OAuth client can use.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14232125?v=4",
-  "descriptionZh": "GOWA - WhatsApp REST API，支持 UI、语音通话、Webhooks、多帐户、MCP 和 Chatwoot。使用 Golang 构建，以实现高效的内存使用。"
+  "descriptionZh": "GOWA - WhatsApp REST API，支持UI、语音和视频通话、Webhook、多账户、MCP和Chatwoot。使用 Golang 构建，实现高效的内存使用。"
 }

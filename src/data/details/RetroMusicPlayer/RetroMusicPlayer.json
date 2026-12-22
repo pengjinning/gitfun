@@ -1,0 +1,24 @@
+{
+  "fullName": "RetroMusicPlayer/RetroMusicPlayer",
+  "fetchedAt": "2026-12-22T12:17:12.768Z",
+  "topics": [
+    "android",
+    "android-music-player",
+    "gssoc22",
+    "hacktoberfest",
+    "koin-android",
+    "material-design",
+    "material-you",
+    "music",
+    "music-player",
+    "mvvm-architecture"
+  ],
+  "openIssues": 403,
+  "homepage": "https://retromusic.app",
+  "license": "GPL-3.0",
+  "createdAt": "2018-07-27T12:21:51Z",
+  "pushedAt": "2026-12-01T09:54:21Z",
+  "readmeExcerpt": "We're looking for more contributors and maintainers! If you'd like to be a maintainer, please DM us on Telegram or Twitter All contributions are welcome!\n\n🆕 Material You Design Music Player for Android music lovers",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/84670735?v=4",
+  "descriptionZh": "适用于安卓的最佳 Material You 设计音乐播放器"
+}

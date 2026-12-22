@@ -1,0 +1,21 @@
+{
+  "fullName": "apache/maven-surefire",
+  "fetchedAt": "2026-12-22T12:16:41.709Z",
+  "topics": [
+    "build-management",
+    "java",
+    "maven",
+    "maven-failsafe-plugin",
+    "maven-plugins",
+    "maven-surefire-plugin",
+    "maven-surefire-report-plugin"
+  ],
+  "openIssues": 318,
+  "homepage": "https://maven.apache.org/surefire/",
+  "license": "Apache-2.0",
+  "createdAt": "2010-08-12T03:32:41Z",
+  "pushedAt": "2026-12-22T11:52:43Z",
+  "readmeExcerpt": "Project Documentation\n\nUsage of [maven-surefire-plugin], [maven-failsafe-plugin], [maven-surefire-report-plugin]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Maven Surefire 插件"
+}

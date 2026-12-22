@@ -1,6 +1,6 @@
 {
   "fullName": "microg/GmsCore",
-  "fetchedAt": "2026-12-21T06:26:45.577Z",
+  "fetchedAt": "2026-12-22T12:17:50.824Z",
   "topics": [
     "android",
     "auth",
@@ -17,12 +17,12 @@
     "mobile",
     "push-notifications"
   ],
-  "openIssues": 1554,
+  "openIssues": 1558,
   "homepage": "https://microg.org",
   "license": "Apache-2.0",
   "createdAt": "2014-04-23T19:28:47Z",
-  "pushedAt": "2026-12-18T20:34:47Z",
+  "pushedAt": "2026-12-21T14:57:59Z",
   "readmeExcerpt": "microG Services is a FLOSS (Free/Libre Open Source Software) framework to allow applications designed for Google Play Services to run on systems, where Play Services is not available.\n\nPlease refer to the wiki for downloads and instructions",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2758598?v=4",
-  "descriptionZh": "免费实施 Play 服务"
+  "descriptionZh": null
 }

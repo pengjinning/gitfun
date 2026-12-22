@@ -1,0 +1,13 @@
+{
+  "fullName": "colbymchenry/codegraph",
+  "fetchedAt": "2026-12-22T12:16:11.004Z",
+  "topics": [],
+  "openIssues": 386,
+  "homepage": "https://colbymchenry.github.io/codegraph/",
+  "license": "MIT",
+  "createdAt": "2026-01-18T21:45:37Z",
+  "pushedAt": "2026-12-13T02:27:45Z",
+  "readmeExcerpt": "No Node.js required — one command grabs the right build for your OS:\n\nmacOS / Linux curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh sh",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/18431132?v=4",
+  "descriptionZh": "预索引代码知识图，代码更改自动同步，适用于 Claude Code、Codex、Gemini、Cursor、OpenCode、AntiGravity、Kiro、CoPilot 和 Hermes Agent — 更少的令牌、更少的工具调用、100% 本地"
+}

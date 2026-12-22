@@ -1,0 +1,27 @@
+{
+  "fullName": "windmill-labs/windmill",
+  "fetchedAt": "2026-12-22T12:18:48.900Z",
+  "topics": [
+    "ai-agents",
+    "airflow-alternative",
+    "internal-tools",
+    "open-source",
+    "orchestration",
+    "postgresql",
+    "python",
+    "rust",
+    "self-hostable",
+    "self-hosted",
+    "typescript",
+    "vibe-coding",
+    "workflow-engine"
+  ],
+  "openIssues": 887,
+  "homepage": "https://windmill.dev",
+  "license": null,
+  "createdAt": "2022-05-05T02:21:17Z",
+  "pushedAt": "2026-12-22T12:02:08Z",
+  "readmeExcerpt": "Windmill is fully open-sourced (AGPLv3) and Windmill Labs offers dedicated instances and commercial support and licenses.\n\nhttps://github.com/user-attachments/assets/d80de1d9-64de-4d89-aacd-6df23fa81fc4",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98025271?v=4",
+  "descriptionZh": null
+}

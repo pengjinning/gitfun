@@ -1,6 +1,6 @@
 {
   "fullName": "sudiptacmd/homedroid",
-  "fetchedAt": "2026-12-21T06:27:06.719Z",
+  "fetchedAt": "2026-12-22T12:18:13.156Z",
   "topics": [
     "android",
     "android-server",
@@ -15,12 +15,12 @@
     "self-hosted",
     "tailscale"
   ],
-  "openIssues": 65,
+  "openIssues": 64,
   "homepage": "https://sudiptacmd.github.io/homedroid/",
   "license": "GPL-3.0",
   "createdAt": "2026-09-29T16:59:42Z",
-  "pushedAt": "2026-12-19T11:48:40Z",
+  "pushedAt": "2026-12-21T21:08:50Z",
   "readmeExcerpt": "English العربية 繁體中文（台灣）\n\nThat phone in your drawer still has a CPU, a camera, Wi-Fi and storage. It can do more than hold a charge badly. Homedroid turns an old Android phone into a self-hosted home server: Jellyfin, a NAS for USB drives and microSD cards, photo backup, web apps, local AI and home automation. Install one APK, start the server, open the web dashboard. No root or Termux.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/56980003?v=4",
-  "descriptionZh": "将旧的安卓手机变成家用服务器：SSH、网站托管、带硬件转码功能的Jellyfin、Immich、qBittorrent、Home Assistant和Web仪表板。无需Root。"
+  "descriptionZh": null
 }

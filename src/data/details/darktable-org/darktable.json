@@ -1,12 +1,12 @@
 {
   "fullName": "darktable-org/darktable",
-  "fetchedAt": "2026-12-20T18:13:58.403Z",
+  "fetchedAt": "2026-12-22T12:16:53.029Z",
   "topics": [],
-  "openIssues": 630,
+  "openIssues": 642,
   "homepage": "https://www.darktable.org",
   "license": "GPL-3.0",
   "createdAt": "2012-03-21T21:53:04Z",
-  "pushedAt": "2026-12-20T17:48:25Z",
+  "pushedAt": "2026-12-22T01:01:34Z",
   "readmeExcerpt": "darktable is an open source photography workflow application and non-destructive raw developer - a virtual lighttable and darkroom for photographers. It manages your digital negatives in a database, lets you view them through a zoomable lighttable and enables you to develop raw images, enhance them and export them to local or remote storage.\n\ndarktable is not a free Adobe® Lightroom® replacement.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1561544?v=4",
   "descriptionZh": "darktable是一款开源摄影工作流程应用程序和RAW图像处理软件"

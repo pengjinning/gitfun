@@ -1,6 +1,6 @@
 {
   "fullName": "blader/humanizer",
-  "fetchedAt": "2026-12-21T06:27:28.204Z",
+  "fetchedAt": "2026-12-22T12:18:43.133Z",
   "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -16,12 +16,12 @@
     "prompt-engineering",
     "writing-tools"
   ],
-  "openIssues": 7,
+  "openIssues": 9,
   "homepage": "https://skills.sh/blader/humanizer",
   "license": "MIT",
   "createdAt": "2026-01-18T05:30:15Z",
   "pushedAt": "2026-12-19T23:47:48Z",
   "readmeExcerpt": "An agent skill that rewrites AI-sounding English prose so it reads like you wrote it.\n\nClaude Code · Codex · Cursor · Claude Desktop · More ways to install",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1672?v=4",
-  "descriptionZh": "代理技能可消除文本中人工智能生成的书写痕迹"
+  "descriptionZh": null
 }

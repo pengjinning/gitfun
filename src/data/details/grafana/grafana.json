@@ -1,6 +1,6 @@
 {
   "fullName": "grafana/grafana",
-  "fetchedAt": "2026-12-21T06:27:33.386Z",
+  "fetchedAt": "2026-12-22T12:18:51.197Z",
   "topics": [
     "alerting",
     "analytics",
@@ -22,8 +22,8 @@
   "homepage": "https://grafana.com",
   "license": "AGPL-3.0",
   "createdAt": "2013-12-11T15:59:56Z",
-  "pushedAt": "2026-12-20T20:54:25Z",
+  "pushedAt": "2026-12-22T12:14:43Z",
   "readmeExcerpt": "The open-source platform for monitoring and observability\n\nGrafana allows you to query, visualize, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data-driven culture:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7195757?v=4",
-  "descriptionZh": "开放且可组合的可观测性和数据可视化平台。可视化来自 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等多个来源的指标、日志和跟踪。"
+  "descriptionZh": null
 }

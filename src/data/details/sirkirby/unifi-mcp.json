@@ -1,0 +1,22 @@
+{
+  "fullName": "sirkirby/unifi-mcp",
+  "fetchedAt": "2026-12-22T12:16:16.868Z",
+  "topics": [
+    "agentic-ai",
+    "home-automation",
+    "mcp-server",
+    "unifi",
+    "unifi-access",
+    "unifi-controller",
+    "unifi-network",
+    "unifi-protect"
+  ],
+  "openIssues": 22,
+  "homepage": "https://unifimcp.com/",
+  "license": "MIT",
+  "createdAt": "2025-04-21T18:41:43Z",
+  "pushedAt": "2026-12-22T11:02:13Z",
+  "readmeExcerpt": "Leverage agents and agentic AI workflows to manage your UniFi deployment.\n\nServer Status Tools Package Network Stable 224 unifi-network-mcp Protect Stable 71 unifi-protect-mcp Access Stable 37 unifi-access-mcp Site Manager Beta 9 unifi-sitemanager-mcp InnerSpace Beta 24 unifi-innerspace-mcp Drive Beta 23 unifi-drive-mcp",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/740137?v=4",
+  "descriptionZh": "适用于 UniFi 应用程序套件、网络、保护和访问的 MCP 服务器和图形 API"
+}

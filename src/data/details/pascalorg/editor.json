@@ -1,6 +1,6 @@
 {
   "fullName": "pascalorg/editor",
-  "fetchedAt": "2026-12-21T06:25:55.997Z",
+  "fetchedAt": "2026-12-22T12:16:07.689Z",
   "topics": [
     "3d",
     "3d-scanning",
@@ -23,11 +23,11 @@
     "threejs",
     "webgpu"
   ],
-  "openIssues": 76,
+  "openIssues": 48,
   "homepage": "https://editor.pascal.app",
   "license": "MIT",
   "createdAt": "2025-10-16T19:35:06Z",
-  "pushedAt": "2026-12-19T06:06:40Z",
+  "pushedAt": "2026-12-21T16:55:33Z",
   "readmeExcerpt": "Create and edit 3D building models in your browser, run Pascal locally with its CLI, or connect AI agents through the Model Context Protocol (MCP).\n\nPascal Editor is a local-first, MIT-licensed building editor for architecture, engineering, construction, and operations (AECO) work. Model sites, buildings, levels, walls, slabs, roofs, openings, rooms, and furniture; bring 3D scans in as reference layers for scan-to-BIM workflows and model editable building elements over them; and let an agent read, edit, validate, and save the same scenes. Built with React Three Fiber and WebGPU.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/214160140?v=4",
   "descriptionZh": "适用于 AECO、扫描到 BIM 的开源 3D 建筑软件。代理友好、浏览器优先、MCP、CLI。"

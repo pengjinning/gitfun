@@ -1,0 +1,24 @@
+{
+  "fullName": "projectdiscovery/nuclei-templates",
+  "fetchedAt": "2026-12-22T12:18:37.170Z",
+  "topics": [
+    "bugbounty",
+    "exploit-development",
+    "exploits",
+    "fingerprint",
+    "hacktoberfest",
+    "nuclei",
+    "nuclei-checks",
+    "nuclei-templates",
+    "security",
+    "vulnerability-detection"
+  ],
+  "openIssues": 91,
+  "homepage": "https://github.com/projectdiscovery/nuclei",
+  "license": "MIT",
+  "createdAt": "2020-04-04T16:21:34Z",
+  "pushedAt": "2026-12-22T10:05:50Z",
+  "readmeExcerpt": "Nuclei Templates Community curated list of templates for the nuclei engine to find security vulnerabilities in applications.\n\nTemplates are the core of the nuclei scanner which powers the actual scanning engine. This repository stores and houses various templates for the scanner provided by our team, as well as contributed by the community. We hope that you also contribute by sending templates via pull requests or Github issues to grow the list.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/50994705?v=4",
+  "descriptionZh": null
+}

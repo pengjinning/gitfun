@@ -1,0 +1,30 @@
+{
+  "fullName": "zfdang/remote-buddy",
+  "fetchedAt": "2026-12-22T12:17:06.045Z",
+  "topics": [
+    "asr",
+    "bluethooth",
+    "buddy",
+    "chromecast",
+    "coding",
+    "control",
+    "controller",
+    "dictation",
+    "g9n9n",
+    "input",
+    "recognition",
+    "remote",
+    "vibe",
+    "voice",
+    "voice-assistant",
+    "xiaomi"
+  ],
+  "openIssues": 16,
+  "homepage": "http://remote.zfdang.com/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-11T09:49:18Z",
+  "pushedAt": "2026-12-22T12:11:52Z",
+  "readmeExcerpt": "Remote Buddy（遥控搭子）把遥控器变成电脑上的语音输入按钮。拿起遥控器，按下说话、松开结束，就能在当前输入框中使用你喜欢的输入法或听写工具。\n\n本仓库为原生 macOS 14 及以上版本（支持 Apple Silicon 和 Intel Mac）。Windows 10/11 请移步同源开源项目 Remote Buddy for Windows（基于 .NET 10 LTS C# / WPF + VB-CABLE 构建，完整支持 ATVV 协议与 G9N9N / 小米遥控器等设备按键映射）。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1241196?v=4",
+  "descriptionZh": null
+}

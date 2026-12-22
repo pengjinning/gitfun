@@ -1,0 +1,33 @@
+{
+  "fullName": "ruvnet/RuView",
+  "fetchedAt": "2026-12-22T12:16:20.862Z",
+  "topics": [
+    "claude",
+    "claude-code",
+    "esp32",
+    "firmware",
+    "home-assistant",
+    "home-automation",
+    "iot",
+    "mcp",
+    "monitoring",
+    "networking",
+    "pose-estimation",
+    "react",
+    "rf",
+    "self-learning",
+    "spatial-intelligence",
+    "typescript",
+    "webassembly",
+    "wifi",
+    "wifi-security"
+  ],
+  "openIssues": 450,
+  "homepage": "https://cognitum.one",
+  "license": "MIT",
+  "createdAt": "2025-06-07T04:32:30Z",
+  "pushedAt": "2026-12-22T12:12:53Z",
+  "readmeExcerpt": "See through walls with WiFi ##\n\nTurn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?v=4",
+  "descriptionZh": "π RuView 将商用 WiFi 信号转化为实时空间智能、生命体征监测和存在检测 - 所有这些都无需视频像素。"
+}

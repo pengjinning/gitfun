@@ -1,6 +1,6 @@
 {
   "fullName": "SunshineStream/Sunshine",
-  "fetchedAt": "2026-12-21T06:27:47.469Z",
+  "fetchedAt": "2026-12-22T12:19:11.310Z",
   "topics": [
     "game-stream",
     "game-streaming",
@@ -9,12 +9,12 @@
     "moonlight",
     "remote-desktop"
   ],
-  "openIssues": 213,
+  "openIssues": 223,
   "homepage": "https://sunshine.lizardbyte.dev",
   "license": "GPL-3.0",
   "createdAt": "2021-12-15T23:38:57Z",
-  "pushedAt": "2026-12-21T06:15:19Z",
+  "pushedAt": "2026-12-22T11:50:13Z",
   "readmeExcerpt": "Sunshine is a self-hosted game stream host for Moonlight. Offering low-latency, cloud gaming server capabilities with support for AMD, Intel, and Nvidia GPUs for hardware encoding. Software encoding is also available. You can connect to Sunshine from any Moonlight client on a variety of devices. A web UI is provided to allow configuration, and client pairing, from your favorite web browser. Pair from the local server or any mobile device.\n\nVisit the Sunshine website for downloads and an overview.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/96252163?v=4",
-  "descriptionZh": "Moonlight 自托管游戏直播主机。"
+  "descriptionZh": null
 }

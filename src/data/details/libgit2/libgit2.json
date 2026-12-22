@@ -1,0 +1,20 @@
+{
+  "fullName": "libgit2/libgit2",
+  "fetchedAt": "2026-12-22T12:16:57.034Z",
+  "topics": [
+    "c",
+    "dvcs",
+    "git",
+    "libgit2",
+    "library",
+    "version-control"
+  ],
+  "openIssues": 680,
+  "homepage": "https://www.libgit2.org",
+  "license": null,
+  "createdAt": "2010-09-10T16:17:48Z",
+  "pushedAt": "2026-12-21T07:34:36Z",
+  "readmeExcerpt": "Build Status main branch builds v1.9 branch builds Nightly builds\n\nlibgit2 is a portable, pure C implementation of the Git core methods provided as a linkable library with a solid API, allowing to build Git functionality into your application.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/394745?v=4",
+  "descriptionZh": "Git 的跨平台、可链接库实现，可用于您的应用程序。"
+}

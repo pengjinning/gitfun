@@ -1,6 +1,6 @@
 {
   "fullName": "GeyserMC/Geyser",
-  "fetchedAt": "2026-12-21T06:26:46.038Z",
+  "fetchedAt": "2026-12-22T12:17:47.880Z",
   "topics": [
     "bedrock",
     "bedrock-edition",
@@ -21,12 +21,12 @@
     "translator",
     "velocity"
   ],
-  "openIssues": 360,
+  "openIssues": 357,
   "homepage": "https://geysermc.org",
   "license": "MIT",
   "createdAt": "2019-07-08T17:23:17Z",
-  "pushedAt": "2026-12-21T01:46:20Z",
+  "pushedAt": "2026-12-22T01:27:34Z",
   "readmeExcerpt": "Geyser is a bridge between Minecraft: Bedrock Edition and Minecraft: Java Edition, closing the gap from those wanting to play true cross-platform.\n\nGeyser is an Open Collaboration project.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/52673035?v=4",
-  "descriptionZh": "一款桥接/代理工具，让您能够使用《我的世界：基岩版》连接到《我的世界：Java版》服务器。"
+  "descriptionZh": "一款桥接/代理工具，让您使用《我的世界：基岩版》连接到《我的世界：Java 版》服务器。"
 }

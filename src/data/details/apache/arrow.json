@@ -1,0 +1,16 @@
+{
+  "fullName": "apache/arrow",
+  "fetchedAt": "2026-12-22T12:16:45.752Z",
+  "topics": [
+    "arrow",
+    "parquet"
+  ],
+  "openIssues": 2211,
+  "homepage": "https://arrow.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2016-02-17T08:00:23Z",
+  "pushedAt": "2026-12-22T09:08:38Z",
+  "readmeExcerpt": "Powering In-Memory Analytics\n\nApache Arrow is a universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics. It contains a set of technologies that enable data systems to efficiently store, process, and move data.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Arrow 是一种通用的列式格式和多语言工具箱，用于快速数据交换和内存分析"
+}

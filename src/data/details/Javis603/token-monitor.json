@@ -1,6 +1,6 @@
 {
   "fullName": "Javis603/token-monitor",
-  "fetchedAt": "2026-12-21T06:25:58.164Z",
+  "fetchedAt": "2026-12-22T12:17:27.171Z",
   "topics": [
     "ai",
     "ai-tools",
@@ -23,12 +23,12 @@
     "token-usage",
     "windows"
   ],
-  "openIssues": 159,
+  "openIssues": 165,
   "homepage": "http://javis-ai.com/token-monitor/",
   "license": "MIT",
   "createdAt": "2026-05-19T09:33:54Z",
-  "pushedAt": "2026-12-21T06:16:51Z",
-  "readmeExcerpt": "What is Token Monitor?\n\nA desktop app that shows live token usage and AI Tool Limits across 57+ AI coding tools — Claude Code, Codex, Cursor, GitHub Copilot, Cherry Studio, and more — with real-time multi-device sync, historical usage trends, and breakdowns by tool, device, model, session, or project. It lives wherever you look: the main window, the MacBook notch, the menu bar or system tray, the edge of the screen, a floating bubble, and native macOS widgets.",
+  "pushedAt": "2026-12-22T12:08:30Z",
+  "readmeExcerpt": "What is Token Monitor?\n\nA desktop app that shows live token usage and AI Tool Limits across 59+ AI coding tools — Claude Code, Codex, Cursor, GitHub Copilot, Cherry Studio, and more — with real-time multi-device sync, historical usage trends, and breakdowns by tool, device, model, session, or project. It lives wherever you look: the main window, the MacBook notch, the menu bar or system tray, the edge of the screen, a floating bubble, and native macOS widgets.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/81982673?v=4",
-  "descriptionZh": "具有多设备同步功能的本地优先桌面应用程序。跟踪 57 多种 AI 编码工具（Claude Code、Codex、Cursor、OpenCode、Antigravity、OpenClaw 等）的代币使用情况、成本、限制和会话。"
+  "descriptionZh": "本地优先的桌面应用程序，支持多设备同步。跟踪 59 多种 AI 编程工具（包括 Claude Code、Codex、Cursor、OpenCode、Antigravity、OpenClaw 等）的令牌使用情况、成本、限制和会话。"
 }

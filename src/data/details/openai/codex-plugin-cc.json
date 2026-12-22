@@ -1,0 +1,13 @@
+{
+  "fullName": "openai/codex-plugin-cc",
+  "fetchedAt": "2026-12-22T12:16:13.389Z",
+  "topics": [],
+  "openIssues": 560,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-30T15:29:52Z",
+  "pushedAt": "2026-07-08T00:17:31Z",
+  "readmeExcerpt": "Use Codex from inside Claude Code for code reviews or to delegate tasks to Codex.\n\nThis plugin is for Claude Code users who want an easy way to start using Codex from the workflow they already have.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "descriptionZh": "使用 Claude Code 的 Codex 来审查代码或委派任务。"
+}

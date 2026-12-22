@@ -1,6 +1,6 @@
 {
   "fullName": "aleixrodriala/newtube",
-  "fetchedAt": "2026-12-20T06:17:46.873Z",
+  "fetchedAt": "2026-12-22T12:16:38.735Z",
   "topics": [
     "android",
     "android-app",
@@ -23,7 +23,7 @@
     "youtube-frontend",
     "youtube-player"
   ],
-  "openIssues": 49,
+  "openIssues": 60,
   "homepage": "https://newtube.org/",
   "license": "MIT",
   "createdAt": "2026-07-09T16:19:20Z",

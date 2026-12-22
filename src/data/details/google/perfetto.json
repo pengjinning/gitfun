@@ -1,0 +1,13 @@
+{
+  "fullName": "google/perfetto",
+  "fetchedAt": "2026-12-22T12:16:47.616Z",
+  "topics": [],
+  "openIssues": 503,
+  "homepage": "https://www.perfetto.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2019-12-10T10:32:44Z",
+  "pushedAt": "2026-12-22T12:08:13Z",
+  "readmeExcerpt": "Perfetto is an open-source suite of tools for recording, visualizing and analyzing traces: timelines of what software and the system under it were doing. It is the default tracing system for Android and Chromium. System-wide recording works on Android and Linux. The tracing SDK, the UI and Trace Processor also run on macOS and Windows.\n\nRecord the whole system. Scheduling, CPU frequency, memory, syscalls and any kernel tracepoint on Android and Linux, plus Android framework events, callstack sampling and Java and native heap profiles. Instrument your own code. Add trace points with the Rust SDKs and see them next to everything else. Open traces from other tools. Chrome JSON, Linux perf,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "针对复杂软件系统的生产级客户端跟踪、性能分析和分析。"
+}

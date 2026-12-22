@@ -1,13 +1,13 @@
 {
   "fullName": "justshivv/Opentune",
-  "fetchedAt": "2026-12-21T06:27:07.952Z",
+  "fetchedAt": "2026-12-22T12:18:14.293Z",
   "topics": [],
-  "openIssues": 56,
+  "openIssues": 67,
   "homepage": "https://justshivv.github.io/Opentune/",
   "license": "GPL-3.0",
   "createdAt": "2026-09-17T14:59:29Z",
-  "pushedAt": "2026-12-20T20:47:42Z",
+  "pushedAt": "2026-12-21T17:24:57Z",
   "readmeExcerpt": "All of YouTube Music. None of the noise.\n\nFeature What it does Crossfade & Automix Songs melt into each other with no gaps — and when your queue runs out, Automix keeps the music coming Remix One tap makes any song slowed + reverb, nightcore, vaporwave, 8D, bass-boosted and more — or set your own speed, pitch and reverb Lossless addons Plug in addons like AerTune and stream true lossless FLAC — the full sound, nothing compressed away Bit-perfect USB DAC output Connect a USB DAC and the audio reaches it untouched, bit for bit, on Android 14 and newer 15-band EQ & AutoEq Shape the sound with a 15-band equalizer, or let AutoEq tune it for your exact headphones — more than 8,000 models built in…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78946189?v=4",
-  "descriptionZh": "一款免费的开源Android音乐应用，无广告，支持同步歌词、后台播放和自定义主题。"
+  "descriptionZh": null
 }

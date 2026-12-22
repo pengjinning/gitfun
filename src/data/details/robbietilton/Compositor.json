@@ -1,0 +1,13 @@
+{
+  "fullName": "robbietilton/Compositor",
+  "fetchedAt": "2026-12-22T12:17:07.210Z",
+  "topics": [],
+  "openIssues": 17,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-16T20:35:54Z",
+  "pushedAt": "2026-12-22T02:11:11Z",
+  "readmeExcerpt": "Adobe Photoshop costs too much and tools like GIMP don’t feel familiar enough for me to stay in flow. That’s why I built Compositor.\n\nThe goal was to create a full-featured image editor that is completely free and open source. I used to use Photoshop for compositing and post-processing, so Compositor is built around that workflow - with the tools needed to create a pixel-perfect final image.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1269226?v=4",
+  "descriptionZh": "适用于 Mac 的 Photoshop 替代品"
+}

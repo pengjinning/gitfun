@@ -1,6 +1,6 @@
 {
   "fullName": "VirtualBox/virtualbox",
-  "fetchedAt": "2026-12-21T06:26:12.294Z",
+  "fetchedAt": "2026-12-22T12:19:17.379Z",
   "topics": [
     "emulation",
     "networking",
@@ -9,12 +9,12 @@
     "virtualization",
     "vm"
   ],
-  "openIssues": 606,
+  "openIssues": 610,
   "homepage": "https://www.virtualbox.org/",
   "license": "GPL-3.0",
   "createdAt": "2025-05-16T14:41:57Z",
   "pushedAt": "2026-12-15T14:11:53Z",
   "readmeExcerpt": "VirtualBox is a general-purpose full virtualization software for x8664 hardware (with version 7.1 additionally for macOS/Arm), targeted at laptop, desktop, server and embedded use.\n\nIt features a very user friendly graphical user interface and is available for many popular operating systems (Linux, Windows, macOS and Solaris). Flexible networking setup and interactive performance are the strong points.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/207759635?v=4",
-  "descriptionZh": "Oracle VirtualBox 的源代码"
+  "descriptionZh": null
 }

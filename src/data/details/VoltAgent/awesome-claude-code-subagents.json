@@ -1,6 +1,6 @@
 {
   "fullName": "VoltAgent/awesome-claude-code-subagents",
-  "fetchedAt": "2026-12-21T06:26:57.665Z",
+  "fetchedAt": "2026-12-22T12:17:03.052Z",
   "topics": [
     "ai-agent-framework",
     "ai-agent-tools",
@@ -13,12 +13,12 @@
     "claude-subagents",
     "subagents"
   ],
-  "openIssues": 8,
+  "openIssues": 12,
   "homepage": "https://getdesign.md/",
   "license": "MIT",
   "createdAt": "2025-07-30T12:31:51Z",
-  "pushedAt": "2026-12-13T03:40:42Z",
+  "pushedAt": "2026-12-21T14:07:32Z",
   "readmeExcerpt": "This repository serves as the definitive collection of Claude Code subagents, specialized AI assistants designed for specific development tasks.\n\nA note on contributions: We don't accept PRs whose primary purpose is to promote a product, company, or personal project. Subagents must be genuinely useful to Claude Code users and stay vendor-neutral in their content. If you'd like to get your project in front of this community, you can sponsor the repo instead — that's the supported way to surface your work here.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
-  "descriptionZh": "100多个专门的Claude Code子代理的集合，涵盖广泛的开发用例"
+  "descriptionZh": "100 多个专门的 Claude Code 子代理的集合，涵盖广泛的开发用例"
 }

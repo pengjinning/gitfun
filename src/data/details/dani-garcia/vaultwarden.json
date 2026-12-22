@@ -1,0 +1,20 @@
+{
+  "fullName": "dani-garcia/vaultwarden",
+  "fetchedAt": "2026-12-22T12:16:21.405Z",
+  "topics": [
+    "bitwarden",
+    "bitwarden-rs",
+    "docker",
+    "rocket",
+    "rust",
+    "vaultwarden"
+  ],
+  "openIssues": 57,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2018-02-17T22:40:20Z",
+  "pushedAt": "2026-12-20T23:41:27Z",
+  "readmeExcerpt": "An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with official Bitwarden clients [disclaimer], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.\n\nWhen using this server, please report any bugs or suggestions directly to us (see Get in touch), regardless of whatever clients you are using (mobile, desktop, browser...). DO NOT use the official Bitwarden support channels.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/725423?v=4",
+  "descriptionZh": "用 Rust 编写的非官方 Bitwarden 兼容服务器，以前称为 bitwarden_rs"
+}

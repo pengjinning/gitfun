@@ -1,0 +1,19 @@
+{
+  "fullName": "bitxeno/atvloadly",
+  "fetchedAt": "2026-12-22T12:16:35.261Z",
+  "topics": [
+    "altserver",
+    "appletv",
+    "docker",
+    "golang",
+    "sideloading"
+  ],
+  "openIssues": 13,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2023-07-01T07:14:14Z",
+  "pushedAt": "2026-12-22T09:39:46Z",
+  "readmeExcerpt": "atvloadly is a web service that supports sideloading app on Apple TV. It uses Impactor as the underlying technology for sideloading and automatically refreshes the app to ensure its long-term availability. It runs as a Docker service on Linux/OpenWrt or as a native desktop app on macOS and Windows.\n\nA community-maintained Home Assistant OS app is also available.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/137328844?v=4",
+  "descriptionZh": "轻松将 IPA 旁加载到 AppleTV"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "Zagitta/gpu-unlock",
+  "fetchedAt": "2026-12-22T12:16:51.938Z",
+  "topics": [],
+  "openIssues": 181,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-10-18T01:28:31Z",
+  "pushedAt": "2026-12-02T20:46:10Z",
+  "readmeExcerpt": "Your GeForce runs AI at half speed. This fixes it.\n\nUp to 2× FP16 / BF16 / TF32 tensor throughput · +25–55% LLM prefill · +25–50% fine-tuning · +30–55% image generation",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/865977?v=4",
+  "descriptionZh": "您的 GeForce 以半速运行 AI。此工具可为 20/30/40 系列显卡解决此问题。高达 2 倍的 FP16/BF16/TF32 张量吞吐量"
+}

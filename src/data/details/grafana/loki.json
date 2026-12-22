@@ -1,6 +1,6 @@
 {
   "fullName": "grafana/loki",
-  "fetchedAt": "2026-12-21T06:27:35.597Z",
+  "fetchedAt": "2026-12-22T12:18:55.972Z",
   "topics": [
     "cloudnative",
     "grafana",
@@ -13,8 +13,8 @@
   "homepage": "https://grafana.com/oss/loki",
   "license": "AGPL-3.0",
   "createdAt": "2018-04-16T09:22:48Z",
-  "pushedAt": "2026-12-21T01:10:04Z",
+  "pushedAt": "2026-12-22T11:43:40Z",
   "readmeExcerpt": "Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream.\n\nCompared to other log aggregation systems, Loki:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7195757?v=4",
-  "descriptionZh": "就像普罗米修斯一样，但是用于日志。"
+  "descriptionZh": null
 }

@@ -1,17 +1,17 @@
 {
   "fullName": "elastic/elasticsearch",
-  "fetchedAt": "2026-12-20T18:13:52.034Z",
+  "fetchedAt": "2026-12-22T12:16:37.551Z",
   "topics": [
     "elasticsearch",
     "java",
     "search-engine"
   ],
-  "openIssues": 6969,
+  "openIssues": 6973,
   "homepage": "https://www.elastic.co/products/elasticsearch",
   "license": null,
   "createdAt": "2010-02-08T13:20:56Z",
-  "pushedAt": "2026-12-20T07:39:55Z",
+  "pushedAt": "2026-12-22T12:03:45Z",
   "readmeExcerpt": "Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.\n\nUse cases enabled by Elasticsearch include:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/6764390?v=4",
-  "descriptionZh": "免费且开源的分布式 RESTful 搜索引擎"
+  "descriptionZh": "免费开源、分布式、RESTful 搜索引擎"
 }

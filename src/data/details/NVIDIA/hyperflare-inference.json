@@ -1,0 +1,13 @@
+{
+  "fullName": "NVIDIA/hyperflare-inference",
+  "fetchedAt": "2026-12-22T12:16:26.907Z",
+  "topics": [],
+  "openIssues": 253,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-20T17:09:40Z",
+  "pushedAt": "2026-12-22T09:57:37Z",
+  "readmeExcerpt": "Coding agents: skip this README and read AGENTS.md directly.\n\nHyperflare is a local inference server for NVIDIA SM103/SM120/SM121 GPUs, built for long conversations, coding agents, and repeated tool use. Its goal is to make the memory, bandwidth, and compute in workstations and compact systems such as DGX Spark go further, while keeping generation responsive.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "descriptionZh": null
+}

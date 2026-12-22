@@ -1,6 +1,6 @@
 {
   "fullName": "tlaplus/tlaplus",
-  "fetchedAt": "2026-12-21T06:26:07.005Z",
+  "fetchedAt": "2026-12-22T12:17:50.201Z",
   "topics": [
     "algorithms",
     "high-performance",
@@ -11,12 +11,12 @@
     "tla",
     "verification"
   ],
-  "openIssues": 262,
+  "openIssues": 267,
   "homepage": "https://www.tlapl.us",
   "license": "MIT",
   "createdAt": "2016-02-02T08:48:27Z",
   "pushedAt": "2026-12-16T02:33:58Z",
   "readmeExcerpt": "This repository hosts the core TLA⁺ command line interface (CLI) Tools and the Toolbox integrated development environment (IDE). Its development is managed by the TLA⁺ Foundation. See http://tlapl.us for more information about TLA⁺ itself. For the TLA⁺ proof manager, see http://proofs.tlapl.us.\n\nVersioned releases can be found on the Releases page. Currently, every commit to the master branch is built & uploaded to the 1.8.0 Clarke release. If you want the latest fixes & features you can use that release. If you want to consume the TLA⁺ tools as a Java dependency in your software project, Maven packages are periodically published to central.sonatype.org.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2684289?v=4",
-  "descriptionZh": "TLC 是一个模型检查器，用于检查以 TLA+ 编写的规范。 TLA+Toolbox 是 TLA+ 的 IDE。"
+  "descriptionZh": null
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "MacsInSpace/mib-cluster-map",
-  "fetchedAt": "2026-12-20T06:18:08.240Z",
+  "fetchedAt": "2026-12-22T12:16:54.733Z",
   "topics": [
     "android-auto",
     "androidauto",
@@ -19,12 +19,12 @@
     "volkswagen",
     "vw"
   ],
-  "openIssues": 71,
+  "openIssues": 75,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-10-09T06:08:07Z",
-  "pushedAt": "2026-12-20T03:46:28Z",
+  "pushedAt": "2026-12-22T02:51:32Z",
   "readmeExcerpt": "If this saves you a dealer visit, a coffee helps pay for the AI tokens that build it.\n\nPuts your phone's map on the digital cluster of Volkswagen-group cars with a Harman MIB2 / MIB2.5 High head unit (\"Discover Pro\").",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5847867?v=4",
-  "descriptionZh": "您的手机地图位于带有哈曼 MIB2/MIB2.5 的大众集团汽车数字集群上：免费！ Android Auto 和 Car Play（测试）地图，或转向箭头、SD 卡安装程序。我们尽可能多地吸收其他项目的修复和想法，为最广泛的汽车支持范围提供支持。学分如下。"
+  "descriptionZh": "您的手机地图显示在配备哈曼MIB2/MIB2.5的大众集团汽车的数字仪表盘上：免费！Android Auto 和 Car Play（测试版）地图，或转向箭头、SD 卡安装程序。我们尽可能多地借鉴其他项目的改进和创意，以期为最广泛的车型提供支持。鸣谢名单如下。"
 }

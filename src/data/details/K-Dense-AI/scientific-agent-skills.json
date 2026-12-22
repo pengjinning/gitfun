@@ -1,0 +1,31 @@
+{
+  "fullName": "K-Dense-AI/scientific-agent-skills",
+  "fetchedAt": "2026-12-22T12:16:20.321Z",
+  "topics": [
+    "agent-skills",
+    "ai-scientist",
+    "bioinformatics",
+    "chemoinformatics",
+    "claude",
+    "claude-skills",
+    "claudecode",
+    "clinical-research",
+    "computational-biology",
+    "data-analysis",
+    "drug-discovery",
+    "genomics",
+    "materials-science",
+    "metabolomics",
+    "proteomics",
+    "scientific-computing",
+    "scientific-visualization"
+  ],
+  "openIssues": 124,
+  "homepage": "https://arxiv.org/abs/2609.00065",
+  "license": "MIT",
+  "createdAt": "2025-10-19T20:54:15Z",
+  "pushedAt": "2026-12-21T09:16:34Z",
+  "readmeExcerpt": "🔔 Claude Scientific Skills is now Scientific Agent Skills. Same skills, broader compatibility — now works with any AI agent that supports the open Agent Skills standard, not just Claude.\n\nNew: K-Dense BYOK — A free, open-source AI co-scientist that runs on your desktop, powered by Scientific Agent Skills. Bring your own API keys, pick from 40+ models, and get a full research workspace with web search, file handling, 100+ scientific databases, and access to all 177 skills in this repo. Your data stays on your computer, and you can optionally scale to cloud compute via Modal for heavy workloads. Get started here.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/238572432?v=4",
+  "descriptionZh": "将任何人工智能代理变成人工智能科学家。排名第一的科学代理技能库，全球有超过 250,000 名科学家使用。 177 种经过验证的现成技能以及 100 多个涵盖生物学、化学、医学和药物发现的科学数据库。与 Cursor、Claude Code、Codex、Pi、Antigravity 和开放代理技能标准兼容。"
+}

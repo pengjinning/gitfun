@@ -1,13 +1,13 @@
 {
   "fullName": "mattpocock/skills",
-  "fetchedAt": "2026-12-21T06:26:13.085Z",
+  "fetchedAt": "2026-12-22T12:17:01.727Z",
   "topics": [],
-  "openIssues": 232,
+  "openIssues": 233,
   "homepage": "https://aihero.dev/skills",
   "license": "MIT",
   "createdAt": "2026-02-03T11:15:53Z",
-  "pushedAt": "2026-12-19T13:36:11Z",
+  "pushedAt": "2026-12-21T11:32:25Z",
   "readmeExcerpt": "My agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?v=4",
-  "descriptionZh": "真正工程师的技能。直接来自我的 .agents 目录。"
+  "descriptionZh": "真正工程师的技能。直接来自我的.agents目录。"
 }

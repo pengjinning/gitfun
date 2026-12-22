@@ -1,0 +1,19 @@
+{
+  "fullName": "storytold/effectcraft",
+  "fetchedAt": "2026-12-22T12:16:26.350Z",
+  "topics": [
+    "art",
+    "compositing",
+    "compositing-software",
+    "motion-graphics",
+    "rust"
+  ],
+  "openIssues": 1646,
+  "homepage": "https://getartcraft.com/apps/effectcraft",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-01T14:24:46Z",
+  "pushedAt": "2026-12-22T12:15:03Z",
+  "readmeExcerpt": "Project status and recent highlights\n\nEffectCraft is in alpha. The native and browser builds support composition, animation and export workflows. Compatibility and rendering fidelity are still being refined. See Where it stands for the current limits.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "EffectCraft：一款用纯 Rust 从头开始​​编写的开源动态图形和合成工具"
+}

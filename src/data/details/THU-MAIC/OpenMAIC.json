@@ -1,12 +1,12 @@
 {
   "fullName": "THU-MAIC/OpenMAIC",
-  "fetchedAt": "2026-12-21T06:27:17.740Z",
+  "fetchedAt": "2026-12-22T12:16:08.318Z",
   "topics": [],
-  "openIssues": 61,
+  "openIssues": 68,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-03-11T10:13:16Z",
-  "pushedAt": "2026-12-21T05:56:18Z",
+  "pushedAt": "2026-12-22T12:15:21Z",
   "readmeExcerpt": "2026-12-18 — v1.7.0: A redesigned four-stage PBL classroom & runnable programming projects you can generate yourself — each project milestone now runs in four learner-paced stages (discuss and decide, review the plan, write and test the code, recap with a quiz) with a mentor, a planner and a coder, whiteboard explanations, code highlighting, an avatar-sized assistant and replies you can pause, resume or interrupt; in the Workbench the agent builds runnable programming projects, checks them in an offline sandbox and publishes them once they pass. Also adds local PPTX extraction, ElevenLabs voice cloning, MiniMax-M4 and Xiaomi MiMo Token Plan presets, and per-model image and video checks…\n\nFull…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/163809488?v=4",
   "descriptionZh": "开放式多智能体互动课堂——一键获得沉浸式多智能体学习体验"

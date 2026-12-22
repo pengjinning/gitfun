@@ -1,6 +1,6 @@
 {
   "fullName": "obra/superpowers",
-  "fetchedAt": "2026-12-21T06:26:15.349Z",
+  "fetchedAt": "2026-12-22T12:16:58.233Z",
   "topics": [
     "ai",
     "brainstorming",
@@ -11,7 +11,7 @@
     "subagent-driven-development",
     "superpowers"
   ],
-  "openIssues": 242,
+  "openIssues": 244,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2025-10-09T19:45:18Z",

@@ -1,0 +1,15 @@
+{
+  "fullName": "ModinMobileSTS/SlayTheAmethystModded",
+  "fetchedAt": "2026-12-22T12:17:12.157Z",
+  "topics": [
+    "slaythespire"
+  ],
+  "openIssues": 51,
+  "homepage": "https://modinmobilests.github.io/SlayTheAmethystModded/",
+  "license": null,
+  "createdAt": "2026-02-17T16:42:28Z",
+  "pushedAt": "2026-12-21T12:00:30Z",
+  "readmeExcerpt": "本仓库不包含私有构建依赖。构建前需确保 build-deps/ 中具备 desktop.jar 与 jre8-pojav.zip（在线构建会自动拉取补全，离线构建请手动放置，详见 构建与签名指南）。\n\n方向 说明 模组兼容性 支持真实 ModTheSpire / BaseMod / StSLib 生态，力求模组行为与桌面端一致 运行时隔离 通过适配 Android 的 JavaSE 与配套 Native 库运行游戏，避免 ART 实现差异导致的兼容问题 兼容与工具 内置运行时兼容补丁、创意工坊下载、Steam 云同步、AI 模组补丁编辑器与联机支持 移动端适配 针对触屏补充控制适配、UI 布局调整与高刷/性能诊断能力",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/214226476?v=4",
+  "descriptionZh": "在Android上体验《杀戮尖塔I/II》的修改版。"
+}

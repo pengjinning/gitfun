@@ -1,0 +1,23 @@
+{
+  "fullName": "nextcloud/android",
+  "fetchedAt": "2026-12-22T12:17:14.006Z",
+  "topics": [
+    "android",
+    "hacktoberfest",
+    "java",
+    "kotlin",
+    "mobile",
+    "mobile-app",
+    "nextcloud",
+    "open-source",
+    "opensource"
+  ],
+  "openIssues": 1619,
+  "homepage": "https://github.com/nextcloud/android?tab=readme-ov-file#nextcloud-android-app-iphone",
+  "license": "GPL-2.0",
+  "createdAt": "2016-06-06T21:23:36Z",
+  "pushedAt": "2026-12-22T11:22:21Z",
+  "readmeExcerpt": "[<img src=\"https://play.google.com/intl/enus/badges/static/images/badges/enbadgewebgeneric.png\" alt=\"Download from Google Play\" [<img src=\"https://f-droid.org/badge/get-it-on.png\" alt=\"Get it on F-Droid\" [<img src=\"https://github.com/user-attachments/assets/713d71c5-3dec-4ec4-a3f2-8d28d025a9c6\" alt=\"Get it with Obtainium\"\n\nSigning certificate fingerprint to verify the APK using the official Android documentation. APK with \"gplay\" name, found here or distributed via Google Play Store not suitable for F-Droid downloads, as F-Droid is signing it on their own SHA-256: fb009522f65e25802261b67b10a45fd70e610031976f40b28a649e152ded0373 SHA-1: 74aa1702e714941be481e1f7ce4a8f779c19dcea",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19211038?v=4",
+  "descriptionZh": "📱 Nextcloud Android 应用"
+}

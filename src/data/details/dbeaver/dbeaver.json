@@ -1,6 +1,6 @@
 {
   "fullName": "dbeaver/dbeaver",
-  "fetchedAt": "2026-12-21T12:17:31.884Z",
+  "fetchedAt": "2026-12-22T12:17:49.615Z",
   "topics": [
     "ai",
     "database",
@@ -21,12 +21,12 @@
     "sqlite",
     "sqlserver"
   ],
-  "openIssues": 3277,
+  "openIssues": 3264,
   "homepage": "https://dbeaver.io",
   "license": "Apache-2.0",
   "createdAt": "2015-10-21T08:26:28Z",
-  "pushedAt": "2026-12-21T12:12:42Z",
+  "pushedAt": "2026-12-22T11:57:43Z",
   "readmeExcerpt": "Free multi-platform database tool for developers, SQL programmers, database administrators and analysts.\n\nHas a lot of features including schema editor, SQL editor, data editor, AI chat, ER diagrams, data export/import/migration, SQL execution plans, database administration tools, database dashboards, Spatial data viewer, proxy and SSH tunnelling, custom database drivers editor, etc. Out of the box supports 350+ database drivers . Supports any database which has JDBC or ODBC driver (basically - almost all existing databases). Integrates AI tools for work with data, SQL and database structure",
   "avatarUrl": "https://avatars.githubusercontent.com/u/34743864?v=4",
-  "descriptionZh": "免费的通用数据库工具和 SQL 客户端"
+  "descriptionZh": null
 }

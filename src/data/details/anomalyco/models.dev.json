@@ -1,12 +1,12 @@
 {
   "fullName": "anomalyco/models.dev",
-  "fetchedAt": "2026-12-20T06:18:35.508Z",
+  "fetchedAt": "2026-12-22T12:17:22.420Z",
   "topics": [],
-  "openIssues": 514,
+  "openIssues": 557,
   "homepage": "https://models.dev",
   "license": "MIT",
   "createdAt": "2025-06-04T20:51:31Z",
-  "pushedAt": "2026-12-20T04:19:28Z",
+  "pushedAt": "2026-12-22T12:15:45Z",
   "readmeExcerpt": "Models.dev is a comprehensive open-source database of AI model specifications, pricing, and capabilities.\n\nThere's no single database with information about all the available AI models. We started Models.dev as a community-contributed project to address this. We also use it internally in opencode.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
   "descriptionZh": "一个开源的人工智能模型数据库。"

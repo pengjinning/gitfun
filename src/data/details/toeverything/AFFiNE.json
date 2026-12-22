@@ -1,0 +1,32 @@
+{
+  "fullName": "toeverything/AFFiNE",
+  "fetchedAt": "2026-12-22T12:18:25.474Z",
+  "topics": [
+    "app",
+    "crdt",
+    "editor",
+    "electron",
+    "knowledge-base",
+    "markdown",
+    "miro",
+    "notes",
+    "notion",
+    "notion-alternative",
+    "rust",
+    "rust-lang",
+    "rust-language",
+    "table",
+    "tableview",
+    "whiteboard",
+    "wiki",
+    "workspace"
+  ],
+  "openIssues": 677,
+  "homepage": "https://affine.pro",
+  "license": null,
+  "createdAt": "2022-07-31T18:45:21Z",
+  "pushedAt": "2026-12-22T10:46:38Z",
+  "readmeExcerpt": "[![All Contributors][all-contributors-badge]](#contributors) [![TypeScript-version-icon]](https://www.typescriptlang.org/)\n\nGetting started & staying tuned with us.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/78728988?v=4",
+  "descriptionZh": null
+}

@@ -1,0 +1,33 @@
+{
+  "fullName": "NotHarshhaa/DevOps-Projects",
+  "fetchedAt": "2026-12-22T12:16:35.814Z",
+  "topics": [
+    "aws",
+    "beginner-friendly",
+    "devops",
+    "devops-learning",
+    "devops-poc",
+    "devops-project",
+    "devops-realtime",
+    "devops-tools",
+    "docker",
+    "hands-on-learning",
+    "jenkins",
+    "kubernetes",
+    "learning",
+    "linux",
+    "practical-devops",
+    "projects-list",
+    "realtime-devops-projects",
+    "realtimeprojects",
+    "terraform"
+  ],
+  "openIssues": 30,
+  "homepage": "https://projects.prodevopsguytech.com",
+  "license": null,
+  "createdAt": "2023-08-09T04:19:38Z",
+  "pushedAt": "2026-09-04T12:06:24Z",
+  "readmeExcerpt": "[![Forks][forks-shield]][forks-url] [![Stars][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![Last Commit][commit-shield]][commit-url] [![Code of Conduct][coc-shield]][coc-url] [![Contributing][contrib-shield]][contrib-url] [![Security][security-shield]][security-url]\n\n[forks-shield]: https://img.shields.io/github/forks/NotHarshhaa/DevOps-Projects?style=for-the-badge&logo=github&logoColor=white&color=orange [forks-url]: https://github.com/NotHarshhaa/DevOps-Projects/network/members",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/112948305?v=4",
+  "descriptionZh": "🚀 面向有抱负的工程师的真实 DevOps 项目——从初学者到高级。涵盖 AWS、Kubernetes、Docker、CI/CD、Terraform、Jenkins 等。通过分步指南进行实践学习。"
+}

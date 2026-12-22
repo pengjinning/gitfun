@@ -1,0 +1,13 @@
+{
+  "fullName": "chatfire-AI/huobao-drama",
+  "fetchedAt": "2026-12-22T12:16:05.680Z",
+  "topics": [],
+  "openIssues": 41,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-01-05T11:38:30Z",
+  "pushedAt": "2026-12-18T07:55:18Z",
+  "readmeExcerpt": "Huobao Drama 是一个基于 AI 的短剧自动化生产平台，实现从剧本生成、角色设计、分镜制作到视频合成的全流程自动化。\n\nHuobao Drama is an AI-powered short-drama production platform that automates the entire pipeline: script generation, character design, storyboard breakdown, and video compositing.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/248649058?v=4",
+  "descriptionZh": null
+}

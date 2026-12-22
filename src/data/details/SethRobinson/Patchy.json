@@ -1,6 +1,6 @@
 {
   "fullName": "SethRobinson/Patchy",
-  "fetchedAt": "2026-12-21T06:27:49.206Z",
+  "fetchedAt": "2026-12-22T12:19:14.938Z",
   "topics": [
     "affinity",
     "editor",
@@ -10,11 +10,11 @@
     "psd",
     "styles"
   ],
-  "openIssues": 37,
+  "openIssues": 40,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-05-29T04:35:06Z",
-  "pushedAt": "2026-12-20T20:01:34Z",
+  "pushedAt": "2026-12-21T20:57:20Z",
   "readmeExcerpt": "A free, open-source image editor for Windows, macOS, Linux, and the browser, made with game art and pixel art in mind. It focuses on accurate PSD compatibility, keeping text, vectors, masks, layer styles, and Smart Objects editable in layered Photoshop files, and its workflows and keyboard shortcuts will feel familiar if you know Photoshop. Paint in limited palettes without flattening your layers, bring in Affinity, Krita, GIMP, OpenRaster, Paint.NET, and PDF artwork, and extend the editor with classic plug-ins and\n\nDownload · Try in your browser · Watch the video · Features · Full gallery",
   "avatarUrl": "https://avatars.githubusercontent.com/u/394547?v=4",
   "descriptionZh": null

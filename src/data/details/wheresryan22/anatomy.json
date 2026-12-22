@@ -1,0 +1,18 @@
+{
+  "fullName": "wheresryan22/anatomy",
+  "fetchedAt": "2026-12-22T12:16:13.950Z",
+  "topics": [
+    "agent-skill",
+    "open-source",
+    "svg",
+    "vizualization"
+  ],
+  "openIssues": 76,
+  "homepage": "https://skills.wheresryan.sh/anatomy",
+  "license": "MIT",
+  "createdAt": "2026-10-08T10:12:49Z",
+  "pushedAt": "2026-10-18T20:20:24Z",
+  "readmeExcerpt": "Ask Claude for a figure that explains a technical idea, and Anatomy has it invent a physical thing whose working is the concept. A cache key that skips work when nothing changed becomes a pin-tumbler lock that only turns when every pin matches. One GPU context serving many canvases becomes a gantry plotter whose single print head visits 16 wells.\n\nThen Claude builds that thing out of dozens of small, solid, shaded parts, puts it in a framed card with a title, a hint and a live readout, makes it move calmly under the pointer and the keyboard, and checks its own work by zooming in on every joint. Every number the figure shows comes from the same small model that moves its parts.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/96392276?v=4",
+  "descriptionZh": "一种代理技能，用于创建真实世界机器和复杂系统的详细、交互式等距插图。使用可选的 WebGL 着色器和 3D 效果生成精美的 SVG。"
+}

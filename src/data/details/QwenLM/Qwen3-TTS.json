@@ -1,0 +1,13 @@
+{
+  "fullName": "QwenLM/Qwen3-TTS",
+  "fetchedAt": "2026-12-22T12:16:18.021Z",
+  "topics": [],
+  "openIssues": 65,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-01-21T06:41:32Z",
+  "pushedAt": "2026-03-17T06:38:41Z",
+  "readmeExcerpt": "We release Qwen3-TTS, a series of powerful speech generation capabilities developed by Qwen, offering comprehensive support for voice clone, voice design, ultra-high-quality human-like speech generation, and natural language-based voice control. It provides developers and users with the most extensive set of speech generation features available.\n\n2026.1.22: 🎉🎉🎉 We have released Qwen3-TTS series (0.6B/1.7B) based on Qwen3-TTS-Tokenizer-12Hz. Please check our blog!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
+  "descriptionZh": "Qwen3-TTS是阿里巴巴集团Qwen团队开发的开源TTS模型系列，支持稳定、富有表现力的流式语音生成、自由形式的语音设计和生动的语音克隆。"
+}

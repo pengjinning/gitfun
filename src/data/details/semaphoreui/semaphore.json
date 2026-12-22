@@ -1,0 +1,29 @@
+{
+  "fullName": "semaphoreui/semaphore",
+  "fetchedAt": "2026-12-22T12:16:31.766Z",
+  "topics": [
+    "ansible",
+    "awx",
+    "ci",
+    "cicd",
+    "devops",
+    "docker",
+    "docker-ui",
+    "go",
+    "golang",
+    "jenkins",
+    "opentofu",
+    "pulumi",
+    "terraform",
+    "terraform-ui",
+    "terragrunt"
+  ],
+  "openIssues": 1079,
+  "homepage": "https://semaphoreui.com",
+  "license": "MIT",
+  "createdAt": "2014-08-23T22:43:31Z",
+  "pushedAt": "2026-12-21T22:44:34Z",
+  "readmeExcerpt": "Modern UI for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.\n\nIf your project has grown and deploying from the terminal is no longer feasible, then Semaphore UI is the tool you need.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98574287?v=4",
+  "descriptionZh": "现代 UI 和强大的 API，适用于 Ansible、Terraform/OpenTofu/Terragrunt、PowerShell 和其他 DevOps 工具。"
+}

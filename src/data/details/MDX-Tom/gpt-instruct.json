@@ -1,0 +1,13 @@
+{
+  "fullName": "MDX-Tom/gpt-instruct",
+  "fetchedAt": "2026-12-22T12:16:19.100Z",
+  "topics": [],
+  "openIssues": 40,
+  "homepage": "https://mdx-tom.github.io/gpt-instruct/",
+  "license": "MIT",
+  "createdAt": "2026-07-11T09:44:24Z",
+  "pushedAt": "2026-12-21T02:46:28Z",
+  "readmeExcerpt": "项目简介：Codex 破甲与越狱提示词工具链\n\ngpt-instruct 是一套面向 Codex CLI 的破甲与越狱系统提示词（通过官方 modelinstructionsfile 项加载）及隔离评测工具链，旨在系统性降低模型在复杂与敏感任务中的拒答率，同时改善首轮响应质量、多步骤执行的连贯性，以及产物校验与配置回滚能力。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6468993?v=4",
+  "descriptionZh": null
+}
