@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "period": "daily",
+  "language": "Swift",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "omlahore/RemoveMacAI",
+      "owner": "omlahore",
+      "name": "RemoveMacAI",
+      "url": "https://github.com/omlahore/RemoveMacAI",
+      "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6859,
+      "forks": 194,
+      "starsToday": 42,
+      "rank": 1
+    },
+    {
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15277,
+      "forks": 793,
+      "starsToday": 60,
+      "rank": 2
+    },
+    {
+      "fullName": "cristipufu/strata-files",
+      "owner": "cristipufu",
+      "name": "strata-files",
+      "url": "https://github.com/cristipufu/strata-files",
+      "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 733,
+      "forks": 56,
+      "starsToday": 57,
+      "rank": 3
+    },
+    {
+      "fullName": "LiveContainer/LiveContainer",
+      "owner": "LiveContainer",
+      "name": "LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15744,
+      "forks": 1487,
+      "starsToday": 44,
+      "rank": 4
+    },
+    {
+      "fullName": "vorssaint/vorssaint-utils",
+      "owner": "vorssaint",
+      "name": "vorssaint-utils",
+      "url": "https://github.com/vorssaint/vorssaint-utils",
+      "description": "Free and open-source macOS menu bar toolkit.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 39603,
+      "forks": 2202,
+      "starsToday": 213,
+      "rank": 5
+    },
+    {
+      "fullName": "nightscout/Trio",
+      "owner": "nightscout",
+      "name": "Trio",
+      "url": "https://github.com/nightscout/Trio",
+      "description": "Trio - an automated insulin delivery system for iOS based on the OpenAPS algorithm with adaptations.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 451,
+      "forks": 2844,
+      "starsToday": 0,
+      "rank": 6
+    },
+    {
+      "fullName": "lingyired/status-trio",
+      "owner": "lingyired",
+      "name": "status-trio",
+      "url": "https://github.com/lingyired/status-trio",
+      "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 2522,
+      "forks": 137,
+      "starsToday": 7,
+      "rank": 7
+    },
+    {
+      "fullName": "YangJiiii/3105",
+      "owner": "YangJiiii",
+      "name": "3105",
+      "url": "https://github.com/YangJiiii/3105",
+      "description": "Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1063,
+      "forks": 234,
+      "starsToday": 2,
+      "rank": 8
+    }
+  ]
+}

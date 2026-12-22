@@ -1,6 +1,6 @@
 {
   "fullName": "luka-dev/mib2q-carplay-rgi",
-  "fetchedAt": "2026-12-20T18:14:17.860Z",
+  "fetchedAt": "2026-12-22T00:27:27.269Z",
   "topics": [
     "altscreen",
     "apple-carplay",
@@ -23,12 +23,12 @@
     "vw",
     "wireless"
   ],
-  "openIssues": 95,
+  "openIssues": 99,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-03-06T15:16:18Z",
   "pushedAt": "2026-12-20T05:36:47Z",
   "readmeExcerpt": "Follow the route in your Virtual Cockpit while the centre screen shows what’s playing. One M.I.B. installer brings wireless CarPlay, cluster navigation, surround sound and touchpad controls to compatible Audi MHI2Q systems.\n\nWireless CarPlay without a dongle. Pair over Bluetooth and connect over the MMI’s Wi-Fi. A factory CarPlay USB hub gives you both wired and wireless connections. A charge-only USB port works with wireless CarPlay and keeps charging your iPhone. Virtual Cockpit and HUD. Follow maps at up to 30 fps, see the next turn and lane on the windscreen with a factory HUD, and take calls from the wheel. You can also send a place from Apple Maps to Audi Navigation. Stereo UpMix, 5.1…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/43535027?v=4",
-  "descriptionZh": "MHI2Q 的更好 CarPlay！无线、仪表盘地图、HUD 投影、空间音频等"
+  "descriptionZh": "MHI2Q 更好的 CarPlay！无线、集群地图、HUD 投影、空间音频等"
 }

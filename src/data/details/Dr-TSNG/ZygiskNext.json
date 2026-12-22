@@ -1,17 +1,17 @@
 {
   "fullName": "Dr-TSNG/ZygiskNext",
-  "fetchedAt": "2026-12-20T18:14:17.342Z",
+  "fetchedAt": "2026-12-22T00:27:31.085Z",
   "topics": [
     "android",
     "kernelsu",
     "magisk"
   ],
-  "openIssues": 10,
+  "openIssues": 9,
   "homepage": null,
   "license": null,
   "createdAt": "2023-01-28T07:45:16Z",
-  "pushedAt": "2026-11-08T16:48:32Z",
+  "pushedAt": "2026-12-21T15:53:07Z",
   "readmeExcerpt": "Standalone implementation of Zygisk, providing Zygisk API support for KernelSU and a replacement of Magisk's built-in Zygisk.\n\nNo multiple root implementation installed",
   "avatarUrl": "https://avatars.githubusercontent.com/u/52071314?v=4",
-  "descriptionZh": "Zygisk的独立实现"
+  "descriptionZh": "Zygisk 的独立实现"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "ayghri/i-have-adhd",
-  "fetchedAt": "2026-12-20T18:14:15.909Z",
+  "fetchedAt": "2026-12-22T00:27:30.100Z",
   "topics": [
     "adhd",
     "claude-",
@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-10T06:09:59Z",
   "readmeExcerpt": "Copy/paste into your CLI prompt:\n\nOr 🔗 check the installation instructions.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/32200675?v=4",
-  "descriptionZh": "一种让您的编码代理不再掩盖答案的技巧。适合多动症患者的输出。"
+  "descriptionZh": "阻止编码代理隐藏答案的技能。多动症友好的输出。"
 }

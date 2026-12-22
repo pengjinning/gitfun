@@ -1,6 +1,6 @@
 {
   "fullName": "apple/swift-nio",
-  "fetchedAt": "2026-12-20T18:14:19.312Z",
+  "fetchedAt": "2026-12-22T00:27:33.025Z",
   "topics": [
     "asynchronous-io",
     "event-driven",
@@ -13,11 +13,11 @@
     "swift5",
     "swiftnio"
   ],
-  "openIssues": 316,
+  "openIssues": 310,
   "homepage": "https://swiftpackageindex.com/apple/swift-nio/documentation",
   "license": "Apache-2.0",
   "createdAt": "2018-02-06T17:47:31Z",
-  "pushedAt": "2026-12-17T11:52:32Z",
+  "pushedAt": "2026-12-21T23:38:25Z",
   "readmeExcerpt": "SwiftNIO is a cross-platform asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.\n\nIt's like Netty, but written for Swift.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10639145?v=4",
   "descriptionZh": "面向高性能协议服务器和客户端的事件驱动型网络应用程序框架，非阻塞。"

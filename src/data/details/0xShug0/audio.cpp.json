@@ -1,6 +1,6 @@
 {
   "fullName": "0xShug0/audio.cpp",
-  "fetchedAt": "2026-12-20T18:14:12.495Z",
+  "fetchedAt": "2026-12-22T00:27:27.763Z",
   "topics": [
     "ace-music",
     "ai",
@@ -23,12 +23,12 @@
     "vulkan",
     "yue2"
   ],
-  "openIssues": 23,
+  "openIssues": 17,
   "homepage": null,
   "license": null,
   "createdAt": "2026-06-23T15:40:46Z",
-  "pushedAt": "2026-12-20T18:00:48Z",
+  "pushedAt": "2026-12-21T23:57:38Z",
   "readmeExcerpt": "audio.cpp is a high-performance C++ audio inference framework built on top of ggml, designed to make modern local audio models practical, portable, and fast.\n\nTired of juggling a dozen Conda environments, hundreds of Python packages, and dependency conflicts just to try a few audio models? audio.cpp gives those paths a shared native runtime instead. Runs on Windows, Linux, and macOS, with support for NVIDIA, AMD, Apple Silicon, and CPU-only machines.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/231717474?v=4",
-  "descriptionZh": "一款由 ggml 提供支持的一体化纯 C++ 音频模型推理引擎。支持 TTS、STT、VAD、语音转换、音乐生成等功能，性能经过高度优化。不依赖 Python。"
+  "descriptionZh": "一款用于音频模型的一体化纯 C++ 推理引擎，由 ggml 提供支持。支持TTS、STT、VAD、语音转换、音乐生成等，性能高度优化。没有 Python 依赖。"
 }

@@ -19,5 +19,5 @@
   "pushedAt": "2026-12-10T13:18:21Z",
   "readmeExcerpt": "GitHub Copilot for Xcode is the leading AI coding assistant for Swift, Objective-C and iOS/macOS development. It delivers intelligent Completions, Chat, and Code Review—plus advanced features like Agent Mode, Next Edit Suggestions, MCP Registry, and Copilot Vision to make Xcode development faster and smarter.\n\nStarting from version v0.50.0, we have added internal support for the upcoming usage-based billing experience, including experience updates to the usage panel, usage notifications, and model picker. These changes will become visible once usage-based billing is rolled out. To ensure compatibility with the new billing experience, we strongly recommend upgrading to the latest plugin…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
-  "descriptionZh": null
+  "descriptionZh": "适用于 Xcode 的 AI 编程助手"
 }
