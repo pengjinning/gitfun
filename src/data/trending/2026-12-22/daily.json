@@ -1,9 +1,22 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
   "repos": [
+    {
+      "fullName": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "name": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 53677,
+      "forks": 7725,
+      "starsToday": 753,
+      "rank": 1
+    },
     {
       "fullName": "Leonxlnx/cinetic",
       "owner": "Leonxlnx",
@@ -12,10 +25,10 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 8809,
-      "forks": 569,
+      "totalStars": 9345,
+      "forks": 594,
       "starsToday": 1926,
-      "rank": 1
+      "rank": 2
     },
     {
       "fullName": "google/GNM",
@@ -25,10 +38,10 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6602,
-      "forks": 586,
+      "totalStars": 7187,
+      "forks": 628,
       "starsToday": 1839,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "openhackai/OpenHack",
@@ -38,10 +51,10 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 4067,
-      "forks": 665,
+      "totalStars": 4340,
+      "forks": 696,
       "starsToday": 1134,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "debpalash/VoiceStudio",
@@ -51,10 +64,10 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 133131,
-      "forks": 14965,
+      "totalStars": 133542,
+      "forks": 14999,
       "starsToday": 1640,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "fastrepl/anarlog",
@@ -64,10 +77,10 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 12527,
-      "forks": 969,
+      "totalStars": 12750,
+      "forks": 982,
       "starsToday": 793,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -77,10 +90,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 41684,
-      "forks": 6699,
+      "totalStars": 41902,
+      "forks": 6713,
       "starsToday": 311,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "NVIDIA/garak",
@@ -90,10 +103,10 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11873,
-      "forks": 1820,
+      "totalStars": 12084,
+      "forks": 1846,
       "starsToday": 678,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "scenario-labs/skills",
@@ -103,10 +116,10 @@
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5669,
-      "forks": 542,
+      "totalStars": 5832,
+      "forks": 546,
       "starsToday": 115,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "affaan-m/ECC",
@@ -116,10 +129,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 326306,
-      "forks": 47658,
+      "totalStars": 326426,
+      "forks": 47669,
       "starsToday": 616,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "1jehuang/jcode",
@@ -129,10 +142,10 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23428,
-      "forks": 2759,
+      "totalStars": 23524,
+      "forks": 2764,
       "starsToday": 442,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "HuskerMinion/techo5",
@@ -142,10 +155,10 @@
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1713,
-      "forks": 226,
+      "totalStars": 1813,
+      "forks": 229,
       "starsToday": 159,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "HiveForensics-AI/knolo-core",
@@ -155,10 +168,23 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1186,
-      "forks": 364,
+      "totalStars": 1262,
+      "forks": 371,
       "starsToday": 471,
-      "rank": 12
+      "rank": 13
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 13666,
+      "forks": 614,
+      "starsToday": 221,
+      "rank": 14
     },
     {
       "fullName": "deepseek-ai/3FS",
@@ -168,10 +194,10 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11590,
-      "forks": 1265,
+      "totalStars": 11770,
+      "forks": 1270,
       "starsToday": 396,
-      "rank": 13
+      "rank": 15
     },
     {
       "fullName": "ZhuLinsen/daily_stock_analysis",
@@ -181,10 +207,10 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 78127,
-      "forks": 60259,
+      "totalStars": 78322,
+      "forks": 60291,
       "starsToday": 137,
-      "rank": 14
+      "rank": 16
     },
     {
       "fullName": "MengTo/Skills",
@@ -194,10 +220,10 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 12430,
-      "forks": 1356,
+      "totalStars": 12664,
+      "forks": 1365,
       "starsToday": 505,
-      "rank": 15
+      "rank": 17
     }
   ]
 }

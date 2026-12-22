@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 818,
+      "totalStars": 827,
       "forks": 48,
       "starsToday": 230,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2514,
+      "totalStars": 2516,
       "forks": 372,
       "starsToday": 195,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 23688,
-      "forks": 2066,
+      "totalStars": 23692,
+      "forks": 2069,
       "starsToday": 75,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4360,
-      "forks": 792,
+      "totalStars": 4365,
+      "forks": 796,
       "starsToday": 755,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38487,
-      "forks": 9388,
+      "totalStars": 38503,
+      "forks": 9395,
       "starsToday": 135,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1107,
-      "forks": 151,
+      "totalStars": 1129,
+      "forks": 154,
       "starsToday": 228,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67626,
-      "forks": 21595,
+      "totalStars": 67627,
+      "forks": 21592,
       "starsToday": 163,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30743,
+      "totalStars": 30748,
       "forks": 2934,
       "starsToday": 305,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40798,
+      "totalStars": 40802,
       "forks": 10312,
       "starsToday": 131,
       "rank": 9
@@ -142,8 +142,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15846,
-      "forks": 3480,
+      "totalStars": 15859,
+      "forks": 3481,
       "starsToday": 116,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3494,
+      "totalStars": 3496,
       "forks": 312,
       "starsToday": 86,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 94994,
-      "forks": 27275,
+      "forks": 27274,
       "starsToday": 118,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67602,
-      "forks": 8804,
+      "totalStars": 67614,
+      "forks": 8807,
       "starsToday": 595,
       "rank": 14
     },
@@ -207,7 +207,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16142,
+      "totalStars": 16144,
       "forks": 2591,
       "starsToday": 118,
       "rank": 16
@@ -220,7 +220,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12912,
+      "totalStars": 12913,
       "forks": 3579,
       "starsToday": 27,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 52776,
-      "forks": 4517,
+      "totalStars": 52777,
+      "forks": 4520,
       "starsToday": 109,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82026,
-      "forks": 41974,
+      "totalStars": 82034,
+      "forks": 41977,
       "starsToday": 151,
       "rank": 19
     },

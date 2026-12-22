@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19218,
-      "forks": 1347,
+      "totalStars": 19258,
+      "forks": 1354,
       "starsToday": 1050,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13273,
+      "totalStars": 13277,
       "forks": 1561,
       "starsToday": 95,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15277,
+      "totalStars": 15285,
       "forks": 793,
       "starsToday": 915,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7120,
+      "totalStars": 7121,
       "forks": 559,
       "starsToday": 234,
       "rank": 4
@@ -65,7 +65,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 7432,
-      "forks": 1065,
+      "forks": 1066,
       "starsToday": 72,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6859,
+      "totalStars": 6885,
       "forks": 194,
       "starsToday": 287,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 5654,
+      "totalStars": 5653,
       "forks": 435,
       "starsToday": 44,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3442,
+      "totalStars": 3445,
       "forks": 578,
       "starsToday": 35,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121455,
-      "forks": 11612,
+      "totalStars": 121476,
+      "forks": 11627,
       "starsToday": 535,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6860,
+      "totalStars": 6861,
       "forks": 515,
       "starsToday": 50,
       "rank": 10

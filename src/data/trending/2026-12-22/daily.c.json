@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2793,
-      "forks": 246,
+      "totalStars": 2826,
+      "forks": 247,
       "starsToday": 66,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25188,
-      "forks": 2463,
+      "totalStars": 25199,
+      "forks": 2467,
       "starsToday": 213,
       "rank": 2
     },
@@ -51,8 +51,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1843,
-      "forks": 263,
+      "totalStars": 1867,
+      "forks": 267,
       "starsToday": 121,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Onomondo UICC - a software implementation of SIM/UICC/USIM",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 200,
-      "forks": 42,
+      "totalStars": 211,
+      "forks": 43,
       "starsToday": 32,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 11933,
-      "forks": 4229,
+      "forks": 4231,
       "starsToday": 5,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "A simple and easy-to-use library to enjoy videogames programming",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 36070,
+      "totalStars": 36072,
       "forks": 3447,
       "starsToday": 18,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 12420,
-      "forks": 1437,
+      "totalStars": 12428,
+      "forks": 1438,
       "starsToday": 36,
       "rank": 8
     },
@@ -117,7 +117,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 8099,
-      "forks": 1438,
+      "forks": 1437,
       "starsToday": 3,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 16871,
-      "forks": 2894,
+      "totalStars": 16880,
+      "forks": 2896,
       "starsToday": 10,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 81394,
-      "forks": 11673,
+      "totalStars": 81419,
+      "forks": 11684,
       "starsToday": 59,
       "rank": 11
     }

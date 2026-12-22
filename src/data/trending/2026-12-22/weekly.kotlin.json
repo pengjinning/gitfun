@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9784,
-      "forks": 348,
+      "totalStars": 9855,
+      "forks": 352,
       "starsToday": 2199,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4436,
-      "forks": 421,
+      "totalStars": 4446,
+      "forks": 425,
       "starsToday": 909,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 309,
+      "totalStars": 315,
       "forks": 32,
       "starsToday": 99,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37461,
-      "forks": 4104,
+      "totalStars": 37484,
+      "forks": 4110,
       "starsToday": 879,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8760,
+      "totalStars": 8766,
       "forks": 871,
       "starsToday": 190,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1577,
+      "totalStars": 1584,
       "forks": 140,
       "starsToday": 454,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1262,
+      "totalStars": 1272,
       "forks": 134,
       "starsToday": 427,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15032,
+      "totalStars": 15036,
       "forks": 911,
       "starsToday": 348,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22408,
-      "forks": 5709,
+      "totalStars": 22419,
+      "forks": 5715,
       "starsToday": 452,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2235,
+      "totalStars": 2239,
       "forks": 127,
       "starsToday": 125,
       "rank": 10
@@ -143,7 +143,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2481,
-      "forks": 784,
+      "forks": 788,
       "starsToday": 48,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A tool that can share DeviceOwner permissions to other application.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5236,
-      "forks": 165,
+      "totalStars": 5246,
+      "forks": 166,
       "starsToday": 304,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "💊 Application to use ReVanced on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 30525,
+      "totalStars": 30526,
       "forks": 1205,
       "starsToday": 124,
       "rank": 13
@@ -181,23 +181,10 @@
       "description": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 168,
-      "forks": 141,
+      "totalStars": 169,
+      "forks": 142,
       "starsToday": 6,
       "rank": 14
-    },
-    {
-      "fullName": "shiaho777/web-to-app",
-      "owner": "shiaho777",
-      "name": "web-to-app",
-      "url": "https://github.com/shiaho777/web-to-app",
-      "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 7641,
-      "forks": 1193,
-      "starsToday": 127,
-      "rank": 15
     }
   ]
 }

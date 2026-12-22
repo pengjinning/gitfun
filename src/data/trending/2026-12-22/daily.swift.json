@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6859,
+      "totalStars": 6885,
       "forks": 194,
       "starsToday": 42,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15277,
+      "totalStars": 15285,
       "forks": 793,
       "starsToday": 60,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 733,
-      "forks": 56,
+      "totalStars": 745,
+      "forks": 57,
       "starsToday": 57,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15744,
-      "forks": 1487,
+      "totalStars": 15756,
+      "forks": 1488,
       "starsToday": 44,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 39603,
-      "forks": 2202,
+      "totalStars": 39629,
+      "forks": 2206,
       "starsToday": 213,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 451,
-      "forks": 2844,
+      "forks": 2847,
       "starsToday": 0,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2522,
-      "forks": 137,
+      "totalStars": 2529,
+      "forks": 138,
       "starsToday": 7,
       "rank": 7
     },
@@ -104,7 +104,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 1063,
-      "forks": 234,
+      "forks": 235,
       "starsToday": 2,
       "rank": 8
     }

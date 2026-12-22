@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1262,
+      "totalStars": 1272,
       "forks": 134,
       "starsToday": 78,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 309,
+      "totalStars": 315,
       "forks": 32,
       "starsToday": 35,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9784,
-      "forks": 348,
+      "totalStars": 9855,
+      "forks": 352,
       "starsToday": 342,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4417,
-      "forks": 337,
+      "totalStars": 4422,
+      "forks": 338,
       "starsToday": 6,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12470,
-      "forks": 563,
+      "totalStars": 12472,
+      "forks": 562,
       "starsToday": 20,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1942,
+      "totalStars": 1945,
       "forks": 102,
       "starsToday": 27,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A UI library for Compose Multiplatform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2082,
-      "forks": 165,
+      "totalStars": 2088,
+      "forks": 164,
       "starsToday": 28,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Minimal AF Launcher for Android. Reduce your screen time. Daily wallpapers.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4082,
+      "totalStars": 4083,
       "forks": 591,
       "starsToday": 4,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11716,
+      "totalStars": 11718,
       "forks": 583,
       "starsToday": 21,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Android application for Meshtastic",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1999,
+      "totalStars": 2000,
       "forks": 564,
       "starsToday": 4,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 26411,
-      "forks": 2021,
+      "totalStars": 26418,
+      "forks": 2022,
       "starsToday": 37,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2891,
+      "totalStars": 2895,
       "forks": 286,
       "starsToday": 21,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 23614,
-      "forks": 5506,
+      "forks": 5507,
       "starsToday": 2,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10340,
+      "totalStars": 10346,
       "forks": 927,
       "starsToday": 26,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8146,
+      "totalStars": 8148,
       "forks": 310,
       "starsToday": 21,
       "rank": 15

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38487,
-      "forks": 9388,
+      "totalStars": 38503,
+      "forks": 9395,
       "starsToday": 561,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34522,
-      "forks": 15780,
+      "totalStars": 34539,
+      "forks": 15785,
       "starsToday": 449,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5760,
+      "totalStars": 5765,
       "forks": 534,
       "starsToday": 739,
       "rank": 3
@@ -52,7 +52,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 30765,
-      "forks": 11142,
+      "forks": 11146,
       "starsToday": 462,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67602,
-      "forks": 8804,
+      "totalStars": 67614,
+      "forks": 8807,
       "starsToday": 2397,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 824,
+      "totalStars": 825,
       "forks": 256,
       "starsToday": 105,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6366,
+      "totalStars": 6369,
       "forks": 1272,
       "starsToday": 161,
       "rank": 7
@@ -116,8 +116,8 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 742,
-      "forks": 75,
+      "totalStars": 753,
+      "forks": 77,
       "starsToday": 468,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2980,
-      "forks": 1429,
+      "forks": 1430,
       "starsToday": 184,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6018,
-      "forks": 519,
+      "totalStars": 6019,
+      "forks": 518,
       "starsToday": 258,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41545,
-      "forks": 4130,
+      "totalStars": 41549,
+      "forks": 4131,
       "starsToday": 790,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2514,
+      "totalStars": 2516,
       "forks": 372,
       "starsToday": 401,
       "rank": 13
@@ -194,8 +194,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14237,
-      "forks": 1940,
+      "totalStars": 14238,
+      "forks": 1941,
       "starsToday": 309,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 818,
+      "totalStars": 827,
       "forks": 48,
       "starsToday": 402,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16043,
-      "forks": 3440,
+      "totalStars": 16050,
+      "forks": 3448,
       "starsToday": 83,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15846,
-      "forks": 3480,
+      "totalStars": 15859,
+      "forks": 3481,
       "starsToday": 501,
       "rank": 18
     }

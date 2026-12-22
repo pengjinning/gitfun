@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 12239,
-      "forks": 778,
+      "totalStars": 12253,
+      "forks": 779,
       "starsToday": 65,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 48866,
-      "forks": 6764,
+      "totalStars": 48877,
+      "forks": 6767,
       "starsToday": 62,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 43951,
-      "forks": 5839,
+      "totalStars": 43972,
+      "forks": 5842,
       "starsToday": 98,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7527,
-      "forks": 290,
+      "totalStars": 7535,
+      "forks": 291,
       "starsToday": 21,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Archlinux Kernel based on different schedulers and some other performance improvements.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5083,
+      "totalStars": 5085,
       "forks": 197,
       "starsToday": 8,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2202,
+      "totalStars": 2204,
       "forks": 249,
       "starsToday": 4,
       "rank": 6
@@ -96,6 +96,19 @@
       "rank": 7
     },
     {
+      "fullName": "kodekloudhub/certified-kubernetes-administrator-course",
+      "owner": "kodekloudhub",
+      "name": "certified-kubernetes-administrator-course",
+      "url": "https://github.com/kodekloudhub/certified-kubernetes-administrator-course",
+      "description": "Certified Kubernetes Administrator - CKA Course",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 11117,
+      "forks": 9725,
+      "starsToday": 4,
+      "rank": 8
+    },
+    {
       "fullName": "PapirusDevelopmentTeam/papirus-icon-theme",
       "owner": "PapirusDevelopmentTeam",
       "name": "papirus-icon-theme",
@@ -103,10 +116,10 @@
       "description": "Pixel perfect icon theme for Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8286,
+      "totalStars": 8288,
       "forks": 514,
       "starsToday": 1,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "pi-hole/pi-hole",
@@ -116,10 +129,10 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 62949,
-      "forks": 3434,
+      "totalStars": 62960,
+      "forks": 3438,
       "starsToday": 65,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "omacom/omarchy-pkgs",
@@ -130,9 +143,9 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 183,
-      "forks": 723,
+      "forks": 725,
       "starsToday": 0,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "mattpocock/skills",
@@ -142,10 +155,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 354645,
-      "forks": 30027,
+      "totalStars": 354858,
+      "forks": 30043,
       "starsToday": 857,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "linuxkid473/gbos-x86",
@@ -158,7 +171,7 @@
       "totalStars": 370,
       "forks": 89,
       "starsToday": 10,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "VivaLaVent/ps5-bazzite-deck",
@@ -168,10 +181,10 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 697,
+      "totalStars": 698,
       "forks": 27,
       "starsToday": 6,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "espressif/esp-csi",
@@ -181,10 +194,10 @@
       "description": "Applications based on Wi-Fi CSI (Channel state information), such as indoor positioning, human detection",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1831,
+      "totalStars": 1832,
       "forks": 293,
       "starsToday": 8,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "community-scripts/ProxmoxVE",
@@ -194,10 +207,10 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30398,
+      "totalStars": 30403,
       "forks": 3000,
       "starsToday": 10,
-      "rank": 15
+      "rank": 16
     }
   ]
 }

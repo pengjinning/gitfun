@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "weekly",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 30981,
-      "forks": 1028,
+      "totalStars": 31616,
+      "forks": 1053,
       "starsToday": 11237,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23872,
-      "forks": 2002,
+      "totalStars": 23982,
+      "forks": 2009,
       "starsToday": 4335,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15580,
-      "forks": 2620,
+      "totalStars": 15628,
+      "forks": 2625,
       "starsToday": 3261,
       "rank": 3
     },
@@ -51,10 +51,23 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 12527,
-      "forks": 969,
+      "totalStars": 12750,
+      "forks": 982,
       "starsToday": 2079,
       "rank": 4
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 13666,
+      "forks": 614,
+      "starsToday": 3009,
+      "rank": 5
     },
     {
       "fullName": "zed-industries/gpui",
@@ -64,10 +77,10 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8334,
-      "forks": 433,
+      "totalStars": 8370,
+      "forks": 437,
       "starsToday": 1712,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "clash-verge-rev/clash-verge-rev",
@@ -77,10 +90,10 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 166511,
-      "forks": 11901,
+      "totalStars": 166595,
+      "forks": 11910,
       "starsToday": 2193,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "AlexsJones/llmfit",
@@ -90,10 +103,10 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 41799,
+      "totalStars": 41806,
       "forks": 2756,
       "starsToday": 1239,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "danieldaeschle/rusty-teams",
@@ -103,10 +116,10 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3651,
-      "forks": 392,
+      "totalStars": 3665,
+      "forks": 396,
       "starsToday": 2750,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "longbridge/nsh",
@@ -116,10 +129,10 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5374,
-      "forks": 462,
+      "totalStars": 5400,
+      "forks": 466,
       "starsToday": 836,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "1jehuang/jcode",
@@ -129,10 +142,10 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23428,
-      "forks": 2759,
+      "totalStars": 23525,
+      "forks": 2764,
       "starsToday": 760,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "flectar/mail",
@@ -142,10 +155,10 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5248,
+      "totalStars": 5274,
       "forks": 331,
       "starsToday": 705,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "ardia-browser/ardia",
@@ -155,10 +168,10 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5360,
-      "forks": 660,
+      "totalStars": 5426,
+      "forks": 666,
       "starsToday": 1115,
-      "rank": 12
+      "rank": 13
     }
   ]
 }

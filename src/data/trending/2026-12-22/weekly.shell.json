@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 354645,
-      "forks": 30027,
+      "totalStars": 354858,
+      "forks": 30043,
       "starsToday": 7815,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27454,
+      "totalStars": 27455,
       "forks": 3152,
       "starsToday": 214,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177181,
-      "forks": 28978,
+      "totalStars": 177220,
+      "forks": 28988,
       "starsToday": 1823,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3689,
+      "totalStars": 3703,
       "forks": 369,
       "starsToday": 234,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13082,
+      "totalStars": 13088,
       "forks": 432,
       "starsToday": 1385,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30398,
+      "totalStars": 30403,
       "forks": 3000,
       "starsToday": 96,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2610,
+      "totalStars": 2611,
       "forks": 1454,
       "starsToday": 68,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28710,
-      "forks": 2370,
+      "totalStars": 28715,
+      "forks": 2372,
       "starsToday": 150,
       "rank": 8
     },
@@ -129,8 +129,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96502,
-      "forks": 10693,
+      "totalStars": 96520,
+      "forks": 10703,
       "starsToday": 193,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "OSS-Fuzz - continuous fuzzing for open source software.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13045,
+      "totalStars": 13046,
       "forks": 3069,
       "starsToday": 26,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7527,
-      "forks": 290,
+      "totalStars": 7535,
+      "forks": 291,
       "starsToday": 75,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2888,
-      "forks": 357,
+      "totalStars": 2893,
+      "forks": 359,
       "starsToday": 1164,
       "rank": 13
     }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:26:16.865Z",
+  "fetchedAt": "2026-12-22T06:18:35.524Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 12527,
-      "forks": 969,
+      "totalStars": 12750,
+      "forks": 982,
       "starsToday": 793,
       "rank": 1
     },
@@ -25,10 +25,23 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23428,
-      "forks": 2759,
+      "totalStars": 23525,
+      "forks": 2764,
       "starsToday": 442,
       "rank": 2
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 13666,
+      "forks": 614,
+      "starsToday": 221,
+      "rank": 3
     },
     {
       "fullName": "ardia-browser/ardia",
@@ -38,10 +51,10 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5360,
-      "forks": 660,
+      "totalStars": 5426,
+      "forks": 666,
       "starsToday": 225,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "apache/maka",
@@ -51,10 +64,10 @@
       "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6116,
+      "totalStars": 6119,
       "forks": 608,
       "starsToday": 13,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "DayuanJiang/PecoFence",
@@ -64,10 +77,10 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1786,
-      "forks": 122,
+      "totalStars": 1813,
+      "forks": 124,
       "starsToday": 183,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "tokio-rs/tokio",
@@ -77,10 +90,10 @@
       "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 34120,
-      "forks": 3548,
+      "totalStars": 34135,
+      "forks": 3552,
       "starsToday": 27,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "pbakaus/impeccable",
@@ -90,10 +103,10 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 129285,
-      "forks": 7917,
+      "totalStars": 129387,
+      "forks": 7922,
       "starsToday": 400,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "zeroclaw-labs/zeroclaw",
@@ -103,10 +116,10 @@
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 33868,
-      "forks": 5105,
+      "totalStars": 33874,
+      "forks": 5108,
       "starsToday": 25,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "fabio-rovai/open-ontologies",
@@ -116,10 +129,10 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3467,
-      "forks": 392,
+      "totalStars": 3492,
+      "forks": 394,
       "starsToday": 125,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "henjicc/say-it",
@@ -129,10 +142,10 @@
       "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 551,
-      "forks": 34,
+      "totalStars": 570,
+      "forks": 35,
       "starsToday": 68,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "shadijhade/glint",
@@ -142,10 +155,10 @@
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 488,
+      "totalStars": 507,
       "forks": 37,
       "starsToday": 124,
-      "rank": 11
+      "rank": 12
     }
   ]
 }
