@@ -1,6 +1,6 @@
 {
   "fullName": "shadijhade/glint",
-  "fetchedAt": "2026-12-21T18:14:00.395Z",
+  "fetchedAt": "2026-12-22T18:14:40.920Z",
   "topics": [
     "desktop-app",
     "disk-usage",
@@ -25,7 +25,7 @@
   "homepage": "https://glint.rafd.tech/",
   "license": "MIT",
   "createdAt": "2025-11-22T12:16:04Z",
-  "pushedAt": "2026-12-21T17:14:20Z",
+  "pushedAt": "2026-12-22T17:37:18Z",
   "readmeExcerpt": "Folders open in milliseconds. System32's 5,097 items are on screen 12 ms after you press Enter, and a folder of 100,000 files in 47 ms (11 ms if the pointer rested on it first). Glint itself is up, with your folder in it, about a quarter of a second after you start it. Every folder shows its size. File Explorer keeps folder sizes in Properties. Glint puts them in the list as the folder opens (all of C:\\Windows in 0.4 ms from the index), and draws any folder as a map of what fills it, like WizTree. Any file on any drive, as you type. Turn on instant search and a small service reads each NTFS drive's Master File Table once, the way Everything does, then follows every change: every…\n\nWhere What…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/85060487?v=4",
   "descriptionZh": "适用于 Windows 的快速本机文件浏览器：以毫秒为单位的文件夹、每个文件夹的大小、任何驱动器上的即时搜索、文件夹的时间机器、像文件夹一样打开的存档、选项卡、双窗格和磁盘使用情况图。 GPUI 上的纯 Rust，带有 ripgrep、fd 和 pdu。"

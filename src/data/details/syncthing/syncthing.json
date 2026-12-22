@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-22T07:16:23Z",
   "readmeExcerpt": "Syncthing is a continuous file synchronization program. It synchronizes files between two or more computers. We strive to fulfill the goals below. The goals are listed in order of importance, the most important ones first. This is the summary version of the goal list - for more commentary, see the full [Goals document][13].\n\nSyncthing should be:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7628018?v=4",
-  "descriptionZh": null
+  "descriptionZh": "开源连续文件同步"
 }

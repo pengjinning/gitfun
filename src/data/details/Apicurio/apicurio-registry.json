@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-21T10:59:49Z",
   "readmeExcerpt": "An API/Schema registry - stores and retrieves APIs and Schemas.\n\nBuild the project and run the registry with the in-memory storage variant:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28107283?v=4",
-  "descriptionZh": null
+  "descriptionZh": "API/模式注册表 - 存储 API 和模式。"
 }

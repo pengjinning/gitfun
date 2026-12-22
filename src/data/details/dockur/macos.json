@@ -20,5 +20,5 @@
   "pushedAt": "2026-11-12T00:54:20Z",
   "readmeExcerpt": "MacOS inside a Docker container.\n\nRuns macOS inside a Docker container Automatic download and hands-free installation Near-native performance with KVM acceleration Customizable CPU, memory, and storage allocation Dynamic memory allocation with memory ballooning USB passthrough and host folder sharing Supports NAT, user-mode, macvlan, and macvtap networking",
   "avatarUrl": "https://avatars.githubusercontent.com/u/133648939?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Docker 容器内的 macOS。"
 }

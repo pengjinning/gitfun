@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-22T11:38:31Z",
   "readmeExcerpt": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.\n\nxtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/210473630?v=4",
-  "descriptionZh": null
+  "descriptionZh": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。"
 }

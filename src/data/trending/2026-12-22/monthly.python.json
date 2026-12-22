@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "monthly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 40291,
-      "forks": 3508,
+      "totalStars": 40349,
+      "forks": 3510,
       "starsToday": 25257,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 49572,
-      "forks": 11171,
+      "totalStars": 49597,
+      "forks": 11190,
       "starsToday": 7051,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 86645,
-      "forks": 7716,
+      "totalStars": 86719,
+      "forks": 7726,
       "starsToday": 15040,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 75281,
-      "forks": 6799,
+      "totalStars": 75332,
+      "forks": 6806,
       "starsToday": 13616,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 210743,
-      "forks": 24602,
+      "totalStars": 210843,
+      "forks": 24609,
       "starsToday": 12731,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 26124,
-      "forks": 2511,
+      "totalStars": 26134,
+      "forks": 2512,
       "starsToday": 2386,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 18482,
-      "forks": 1392,
+      "totalStars": 18501,
+      "forks": 1395,
       "starsToday": 9265,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30693,
-      "forks": 2208,
+      "totalStars": 30709,
+      "forks": 2210,
       "starsToday": 1900,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 77693,
-      "forks": 10000,
+      "totalStars": 77702,
+      "forks": 10002,
       "starsToday": 9911,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 84925,
-      "forks": 7959,
+      "totalStars": 84942,
+      "forks": 7963,
       "starsToday": 5220,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 1790,
+      "totalStars": 1791,
       "forks": 482,
       "starsToday": 618,
       "rank": 11
@@ -155,23 +155,10 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 40638,
-      "forks": 3832,
+      "totalStars": 40716,
+      "forks": 3841,
       "starsToday": 5378,
       "rank": 12
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 53986,
-      "forks": 7752,
-      "starsToday": 3445,
-      "rank": 13
     },
     {
       "fullName": "ethanplusai/sellbird",
@@ -181,10 +168,10 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12143,
-      "forks": 2410,
+      "totalStars": 12187,
+      "forks": 2421,
       "starsToday": 5297,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "NousResearch/hermes-agent",
@@ -194,10 +181,10 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 275362,
-      "forks": 62997,
+      "totalStars": 275441,
+      "forks": 63027,
       "starsToday": 11315,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "bradautomates/claude-video",
@@ -207,10 +194,10 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 24134,
-      "forks": 2686,
+      "totalStars": 24153,
+      "forks": 2688,
       "starsToday": 2714,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "blader/humanizer",
@@ -220,10 +207,10 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 83427,
-      "forks": 6657,
+      "totalStars": 83515,
+      "forks": 6662,
       "starsToday": 11626,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -233,10 +220,10 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 166720,
-      "forks": 17471,
+      "totalStars": 167048,
+      "forks": 17487,
       "starsToday": 14549,
-      "rank": 18
+      "rank": 17
     },
     {
       "fullName": "googlecolab/google-colab-cli",
@@ -246,10 +233,10 @@
       "description": "A CLI for interacting with Google Colab runtimes",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 4913,
+      "totalStars": 4923,
       "forks": 565,
       "starsToday": 2153,
-      "rank": 19
+      "rank": 18
     },
     {
       "fullName": "ayghri/i-have-adhd",
@@ -259,10 +246,10 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 67407,
-      "forks": 3978,
+      "totalStars": 67436,
+      "forks": 3979,
       "starsToday": 5693,
-      "rank": 20
+      "rank": 19
     }
   ]
 }

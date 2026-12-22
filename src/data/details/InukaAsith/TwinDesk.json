@@ -1,6 +1,6 @@
 {
   "fullName": "InukaAsith/TwinDesk",
-  "fetchedAt": "2026-12-21T12:17:17.437Z",
+  "fetchedAt": "2026-12-22T18:14:37.195Z",
   "topics": [
     "android",
     "apple-ecosystem",
@@ -23,12 +23,12 @@
     "synergy-alternative",
     "windows"
   ],
-  "openIssues": 90,
+  "openIssues": 61,
   "homepage": "https://twin-desk.vercel.app",
   "license": "GPL-3.0",
   "createdAt": "2026-10-14T01:19:02Z",
-  "pushedAt": "2026-12-20T04:55:59Z",
+  "pushedAt": "2026-12-21T23:18:54Z",
   "readmeExcerpt": "You probably own more than one computer. A work laptop and a gaming PC. A MacBook and the Windows machine you can't give up. A Linux box under the desk. And a phone that's never more than a metre away. Each one is great on its own. Together they're a mess: two keyboards, files emailed to yourself, a phone you keep picking up, the same tab opened three times.\n\nTwinDesk turns all of them into one desk.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/70461117?v=4",
-  "descriptionZh": "您所有的电脑和手机/iPhone，就像一张桌子一样工作。屏幕、应用程序、文件、剪贴板、通话、文本、通知、鼠标和键盘，在 Mac、Windows、Linux、Android、Web 和 ios/ipados 之间共享。免费且开源。无需帐户，无需云，也无需共享网络。"
+  "descriptionZh": "您所有的电脑和手机/iPhone，就像一张桌子一样工作。屏幕、应用程序、文件、剪贴板、通话、文本、通知、鼠标和键盘，在 Mac、Windows、Linux、Android、Web 和 ios/ipados 之间共享。免费且开源。无需帐户、无需云，也无需共享网络。"
 }

@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-11T11:43:49Z",
   "readmeExcerpt": "High-performance inference of OpenAI's Whisper automatic speech recognition (ASR) model:\n\nSupported platforms:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/134263123?v=4",
-  "descriptionZh": null
+  "descriptionZh": "OpenAI 的 Whisper 模型在 C/C++ 中的移植"
 }

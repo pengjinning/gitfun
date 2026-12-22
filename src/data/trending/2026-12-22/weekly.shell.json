@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 355085,
-      "forks": 30060,
+      "totalStars": 355316,
+      "forks": 30088,
       "starsToday": 7815,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3720,
+      "totalStars": 3742,
       "forks": 371,
       "starsToday": 234,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13094,
+      "totalStars": 13096,
       "forks": 432,
       "starsToday": 1385,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30406,
-      "forks": 2999,
+      "totalStars": 30407,
+      "forks": 3002,
       "starsToday": 96,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27459,
+      "totalStars": 27465,
       "forks": 3153,
       "starsToday": 214,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3538,
+      "totalStars": 3539,
       "forks": 672,
       "starsToday": 81,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177271,
-      "forks": 29001,
+      "totalStars": 177332,
+      "forks": 29008,
       "starsToday": 1823,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7536,
+      "totalStars": 7538,
       "forks": 291,
       "starsToday": 75,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 2612,
-      "forks": 1454,
+      "forks": 1455,
       "starsToday": 68,
       "rank": 9
     },
@@ -142,7 +142,7 @@
       "description": "Claude Code skill to support Android app's reverse engineering",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8962,
+      "totalStars": 8970,
       "forks": 1025,
       "starsToday": 72,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96527,
-      "forks": 10716,
+      "totalStars": 96533,
+      "forks": 10720,
       "starsToday": 193,
       "rank": 12
     }

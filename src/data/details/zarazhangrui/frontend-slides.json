@@ -20,5 +20,5 @@
   "pushedAt": "2026-06-23T20:08:19Z",
   "readmeExcerpt": "A coding-agent skill for creating stunning HTML presentations — from scratch or by converting PowerPoint files. It is packaged as a Claude Code plugin, and the core SKILL.md can also be read by other coding agents with filesystem and shell access.\n\n📺 Watch the Walkthrough & Tutorial",
   "avatarUrl": "https://avatars.githubusercontent.com/u/153693696?v=4",
-  "descriptionZh": null
+  "descriptionZh": "使用编码代理的前端技能在网络上创建漂亮的幻灯片"
 }

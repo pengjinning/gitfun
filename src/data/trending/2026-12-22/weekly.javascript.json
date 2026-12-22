@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12721,
-      "forks": 1487,
+      "totalStars": 12762,
+      "forks": 1493,
       "starsToday": 3891,
       "rank": 1
+    },
+    {
+      "fullName": "kingcharleslzy-ai/dsh-purge",
+      "owner": "kingcharleslzy-ai",
+      "name": "dsh-purge",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 21079,
+      "forks": 6271,
+      "starsToday": 2549,
+      "rank": 2
     },
     {
       "fullName": "mksglu/context-mode",
@@ -25,10 +38,10 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 43831,
+      "totalStars": 43893,
       "forks": 2887,
       "starsToday": 3543,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "juliangarnier/anime",
@@ -38,10 +51,10 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 76293,
-      "forks": 5216,
+      "totalStars": 76304,
+      "forks": 5215,
       "starsToday": 464,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "HiveForensics-AI/knolo-core",
@@ -51,10 +64,10 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1319,
-      "forks": 372,
+      "totalStars": 1342,
+      "forks": 376,
       "starsToday": 970,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "maboloshi/github-chinese",
@@ -64,10 +77,10 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 41942,
-      "forks": 2284,
+      "totalStars": 41977,
+      "forks": 2286,
       "starsToday": 1114,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "InukaAsith/TwinDesk",
@@ -77,10 +90,10 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7502,
-      "forks": 642,
+      "totalStars": 7528,
+      "forks": 644,
       "starsToday": 998,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "Javis603/token-monitor",
@@ -90,10 +103,10 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4881,
-      "forks": 463,
+      "totalStars": 4890,
+      "forks": 466,
       "starsToday": 499,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "citrolabs/ego-lite",
@@ -103,10 +116,10 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 29260,
-      "forks": 1661,
+      "totalStars": 29298,
+      "forks": 1662,
       "starsToday": 1286,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "nodejs/node",
@@ -116,10 +129,10 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122667,
-      "forks": 37586,
+      "totalStars": 122677,
+      "forks": 37590,
       "starsToday": 260,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "mrdoob/three.js",
@@ -129,10 +142,10 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122050,
-      "forks": 37431,
+      "totalStars": 122094,
+      "forks": 37435,
       "starsToday": 836,
-      "rank": 10
+      "rank": 11
     }
   ]
 }

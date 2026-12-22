@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-22T11:13:23Z",
   "readmeExcerpt": "Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms.\n\n📖 Get Started 🤝 Contributing 📜 License 🛡 Security Policy 📄 Documentation",
   "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4",
-  "descriptionZh": null
+  "descriptionZh": "LiteRT，TensorFlow Lite 的后继者。是 Google 的设备端框架，用于通过高效的转换、运行时和优化在边缘平台上部署高性能 ML 和 GenAI"
 }

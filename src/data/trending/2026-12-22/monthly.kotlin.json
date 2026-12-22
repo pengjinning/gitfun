@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9919,
-      "forks": 355,
+      "totalStars": 10000,
+      "forks": 356,
       "starsToday": 7613,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1590,
+      "totalStars": 1598,
       "forks": 140,
       "starsToday": 1225,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3786,
+      "totalStars": 3789,
       "forks": 367,
       "starsToday": 1220,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37511,
-      "forks": 4111,
+      "totalStars": 37527,
+      "forks": 4113,
       "starsToday": 3351,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1287,
-      "forks": 137,
+      "totalStars": 1301,
+      "forks": 139,
       "starsToday": 704,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2887,
+      "totalStars": 2891,
       "forks": 413,
       "starsToday": 1412,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4973,
+      "totalStars": 4979,
       "forks": 186,
       "starsToday": 677,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12502,
+      "totalStars": 12505,
       "forks": 469,
       "starsToday": 479,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22429,
-      "forks": 5722,
+      "totalStars": 22448,
+      "forks": 5725,
       "starsToday": 1621,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15052,
+      "totalStars": 15068,
       "forks": 912,
       "starsToday": 1428,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5249,
+      "totalStars": 5256,
       "forks": 437,
       "starsToday": 527,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4144,
+      "totalStars": 4162,
       "forks": 160,
       "starsToday": 1991,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4168,
+      "totalStars": 4167,
       "forks": 163,
       "starsToday": 3356,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2244,
+      "totalStars": 2248,
       "forks": 127,
       "starsToday": 411,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11879,
+      "totalStars": 11891,
       "forks": 343,
       "starsToday": 1207,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53830,
-      "forks": 6526,
+      "totalStars": 53833,
+      "forks": 6532,
       "starsToday": 387,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11704,
+      "totalStars": 11708,
       "forks": 1310,
       "starsToday": 355,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1949,
+      "totalStars": 1954,
       "forks": 102,
       "starsToday": 1184,
       "rank": 18

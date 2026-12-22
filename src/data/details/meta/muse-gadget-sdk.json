@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-20T21:26:04Z",
   "readmeExcerpt": "Muse gadgets are open source devices you build yourself. Program an off-the-shelf ESP32 board or set up a Raspberry Pi with our device SDKs, then connect Muse to your displays, buttons, sensors, actuators, and whatever else you've got lying on your workbench.\n\nWe open sourced the SDKs and firmware here. It's built by hackers, for hackers, just for fun. Side effects of tinkering may include bricked boards, voided warranties, brownouts, or bankruptcies. Proceed at your own risk!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69631?v=4",
-  "descriptionZh": null
+  "descriptionZh": "用于构建 Muse 小工具的开源 SDK"
 }

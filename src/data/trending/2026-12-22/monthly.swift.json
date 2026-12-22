@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70757,
-      "forks": 10974,
+      "totalStars": 70763,
+      "forks": 10976,
       "starsToday": 245,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121494,
-      "forks": 11642,
+      "totalStars": 121507,
+      "forks": 11652,
       "starsToday": 2650,
       "rank": 2
     },
@@ -38,10 +38,23 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15293,
+      "totalStars": 15300,
       "forks": 793,
       "starsToday": 1068,
       "rank": 3
+    },
+    {
+      "fullName": "FrizzleM/SideInstaller",
+      "owner": "FrizzleM",
+      "name": "SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3108,
+      "forks": 246,
+      "starsToday": 1598,
+      "rank": 4
     },
     {
       "fullName": "TelegramMessenger/telegram-macos",
@@ -51,10 +64,10 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 242,
-      "forks": 185,
+      "totalStars": 250,
+      "forks": 235,
       "starsToday": 125,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "LiveContainer/LiveContainer",
@@ -64,10 +77,10 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15769,
+      "totalStars": 15778,
       "forks": 1489,
       "starsToday": 1332,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "exelban/stats",
@@ -77,10 +90,10 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44179,
-      "forks": 1716,
+      "totalStars": 44180,
+      "forks": 1718,
       "starsToday": 703,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "TelegramMessenger/Telegram-iOS",
@@ -90,10 +103,10 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9676,
-      "forks": 3600,
+      "totalStars": 9677,
+      "forks": 3602,
       "starsToday": 236,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "driceroland/Search",
@@ -103,10 +116,10 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4869,
-      "forks": 617,
+      "totalStars": 4873,
+      "forks": 619,
       "starsToday": 1206,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "iina/iina",
@@ -116,10 +129,10 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47635,
+      "totalStars": 47640,
       "forks": 3049,
       "starsToday": 486,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "rxhanson/Rectangle",
@@ -129,10 +142,10 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30544,
+      "totalStars": 30549,
       "forks": 1077,
       "starsToday": 274,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "osaurus-ai/osaurus",
@@ -142,10 +155,10 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8333,
-      "forks": 509,
+      "totalStars": 8332,
+      "forks": 510,
       "starsToday": 178,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "xtool-org/xtool",
@@ -155,10 +168,10 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19298,
-      "forks": 1362,
+      "totalStars": 19377,
+      "forks": 1368,
       "starsToday": 3502,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "kaishi00/hermes-conduit",
@@ -168,10 +181,10 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 921,
+      "totalStars": 922,
       "forks": 144,
       "starsToday": 262,
-      "rank": 13
+      "rank": 14
     }
   ]
 }

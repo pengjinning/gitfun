@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11909,
-      "forks": 1279,
+      "totalStars": 12035,
+      "forks": 1290,
       "starsToday": 830,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9308,
-      "forks": 1575,
+      "totalStars": 9365,
+      "forks": 1593,
       "starsToday": 2086,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13411,
-      "forks": 1175,
+      "totalStars": 13419,
+      "forks": 1177,
       "starsToday": 268,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 255,
-      "forks": 161,
+      "totalStars": 260,
+      "forks": 162,
       "starsToday": 69,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4958,
+      "totalStars": 4960,
       "forks": 662,
       "starsToday": 155,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5464,
-      "forks": 489,
+      "totalStars": 5468,
+      "forks": 491,
       "starsToday": 172,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4383,
-      "forks": 668,
+      "totalStars": 4400,
+      "forks": 671,
       "starsToday": 382,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51691,
-      "forks": 9514,
+      "totalStars": 51703,
+      "forks": 9515,
       "starsToday": 169,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Visual Pinball - An open source pinball table editor and simulator.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1193,
+      "totalStars": 1194,
       "forks": 215,
       "starsToday": 53,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 8872,
+      "totalStars": 8874,
       "forks": 1961,
       "starsToday": 159,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3767,
+      "totalStars": 3769,
       "forks": 545,
       "starsToday": 71,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Geometry library for topological robustness",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2524,
+      "totalStars": 2527,
       "forks": 317,
       "starsToday": 36,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Open source IFC library and geometry engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3097,
+      "totalStars": 3098,
       "forks": 1057,
       "starsToday": 30,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 24149,
-      "forks": 788,
+      "totalStars": 24162,
+      "forks": 787,
       "starsToday": 349,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 78036,
+      "totalStars": 78043,
       "forks": 10975,
       "starsToday": 128,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1276,
-      "forks": 89,
+      "totalStars": 1279,
+      "forks": 91,
       "starsToday": 72,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17896,
+      "totalStars": 17899,
       "forks": 3281,
       "starsToday": 126,
       "rank": 17

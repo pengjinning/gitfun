@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1145,
-      "forks": 155,
+      "totalStars": 1151,
+      "forks": 156,
       "starsToday": 52,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5862,
-      "forks": 5200,
+      "totalStars": 5869,
+      "forks": 5204,
       "starsToday": 82,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34548,
-      "forks": 15785,
+      "totalStars": 34553,
+      "forks": 15787,
       "starsToday": 8,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 103707,
-      "forks": 11921,
+      "totalStars": 103741,
+      "forks": 11925,
       "starsToday": 102,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 79648,
-      "forks": 26160,
+      "totalStars": 79656,
+      "forks": 26161,
       "starsToday": 32,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 764,
+      "totalStars": 767,
       "forks": 79,
-      "starsToday": 30,
+      "starsToday": 32,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12366,
-      "forks": 2736,
+      "totalStars": 12368,
+      "forks": 2737,
       "starsToday": 8,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1292,
+      "totalStars": 1295,
       "forks": 101,
       "starsToday": 9,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1828,
-      "forks": 478,
+      "totalStars": 1830,
+      "forks": 479,
       "starsToday": 3,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5604,
+      "totalStars": 5606,
       "forks": 787,
       "starsToday": 13,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38523,
-      "forks": 9398,
+      "totalStars": 38533,
+      "forks": 9401,
       "starsToday": 39,
       "rank": 11
     },
@@ -155,9 +155,9 @@
       "description": "IntelliJ IDEA plugin Fast Request",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 598,
-      "forks": 220,
-      "starsToday": 18,
+      "totalStars": 603,
+      "forks": 226,
+      "starsToday": 32,
       "rank": 12
     },
     {
@@ -168,9 +168,9 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30749,
+      "totalStars": 30750,
       "forks": 2933,
-      "starsToday": 50,
+      "starsToday": 14,
       "rank": 13
     },
     {
@@ -181,7 +181,7 @@
       "description": "Open source real-time translation app for Android that runs locally",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10835,
+      "totalStars": 10837,
       "forks": 986,
       "starsToday": 5,
       "rank": 14
@@ -207,7 +207,7 @@
       "description": "A rewrite of Tachiyomi for the Desktop",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8230,
+      "totalStars": 8234,
       "forks": 530,
       "starsToday": 7,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6713,
-      "forks": 1749,
+      "totalStars": 6716,
+      "forks": 1750,
       "starsToday": 5,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44037,
-      "forks": 9026,
+      "totalStars": 44048,
+      "forks": 9028,
       "starsToday": 12,
       "rank": 18
     }

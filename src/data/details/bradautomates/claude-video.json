@@ -9,5 +9,5 @@
   "pushedAt": "2026-09-25T01:25:54Z",
   "readmeExcerpt": "Give an agent video evidence: a URL or local file becomes timestamped frames and a transcript. Install it in Claude Code (the desktop app, VS Code, or a terminal), or use it with Codex and other Agent Skills hosts. Native captions come first; optional local WhisperX or Groq/OpenAI transcription handles videos without captions.\n\nUsing Claude? Run Watch in Claude Code. Install it through Claude Desktop and use a Code session, or add it with the plugin commands in VS Code or a terminal. Watch does not work in Claude Chat or Cowork; see why.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/186665980?v=4",
-  "descriptionZh": null
+  "descriptionZh": "让克劳德能够观看任何视频。 /watch 下载、提取帧、转录，然后将其全部交给 Claude。"
 }

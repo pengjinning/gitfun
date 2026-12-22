@@ -1,6 +1,6 @@
 {
   "fullName": "compose-miuix-ui/miuix",
-  "fetchedAt": "2026-12-21T18:14:06.200Z",
+  "fetchedAt": "2026-12-22T18:14:50.504Z",
   "topics": [
     "compose-multiplatform",
     "compose-multiplatform-library",
@@ -11,7 +11,7 @@
   "homepage": "http://compose-miuix-ui.github.io/miuix/",
   "license": "Apache-2.0",
   "createdAt": "2024-08-06T09:36:19Z",
-  "pushedAt": "2026-12-21T14:10:57Z",
+  "pushedAt": "2026-12-22T13:58:10Z",
   "readmeExcerpt": "A UI library for Compose Multiplatform.\n\nThis library is experimental. APIs may change without notice.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/178124506?v=4",
   "descriptionZh": "用于 Compose Multiplatform 的 UI 库"

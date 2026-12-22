@@ -1,6 +1,6 @@
 {
   "fullName": "veracrypt/VeraCrypt",
-  "fetchedAt": "2026-12-21T12:17:41.516Z",
+  "fetchedAt": "2026-12-22T18:14:46.883Z",
   "topics": [
     "encryption",
     "encryption-algorithms",
@@ -9,7 +9,7 @@
     "veracrypt",
     "veracrypt-source"
   ],
-  "openIssues": 545,
+  "openIssues": 548,
   "homepage": "https://veracrypt.jp",
   "license": null,
   "createdAt": "2014-11-08T22:12:36Z",

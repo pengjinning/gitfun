@@ -19,5 +19,5 @@
   "pushedAt": "2026-12-22T09:30:30Z",
   "readmeExcerpt": "Hono - means flame🔥 in Japanese - is a small, simple, and ultrafast web framework built on Web Standards. It works on any JavaScript runtime: Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, AWS Lambda, Lambda@Edge, and Node.js.\n\nFast, but not only fast.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/98495527?v=4",
-  "descriptionZh": null
+  "descriptionZh": "基于 Web 标准构建的 Web 框架"
 }

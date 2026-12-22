@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "weekly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41279,
-      "forks": 1110,
+      "totalStars": 41288,
+      "forks": 1114,
       "starsToday": 1086,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5231,
-      "forks": 483,
+      "totalStars": 5252,
+      "forks": 485,
       "starsToday": 973,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5319,
-      "forks": 1302,
+      "totalStars": 5321,
+      "forks": 1303,
       "starsToday": 116,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Information gathering framework for phone numbers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 19068,
-      "forks": 6653,
+      "totalStars": 19074,
+      "forks": 6654,
       "starsToday": 183,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191036,
-      "forks": 19802,
+      "totalStars": 191069,
+      "forks": 19820,
       "starsToday": 950,
       "rank": 5
     },
@@ -74,11 +74,11 @@
       "owner": "HuskerMinion",
       "name": "techo5",
       "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1878,
-      "forks": 231,
+      "totalStars": 1892,
+      "forks": 232,
       "starsToday": 454,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3650,
-      "forks": 281,
+      "totalStars": 3656,
+      "forks": 282,
       "starsToday": 306,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51074,
-      "forks": 4726,
+      "totalStars": 51082,
+      "forks": 4728,
       "starsToday": 196,
       "rank": 8
     },
@@ -117,7 +117,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 4894,
-      "forks": 495,
+      "forks": 496,
       "starsToday": 66,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1459,
+      "totalStars": 1464,
       "forks": 181,
       "starsToday": 160,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2797,
-      "forks": 381,
+      "totalStars": 2801,
+      "forks": 382,
       "starsToday": 182,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2190,
-      "forks": 527,
+      "totalStars": 2205,
+      "forks": 528,
       "starsToday": 276,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3793,
-      "forks": 750,
+      "totalStars": 3800,
+      "forks": 754,
       "starsToday": 243,
       "rank": 13
     },
@@ -182,7 +182,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 12628,
-      "forks": 4600,
+      "forks": 4601,
       "starsToday": 120,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11130,
+      "totalStars": 11146,
       "forks": 387,
       "starsToday": 183,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 46930,
-      "forks": 4379,
+      "totalStars": 46931,
+      "forks": 4381,
       "starsToday": 66,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66114,
+      "totalStars": 66120,
       "forks": 6406,
       "starsToday": 141,
       "rank": 17
@@ -233,10 +233,23 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6853,
-      "forks": 1264,
+      "totalStars": 6856,
+      "forks": 1265,
       "starsToday": 142,
       "rank": 18
+    },
+    {
+      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+      "owner": "Christ9038",
+      "name": "Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 2916,
+      "forks": 743,
+      "starsToday": 229,
+      "rank": 19
     },
     {
       "fullName": "external-secrets/external-secrets",
@@ -247,9 +260,9 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 7016,
-      "forks": 1529,
+      "forks": 1530,
       "starsToday": 17,
-      "rank": 19
+      "rank": 20
     },
     {
       "fullName": "abhinavxd/libredesk",
@@ -259,10 +272,10 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5691,
-      "forks": 530,
+      "totalStars": 5697,
+      "forks": 532,
       "starsToday": 1010,
-      "rank": 20
+      "rank": 21
     }
   ]
 }

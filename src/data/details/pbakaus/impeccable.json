@@ -1,6 +1,6 @@
 {
   "fullName": "pbakaus/impeccable",
-  "fetchedAt": "2026-12-21T12:17:24.087Z",
+  "fetchedAt": "2026-12-22T18:14:39.671Z",
   "topics": [
     "agent-skills",
     "ai",
@@ -8,11 +8,11 @@
     "design",
     "slop"
   ],
-  "openIssues": 83,
+  "openIssues": 75,
   "homepage": "https://impeccable.style",
   "license": "Apache-2.0",
   "createdAt": "2025-11-16T01:52:04Z",
-  "pushedAt": "2026-12-21T12:15:17Z",
+  "pushedAt": "2026-12-22T16:48:22Z",
   "readmeExcerpt": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit.\n\nFrom your project root:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
   "descriptionZh": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。"

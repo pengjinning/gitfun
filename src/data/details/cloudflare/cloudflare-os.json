@@ -1,12 +1,12 @@
 {
   "fullName": "cloudflare/cloudflare-os",
-  "fetchedAt": "2026-12-21T18:14:08.367Z",
+  "fetchedAt": "2026-12-22T18:14:52.788Z",
   "topics": [],
   "openIssues": 276,
   "homepage": "https://os.cloudflare.app",
   "license": "Apache-2.0",
   "createdAt": "2026-04-15T22:22:53Z",
-  "pushedAt": "2026-12-21T18:03:03Z",
+  "pushedAt": "2026-12-22T17:57:55Z",
   "readmeExcerpt": "Cloudflare OS is an \"operating system\" for AI productivity originally developed for use inside Cloudflare. A large portion of Cloudflare's workforce -- from engineering to sales and everything in between -- uses Cloudflare OS every day to help them do their jobs.\n\nThis is not a traditional computer operating system. We use the term \"operating system\" in two senses:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4",
   "descriptionZh": "基于 Cloudflare Workers 构建的代理工作区，用于根据公司的环境和系统创建文档、构建应用程序以及运行代理。"

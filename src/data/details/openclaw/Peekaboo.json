@@ -15,5 +15,5 @@
   "pushedAt": "2026-12-22T12:05:10Z",
   "readmeExcerpt": "Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use it directly, let its agent plan multi-step work, or expose the same toolset to MCP clients.\n\nThe released CLI and app require macOS 15 or later.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Peekaboo 是一款 macOS CLI 和可选的 MCP 服务器，使 AI 代理能够捕获应用程序或整个系统的屏幕截图，并通过本地或远程 AI 模型提供可选的视觉问答。"
 }

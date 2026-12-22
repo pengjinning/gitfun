@@ -29,5 +29,5 @@
   "pushedAt": "2026-12-22T12:10:22Z",
   "readmeExcerpt": "https://benchmark.clickhouse.com/\n\nDiscussion on Hackernews: https://news.ycombinator.com/item?id=32084571",
   "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4",
-  "descriptionZh": null
+  "descriptionZh": "ClickBench：分析数据库的基准"
 }

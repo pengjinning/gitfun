@@ -1,6 +1,6 @@
 {
   "fullName": "can1357/oh-my-pi",
-  "fetchedAt": "2026-12-21T12:17:16.409Z",
+  "fetchedAt": "2026-12-22T18:14:36.481Z",
   "topics": [
     "ai-agent",
     "ai-coding-agent",
@@ -18,11 +18,11 @@
     "tui",
     "typescript"
   ],
-  "openIssues": 2151,
+  "openIssues": 2120,
   "homepage": "https://omp.sh",
   "license": "MIT",
   "createdAt": "2025-12-31T14:01:28Z",
-  "pushedAt": "2026-12-21T12:13:19Z",
+  "pushedAt": "2026-12-22T18:12:46Z",
   "readmeExcerpt": "The most capable agent surface that ships. Continuously tuned by real-world use — complete out of the box, open all the way down.\n\n60+ providers · 31 built-in tools · 14 lsp ops · 28 dap ops · 80k lines of Rust core.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11807264?v=4",
   "descriptionZh": "⌥ 连接 IDE 的编码代理。由 Stencil Labs 构建。"

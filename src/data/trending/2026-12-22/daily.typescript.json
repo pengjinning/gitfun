@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:14:37.175Z",
+  "fetchedAt": "2026-12-22T18:13:17.205Z",
   "period": "daily",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 4594,
-      "forks": 716,
+      "totalStars": 4766,
+      "forks": 744,
       "starsToday": 1088,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 128297,
-      "forks": 16691,
+      "totalStars": 128437,
+      "forks": 16701,
       "starsToday": 310,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 84653,
-      "forks": 9464,
+      "totalStars": 84719,
+      "forks": 9471,
       "starsToday": 32,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 9828,
-      "forks": 614,
+      "totalStars": 10186,
+      "forks": 629,
       "starsToday": 1932,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 24172,
-      "forks": 2363,
+      "totalStars": 24314,
+      "forks": 2368,
       "starsToday": 1503,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 123541,
-      "forks": 8034,
+      "totalStars": 123581,
+      "forks": 8041,
       "starsToday": 213,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 4592,
-      "forks": 2443,
+      "totalStars": 4601,
+      "forks": 2450,
       "starsToday": 50,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 12373,
-      "forks": 2209,
+      "totalStars": 12402,
+      "forks": 2217,
       "starsToday": 102,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Sentence to Complete Drama: Fully Automated from Script to Final Video\"",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 18596,
-      "forks": 3463,
+      "totalStars": 18605,
+      "forks": 3464,
       "starsToday": 28,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 44633,
-      "forks": 4041,
+      "totalStars": 44687,
+      "forks": 4044,
       "starsToday": 117,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 16341,
-      "forks": 1616,
+      "totalStars": 16383,
+      "forks": 1626,
       "starsToday": 227,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 64636,
-      "forks": 25010,
+      "totalStars": 64657,
+      "forks": 25012,
       "starsToday": 53,
       "rank": 12
     },
@@ -168,9 +168,9 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 26666,
-      "forks": 3339,
-      "starsToday": 181,
+      "totalStars": 26699,
+      "forks": 3340,
+      "starsToday": 97,
       "rank": 13
     },
     {
@@ -181,8 +181,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 48651,
-      "forks": 7443,
+      "totalStars": 48709,
+      "forks": 7453,
       "starsToday": 302,
       "rank": 14
     },
@@ -194,9 +194,9 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 160096,
-      "forks": 24837,
-      "starsToday": 175,
+      "totalStars": 160115,
+      "forks": 24842,
+      "starsToday": 136,
       "rank": 15
     },
     {
@@ -207,8 +207,8 @@
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27613,
-      "forks": 2084,
+      "totalStars": 27624,
+      "forks": 2086,
       "starsToday": 53,
       "rank": 16
     },
@@ -220,9 +220,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 23732,
-      "forks": 2008,
-      "starsToday": 450,
+      "totalStars": 23755,
+      "forks": 2011,
+      "starsToday": 106,
       "rank": 17
     },
     {
@@ -233,8 +233,8 @@
       "description": "Design real interfaces with your own AI agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 772,
-      "forks": 92,
+      "totalStars": 781,
+      "forks": 94,
       "starsToday": 81,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 80826,
-      "forks": 5393,
+      "totalStars": 80844,
+      "forks": 5396,
       "starsToday": 200,
       "rank": 19
     },
@@ -259,9 +259,9 @@
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 41760,
-      "forks": 4995,
-      "starsToday": 123,
+      "totalStars": 41793,
+      "forks": 5004,
+      "starsToday": 136,
       "rank": 20
     },
     {
@@ -272,8 +272,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 203879,
-      "forks": 13228,
+      "totalStars": 204541,
+      "forks": 13272,
       "starsToday": 2978,
       "rank": 21
     }

@@ -29,5 +29,5 @@
   "pushedAt": "2026-12-22T12:15:04Z",
   "readmeExcerpt": "Inference Optimization: Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small language models, and many other common tasks. Flexible Model Support: Use models trained with popular frameworks such as PyTorch, TensorFlow, ONNX, Keras, PaddlePaddle, and JAX/Flax. Directly integrate models built with transformers and diffusers from the Hugging Face Hub using Optimum Intel. Convert and deploy models without original frameworks. Broad Platform Compatibility: Reduce resource demands and efficiently deploy on a range of platforms from edge to cloud. OpenVINO™ supports inference on CPU (x86, ARM), GPU (Intel…\n\nC…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/55443902?v=4",
-  "descriptionZh": null
+  "descriptionZh": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包"
 }

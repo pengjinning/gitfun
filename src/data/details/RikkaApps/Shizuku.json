@@ -9,5 +9,5 @@
   "pushedAt": "2025-06-18T04:21:02Z",
   "readmeExcerpt": "When developing apps that requires root, the most common method is to run some commands in the su shell. For example, there is an app that uses the pm enable/disable command to enable/disable components.\n\nThis method has very big disadvantages:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4",
-  "descriptionZh": null
+  "descriptionZh": "通过以 app_process 启动的 Java 进程，直接使用普通应用程序中具有 adb/root 权限的系统 API。"
 }

@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-15T14:34:38Z",
   "readmeExcerpt": "A Claude Code skill that decompiles Android APK/XAPK/APKS/APKM/JAR/AAR files, extracts HTTP APIs, audits privacy by detecting tracker/analytics and advertising SDKs, and neutralizes SDK telemetry at the smali bytecode level for enterprise deployment — so you can document endpoints, understand data collection, assess ad monetization, and produce sanitized APKs without the original source code.\n\nFirst-class Kotlin support: modern Android apps are Kotlin/KMP, heavily obfuscated with R8. This skill recovers the original Kotlin class names from metadata R8 cannot strip, and extracts APIs from Ktor, Apollo (GraphQL) and Koin — not just the classic Retrofit/OkHttp stack. See Kotlin name recovery…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3911167?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Claude Code技能支持Android应用程序的逆向工程"
 }

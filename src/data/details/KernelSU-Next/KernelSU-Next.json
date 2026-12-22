@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-18T17:23:48Z",
   "readmeExcerpt": "English 简体中文 繁體中文 Türkçe Português (Brasil) 한국어 Français Bahasa Indonesia Русский Українська ภาษาไทย Tiếng Việt Italiano Polski Български 日本語 Español\n\nKernel-based su and root access management. Module system based on metamodules: Pluggable infrastructure for systemless modifications. Built-in SUSFS LKM driver loading for GKI 2.0 devices. Risk detection that blocks suspicious modules from installation. Backup and restore support for modules and app profiles. App Profile: Lock up the root power in a cage.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/196533758?v=4",
-  "descriptionZh": null
+  "descriptionZh": "适用于 Android 的基于内核的高级 root 解决方案"
 }

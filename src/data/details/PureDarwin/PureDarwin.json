@@ -13,5 +13,5 @@
   "pushedAt": "2026-12-22T11:17:10Z",
   "readmeExcerpt": "Darwin is the Open Source operating system from Apple that forms the basis for Mac OS X and PureDarwin. PureDarwin is a community project that aims to make Darwin more usable (some people think of it as the informal successor to OpenDarwin).\n\nPureDarwin builds Darwin from Apple's open source releases and fills the gaps with its own code: drivers, frameworks, a desktop and a Nix build that produces bootable images.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10107359?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Darwin 是 macOS 的开源核心，而 PureDarwin 是一个社区项目，旨在将 Darwin 扩展为一个完整、可用的操作系统。"
 }
