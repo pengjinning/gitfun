@@ -26,5 +26,5 @@
   "pushedAt": "2026-12-23T04:29:52Z",
   "readmeExcerpt": "A self-contained Claude skill bundle for bug hunting and external red-team work · 88 skills · 17 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).\n\nBuilt by Sachin Sharma — Bug Hunting & GenAI Security Research.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/49252733?v=4",
-  "descriptionZh": null
+  "descriptionZh": "用于错误搜寻和外部红队工作的 Claude Code 技能包 - 88 项技能、17 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
 }

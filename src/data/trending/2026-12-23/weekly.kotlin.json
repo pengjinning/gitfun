@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10210,
-      "forks": 362,
+      "totalStars": 10307,
+      "forks": 366,
       "starsToday": 2167,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4679,
-      "forks": 446,
+      "totalStars": 4725,
+      "forks": 449,
       "starsToday": 876,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37598,
-      "forks": 4130,
+      "totalStars": 37627,
+      "forks": 4135,
       "starsToday": 814,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1615,
-      "forks": 140,
+      "totalStars": 1623,
+      "forks": 141,
       "starsToday": 396,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 334,
+      "totalStars": 339,
       "forks": 32,
       "starsToday": 106,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "💊 Application to use ReVanced on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 30531,
+      "totalStars": 30530,
       "forks": 1207,
       "starsToday": 117,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1321,
-      "forks": 141,
+      "totalStars": 1331,
+      "forks": 147,
       "starsToday": 444,
       "rank": 7
     },
@@ -103,23 +103,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15093,
-      "forks": 916,
+      "totalStars": 15101,
+      "forks": 917,
       "starsToday": 340,
       "rank": 8
-    },
-    {
-      "fullName": "fw867/hypercar",
-      "owner": "fw867",
-      "name": "hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 496,
-      "forks": 72,
-      "starsToday": 153,
-      "rank": 9
     },
     {
       "fullName": "tiann/KernelSU",
@@ -129,10 +116,10 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22484,
-      "forks": 5742,
+      "totalStars": 22499,
+      "forks": 5747,
       "starsToday": 415,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "recloudstream/cloudstream",
@@ -142,10 +129,10 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11717,
-      "forks": 1315,
+      "totalStars": 11716,
+      "forks": 1316,
       "starsToday": 88,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "open-telemetry/opentelemetry-kotlin",
@@ -158,7 +145,7 @@
       "totalStars": 169,
       "forks": 143,
       "starsToday": 8,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "d4rken-org/sdmaid-se",
@@ -168,10 +155,10 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8782,
-      "forks": 871,
+      "totalStars": 8785,
+      "forks": 870,
       "starsToday": 180,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "breezy-weather/breezy-weather",
@@ -181,10 +168,10 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12518,
-      "forks": 470,
+      "totalStars": 12519,
+      "forks": 472,
       "starsToday": 159,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "shiaho777/web-to-app",
@@ -194,10 +181,10 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7652,
-      "forks": 1192,
+      "totalStars": 7655,
+      "forks": 1193,
       "starsToday": 122,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -207,10 +194,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2262,
+      "totalStars": 2266,
       "forks": 127,
       "starsToday": 128,
-      "rank": 16
+      "rank": 15
     }
   ]
 }

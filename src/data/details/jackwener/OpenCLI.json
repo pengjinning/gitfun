@@ -26,5 +26,5 @@
   "pushedAt": "2026-12-23T12:17:29Z",
   "readmeExcerpt": "Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n\nOpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: npm install -g @jackwener/opencli · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/30525741?v=4",
-  "descriptionZh": null
+  "descriptionZh": "让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 170 多个内置站点适配器 + 通用浏览器原语。"
 }

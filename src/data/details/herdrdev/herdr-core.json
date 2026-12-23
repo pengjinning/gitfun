@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-23T00:40:33Z",
   "readmeExcerpt": "hc runs programs and coding agents in terminals that stay alive after you leave. Agents can start other agents, send them work, and hear back; you can attach to any terminal and take over.\n\nCore draws nothing. Use it from your shell, an agent, or your own app.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/309108654?v=4",
-  "descriptionZh": null
+  "descriptionZh": "herdr-core：编码代理终端"
 }

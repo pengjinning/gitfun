@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121552,
-      "forks": 11683,
+      "totalStars": 121576,
+      "forks": 11704,
       "starsToday": 2635,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15317,
+      "totalStars": 15316,
       "forks": 797,
       "starsToday": 1082,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3135,
+      "totalStars": 3147,
       "forks": 248,
       "starsToday": 1595,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 266,
-      "forks": 313,
+      "totalStars": 268,
+      "forks": 333,
       "starsToday": 127,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15809,
-      "forks": 1489,
+      "totalStars": 15827,
+      "forks": 1494,
       "starsToday": 1340,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44193,
+      "totalStars": 44196,
       "forks": 1720,
       "starsToday": 706,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9680,
-      "forks": 3607,
+      "totalStars": 9682,
+      "forks": 3609,
       "starsToday": 236,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4889,
-      "forks": 625,
+      "totalStars": 4892,
+      "forks": 629,
       "starsToday": 1153,
       "rank": 9
     },
@@ -129,10 +129,23 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47655,
-      "forks": 3051,
+      "totalStars": 47658,
+      "forks": 3050,
       "starsToday": 484,
       "rank": 10
+    },
+    {
+      "fullName": "momenbasel/PureMac",
+      "owner": "momenbasel",
+      "name": "PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 8759,
+      "forks": 503,
+      "starsToday": 867,
+      "rank": 11
     },
     {
       "fullName": "rxhanson/Rectangle",
@@ -145,7 +158,7 @@
       "totalStars": 30554,
       "forks": 1078,
       "starsToday": 276,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "osaurus-ai/osaurus",
@@ -155,10 +168,10 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8332,
-      "forks": 510,
+      "totalStars": 8333,
+      "forks": 511,
       "starsToday": 167,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "xtool-org/xtool",
@@ -168,10 +181,10 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19499,
-      "forks": 1383,
+      "totalStars": 19543,
+      "forks": 1389,
       "starsToday": 3561,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "kaishi00/hermes-conduit",
@@ -181,10 +194,10 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 924,
+      "totalStars": 928,
       "forks": 145,
       "starsToday": 264,
-      "rank": 14
+      "rank": 15
     }
   ]
 }

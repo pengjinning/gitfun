@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-15T21:06:32Z",
   "readmeExcerpt": "A command-line interface for Google Colab. Provision high-performance CPU, GPU, and TPU runtimes, execute local code, manage remote files, and orchestrate automated cloud pipelines — directly from your terminal.\n\nDesigned to support seamless developer productivity, headless automation, and AI agent integrations.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/33467679?v=4",
-  "descriptionZh": null
+  "descriptionZh": "用于与 Google Colab 运行时交互的 CLI"
 }

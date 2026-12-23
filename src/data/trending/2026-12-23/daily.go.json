@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 60213,
-      "forks": 4666,
+      "totalStars": 60290,
+      "forks": 4675,
       "starsToday": 419,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10266,
-      "forks": 1510,
-      "starsToday": 48,
+      "totalStars": 10308,
+      "forks": 1521,
+      "starsToday": 98,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1923,
-      "forks": 237,
-      "starsToday": 290,
+      "totalStars": 1938,
+      "forks": 238,
+      "starsToday": 46,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 50339,
-      "forks": 18166,
-      "starsToday": 1076,
+      "totalStars": 50601,
+      "forks": 18252,
+      "starsToday": 1040,
       "rank": 4
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 39902,
+      "totalStars": 39910,
       "forks": 5736,
-      "starsToday": 61,
+      "starsToday": 74,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 54074,
+      "totalStars": 54093,
       "forks": 13258,
-      "starsToday": 92,
+      "starsToday": 91,
       "rank": 6
     },
     {
@@ -90,9 +90,9 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3013,
+      "totalStars": 3026,
       "forks": 760,
-      "starsToday": 59,
+      "starsToday": 117,
       "rank": 7
     },
     {
@@ -103,9 +103,9 @@
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3400,
+      "totalStars": 3405,
       "forks": 303,
-      "starsToday": 15,
+      "starsToday": 11,
       "rank": 8
     },
     {
@@ -116,9 +116,9 @@
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61182,
-      "forks": 9371,
-      "starsToday": 63,
+      "totalStars": 61195,
+      "forks": 9369,
+      "starsToday": 75,
       "rank": 9
     },
     {
@@ -129,9 +129,9 @@
       "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 14610,
-      "forks": 1372,
-      "starsToday": 14,
+      "totalStars": 14616,
+      "forks": 1374,
+      "starsToday": 7,
       "rank": 10
     },
     {
@@ -142,9 +142,9 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47249,
+      "totalStars": 47262,
       "forks": 2704,
-      "starsToday": 52,
+      "starsToday": 67,
       "rank": 11
     },
     {
@@ -155,9 +155,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1717,
+      "totalStars": 1724,
       "forks": 140,
-      "starsToday": 76,
+      "starsToday": 25,
       "rank": 12
     },
     {
@@ -168,9 +168,9 @@
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4905,
+      "totalStars": 4908,
       "forks": 498,
-      "starsToday": 10,
+      "starsToday": 15,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 16277,
-      "forks": 818,
-      "starsToday": 24,
+      "totalStars": 16286,
+      "forks": 819,
+      "starsToday": 45,
       "rank": 14
     },
     {
@@ -194,9 +194,9 @@
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 48002,
-      "forks": 10478,
-      "starsToday": 96,
+      "totalStars": 48012,
+      "forks": 10481,
+      "starsToday": 65,
       "rank": 15
     },
     {
@@ -207,9 +207,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 201296,
-      "forks": 13898,
-      "starsToday": 237,
+      "totalStars": 201362,
+      "forks": 13899,
+      "starsToday": 203,
       "rank": 16
     },
     {
@@ -220,9 +220,9 @@
       "description": "Easily sideload the IPA to AppleTV",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1951,
+      "totalStars": 1954,
       "forks": 126,
-      "starsToday": 8,
+      "starsToday": 3,
       "rank": 17
     }
   ]

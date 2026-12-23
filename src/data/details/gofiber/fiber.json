@@ -25,5 +25,5 @@
   "pushedAt": "2026-12-23T10:46:13Z",
   "readmeExcerpt": "Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:\n\nTo learn more about Go modules and how they work, you can check out the Using Go Modules blog post.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/59947262?v=4",
-  "descriptionZh": null
+  "descriptionZh": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架"
 }

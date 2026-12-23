@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 10115,
-      "forks": 850,
+      "totalStars": 10749,
+      "forks": 891,
       "starsToday": 2976,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8691,
-      "forks": 782,
+      "totalStars": 8863,
+      "forks": 793,
       "starsToday": 1059,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 12391,
-      "forks": 1305,
+      "totalStars": 12475,
+      "forks": 1310,
       "starsToday": 494,
       "rank": 3
     },
@@ -51,23 +51,10 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 26966,
-      "forks": 2249,
+      "totalStars": 27078,
+      "forks": 2256,
       "starsToday": 430,
       "rank": 4
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 54517,
-      "forks": 7799,
-      "starsToday": 539,
-      "rank": 5
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -77,10 +64,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 42831,
-      "forks": 6778,
+      "totalStars": 43027,
+      "forks": 6786,
       "starsToday": 744,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "NVIDIA/garak",
@@ -90,10 +77,10 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12738,
-      "forks": 1891,
+      "totalStars": 12848,
+      "forks": 1896,
       "starsToday": 508,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "google-research/harness2",
@@ -103,10 +90,10 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 32787,
-      "forks": 3224,
+      "totalStars": 32949,
+      "forks": 3235,
       "starsToday": 839,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "alibaba/open-code-review",
@@ -116,10 +103,10 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 60213,
-      "forks": 4666,
+      "totalStars": 60290,
+      "forks": 4675,
       "starsToday": 419,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "openhackai/OpenHack",
@@ -129,10 +116,10 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 5408,
-      "forks": 825,
+      "totalStars": 5618,
+      "forks": 842,
       "starsToday": 821,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "MengTo/Skills",
@@ -142,10 +129,10 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 13416,
-      "forks": 1405,
+      "totalStars": 13572,
+      "forks": 1416,
       "starsToday": 571,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "1jehuang/jcode",
@@ -155,10 +142,10 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23860,
-      "forks": 2783,
+      "totalStars": 23918,
+      "forks": 2786,
       "starsToday": 269,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "twbs/bootstrap",
@@ -168,10 +155,10 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 175539,
-      "forks": 78590,
+      "totalStars": 175604,
+      "forks": 78596,
       "starsToday": 310,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -181,10 +168,10 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 167945,
-      "forks": 17558,
+      "totalStars": 168290,
+      "forks": 17581,
       "starsToday": 1255,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "fastrepl/anarlog",
@@ -194,10 +181,10 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 13548,
-      "forks": 1020,
+      "totalStars": 13707,
+      "forks": 1029,
       "starsToday": 648,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "earendil-works/pi",
@@ -207,10 +194,10 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 128786,
-      "forks": 16737,
+      "totalStars": 128890,
+      "forks": 16754,
       "starsToday": 534,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "Jakubantalik/transitions.dev",
@@ -220,10 +207,10 @@
       "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 7702,
-      "forks": 362,
+      "totalStars": 7830,
+      "forks": 367,
       "starsToday": 495,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "vitejs/vite",
@@ -233,10 +220,10 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 84924,
-      "forks": 9343,
+      "totalStars": 84988,
+      "forks": 9351,
       "starsToday": 291,
-      "rank": 18
+      "rank": 17
     },
     {
       "fullName": "Leonxlnx/cinetic",
@@ -246,10 +233,10 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 11084,
-      "forks": 679,
+      "totalStars": 11357,
+      "forks": 701,
       "starsToday": 1287,
-      "rank": 19
+      "rank": 18
     },
     {
       "fullName": "hacksider/Deep-Live-Cam",
@@ -259,10 +246,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 101169,
-      "forks": 14786,
+      "totalStars": 101366,
+      "forks": 14805,
       "starsToday": 858,
-      "rank": 20
+      "rank": 19
     }
   ]
 }

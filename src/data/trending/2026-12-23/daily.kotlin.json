@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2981,
+      "totalStars": 2983,
       "forks": 641,
-      "starsToday": 62,
+      "starsToday": 21,
       "rank": 1
-    },
-    {
-      "fullName": "fw867/hypercar",
-      "owner": "fw867",
-      "name": "hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 496,
-      "forks": 72,
-      "starsToday": 19,
-      "rank": 2
     },
     {
       "fullName": "anilbeesetti/nextplayer",
@@ -38,10 +25,10 @@
       "description": "An Android native video player",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5025,
+      "totalStars": 5030,
       "forks": 440,
-      "starsToday": 26,
-      "rank": 3
+      "starsToday": 14,
+      "rank": 2
     },
     {
       "fullName": "SukiSU-Nova/SukiSU-Nova",
@@ -51,10 +38,10 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7976,
+      "totalStars": 7981,
       "forks": 1514,
-      "starsToday": 24,
-      "rank": 4
+      "starsToday": 17,
+      "rank": 3
     },
     {
       "fullName": "compose-miuix-ui/miuix",
@@ -64,10 +51,10 @@
       "description": "A UI library for Compose Multiplatform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2109,
+      "totalStars": 2118,
       "forks": 164,
-      "starsToday": 15,
-      "rank": 5
+      "starsToday": 24,
+      "rank": 4
     },
     {
       "fullName": "guardianproject/orbot-android",
@@ -77,10 +64,10 @@
       "description": "The Github home of Orbot: Tor on Android (Also available on gitlab!)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3876,
+      "totalStars": 3878,
       "forks": 509,
-      "starsToday": 6,
-      "rank": 6
+      "starsToday": 13,
+      "rank": 5
     },
     {
       "fullName": "LanRhyme/ReveriePaint",
@@ -90,10 +77,10 @@
       "description": "A native Android digital painting app powered by the Krita core engine | 基于 Krita 核心引擎的 Android 原生数字绘画应用",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 543,
+      "totalStars": 547,
       "forks": 31,
       "starsToday": 13,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "ModinMobileSTS/SlayTheAmethystModded",
@@ -103,10 +90,10 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 619,
+      "totalStars": 623,
       "forks": 16,
-      "starsToday": 28,
-      "rank": 8
+      "starsToday": 15,
+      "rank": 7
     },
     {
       "fullName": "impin2rex/Laya",
@@ -116,10 +103,10 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 334,
+      "totalStars": 339,
       "forks": 32,
-      "starsToday": 17,
-      "rank": 9
+      "starsToday": 18,
+      "rank": 8
     },
     {
       "fullName": "RetroMusicPlayer/RetroMusicPlayer",
@@ -129,10 +116,10 @@
       "description": "Best Material You Design music player for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5450,
+      "totalStars": 5451,
       "forks": 967,
-      "starsToday": 1,
-      "rank": 10
+      "starsToday": 2,
+      "rank": 9
     },
     {
       "fullName": "ktorio/ktor",
@@ -142,10 +129,10 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14624,
+      "totalStars": 14620,
       "forks": 1361,
-      "starsToday": 18,
-      "rank": 11
+      "starsToday": 5,
+      "rank": 10
     },
     {
       "fullName": "nextcloud/android",
@@ -156,9 +143,9 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 5809,
-      "forks": 2110,
-      "starsToday": 4,
-      "rank": 12
+      "forks": 2111,
+      "starsToday": 1,
+      "rank": 11
     },
     {
       "fullName": "rushiranpise/Shizuku-Next",
@@ -168,10 +155,10 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4186,
-      "forks": 160,
-      "starsToday": 57,
-      "rank": 13
+      "totalStars": 4197,
+      "forks": 161,
+      "starsToday": 38,
+      "rank": 12
     },
     {
       "fullName": "andreknieriem/open-headunit",
@@ -181,10 +168,10 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3911,
-      "forks": 410,
-      "starsToday": 34,
-      "rank": 14
+      "totalStars": 3921,
+      "forks": 412,
+      "starsToday": 27,
+      "rank": 13
     }
   ]
 }

@@ -21,5 +21,5 @@
   "pushedAt": "2026-12-22T14:38:07Z",
   "readmeExcerpt": "Throne manages proxy profiles and subscriptions, routes traffic with rule-based routing profiles, and works either as a system proxy or in Tun mode. It also runs headless, as a service or in a container, controlled with thronectl: see Headless Throne.\n\nPortable ZIPs and installers for every platform are on GitHub Releases. The installation guide covers the rest, including the Linux install script, the APT and RPM repositories, the AUR, the other package managers and building from source.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/220557208?v=4",
-  "descriptionZh": null
+  "descriptionZh": "跨平台 GUI 代理实用程序（由 sing-box 提供支持）"
 }

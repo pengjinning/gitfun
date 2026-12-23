@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158924,
-      "forks": 14519,
+      "totalStars": 158940,
+      "forks": 14521,
       "starsToday": 3737,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28549,
-      "forks": 2784,
+      "totalStars": 28551,
+      "forks": 2786,
       "starsToday": 381,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 34601,
-      "forks": 8451,
+      "totalStars": 34605,
+      "forks": 8453,
       "starsToday": 1862,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29835,
+      "totalStars": 29844,
       "forks": 13757,
       "starsToday": 566,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142807,
-      "forks": 8800,
+      "totalStars": 142822,
+      "forks": 8801,
       "starsToday": 1806,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1741,
-      "forks": 411,
+      "totalStars": 1748,
+      "forks": 416,
       "starsToday": 242,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": null,
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 774,
+      "totalStars": 776,
       "forks": 255,
       "starsToday": 547,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17267,
-      "forks": 3258,
+      "totalStars": 17269,
+      "forks": 3259,
       "starsToday": 249,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3163,
-      "forks": 228,
+      "totalStars": 3172,
+      "forks": 230,
       "starsToday": 1233,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 7455,
-      "forks": 2965,
+      "forks": 2967,
       "starsToday": 218,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2958,
-      "forks": 260,
+      "totalStars": 3022,
+      "forks": 266,
       "starsToday": 1434,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 763,
+      "totalStars": 765,
       "forks": 109,
       "starsToday": 241,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 15055,
-      "forks": 1359,
+      "totalStars": 15067,
+      "forks": 1360,
       "starsToday": 1503,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28148,
-      "forks": 1609,
+      "totalStars": 28150,
+      "forks": 1610,
       "starsToday": 456,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25513,
-      "forks": 1803,
+      "totalStars": 25519,
+      "forks": 1804,
       "starsToday": 463,
       "rank": 15
     }

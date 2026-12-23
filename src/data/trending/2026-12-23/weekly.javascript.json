@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12878,
-      "forks": 1501,
+      "totalStars": 12912,
+      "forks": 1505,
       "starsToday": 3920,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 21296,
-      "forks": 6299,
+      "totalStars": 21393,
+      "forks": 6312,
       "starsToday": 2492,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 44056,
-      "forks": 2898,
+      "totalStars": 44118,
+      "forks": 2908,
       "starsToday": 2916,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 76380,
+      "totalStars": 76405,
       "forks": 5215,
       "starsToday": 455,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1367,
-      "forks": 384,
+      "totalStars": 1374,
+      "forks": 386,
       "starsToday": 1160,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 42077,
-      "forks": 2292,
+      "totalStars": 42124,
+      "forks": 2293,
       "starsToday": 1106,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7611,
-      "forks": 654,
+      "totalStars": 7636,
+      "forks": 659,
       "starsToday": 1057,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4906,
-      "forks": 467,
+      "totalStars": 4911,
+      "forks": 469,
       "starsToday": 505,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 29449,
-      "forks": 1672,
+      "totalStars": 29484,
+      "forks": 1673,
       "starsToday": 1292,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122687,
+      "totalStars": 122675,
       "forks": 37591,
       "starsToday": 281,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122201,
-      "forks": 37450,
+      "totalStars": 122233,
+      "forks": 37461,
       "starsToday": 856,
       "rank": 11
     }

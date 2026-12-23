@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:15:09.873Z",
+  "fetchedAt": "2026-12-23T18:12:30.783Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 10115,
-      "forks": 850,
+      "totalStars": 10751,
+      "forks": 891,
       "starsToday": 2976,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8691,
-      "forks": 782,
+      "totalStars": 8863,
+      "forks": 793,
       "starsToday": 1059,
       "rank": 2
     },
@@ -38,23 +38,10 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 26966,
-      "forks": 2249,
+      "totalStars": 27078,
+      "forks": 2256,
       "starsToday": 430,
       "rank": 3
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 54517,
-      "forks": 7799,
-      "starsToday": 539,
-      "rank": 4
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -64,10 +51,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 42831,
-      "forks": 6778,
+      "totalStars": 43027,
+      "forks": 6786,
       "starsToday": 744,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "NVIDIA/garak",
@@ -77,10 +64,10 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12738,
-      "forks": 1891,
+      "totalStars": 12848,
+      "forks": 1896,
       "starsToday": 508,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "google-research/harness2",
@@ -90,10 +77,10 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 32787,
-      "forks": 3224,
+      "totalStars": 32949,
+      "forks": 3235,
       "starsToday": 839,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -103,10 +90,10 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 167945,
-      "forks": 17558,
+      "totalStars": 168290,
+      "forks": 17581,
       "starsToday": 1255,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "hacksider/Deep-Live-Cam",
@@ -116,10 +103,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 101169,
-      "forks": 14786,
+      "totalStars": 101366,
+      "forks": 14805,
       "starsToday": 858,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "sirkirby/unifi-mcp",
@@ -129,10 +116,10 @@
       "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 1469,
+      "totalStars": 1476,
       "forks": 201,
-      "starsToday": 62,
-      "rank": 10
+      "starsToday": 34,
+      "rank": 9
     },
     {
       "fullName": "ZhuLinsen/daily_stock_analysis",
@@ -142,10 +129,10 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 78604,
-      "forks": 60364,
-      "starsToday": 568,
-      "rank": 11
+      "totalStars": 78634,
+      "forks": 60369,
+      "starsToday": 108,
+      "rank": 10
     },
     {
       "fullName": "NVIDIA/TensorRT-LLM",
@@ -155,23 +142,10 @@
       "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15351,
-      "forks": 3071,
-      "starsToday": 14,
-      "rank": 12
-    },
-    {
-      "fullName": "debpalash/VoiceStudio",
-      "owner": "debpalash",
-      "name": "VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 134473,
-      "forks": 15085,
-      "starsToday": 1362,
-      "rank": 13
+      "totalStars": 15350,
+      "forks": 3070,
+      "starsToday": 15,
+      "rank": 11
     },
     {
       "fullName": "QwenLM/Qwen3-TTS",
@@ -181,10 +155,10 @@
       "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15410,
-      "forks": 1964,
-      "starsToday": 72,
-      "rank": 14
+      "totalStars": 15423,
+      "forks": 1966,
+      "starsToday": 57,
+      "rank": 12
     },
     {
       "fullName": "lcy362/agnes-video-generator",
@@ -194,10 +168,10 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 1341,
-      "forks": 445,
-      "starsToday": 75,
-      "rank": 15
+      "totalStars": 1353,
+      "forks": 448,
+      "starsToday": 44,
+      "rank": 13
     },
     {
       "fullName": "mvanhorn/last30days-skill",
@@ -207,10 +181,10 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 86967,
-      "forks": 7747,
-      "starsToday": 315,
-      "rank": 16
+      "totalStars": 87032,
+      "forks": 7753,
+      "starsToday": 332,
+      "rank": 14
     },
     {
       "fullName": "MDX-Tom/gpt-instruct",
@@ -220,10 +194,10 @@
       "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 13099,
-      "forks": 1656,
-      "starsToday": 93,
-      "rank": 17
+      "totalStars": 13119,
+      "forks": 1661,
+      "starsToday": 79,
+      "rank": 15
     },
     {
       "fullName": "usestrix/strix",
@@ -233,10 +207,10 @@
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 81821,
-      "forks": 9606,
-      "starsToday": 215,
-      "rank": 18
+      "totalStars": 81865,
+      "forks": 9610,
+      "starsToday": 187,
+      "rank": 16
     },
     {
       "fullName": "K-Dense-AI/scientific-agent-skills",
@@ -246,10 +220,10 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 61479,
+      "totalStars": 61509,
       "forks": 5356,
-      "starsToday": 155,
-      "rank": 19
+      "starsToday": 153,
+      "rank": 17
     }
   ]
 }

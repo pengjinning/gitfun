@@ -20,5 +20,5 @@
   "pushedAt": "2026-12-22T12:52:15Z",
   "readmeExcerpt": "Run Mixture-of-Experts models larger than your device's memory. The engine keeps the weights every token needs and the experts used most in memory, and reads the rest from flash when the model asks for them. It runs on the hardware you already have, from a phone to a datacenter GPU: the CPU alone, an integrated GPU, an NPU, or one or more graphics cards from any vendor, on Android, iOS, macOS, Windows and Linux. It is built on llama.cpp.\n\nYou can load any MoE GGUF that llama.cpp loads, in any quantization; the engine has no code per model. Its answers match the model held whole in memory, and the tests compare the two byte for byte.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74499579?v=4",
-  "descriptionZh": null
+  "descriptionZh": "运行比 RAM 更大的 MoE 模型。手机、笔记本电脑、边缘设备上的前沿尺寸 MoE。无损，现货 llama.cpp。自适应流优化器。本地 OpenAI 兼容服务器背后的任何硬件、任何操作系统、任何模型、任何量化。"
 }

@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-23T04:56:20Z",
   "readmeExcerpt": "Official&nbsp;Website&nbsp;· Extension&nbsp;Store&nbsp;· Download&nbsp; &ensp;English&nbsp;· 中文&nbsp;· 日本語&nbsp;· 正體中文&nbsp;· Tiếng&nbsp;Việt\n\nGopeed is a modern, high-speed download manager for desktop, mobile, and the web. It’s free and open source, with support for HTTP, FTP, HLS, BitTorrent files, magnet links, and ed2k.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/125134399?v=4",
-  "descriptionZh": null
+  "descriptionZh": "一个快速、现代的下载管理器，适用于 HTTP、BitTorrent、Magnet、HlS(m3u8)、FTP 和 ed2k。跨平台，使用 Golang 和 Flutter 构建。"
 }
