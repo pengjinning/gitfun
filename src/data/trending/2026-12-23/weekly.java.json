@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:26:49.290Z",
+  "fetchedAt": "2026-12-23T06:18:02.127Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 856,
+      "totalStars": 864,
       "forks": 48,
       "starsToday": 241,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38534,
-      "forks": 9401,
+      "totalStars": 38539,
+      "forks": 9405,
       "starsToday": 163,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2521,
-      "forks": 378,
+      "totalStars": 2523,
+      "forks": 377,
       "starsToday": 162,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30752,
+      "totalStars": 30756,
       "forks": 2933,
       "starsToday": 311,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40823,
+      "totalStars": 40830,
       "forks": 10309,
       "starsToday": 144,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4385,
-      "forks": 806,
+      "totalStars": 4393,
+      "forks": 807,
       "starsToday": 780,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16154,
+      "totalStars": 16158,
       "forks": 2594,
       "starsToday": 124,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 23695,
-      "forks": 2081,
+      "totalStars": 23697,
+      "forks": 2079,
       "starsToday": 77,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67636,
+      "totalStars": 67637,
       "forks": 21591,
       "starsToday": 171,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11275,
+      "totalStars": 11278,
       "forks": 1315,
       "starsToday": 79,
       "rank": 10
@@ -181,7 +181,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1152,
+      "totalStars": 1155,
       "forks": 156,
       "starsToday": 274,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82047,
-      "forks": 41981,
+      "totalStars": 82048,
+      "forks": 41983,
       "starsToday": 162,
       "rank": 15
     },
@@ -208,7 +208,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 52784,
-      "forks": 4520,
+      "forks": 4521,
       "starsToday": 111,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5871,
-      "forks": 5204,
+      "totalStars": 5873,
+      "forks": 5206,
       "starsToday": 121,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3504,
+      "totalStars": 3506,
       "forks": 312,
       "starsToday": 90,
       "rank": 18
@@ -246,8 +246,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15888,
-      "forks": 3486,
+      "totalStars": 15895,
+      "forks": 3487,
       "starsToday": 132,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67663,
-      "forks": 8816,
+      "totalStars": 67678,
+      "forks": 8819,
       "starsToday": 574,
       "rank": 20
     },
@@ -272,8 +272,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12916,
-      "forks": 3580,
+      "totalStars": 12915,
+      "forks": 3579,
       "starsToday": 25,
       "rank": 21
     },
@@ -285,7 +285,7 @@
       "description": "An API/Schema registry - stores APIs and Schemas.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 976,
+      "totalStars": 977,
       "forks": 711,
       "starsToday": 2,
       "rank": 22

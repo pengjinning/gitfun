@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:26:49.290Z",
+  "fetchedAt": "2026-12-23T06:18:02.127Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38534,
-      "forks": 9401,
+      "totalStars": 38539,
+      "forks": 9405,
       "starsToday": 602,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 775,
-      "forks": 79,
+      "totalStars": 779,
+      "forks": 80,
       "starsToday": 471,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34555,
-      "forks": 15787,
+      "totalStars": 34560,
+      "forks": 15788,
       "starsToday": 487,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 30770,
-      "forks": 11155,
+      "forks": 11157,
       "starsToday": 457,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67663,
-      "forks": 8816,
+      "totalStars": 67678,
+      "forks": 8819,
       "starsToday": 2371,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 5788,
-      "forks": 541,
+      "forks": 540,
       "starsToday": 742,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1152,
+      "totalStars": 1155,
       "forks": 156,
       "starsToday": 499,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 40823,
+      "totalStars": 40830,
       "forks": 10309,
       "starsToday": 531,
       "rank": 8
@@ -129,7 +129,7 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2983,
+      "totalStars": 2984,
       "forks": 1430,
       "starsToday": 179,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4912,
+      "totalStars": 4913,
       "forks": 1086,
       "starsToday": 229,
       "rank": 11
@@ -168,8 +168,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41561,
-      "forks": 4138,
+      "totalStars": 41567,
+      "forks": 4139,
       "starsToday": 789,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15888,
-      "forks": 3486,
+      "totalStars": 15895,
+      "forks": 3487,
       "starsToday": 523,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2521,
-      "forks": 378,
+      "totalStars": 2523,
+      "forks": 377,
       "starsToday": 401,
       "rank": 15
     },
@@ -208,7 +208,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 10802,
-      "forks": 1564,
+      "forks": 1565,
       "starsToday": 151,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5871,
-      "forks": 5204,
+      "totalStars": 5873,
+      "forks": 5206,
       "starsToday": 256,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 856,
+      "totalStars": 864,
       "forks": 48,
       "starsToday": 428,
       "rank": 18
@@ -246,7 +246,7 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13898,
+      "totalStars": 13900,
       "forks": 654,
       "starsToday": 326,
       "rank": 19
@@ -260,7 +260,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 16059,
-      "forks": 3458,
+      "forks": 3460,
       "starsToday": 100,
       "rank": 20
     }

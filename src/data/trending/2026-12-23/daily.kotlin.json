@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:26:49.290Z",
+  "fetchedAt": "2026-12-23T06:18:02.127Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2967,
-      "forks": 637,
+      "totalStars": 2973,
+      "forks": 638,
       "starsToday": 62,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An Android native video player",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5019,
-      "forks": 441,
+      "totalStars": 5023,
+      "forks": 440,
       "starsToday": 26,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7972,
-      "forks": 1512,
+      "totalStars": 7975,
+      "forks": 1513,
       "starsToday": 24,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "A UI library for Compose Multiplatform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2097,
+      "totalStars": 2102,
       "forks": 164,
       "starsToday": 15,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "The Github home of Orbot: Tor on Android (Also available on gitlab!)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3868,
+      "totalStars": 3871,
       "forks": 508,
       "starsToday": 6,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 610,
-      "forks": 15,
+      "totalStars": 613,
+      "forks": 16,
       "starsToday": 28,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 327,
+      "totalStars": 333,
       "forks": 32,
       "starsToday": 17,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Best Material You Design music player for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5451,
+      "totalStars": 5450,
       "forks": 965,
       "starsToday": 1,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14622,
+      "totalStars": 14623,
       "forks": 1362,
       "starsToday": 18,
       "rank": 9
@@ -142,8 +142,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4167,
-      "forks": 161,
+      "totalStars": 4177,
+      "forks": 160,
       "starsToday": 57,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3900,
+      "totalStars": 3899,
       "forks": 408,
       "starsToday": 34,
       "rank": 12

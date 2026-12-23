@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:26:49.290Z",
+  "fetchedAt": "2026-12-23T06:18:02.127Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 355442,
-      "forks": 30100,
+      "totalStars": 355642,
+      "forks": 30122,
       "starsToday": 7707,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3751,
+      "totalStars": 3758,
       "forks": 371,
       "starsToday": 258,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13099,
+      "totalStars": 13102,
       "forks": 433,
       "starsToday": 1218,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30408,
-      "forks": 3001,
+      "totalStars": 30409,
+      "forks": 3000,
       "starsToday": 93,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27473,
+      "totalStars": 27475,
       "forks": 3153,
       "starsToday": 191,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3540,
+      "totalStars": 3542,
       "forks": 671,
       "starsToday": 83,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177375,
-      "forks": 29018,
+      "totalStars": 177412,
+      "forks": 29030,
       "starsToday": 1579,
       "rank": 7
     },
@@ -116,8 +116,8 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2612,
-      "forks": 1455,
+      "totalStars": 2613,
+      "forks": 1454,
       "starsToday": 62,
       "rank": 9
     },
@@ -155,8 +155,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96536,
-      "forks": 10720,
+      "totalStars": 96537,
+      "forks": 10719,
       "starsToday": 209,
       "rank": 12
     }

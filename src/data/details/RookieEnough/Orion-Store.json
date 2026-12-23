@@ -22,5 +22,5 @@
   "pushedAt": "2026-12-21T12:16:31Z",
   "readmeExcerpt": "Orion Store 2.0 · Native at last\n\nOrion Store has been rebuilt from the ground up as a native Android app. The web app has been rewritten in Kotlin and Jetpack Compose on Material 3 Expressive, with spring motion, shape morphing, a new storefront and features that were never possible before. Updating from 1.x is a normal install over the old app, and your profile, XP, badges, favorites and settings come along.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/128968367?v=4",
-  "descriptionZh": null
+  "descriptionZh": "开源和纯净应用的终极之家。OrionStore 提供对社区精心挑选的 FOSS 应用以及必备开源工具的即时访问，且界面简洁明了。没有服务器，没有跟踪，只为您心爱的应用程序提供一个美观、现代的入口。"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:26:49.290Z",
+  "fetchedAt": "2026-12-23T06:18:02.127Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 62972,
+      "totalStars": 62973,
       "forks": 3434,
       "starsToday": 38,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3751,
+      "totalStars": 3758,
       "forks": 371,
       "starsToday": 64,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 342369,
-      "forks": 30327,
+      "totalStars": 342498,
+      "forks": 30338,
       "starsToday": 577,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 78816,
+      "totalStars": 78843,
       "forks": 2901,
       "starsToday": 91,
       "rank": 4
@@ -65,7 +65,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 27051,
-      "forks": 2778,
+      "forks": 2777,
       "starsToday": 13,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96536,
-      "forks": 10720,
+      "totalStars": 96537,
+      "forks": 10719,
       "starsToday": 41,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 383,
+      "totalStars": 386,
       "forks": 89,
       "starsToday": 12,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 12269,
-      "forks": 782,
+      "totalStars": 12273,
+      "forks": 783,
       "starsToday": 28,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 355442,
-      "forks": 30100,
+      "totalStars": 355641,
+      "forks": 30122,
       "starsToday": 869,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4809,
+      "totalStars": 4811,
       "forks": 783,
       "starsToday": 16,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27473,
+      "totalStars": 27475,
       "forks": 3153,
       "starsToday": 17,
       "rank": 11
@@ -168,8 +168,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44066,
-      "forks": 5860,
+      "totalStars": 44104,
+      "forks": 5865,
       "starsToday": 109,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 48908,
-      "forks": 6785,
+      "totalStars": 48921,
+      "forks": 6789,
       "starsToday": 49,
       "rank": 14
     },
