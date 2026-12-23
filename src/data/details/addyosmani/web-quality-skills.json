@@ -1,6 +1,6 @@
 {
   "fullName": "addyosmani/web-quality-skills",
-  "fetchedAt": "2026-12-22T12:19:24.578Z",
+  "fetchedAt": "2026-12-23T12:19:53.413Z",
   "topics": [
     "accessibility",
     "agent-skills",
@@ -18,5 +18,5 @@
   "pushedAt": "2026-08-24T21:07:36Z",
   "readmeExcerpt": "An (unofficial) measurement-first collection of Agent Skills for optimizing web projects with Google Lighthouse, Chrome DevTools for agents, Core Web Vitals, WCAG, and search guidance.\n\nStack-agnostic. Works with any framework: React, Vue, Angular, Svelte, Next.js, Nuxt, Astro, plain HTML, and more.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/110953?v=4",
-  "descriptionZh": "基于 Lighthouse 和 Core Web Vitals 优化 Web 质量的代理技能。"
+  "descriptionZh": null
 }

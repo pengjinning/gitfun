@@ -1,6 +1,6 @@
 {
   "fullName": "wezterm/wezterm",
-  "fetchedAt": "2026-12-22T12:16:25.661Z",
+  "fetchedAt": "2026-12-23T12:16:53.902Z",
   "topics": [
     "rust",
     "serial",
@@ -9,7 +9,7 @@
     "terminal-emulator",
     "terminal-emulators"
   ],
-  "openIssues": 2061,
+  "openIssues": 2066,
   "homepage": "https://wezterm.org/",
   "license": null,
   "createdAt": "2018-02-07T05:35:46Z",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1938,
-      "forks": 280,
+      "totalStars": 1961,
+      "forks": 282,
       "starsToday": 83,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 64919,
+      "totalStars": 64925,
       "forks": 28788,
       "starsToday": 52,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 212,
-      "forks": 16,
+      "totalStars": 215,
+      "forks": 17,
       "starsToday": 24,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24648,
-      "forks": 2546,
+      "totalStars": 24657,
+      "forks": 2547,
       "starsToday": 123,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 5443,
-      "forks": 856,
+      "forks": 857,
       "starsToday": 14,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13767,
-      "forks": 1564,
+      "totalStars": 13780,
+      "forks": 1563,
       "starsToday": 53,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25238,
-      "forks": 2473,
+      "totalStars": 25243,
+      "forks": 2474,
       "starsToday": 47,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11699,
+      "totalStars": 11713,
       "forks": 651,
       "starsToday": 52,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25506,
+      "totalStars": 25513,
       "forks": 1803,
       "starsToday": 26,
       "rank": 9
@@ -142,7 +142,7 @@
       "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 466,
+      "totalStars": 469,
       "forks": 53,
       "starsToday": 13,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2925,
-      "forks": 259,
+      "totalStars": 2958,
+      "forks": 260,
       "starsToday": 114,
       "rank": 12
     },
@@ -181,8 +181,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29830,
-      "forks": 13755,
+      "totalStars": 29835,
+      "forks": 13757,
       "starsToday": 37,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 10673,
-      "forks": 2766,
+      "forks": 2767,
       "starsToday": 9,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 12441,
+      "totalStars": 12444,
       "forks": 1441,
       "starsToday": 17,
       "rank": 16

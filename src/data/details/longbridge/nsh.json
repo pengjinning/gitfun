@@ -1,18 +1,18 @@
 {
   "fullName": "longbridge/nsh",
-  "fetchedAt": "2026-12-22T12:17:34.277Z",
+  "fetchedAt": "2026-12-23T12:18:03.836Z",
   "topics": [
     "cross-platform",
     "gui",
     "native",
     "nsh"
   ],
-  "openIssues": 94,
+  "openIssues": 78,
   "homepage": "https://nsh.dev",
   "license": null,
   "createdAt": "2026-10-14T14:59:36Z",
-  "pushedAt": "2026-12-22T12:01:52Z",
+  "pushedAt": "2026-12-23T11:45:17Z",
   "readmeExcerpt": "Build once, native everywhere. Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. It unifies components, state, logic and API, with app-owned visual design and platform rendering: native views on iOS, Android, macOS, Windows and Linux, HTML on the web, GPUI in GPUI apps, character Cells in a terminal, with the platform's own text, input and interaction (a menu is a popup on the desktop and a sheet on a phone). Write the app in TSX and extend it with Rust components, modules and classes through nshm crates, or write the whole app in Rust.\n\nPackage it as a standalone app on every platform, or embed it in an existing one. On the same engine,…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/68419756?v=4",
-  "descriptionZh": "Native Shell 是一个原生 UI 框架，适用于 iOS、Android、macOS、Windows、Linux 和 Web，使用 Rust 构建。"
+  "descriptionZh": "Native Shell 是一个原生 UI 框架，适用于 iOS、Android、macOS、Windows、Linux 和 Web，以 Rust 语言编写。"
 }

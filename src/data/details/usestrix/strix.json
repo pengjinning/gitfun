@@ -1,6 +1,6 @@
 {
   "fullName": "usestrix/strix",
-  "fetchedAt": "2026-12-22T12:16:19.750Z",
+  "fetchedAt": "2026-12-23T12:16:48.298Z",
   "topics": [
     "agents",
     "ai-hacking",
@@ -23,11 +23,11 @@
     "security",
     "security-automation"
   ],
-  "openIssues": 776,
+  "openIssues": 782,
   "homepage": "https://strix.ai",
   "license": "Apache-2.0",
   "createdAt": "2025-08-05T21:28:30Z",
-  "pushedAt": "2026-12-22T06:56:19Z",
+  "pushedAt": "2026-12-23T01:23:11Z",
   "readmeExcerpt": "New! Strix integrates seamlessly with GitHub Actions and CI/CD pipelines. Automatically scan for vulnerabilities on every pull request and block insecure code before it reaches production - Get started with no setup required.\n\nStrix are autonomous AI penetration testing agents that act just like real hackers - they run your code dynamically, find vulnerabilities, and validate them through actual proofs-of-concept. Built for developers and security teams who need fast, accurate security testing without the overhead of manual pentesting or the false positives of static analysis tools.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/187630752?v=4",
   "descriptionZh": "开源人工智能渗透测试工具，用于查找并修复应用程序的漏洞。"

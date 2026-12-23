@@ -1,6 +1,6 @@
 {
   "fullName": "DietrichGebert/ponytail",
-  "fetchedAt": "2026-12-22T12:18:33.479Z",
+  "fetchedAt": "2026-12-23T12:19:02.356Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -13,12 +13,12 @@
     "prompt-engineering",
     "yagni"
   ],
-  "openIssues": 452,
+  "openIssues": 458,
   "homepage": "https://ponytail.dev",
   "license": "MIT",
   "createdAt": "2026-06-12T00:52:37Z",
   "pushedAt": "2026-12-14T17:44:57Z",
   "readmeExcerpt": "Already built with Ponytail\n\nYou know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4",
-  "descriptionZh": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。"
+  "descriptionZh": null
 }

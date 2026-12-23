@@ -1,6 +1,6 @@
 {
   "fullName": "nginx/nginx",
-  "fetchedAt": "2026-12-22T12:19:16.129Z",
+  "fetchedAt": "2026-12-23T12:19:45.147Z",
   "topics": [
     "content-cache",
     "http",
@@ -18,12 +18,12 @@
     "udp-proxy-server",
     "web-server"
   ],
-  "openIssues": 569,
+  "openIssues": 563,
   "homepage": "https://nginx.org/",
   "license": "BSD-2-Clause",
   "createdAt": "2015-06-23T10:26:27Z",
-  "pushedAt": "2026-12-21T17:40:38Z",
+  "pushedAt": "2026-12-23T09:10:07Z",
   "readmeExcerpt": "NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\n\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1412239?v=4",
-  "descriptionZh": "官方 NGINX 开源存储库。"
+  "descriptionZh": null
 }

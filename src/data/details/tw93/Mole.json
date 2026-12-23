@@ -1,6 +1,6 @@
 {
   "fullName": "tw93/Mole",
-  "fetchedAt": "2026-12-22T12:16:58.802Z",
+  "fetchedAt": "2026-12-23T12:17:26.804Z",
   "topics": [
     "analyzer",
     "appcleaner",
@@ -23,12 +23,12 @@
     "uninstall",
     "windows"
   ],
-  "openIssues": 8,
+  "openIssues": 13,
   "homepage": "https://mole.fit",
   "license": "GPL-3.0",
   "createdAt": "2025-09-23T06:38:40Z",
-  "pushedAt": "2026-12-22T09:02:03Z",
+  "pushedAt": "2026-12-23T12:13:50Z",
   "readmeExcerpt": "💡 This repo is the free open-source CLI (mo), and brew install mole installs only the CLI. The native Mole app for Mac and Windows has more features, is easier to use, and is a separate download.\n\nAll-in-one CLI toolkit: Combines CleanMyMac, AppCleaner, DaisyDisk, and iStat Menus style workflows in one terminal command Deep clean: Removes caches, logs, leftovers, and orphaned app data to reclaim disk space Smart uninstaller: Removes apps together with LaunchAgents, preferences, and leftovers Disk analyzer: Visualizes disk usage with an interactive TUI, finds large files, and navigates directories System maintenance: Flushes DNS, refreshes QuickLook/icons, and optimizes system databases Live…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8736212?v=4",
-  "descriptionZh": "🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。"
+  "descriptionZh": "🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，外加原生 Mac 和 Windows 应用程序。"
 }

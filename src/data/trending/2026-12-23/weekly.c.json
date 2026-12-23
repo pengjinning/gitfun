@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25238,
-      "forks": 2473,
+      "totalStars": 25243,
+      "forks": 2474,
       "starsToday": 643,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1938,
-      "forks": 280,
+      "totalStars": 1961,
+      "forks": 282,
       "starsToday": 436,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3543,
-      "forks": 301,
+      "totalStars": 3547,
+      "forks": 302,
       "starsToday": 317,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11841,
+      "totalStars": 11851,
       "forks": 667,
       "starsToday": 224,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 42051,
+      "totalStars": 42052,
       "forks": 8582,
       "starsToday": 160,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3405,
-      "forks": 840,
+      "totalStars": 3408,
+      "forks": 842,
       "starsToday": 162,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158903,
+      "totalStars": 158924,
       "forks": 14519,
       "starsToday": 744,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29830,
-      "forks": 13755,
+      "totalStars": 29835,
+      "forks": 13757,
       "starsToday": 168,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5307,
+      "totalStars": 5310,
       "forks": 1391,
       "starsToday": 109,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13767,
-      "forks": 1564,
+      "totalStars": 13780,
+      "forks": 1563,
       "starsToday": 125,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "OpenVPN is an open source VPN daemon",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 15021,
+      "totalStars": 15023,
       "forks": 3469,
       "starsToday": 66,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2925,
-      "forks": 259,
+      "totalStars": 2958,
+      "forks": 260,
       "starsToday": 464,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 8105,
-      "forks": 1438,
+      "forks": 1439,
       "starsToday": 45,
       "rank": 13
     }

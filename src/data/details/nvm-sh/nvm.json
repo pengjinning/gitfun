@@ -1,6 +1,6 @@
 {
   "fullName": "nvm-sh/nvm",
-  "fetchedAt": "2026-12-22T12:17:00.000Z",
+  "fetchedAt": "2026-12-23T12:17:28.057Z",
   "topics": [
     "bash",
     "install",
@@ -16,7 +16,7 @@
     "version-manager",
     "zsh"
   ],
-  "openIssues": 345,
+  "openIssues": 347,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2010-04-15T17:47:47Z",

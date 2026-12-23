@@ -1,6 +1,6 @@
 {
   "fullName": "Suwayomi/Suwayomi-Server",
-  "fetchedAt": "2026-12-22T12:16:42.315Z",
+  "fetchedAt": "2026-12-23T12:17:10.308Z",
   "topics": [
     "desktop",
     "hacktoberfest",
@@ -15,11 +15,11 @@
     "tachidesk-server",
     "tachiyomi"
   ],
-  "openIssues": 265,
+  "openIssues": 239,
   "homepage": null,
   "license": "MPL-2.0",
   "createdAt": "2020-12-23T20:31:38Z",
-  "pushedAt": "2026-12-20T04:50:11Z",
+  "pushedAt": "2026-12-22T15:36:09Z",
   "readmeExcerpt": "A free and open source manga reader server that runs extensions built for Mihon (Tachiyomi).\n\nSuwayomi is an independent Mihon (Tachiyomi) compatible software and is not a Fork of Mihon (Tachiyomi).",
   "avatarUrl": "https://avatars.githubusercontent.com/u/81182076?v=4",
   "descriptionZh": "Tachiyomi 的桌面版重写"

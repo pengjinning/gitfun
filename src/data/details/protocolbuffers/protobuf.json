@@ -1,6 +1,6 @@
 {
   "fullName": "protocolbuffers/protobuf",
-  "fetchedAt": "2026-12-22T12:16:45.158Z",
+  "fetchedAt": "2026-12-23T12:17:13.235Z",
   "topics": [
     "marshalling",
     "protobuf",
@@ -11,11 +11,11 @@
     "rpc",
     "serialization"
   ],
-  "openIssues": 414,
+  "openIssues": 416,
   "homepage": "http://protobuf.dev",
   "license": null,
   "createdAt": "2014-08-26T15:52:15Z",
-  "pushedAt": "2026-12-22T11:25:14Z",
+  "pushedAt": "2026-12-23T12:08:52Z",
   "readmeExcerpt": "Protocol Buffers - Google's data interchange format\n\nCopyright 2008 Google LLC",
   "avatarUrl": "https://avatars.githubusercontent.com/u/26310541?v=4",
   "descriptionZh": "Protocol Buffers - Google 的数据交换格式"

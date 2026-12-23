@@ -1,6 +1,6 @@
 {
   "fullName": "NousResearch/hermes-agent",
-  "fetchedAt": "2026-12-22T12:17:28.387Z",
+  "fetchedAt": "2026-12-23T12:17:57.244Z",
   "topics": [
     "ai",
     "ai-agent",
@@ -16,12 +16,12 @@
     "nous-research",
     "openai"
   ],
-  "openIssues": 58307,
+  "openIssues": 58308,
   "homepage": "https://hermesagent.com",
   "license": null,
   "createdAt": "2025-07-22T22:22:28Z",
-  "pushedAt": "2026-12-22T12:16:59Z",
+  "pushedAt": "2026-12-23T12:16:33Z",
   "readmeExcerpt": "Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.\n\nHeads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively. If you'd rather use WSL2, the Linux/macOS one-liner above works there too. Found a bug? Please file issues.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/134168893?v=4",
-  "descriptionZh": "与您共同成长的代理商"
+  "descriptionZh": "与您共同成长的代理"
 }

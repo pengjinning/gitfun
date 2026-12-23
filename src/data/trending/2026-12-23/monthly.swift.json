@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70764,
+      "totalStars": 70765,
       "forks": 10972,
       "starsToday": 265,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121534,
-      "forks": 11671,
+      "totalStars": 121552,
+      "forks": 11683,
       "starsToday": 2635,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15310,
+      "totalStars": 15317,
       "forks": 797,
       "starsToday": 1082,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3121,
+      "totalStars": 3135,
       "forks": 248,
       "starsToday": 1595,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 261,
-      "forks": 291,
+      "totalStars": 266,
+      "forks": 313,
       "starsToday": 127,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15796,
+      "totalStars": 15809,
       "forks": 1489,
       "starsToday": 1340,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44185,
-      "forks": 1719,
+      "totalStars": 44193,
+      "forks": 1720,
       "starsToday": 706,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9679,
-      "forks": 3603,
+      "totalStars": 9680,
+      "forks": 3607,
       "starsToday": 236,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4885,
-      "forks": 623,
+      "totalStars": 4889,
+      "forks": 625,
       "starsToday": 1153,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47649,
+      "totalStars": 47655,
       "forks": 3051,
       "starsToday": 484,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30553,
-      "forks": 1077,
+      "totalStars": 30554,
+      "forks": 1078,
       "starsToday": 276,
       "rank": 11
     },
@@ -168,8 +168,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19465,
-      "forks": 1376,
+      "totalStars": 19499,
+      "forks": 1383,
       "starsToday": 3561,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 923,
-      "forks": 144,
+      "totalStars": 924,
+      "forks": 145,
       "starsToday": 264,
       "rank": 14
     }

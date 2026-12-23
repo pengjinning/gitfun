@@ -1,6 +1,6 @@
 {
   "fullName": "iflytek/skillhub",
-  "fetchedAt": "2026-12-22T12:16:39.918Z",
+  "fetchedAt": "2026-12-23T12:17:07.886Z",
   "topics": [
     "agent-framework",
     "ai-agent",
@@ -22,11 +22,11 @@
     "skills",
     "version-control"
   ],
-  "openIssues": 26,
+  "openIssues": 22,
   "homepage": "https://skill.xfyun.cn",
   "license": "Apache-2.0",
   "createdAt": "2026-03-11T12:17:05Z",
-  "pushedAt": "2026-12-22T11:17:32Z",
+  "pushedAt": "2026-12-23T08:54:59Z",
   "readmeExcerpt": "SkillHub is a self-hosted platform that gives teams a private, governed place to share agent skills. Publish a skill package, push it to a namespace, and let others find it through search or install it via CLI. Built for on-premise deployment behind your firewall, with the same polish you'd expect from a public registry.\n\n⭐ If SkillHub fits your team, star the repo to help other teams find it, and Watch → Custom → Releases to get notified when a new version ships.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/26786495?v=4",
   "descriptionZh": "面向企业的自托管开源代理技能注册表。发布和版本技能包，使用 RBAC 和审核日志进行管理，使用 Docker 或 Kubernetes 进行本地部署。"

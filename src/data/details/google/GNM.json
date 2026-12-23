@@ -1,13 +1,13 @@
 {
   "fullName": "google/GNM",
-  "fetchedAt": "2026-12-22T12:15:52.915Z",
+  "fetchedAt": "2026-12-23T12:16:23.845Z",
   "topics": [
     "3dmm",
     "digital-human",
     "gnm",
     "parametric-model"
   ],
-  "openIssues": 68,
+  "openIssues": 69,
   "homepage": "https://google.github.io/GNM/",
   "license": "Apache-2.0",
   "createdAt": "2026-03-23T14:54:38Z",

@@ -1,12 +1,12 @@
 {
   "fullName": "andrewyng/openworker",
-  "fetchedAt": "2026-12-22T12:18:46.139Z",
+  "fetchedAt": "2026-12-23T12:19:14.816Z",
   "topics": [],
-  "openIssues": 480,
+  "openIssues": 486,
   "homepage": "http://openworker.com",
   "license": "MIT",
   "createdAt": "2026-07-20T01:52:32Z",
-  "pushedAt": "2026-12-22T06:24:51Z",
+  "pushedAt": "2026-12-22T18:20:02Z",
   "readmeExcerpt": "Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3710007?v=4",
   "descriptionZh": null

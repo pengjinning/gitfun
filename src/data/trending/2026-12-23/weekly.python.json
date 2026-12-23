@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "weekly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 22772,
-      "forks": 3863,
+      "totalStars": 22889,
+      "forks": 3894,
       "starsToday": 7614,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 7804,
+      "totalStars": 7831,
       "forks": 774,
       "starsToday": 2379,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 66589,
+      "totalStars": 66616,
       "forks": 11694,
       "starsToday": 2160,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 54329,
-      "forks": 7785,
+      "totalStars": 54518,
+      "forks": 7799,
       "starsToday": 2515,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 16468,
-      "forks": 3362,
+      "totalStars": 16493,
+      "forks": 3366,
       "starsToday": 1867,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 42631,
-      "forks": 6763,
+      "totalStars": 42831,
+      "forks": 6778,
       "starsToday": 2103,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 275563,
-      "forks": 63059,
+      "totalStars": 275622,
+      "forks": 63080,
       "starsToday": 2988,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 20579,
-      "forks": 2935,
+      "totalStars": 20602,
+      "forks": 2945,
       "starsToday": 547,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 2000,
+      "totalStars": 2003,
       "forks": 221,
       "starsToday": 282,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12636,
-      "forks": 1883,
+      "totalStars": 12738,
+      "forks": 1891,
       "starsToday": 1924,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 3833,
-      "forks": 772,
+      "totalStars": 3841,
+      "forks": 773,
       "starsToday": 1001,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 50529,
-      "forks": 8290,
+      "totalStars": 50552,
+      "forks": 8292,
       "starsToday": 1188,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 25553,
+      "totalStars": 25605,
       "forks": 401,
       "starsToday": 2075,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 44049,
+      "totalStars": 44053,
       "forks": 4656,
       "starsToday": 464,
       "rank": 14
@@ -194,10 +194,23 @@
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15996,
-      "forks": 4426,
+      "totalStars": 16002,
+      "forks": 4428,
       "starsToday": 388,
       "rank": 15
+    },
+    {
+      "fullName": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 134473,
+      "forks": 15085,
+      "starsToday": 5854,
+      "rank": 16
     },
     {
       "fullName": "google-research/harness2",
@@ -207,10 +220,10 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 32619,
-      "forks": 3218,
+      "totalStars": 32787,
+      "forks": 3224,
       "starsToday": 3192,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

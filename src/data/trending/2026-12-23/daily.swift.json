@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 39734,
-      "forks": 2225,
+      "totalStars": 39765,
+      "forks": 2232,
       "starsToday": 133,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 261,
-      "forks": 291,
+      "totalStars": 266,
+      "forks": 313,
       "starsToday": 14,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47649,
+      "totalStars": 47655,
       "forks": 3051,
       "starsToday": 18,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "遥控搭子 Remote Buddy",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 445,
+      "totalStars": 449,
       "forks": 51,
       "starsToday": 8,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 923,
-      "forks": 144,
+      "totalStars": 924,
+      "forks": 145,
       "starsToday": 8,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 17649,
-      "forks": 2068,
+      "totalStars": 17666,
+      "forks": 2070,
       "starsToday": 70,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19375,
+      "totalStars": 19383,
       "forks": 1931,
       "starsToday": 30,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52762,
-      "forks": 1823,
+      "totalStars": 52769,
+      "forks": 1824,
       "starsToday": 285,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121534,
-      "forks": 11671,
+      "totalStars": 121552,
+      "forks": 11683,
       "starsToday": 81,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 365,
+      "totalStars": 369,
       "forks": 29,
       "starsToday": 16,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30553,
-      "forks": 1077,
+      "totalStars": 30554,
+      "forks": 1078,
       "starsToday": 9,
       "rank": 11
     }

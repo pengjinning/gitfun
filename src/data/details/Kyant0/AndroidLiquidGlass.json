@@ -1,6 +1,6 @@
 {
   "fullName": "Kyant0/AndroidLiquidGlass",
-  "fetchedAt": "2026-12-22T12:19:30.461Z",
+  "fetchedAt": "2026-12-23T12:19:59.270Z",
   "topics": [
     "compose-multiplatform",
     "jetpack-compose",
@@ -13,5 +13,5 @@
   "pushedAt": "2026-12-12T05:08:12Z",
   "readmeExcerpt": "A customizable Liquid Glass effect library for Compose Multiplatform.\n\nThe library does not include any high-level components; you will need to create your own. Below are some example components:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/76829190?v=4",
-  "descriptionZh": "合成多平台 Liquid Glass 效果"
+  "descriptionZh": null
 }

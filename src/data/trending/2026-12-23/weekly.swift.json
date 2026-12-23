@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19465,
-      "forks": 1376,
+      "totalStars": 19499,
+      "forks": 1383,
       "starsToday": 992,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13301,
+      "totalStars": 13306,
       "forks": 1563,
       "starsToday": 89,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15310,
+      "totalStars": 15317,
       "forks": 797,
       "starsToday": 938,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7137,
+      "totalStars": 7140,
       "forks": 559,
       "starsToday": 175,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6866,
-      "forks": 517,
+      "totalStars": 6869,
+      "forks": 519,
       "starsToday": 45,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121534,
-      "forks": 11671,
+      "totalStars": 121552,
+      "forks": 11683,
       "starsToday": 527,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 5659,
+      "totalStars": 5662,
       "forks": 435,
       "starsToday": 36,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7438,
+      "totalStars": 7439,
       "forks": 1068,
       "starsToday": 64,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19375,
+      "totalStars": 19383,
       "forks": 1931,
       "starsToday": 204,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6915,
-      "forks": 197,
+      "totalStars": 6919,
+      "forks": 198,
       "starsToday": 306,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 923,
-      "forks": 144,
+      "totalStars": 924,
+      "forks": 145,
       "starsToday": 68,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 449,
-      "forks": 91,
+      "forks": 92,
       "starsToday": 24,
       "rank": 12
     }

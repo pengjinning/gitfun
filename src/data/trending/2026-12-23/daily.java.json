@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1155,
-      "forks": 156,
+      "totalStars": 1163,
+      "forks": 158,
       "starsToday": 51,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5873,
-      "forks": 5206,
+      "totalStars": 5874,
+      "forks": 5207,
       "starsToday": 38,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34560,
-      "forks": 15788,
+      "totalStars": 34561,
+      "forks": 15790,
       "starsToday": 44,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 103783,
-      "forks": 11939,
+      "totalStars": 103806,
+      "forks": 11944,
       "starsToday": 97,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 79660,
+      "totalStars": 79658,
       "forks": 26156,
       "starsToday": 46,
       "rank": 5
@@ -74,10 +74,10 @@
       "owner": "yashoncode",
       "name": "meetube",
       "url": "https://github.com/yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
+      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 779,
+      "totalStars": 782,
       "forks": 80,
       "starsToday": 31,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12369,
-      "forks": 2737,
+      "totalStars": 12371,
+      "forks": 2738,
       "starsToday": 9,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1298,
-      "forks": 103,
+      "totalStars": 1301,
+      "forks": 104,
       "starsToday": 6,
       "rank": 8
     },
@@ -129,7 +129,7 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5608,
+      "totalStars": 5610,
       "forks": 787,
       "starsToday": 9,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38539,
-      "forks": 9405,
+      "totalStars": 38550,
+      "forks": 9407,
       "starsToday": 51,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "IntelliJ IDEA plugin Fast Request",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 620,
-      "forks": 243,
+      "totalStars": 626,
+      "forks": 249,
       "starsToday": 31,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30756,
-      "forks": 2933,
+      "totalStars": 30757,
+      "forks": 2935,
       "starsToday": 13,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Open source real-time translation app for Android that runs locally",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10839,
-      "forks": 987,
+      "totalStars": 10841,
+      "forks": 988,
       "starsToday": 5,
       "rank": 14
     },
@@ -207,7 +207,7 @@
       "description": "A rewrite of Tachiyomi for the Desktop",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8235,
+      "totalStars": 8236,
       "forks": 530,
       "starsToday": 10,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6719,
-      "forks": 1753,
+      "totalStars": 6718,
+      "forks": 1756,
       "starsToday": 7,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44056,
-      "forks": 9029,
+      "totalStars": 44062,
+      "forks": 9030,
       "starsToday": 16,
       "rank": 18
     }

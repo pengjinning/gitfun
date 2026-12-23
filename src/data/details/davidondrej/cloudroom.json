@@ -1,6 +1,6 @@
 {
   "fullName": "davidondrej/cloudroom",
-  "fetchedAt": "2026-12-22T12:17:24.772Z",
+  "fetchedAt": "2026-12-23T12:17:53.665Z",
   "topics": [
     "ai-agents",
     "background-agents",
@@ -20,11 +20,11 @@
     "rust",
     "self-hosted"
   ],
-  "openIssues": 139,
+  "openIssues": 143,
   "homepage": "https://www.cloudroom.dev",
   "license": "Apache-2.0",
   "createdAt": "2026-09-17T18:56:56Z",
-  "pushedAt": "2026-12-22T12:09:16Z",
+  "pushedAt": "2026-12-22T12:42:57Z",
   "readmeExcerpt": "Cloudroom runs any coding agent harness in the cloud. Claude Code, Codex, Pi, OpenCode, and others run as their own CLIs, each in an isolated sandbox with its own Git branch. A running session can move between your Mac and the cloud.\n\nCoding agents like Claude Code and Codex are command-line programs. They run in one terminal, on one computer, and stop when it sleeps.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/131768515?v=4",
   "descriptionZh": "适用于任何线束的云代理。Claude Code、Codex、Pi 和 OpenCode 在隔离的沙盒中运行，实时会话在您的 Mac 和云端之间切换。"

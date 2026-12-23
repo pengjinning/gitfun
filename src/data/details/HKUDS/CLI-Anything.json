@@ -1,13 +1,13 @@
 {
   "fullName": "HKUDS/CLI-Anything",
-  "fetchedAt": "2026-12-22T12:18:23.125Z",
+  "fetchedAt": "2026-12-23T12:18:51.900Z",
   "topics": [],
-  "openIssues": 444,
+  "openIssues": 445,
   "homepage": "https://clianything.cc/",
   "license": "Apache-2.0",
   "createdAt": "2026-03-08T13:52:57Z",
   "pushedAt": "2026-11-20T10:05:15Z",
   "readmeExcerpt": "&nbsp; CLI-Anything: Making ALL Software Agent-Native\n\n🌐 CLI-Hub: pip install cli-anything-hub then cli-hub install — browse, install, and manage all community-built CLIs. Want to add your own? Open a PR — the hub updates instantly.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
-  "descriptionZh": "“CLI-Anything：使所有软件代理原生”--CLI-Hub：https://clianything.cc/"
+  "descriptionZh": null
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "ag-ui-protocol/ag-ui",
-  "fetchedAt": "2026-12-22T12:16:09.732Z",
+  "fetchedAt": "2026-12-23T12:16:38.520Z",
   "topics": [
     "ag-ui-protocol",
     "agent-frontend",
@@ -8,11 +8,11 @@
     "agentic-workflow",
     "ai-agents"
   ],
-  "openIssues": 768,
+  "openIssues": 767,
   "homepage": "https://ag-ui.com",
   "license": "MIT",
   "createdAt": "2025-05-07T12:49:37Z",
-  "pushedAt": "2026-12-22T06:22:37Z",
+  "pushedAt": "2026-12-23T02:13:03Z",
   "readmeExcerpt": "AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.\n\nAgents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/209775067?v=4",
   "descriptionZh": "AG-UI：代理-用户交互协议。将代理引入前端应用程序。"

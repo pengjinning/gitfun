@@ -1,13 +1,13 @@
 {
   "fullName": "brijr/gui",
-  "fetchedAt": "2026-12-22T12:16:10.424Z",
+  "fetchedAt": "2026-12-23T12:16:39.083Z",
   "topics": [],
-  "openIssues": 8,
+  "openIssues": 14,
   "homepage": "https://usegui.com",
   "license": "Apache-2.0",
   "createdAt": "2026-10-04T02:14:56Z",
-  "pushedAt": "2026-12-22T07:00:50Z",
-  "readmeExcerpt": "Gui is a Mac, Windows, and Linux app for designing real interfaces with the AI coding agent you already use. It runs your project's dev server and shows your app. Point at an element, or drag around an area, and say what to change. Your agent edits your actual code, and the preview updates as it does.\n\nDownload for Mac (Apple silicon, brew install --cask brijr/gui/gui), Windows (x64), or Linux (curl -fsSL https://usegui.com/install.sh sh) · usegui.com · alpha",
+  "pushedAt": "2026-12-23T07:41:11Z",
+  "readmeExcerpt": "Gui is a Mac, Windows, and Linux app for designing real interfaces with the coding agent you already use. It runs your dev server, shows your app, and lets you point at anything on the page to say what should change.\n\nInstall Gui below and open it. A free Gui account is optional; you only need one to connect GitHub. Connect a coding agent on the start screen. Claude Code and Codex can be installed and signed in right inside Gui. Click Open project… (⌘O) and approve the dev server command, or click New canvas (⌥⌘N) to design from scratch without a project folder. Press ⌘D, click an element or drag around an area, and say what should change. Your agent edits your code and the preview updates…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/57158102?v=4",
   "descriptionZh": "使用您自己的人工智能代理设计真实的界面"
 }

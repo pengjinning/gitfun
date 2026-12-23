@@ -1,6 +1,6 @@
 {
   "fullName": "maboloshi/github-chinese",
-  "fetchedAt": "2026-12-22T12:17:26.623Z",
+  "fetchedAt": "2026-12-23T12:17:55.431Z",
   "topics": [
     "github",
     "greasyfork",
@@ -9,7 +9,7 @@
     "userscript",
     "violentmonkey"
   ],
-  "openIssues": 75,
+  "openIssues": 76,
   "homepage": "https://maboloshi.github.io/github-chinese/",
   "license": "GPL-3.0",
   "createdAt": "2021-09-27T08:47:55Z",

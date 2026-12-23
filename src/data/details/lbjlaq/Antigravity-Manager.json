@@ -1,15 +1,15 @@
 {
   "fullName": "lbjlaq/Antigravity-Manager",
-  "fetchedAt": "2026-12-22T12:18:49.499Z",
+  "fetchedAt": "2026-12-23T12:19:18.191Z",
   "topics": [
     "account-manager",
     "antigravity"
   ],
-  "openIssues": 1457,
+  "openIssues": 1461,
   "homepage": "https://lbjlaq.github.io/Antigravity-Manager/",
   "license": null,
   "createdAt": "2025-11-26T10:47:13Z",
-  "pushedAt": "2026-12-22T04:48:46Z",
+  "pushedAt": "2026-12-23T03:52:51Z",
   "readmeExcerpt": "Antigravity Tools is a desktop app for managing Antigravity accounts and a local gateway for AI clients. It brings account status, quota-aware routing, protocol compatibility, and request monitoring into one place. Run it on your desktop, or use its headless deployment options on a server.\n\nUse an existing account pool with compatible OpenAI, Anthropic, Gemini, and agent clients. The gateway translates supported client requests into the upstream Antigravity/Gemini format and applies shared routing and safety rules before sending them upstream.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/22748003?v=4",
   "descriptionZh": null

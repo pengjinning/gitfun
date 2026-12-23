@@ -1,13 +1,13 @@
 {
   "fullName": "openai/skills",
-  "fetchedAt": "2026-12-22T12:18:39.026Z",
+  "fetchedAt": "2026-12-23T12:19:07.707Z",
   "topics": [],
-  "openIssues": 304,
+  "openIssues": 303,
   "homepage": null,
   "license": null,
   "createdAt": "2025-11-25T06:25:42Z",
   "pushedAt": "2026-10-28T17:31:41Z",
   "readmeExcerpt": "This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository. If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions for creating a skill-only plugin.\n\nAgent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-  "descriptionZh": "法典技能目录"
+  "descriptionZh": null
 }

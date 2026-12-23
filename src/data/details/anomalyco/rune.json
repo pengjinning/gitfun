@@ -1,12 +1,12 @@
 {
   "fullName": "anomalyco/rune",
-  "fetchedAt": "2026-12-22T06:19:44.965Z",
+  "fetchedAt": "2026-12-23T12:18:01.368Z",
   "topics": [],
-  "openIssues": 199,
+  "openIssues": 286,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-10-22T05:51:40Z",
-  "pushedAt": "2026-12-22T06:17:28Z",
+  "pushedAt": "2026-12-23T10:33:33Z",
   "readmeExcerpt": "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\n\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
   "descriptionZh": "Rune：原生 UI 框架"

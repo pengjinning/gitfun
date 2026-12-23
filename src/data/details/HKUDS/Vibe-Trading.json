@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2026-12-22T12:15:55.485Z",
+  "fetchedAt": "2026-12-23T12:16:26.276Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -13,12 +13,12 @@
     "quantitative-finance",
     "trading"
   ],
-  "openIssues": 73,
+  "openIssues": 94,
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2026-12-22T03:34:56Z",
-  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-22 🧭 Follow a backtest in chat and jump straight to the results. Chat highlights each stage as the engine checks your configuration, runs the simulation and collects results. Stage labels are available in all 11 languages. When the answer has at least three headings, open the table of contents to jump straight to a section such as trading costs or drawdown. - Research workspace. New illustrations mark empty views in Reports, Compare, Portfolio and Scheduled Research. If you cancel while the model is starting, you can ask another question in the same chat immediately. - Error messages and trading safeguards. The agent masks sensitive details…",
+  "pushedAt": "2026-12-23T03:35:59Z",
+  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-23 🔎 Find a previous answer even if you forgot the chat title. Search message text from the sidebar or press Ctrl+K (⌘K on Mac). In a long chat, open Jump to a question beside the model picker, type a keyword and press Enter to go to the most recent matching question. - Daily prices in chat. When a lookup returns a complete, verified daily series, the chart shows the source, dates and first and last closing prices. It leaves out warm-up data and prices after the requested end date. - Backtests and reports. Follow how many symbols have data and see when the engine switches sources. Reports distinguish the input range, evaluation window and…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"
 }

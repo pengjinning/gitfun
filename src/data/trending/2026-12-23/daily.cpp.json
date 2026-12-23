@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:18:02.127Z",
+  "fetchedAt": "2026-12-23T12:15:09.873Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 12268,
-      "forks": 1296,
-      "starsToday": 568,
+      "totalStars": 12391,
+      "forks": 1305,
+      "starsToday": 494,
       "rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 930,
-      "forks": 103,
+      "totalStars": 959,
+      "forks": 109,
       "starsToday": 171,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 78048,
+      "totalStars": 78054,
       "forks": 10969,
       "starsToday": 21,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 140297,
-      "forks": 27669,
+      "totalStars": 140340,
+      "forks": 27684,
       "starsToday": 172,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 10868,
+      "totalStars": 10871,
       "forks": 2239,
       "starsToday": 12,
       "rank": 5
@@ -78,7 +78,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 72259,
-      "forks": 16402,
+      "forks": 16403,
       "starsToday": 5,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17470,
-      "forks": 4578,
+      "totalStars": 17472,
+      "forks": 4579,
       "starsToday": 6,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "GoogleTest - Google Testing and Mocking Framework",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 39919,
-      "forks": 11050,
+      "totalStars": 39923,
+      "forks": 11051,
       "starsToday": 11,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4771,
-      "forks": 512,
+      "totalStars": 4800,
+      "forks": 515,
       "starsToday": 75,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51713,
-      "forks": 9519,
+      "totalStars": 51724,
+      "forks": 9523,
       "starsToday": 51,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "MLX: An array framework for Apple silicon",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 29596,
-      "forks": 2572,
+      "totalStars": 29598,
+      "forks": 2571,
       "starsToday": 13,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3039,
+      "totalStars": 3043,
       "forks": 302,
       "starsToday": 23,
       "rank": 13

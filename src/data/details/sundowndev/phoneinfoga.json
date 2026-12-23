@@ -1,6 +1,6 @@
 {
   "fullName": "sundowndev/phoneinfoga",
-  "fetchedAt": "2026-12-22T12:17:36.618Z",
+  "fetchedAt": "2026-12-23T12:18:06.256Z",
   "topics": [
     "agregation",
     "footprint",
@@ -13,7 +13,7 @@
     "reconnaissance",
     "reputation"
   ],
-  "openIssues": 189,
+  "openIssues": 192,
   "homepage": "https://sundowndev.github.io/phoneinfoga/",
   "license": "GPL-3.0",
   "createdAt": "2018-10-25T09:19:47Z",

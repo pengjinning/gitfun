@@ -1,6 +1,6 @@
 {
   "fullName": "rancher/rancher",
-  "fetchedAt": "2026-12-22T12:19:00.151Z",
+  "fetchedAt": "2026-12-23T12:19:28.894Z",
   "topics": [
     "cattle",
     "containers",
@@ -9,12 +9,12 @@
     "orchestration",
     "rancher"
   ],
-  "openIssues": 3405,
+  "openIssues": 3409,
   "homepage": "http://rancher.com",
   "license": "Apache-2.0",
   "createdAt": "2014-11-07T20:49:31Z",
-  "pushedAt": "2026-12-22T12:02:49Z",
+  "pushedAt": "2026-12-23T12:02:59Z",
   "readmeExcerpt": "Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams.\n\nv2.16.0 - rancher/rancher:v2.16.0 / rancher/rancher:stable - Read the full release notes.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/9343010?v=4",
-  "descriptionZh": "完整的容器管理平台"
+  "descriptionZh": null
 }

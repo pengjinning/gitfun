@@ -1,6 +1,6 @@
 {
   "fullName": "jrouwe/JoltPhysics",
-  "fetchedAt": "2026-12-22T12:17:53.665Z",
+  "fetchedAt": "2026-12-23T12:18:23.416Z",
   "topics": [
     "c-plus-plus",
     "cpp",
@@ -12,12 +12,12 @@
     "simulation",
     "vr"
   ],
-  "openIssues": 19,
+  "openIssues": 15,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2021-08-12T14:12:24Z",
-  "pushedAt": "2026-12-21T22:09:21Z",
+  "pushedAt": "2026-12-22T19:24:04Z",
   "readmeExcerpt": "A multi core friendly rigid body physics and collision detection library. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2: On the Beach.\n\nFor more demos and videos go to the Samples section. You can run the Samples in a browser too.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1621693?v=4",
-  "descriptionZh": "多核友好的刚体物理和碰撞检测库。用 C++ 编写。适用于游戏和VR应用。被《地平线：西部禁区》和《死亡搁浅 2》所使用。"
+  "descriptionZh": "一个多核友好的刚体物理和碰撞检测库。用 C++ 编写。适用于游戏和 VR 应用。《地平线：西之绝境》和《死亡搁浅2》均有使用。"
 }

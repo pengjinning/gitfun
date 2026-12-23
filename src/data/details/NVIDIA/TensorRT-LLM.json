@@ -1,6 +1,6 @@
 {
   "fullName": "NVIDIA/TensorRT-LLM",
-  "fetchedAt": "2026-12-22T12:16:17.482Z",
+  "fetchedAt": "2026-12-23T12:16:46.064Z",
   "topics": [
     "blackwell",
     "cuda",
@@ -9,11 +9,11 @@
     "pytorch",
     "rubin"
   ],
-  "openIssues": 2225,
+  "openIssues": 2229,
   "homepage": "https://nvidia.github.io/TensorRT-LLM",
   "license": null,
   "createdAt": "2023-08-16T17:14:27Z",
-  "pushedAt": "2026-12-22T11:44:40Z",
+  "pushedAt": "2026-12-23T12:09:37Z",
   "readmeExcerpt": "TensorRT LLM TensorRT LLM optimizes inference for LLMs and Visual Gen models with specialized kernels for common operations, an efficient runtime, and a pythonic framework that enables you to customize and extend the system.\n\nArchitecture&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Performance&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Examples&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Documentation&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Roadmap",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
   "descriptionZh": "TensorRT LLM 为用户提供了易于使用的 Python API 来定义大型语言模型 (LLM)，并支持最先进的优化，以便在 NVIDIA GPU 上高效地执行推理。 TensorRT LLM 还包含用于创建 Python 和 C++ 运行时的组件，这些运行时以高性能的方式编排推理执行。"

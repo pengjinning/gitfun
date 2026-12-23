@@ -1,6 +1,6 @@
 {
   "fullName": "BaaRai/ARTEX",
-  "fetchedAt": "2026-12-22T12:16:28.779Z",
+  "fetchedAt": "2026-12-23T12:16:56.779Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -23,11 +23,11 @@
     "sqlite",
     "typescript"
   ],
-  "openIssues": 262,
+  "openIssues": 285,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2026-10-08T21:14:39Z",
-  "pushedAt": "2026-12-22T07:30:23Z",
+  "pushedAt": "2026-12-23T10:04:10Z",
   "readmeExcerpt": "ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\nIt explores, it doesn't chat. Goal decomposition, intent dispatch, worker execution and write-back form a closed loop that keeps advancing until the goal is proven. Two graphs, one audit trail. The shared asset graph says…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
   "descriptionZh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。"

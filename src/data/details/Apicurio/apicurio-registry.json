@@ -1,13 +1,13 @@
 {
   "fullName": "Apicurio/apicurio-registry",
-  "fetchedAt": "2026-12-22T12:17:52.539Z",
+  "fetchedAt": "2026-12-23T12:18:22.253Z",
   "topics": [],
-  "openIssues": 884,
+  "openIssues": 883,
   "homepage": "https://www.apicur.io/registry/",
   "license": "Apache-2.0",
   "createdAt": "2019-07-16T12:44:20Z",
-  "pushedAt": "2026-12-21T10:59:49Z",
+  "pushedAt": "2026-12-22T13:33:01Z",
   "readmeExcerpt": "An API/Schema registry - stores and retrieves APIs and Schemas.\n\nBuild the project and run the registry with the in-memory storage variant:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28107283?v=4",
-  "descriptionZh": "API/模式注册表 - 存储 API 和模式。"
+  "descriptionZh": "API/架构注册表——存储API和架构。"
 }

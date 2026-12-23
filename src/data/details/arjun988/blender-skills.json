@@ -1,6 +1,6 @@
 {
   "fullName": "arjun988/blender-skills",
-  "fetchedAt": "2026-12-22T12:18:26.039Z",
+  "fetchedAt": "2026-12-23T12:18:54.605Z",
   "topics": [
     "3d-models",
     "agent",
@@ -14,12 +14,12 @@
     "game-development",
     "mcp"
   ],
-  "openIssues": 13,
+  "openIssues": 11,
   "homepage": "https://blender-skills.vercel.app",
   "license": "MIT",
   "createdAt": "2026-07-05T08:36:06Z",
   "pushedAt": "2026-12-10T16:47:06Z",
   "readmeExcerpt": "Marketplace listing is currently under review by Anthropic. Install directly from GitHub in the meantime.\n\nWorks with Cursor, Claude Code, Kiro, and Codex — same skill pack, Blender MCP execution.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/95240136?v=4",
-  "descriptionZh": "适用于 Cursor、Claude Code、Kiro 和 Codex 的 94 项专业 Blender 技能 -> 从封锁到引擎导出的 MCP 驱动的生产流程。"
+  "descriptionZh": null
 }

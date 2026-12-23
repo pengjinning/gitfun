@@ -1,13 +1,13 @@
 {
   "fullName": "google-ai-edge/LiteRT",
-  "fetchedAt": "2026-12-22T12:17:56.013Z",
+  "fetchedAt": "2026-12-23T12:18:25.711Z",
   "topics": [],
-  "openIssues": 3027,
+  "openIssues": 3034,
   "homepage": "https://ai.google.dev/edge/litert/next/overview",
   "license": "Apache-2.0",
   "createdAt": "2024-09-04T03:33:35Z",
-  "pushedAt": "2026-12-22T11:13:23Z",
+  "pushedAt": "2026-12-23T12:16:42Z",
   "readmeExcerpt": "Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms.\n\n📖 Get Started 🤝 Contributing 📜 License 🛡 Security Policy 📄 Documentation",
   "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4",
-  "descriptionZh": "LiteRT，TensorFlow Lite 的后继者。是 Google 的设备端框架，用于通过高效的转换、运行时和优化在边缘平台上部署高性能 ML 和 GenAI"
+  "descriptionZh": "LiteRT 是 TensorFlow Lite 的继任者，是谷歌的端上框架，通过高效的转换、运行时和优化，在边缘平台上部署高性能的机器学习和生成式 AI。"
 }

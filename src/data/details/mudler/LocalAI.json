@@ -1,6 +1,6 @@
 {
   "fullName": "mudler/LocalAI",
-  "fetchedAt": "2026-12-22T12:17:38.281Z",
+  "fetchedAt": "2026-12-23T12:18:08.032Z",
   "topics": [
     "agents",
     "ai",
@@ -20,11 +20,11 @@
     "text-generation",
     "tts"
   ],
-  "openIssues": 285,
+  "openIssues": 188,
   "homepage": "https://localai.io",
   "license": "MIT",
   "createdAt": "2023-03-18T22:58:02Z",
-  "pushedAt": "2026-12-22T12:00:40Z",
+  "pushedAt": "2026-12-23T12:02:18Z",
   "readmeExcerpt": "LocalAI runs open models for chat, images, speech and video on your own machines. The API speaks the OpenAI and Anthropic formats. Your team gets chats, files and documents on top, and the assistant can write and run code. It runs on a laptop, a server, in a container or on Kubernetes, and a distributed mode spreads models over several machines. No GPU needed, though a GPU makes it faster.\n\nChats, agents, Projects and a team: chats and saved agents that use tools, MCP servers, files, Knowledge collections and skills. Projects group chats, files, notes and agents around one piece of work. Users, roles, quotas and shared folders for a team (development builds). Add-ons: an admin installs…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2420543?v=4",
   "descriptionZh": "LocalAI 是一款开源 AI 引擎。在任何硬件上运行任何模型——LLM、视觉、语音、图像、视频。无需 GPU。"

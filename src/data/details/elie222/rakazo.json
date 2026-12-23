@@ -1,6 +1,6 @@
 {
   "fullName": "elie222/rakazo",
-  "fetchedAt": "2026-12-22T12:16:04.890Z",
+  "fetchedAt": "2026-12-23T12:16:34.474Z",
   "topics": [
     "ai-agents",
     "ai-assistant",
@@ -23,11 +23,11 @@
     "self-hosted",
     "typescript"
   ],
-  "openIssues": 663,
+  "openIssues": 693,
   "homepage": "https://rakazo.com",
   "license": "Apache-2.0",
   "createdAt": "2026-08-13T06:28:56Z",
-  "pushedAt": "2026-12-22T12:16:02Z",
+  "pushedAt": "2026-12-23T12:06:39Z",
   "readmeExcerpt": "Rakazo is an open source, self-hosted alternative to Grok Bot.\n\nGive each AI bot a job. Each one has its own memory, routines, apps, and computer. Run it on your own machine, with the model you choose.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3090527?v=4",
   "descriptionZh": "开源 Grok Bot 替代品。选择您自己的模型和沙箱。"

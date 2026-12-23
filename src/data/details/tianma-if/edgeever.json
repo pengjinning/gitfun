@@ -1,6 +1,6 @@
 {
   "fullName": "tianma-if/edgeever",
-  "fetchedAt": "2026-12-22T12:16:04.305Z",
+  "fetchedAt": "2026-12-23T12:16:33.834Z",
   "topics": [
     "ai-agent",
     "cloudflare",
@@ -27,7 +27,7 @@
   "homepage": "https://edgeever.org",
   "license": "AGPL-3.0",
   "createdAt": "2026-06-26T06:59:58Z",
-  "pushedAt": "2026-12-22T08:08:46Z",
+  "pushedAt": "2026-12-23T07:37:42Z",
   "readmeExcerpt": "EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity.\n\n💡 Serverless & 100% Free Forever EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a VPS, NAS, or home server can deploy the same application with Docker.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5895871?v=4",
   "descriptionZh": "AI 原生笔记应用程序和 Notion/Obsidian/Evernote 替代品。即时全平台同步、丰富的笔记（表格、白板、思维导图、图表、海报）、网页剪辑器和 MCP。 Cloudflare 或 Docker 100% 免费。"

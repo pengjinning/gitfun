@@ -1,6 +1,6 @@
 {
   "fullName": "traefik/traefik",
-  "fetchedAt": "2026-12-22T12:17:41.897Z",
+  "fetchedAt": "2026-12-23T12:18:11.712Z",
   "topics": [
     "consul",
     "docker",
@@ -17,7 +17,7 @@
     "reverse-proxy",
     "traefik"
   ],
-  "openIssues": 1070,
+  "openIssues": 1076,
   "homepage": "https://traefik.io",
   "license": "MIT",
   "createdAt": "2015-09-13T19:04:02Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "NVIDIA/cutlass",
-  "fetchedAt": "2026-12-22T12:16:44.589Z",
+  "fetchedAt": "2026-12-23T12:17:12.637Z",
   "topics": [
     "cpp",
     "cuda",
@@ -10,7 +10,7 @@
     "nvidia",
     "python"
   ],
-  "openIssues": 978,
+  "openIssues": 980,
   "homepage": "https://docs.nvidia.com/cutlass/index.html",
   "license": null,
   "createdAt": "2017-11-30T00:11:24Z",

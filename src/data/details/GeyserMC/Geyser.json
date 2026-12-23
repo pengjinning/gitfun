@@ -1,6 +1,6 @@
 {
   "fullName": "GeyserMC/Geyser",
-  "fetchedAt": "2026-12-22T12:17:47.880Z",
+  "fetchedAt": "2026-12-23T12:18:17.661Z",
   "topics": [
     "bedrock",
     "bedrock-edition",
@@ -21,7 +21,7 @@
     "translator",
     "velocity"
   ],
-  "openIssues": 357,
+  "openIssues": 358,
   "homepage": "https://geysermc.org",
   "license": "MIT",
   "createdAt": "2019-07-08T17:23:17Z",

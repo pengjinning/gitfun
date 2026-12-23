@@ -1,6 +1,6 @@
 {
   "fullName": "HuskerMinion/techo5",
-  "fetchedAt": "2026-12-22T12:16:28.138Z",
+  "fetchedAt": "2026-12-23T12:16:56.254Z",
   "topics": [
     "alexa-alternative",
     "alpine-linux",
@@ -8,9 +8,12 @@
     "cronos",
     "echo-show",
     "echo-show-5",
+    "echo-show-8",
+    "echo-spot",
     "esphome",
     "firmware",
     "home-assistant",
+    "lenovo-smart-clock",
     "linux",
     "local-first",
     "microwakeword",
@@ -20,12 +23,12 @@
     "voice-assistant",
     "wake-word"
   ],
-  "openIssues": 47,
-  "homepage": null,
+  "openIssues": 54,
+  "homepage": "https://github.com/HuskerMinion/techo5/blob/main/docs/show-quick-start.md",
   "license": "MIT",
   "createdAt": "2026-09-14T23:30:01Z",
-  "pushedAt": "2026-12-22T12:09:06Z",
+  "pushedAt": "2026-12-23T12:10:11Z",
   "readmeExcerpt": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.\n\nTECHO5 turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices. It replaces Fire OS and Alexa with a small Alpine Linux system and one program that runs the whole device. Your voice goes to your own Home Assistant, not to Amazon.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4",
-  "descriptionZh": "Echo Show 5 第一代和第二代的开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地 Home Assistant 语音卫星，带有自己的触摸屏、设备唤醒词、SSH 和 A/B 无线更新。"
+  "descriptionZh": "Amazon Echo Shows、Echo Spot 和其他智能显示器的开放固件：Alpine Linux 而不是 Fire OS，没有 Alexa。本地 Home Assistant 语音卫星，带有自己的触摸屏、设备唤醒词和签名的 A/B 更新。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "sirkirby/unifi-mcp",
-  "fetchedAt": "2026-12-22T12:16:16.868Z",
+  "fetchedAt": "2026-12-23T12:16:45.411Z",
   "topics": [
     "agentic-ai",
     "home-automation",
@@ -11,12 +11,12 @@
     "unifi-network",
     "unifi-protect"
   ],
-  "openIssues": 22,
+  "openIssues": 31,
   "homepage": "https://unifimcp.com/",
   "license": "MIT",
   "createdAt": "2025-04-21T18:41:43Z",
-  "pushedAt": "2026-12-22T11:02:13Z",
-  "readmeExcerpt": "Leverage agents and agentic AI workflows to manage your UniFi deployment.\n\nServer Status Tools Package Network Stable 224 unifi-network-mcp Protect Stable 71 unifi-protect-mcp Access Stable 37 unifi-access-mcp Site Manager Beta 9 unifi-sitemanager-mcp InnerSpace Beta 24 unifi-innerspace-mcp Drive Beta 23 unifi-drive-mcp",
+  "pushedAt": "2026-12-22T22:30:45Z",
+  "readmeExcerpt": "Ask your bot or AI assistant about your UniFi network, cameras, doors and storage, and let it make changes when you say so.\n\nGive Grok Bot, Claude, ChatGPT or another always-on bot a safe way to see your UniFi home. On your computer, with Node.js 22 or newer, run:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/740137?v=4",
   "descriptionZh": "适用于 UniFi 应用程序套件、网络、保护和访问的 MCP 服务器和图形 API"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "imputnet/helium",
-  "fetchedAt": "2026-12-22T12:17:57.666Z",
+  "fetchedAt": "2026-12-23T12:18:27.438Z",
   "topics": [
     "browser",
     "chromium",
@@ -11,8 +11,8 @@
   "homepage": "https://helium.computer",
   "license": "GPL-3.0",
   "createdAt": "2025-02-15T11:43:15Z",
-  "pushedAt": "2026-12-21T20:52:23Z",
+  "pushedAt": "2026-12-22T12:30:12Z",
   "readmeExcerpt": "Helium is in beta, so unexpected issues may occur. Please report them if they haven't already been reported.\n\nThe easiest way to download Helium is helium.computer. It'll pick a compatible binary for your platform automatically.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/152056268?v=4",
-  "descriptionZh": "私密、快速、诚实的网络浏览器"
+  "descriptionZh": "私密、快速、诚实的网页浏览器"
 }

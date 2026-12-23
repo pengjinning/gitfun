@@ -1,6 +1,6 @@
 {
   "fullName": "t8y2/motty",
-  "fetchedAt": "2026-12-22T12:17:35.489Z",
+  "fetchedAt": "2026-12-23T12:18:05.007Z",
   "topics": [
     "ai-assistant",
     "golang",
@@ -14,11 +14,11 @@
     "viva",
     "vnc"
   ],
-  "openIssues": 656,
+  "openIssues": 665,
   "homepage": "https://motty.page",
   "license": "Apache-2.0",
   "createdAt": "2026-10-22T09:56:24Z",
-  "pushedAt": "2026-12-22T11:44:08Z",
+  "pushedAt": "2026-12-23T11:08:47Z",
   "readmeExcerpt": "Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen.\n\nThe full documentation lives at ; this file covers the project, the packages and how to build it.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
   "descriptionZh": "SSH、SFTP、端口转发、VNC/RDP 和 AI 助手、MCP 均在一个原生窗口中——一款基于 Viva 构建的 Go 桌面应用，不使用 Webview。"

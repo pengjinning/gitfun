@@ -1,6 +1,6 @@
 {
   "fullName": "tailscale/tailscale",
-  "fetchedAt": "2026-12-22T12:18:53.054Z",
+  "fetchedAt": "2026-12-23T12:19:21.723Z",
   "topics": [
     "2fa",
     "oauth",
@@ -9,12 +9,12 @@
     "vpn",
     "wireguard"
   ],
-  "openIssues": 4862,
+  "openIssues": 4865,
   "homepage": "https://tailscale.com",
   "license": "BSD-3-Clause",
   "createdAt": "2020-01-31T22:00:03Z",
-  "pushedAt": "2026-12-21T23:05:16Z",
+  "pushedAt": "2026-12-23T01:04:22Z",
   "readmeExcerpt": "https://tailscale.com\n\nPrivate WireGuard® networks made easy",
   "avatarUrl": "https://avatars.githubusercontent.com/u/48932923?v=4",
-  "descriptionZh": "使用 WireGuard 和 2FA 的最简单、最安全的方法。"
+  "descriptionZh": null
 }

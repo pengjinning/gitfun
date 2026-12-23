@@ -1,6 +1,6 @@
 {
   "fullName": "ClickHouse/ClickHouse",
-  "fetchedAt": "2026-12-22T12:16:48.294Z",
+  "fetchedAt": "2026-12-23T12:17:16.215Z",
   "topics": [
     "ai",
     "analytics",
@@ -20,11 +20,11 @@
     "self-hosted",
     "sql"
   ],
-  "openIssues": 12118,
+  "openIssues": 12186,
   "homepage": "https://clickhouse.com",
   "license": "Apache-2.0",
   "createdAt": "2016-06-02T08:28:18Z",
-  "pushedAt": "2026-12-22T12:16:46Z",
+  "pushedAt": "2026-12-23T12:17:00Z",
   "readmeExcerpt": "curl https://clickhouse.com/ sh Or skip the install: try ClickHouse Cloud for free and start querying in minutes.\n\nOfficial website has a quick high-level overview of ClickHouse on the main page. ClickHouse Cloud ClickHouse as a service, built by the creators and maintainers. Tutorial shows how to set up and query a small ClickHouse cluster. Documentation provides more in-depth information. YouTube channel has a lot of content about ClickHouse in video format. Slack and Telegram allow chatting with ClickHouse users in real-time. Blog contains various ClickHouse-related articles, as well as announcements and reports about events. X and LinkedIn for short news. Code Browser (github.dev) with…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/54801242?v=4",
   "descriptionZh": "ClickHouse® 是一款实时分析数据库管理系统"

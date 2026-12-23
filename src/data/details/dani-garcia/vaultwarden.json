@@ -1,6 +1,6 @@
 {
   "fullName": "dani-garcia/vaultwarden",
-  "fetchedAt": "2026-12-22T12:16:21.405Z",
+  "fetchedAt": "2026-12-23T12:16:49.948Z",
   "topics": [
     "bitwarden",
     "bitwarden-rs",
@@ -9,7 +9,7 @@
     "rust",
     "vaultwarden"
   ],
-  "openIssues": 57,
+  "openIssues": 62,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2018-02-17T22:40:20Z",

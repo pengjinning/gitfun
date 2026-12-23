@@ -1,6 +1,6 @@
 {
   "fullName": "juliangarnier/anime",
-  "fetchedAt": "2026-12-22T12:17:25.978Z",
+  "fetchedAt": "2026-12-23T12:17:54.831Z",
   "topics": [
     "animation",
     "anime",
@@ -10,7 +10,7 @@
     "javascript-library",
     "svg"
   ],
-  "openIssues": 137,
+  "openIssues": 138,
   "homepage": "https://animejs.com",
   "license": "MIT",
   "createdAt": "2016-03-13T21:37:45Z",

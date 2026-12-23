@@ -1,6 +1,6 @@
 {
   "fullName": "tt-a1i/archify",
-  "fetchedAt": "2026-12-22T12:18:32.857Z",
+  "fetchedAt": "2026-12-23T12:19:01.797Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,12 +23,12 @@
     "system-design",
     "visualization"
   ],
-  "openIssues": 400,
+  "openIssues": 414,
   "homepage": "https://archify.si",
   "license": "Apache-2.0",
   "createdAt": "2026-04-15T05:27:37Z",
-  "pushedAt": "2026-12-22T02:34:23Z",
+  "pushedAt": "2026-12-23T06:45:25Z",
   "readmeExcerpt": "Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.\n\nSee Archify in action",
   "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4",
-  "descriptionZh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。"
+  "descriptionZh": null
 }

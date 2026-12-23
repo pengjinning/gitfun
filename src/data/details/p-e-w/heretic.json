@@ -1,6 +1,6 @@
 {
   "fullName": "p-e-w/heretic",
-  "fetchedAt": "2026-12-22T12:18:20.690Z",
+  "fetchedAt": "2026-12-23T12:18:49.482Z",
   "topics": [
     "abliteration",
     "anti-censorship",
@@ -17,5 +17,5 @@
   "pushedAt": "2026-11-28T10:32:25Z",
   "readmeExcerpt": "&nbsp;&nbsp;&nbsp;&nbsp;\n\nModify any LLM that you can run on your hardware[^1]",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2702526?v=4",
-  "descriptionZh": "免训练语言模型修改：消除审查、抑制废话、减少阿谀奉承等"
+  "descriptionZh": null
 }

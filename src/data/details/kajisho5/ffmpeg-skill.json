@@ -1,6 +1,6 @@
 {
   "fullName": "kajisho5/ffmpeg-skill",
-  "fetchedAt": "2026-12-22T12:18:38.388Z",
+  "fetchedAt": "2026-12-23T12:19:07.144Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,12 +23,12 @@
     "video-editing",
     "whisper"
   ],
-  "openIssues": 26,
+  "openIssues": 28,
   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
   "license": "MIT",
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-12-22T09:25:08Z",
+  "pushedAt": "2026-12-23T01:19:12Z",
   "readmeExcerpt": "After an edit, ask your agent for the review page (\"show me the review page\"), or run npx ffmpeg-skill review project.json --result run.json yourself (python3 scripts/review.py from a checkout). It writes one local HTML file. It shows the sources, every step with its checks, the result in a phone frame with the platform's safe area, and a timeline. Press the number of a clip or a caption, write what should change, and copy the instruction it builds back to your agent. Nothing is uploaded; the page speaks English, Japanese, Korean and Chinese.\n\nOne round can carry many marks: each number you press becomes its own row of the same instruction, so you can mark every spot before you copy anything.…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?v=4",
-  "descriptionZh": "用于编码代理的本地视频编辑器：41 个 FFmpeg 工具，带有机器可读合约和 MCP 服务器，用于 Claude Code、Cursor 和 Codex。剪切、字幕、重构、响度、平台导出。没有云，没有 API 密钥。"
+  "descriptionZh": null
 }

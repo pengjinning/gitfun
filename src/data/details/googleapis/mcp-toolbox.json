@@ -1,6 +1,6 @@
 {
   "fullName": "googleapis/mcp-toolbox",
-  "fetchedAt": "2026-12-22T12:18:57.784Z",
+  "fetchedAt": "2026-12-23T12:19:26.442Z",
   "topics": [
     "agent",
     "agents",
@@ -23,12 +23,12 @@
     "spanner",
     "tidb"
   ],
-  "openIssues": 482,
+  "openIssues": 497,
   "homepage": "https://mcp-toolbox.dev/documentation/introduction/",
   "license": "Apache-2.0",
   "createdAt": "2024-06-07T20:52:54Z",
-  "pushedAt": "2026-12-22T00:14:34Z",
+  "pushedAt": "2026-12-23T00:30:28Z",
   "readmeExcerpt": "MCP Toolbox for Databases is an open source Model Context Protocol (MCP) server that connects your AI agents, IDEs, and applications directly to your enterprise databases.\n\nIt serves a dual purpose: Ready-to-use MCP Server (Build-Time): Instantly connect Gemini CLI, Google Antigravity, Claude Code, Codex, or other MCP clients to your databases using our prebuilt generic tools. Talk to your data, explore schemas, and generate code without writing boilerplate. Custom Tools Framework (Run-Time): A robust framework to build specialized, highly secure AI tools for your production agents. Define structured queries, semantic search, and NL2SQL capabilities safely and easily.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16785467?v=4",
-  "descriptionZh": "MCP Toolbox for Databases 是用于数据库的开源 MCP 服务器。"
+  "descriptionZh": null
 }

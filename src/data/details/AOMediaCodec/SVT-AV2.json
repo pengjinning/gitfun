@@ -1,12 +1,12 @@
 {
   "fullName": "AOMediaCodec/SVT-AV2",
-  "fetchedAt": "2026-12-22T12:16:51.387Z",
+  "fetchedAt": "2026-12-23T12:17:19.244Z",
   "topics": [],
-  "openIssues": 17,
+  "openIssues": 21,
   "homepage": "https://github.com/AOMediaCodec/SVT-AV2",
   "license": "BSD-3-Clause-Clear",
   "createdAt": "2026-03-26T21:16:27Z",
-  "pushedAt": "2026-12-21T21:26:09Z",
+  "pushedAt": "2026-12-23T05:22:23Z",
   "readmeExcerpt": "SVT-AV2 is an open software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia).\n\nSVT-AV2 targets production use of video and image encoding: video on demand (VOD), real-time communication (RTC), live streaming and still images. It implements AV2 with a focus on productization, to lower the barrier to adopting AV2 and to make AV2 easy for everyone to use. It consists of the encoder library and the command-line application, both named svtav2.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16354493?v=4",
   "descriptionZh": "SVT-AV2 是一款开源软件编码器，用于开放媒体联盟 (AOMedia) 的视频编码格式 AV2。它由编码器库和命令行应用程序组成，两者均名为 svtav2。"

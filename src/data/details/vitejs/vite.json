@@ -1,6 +1,6 @@
 {
   "fullName": "vitejs/vite",
-  "fetchedAt": "2026-12-22T12:16:00.251Z",
+  "fetchedAt": "2026-12-23T12:16:31.016Z",
   "topics": [
     "build-tool",
     "dev-server",
@@ -8,11 +8,11 @@
     "hmr",
     "vite"
   ],
-  "openIssues": 899,
+  "openIssues": 901,
   "homepage": "http://vite.dev",
   "license": "MIT",
   "createdAt": "2020-04-21T05:03:57Z",
-  "pushedAt": "2026-12-22T11:07:30Z",
+  "pushedAt": "2026-12-23T10:03:10Z",
   "readmeExcerpt": "Next Generation Frontend Tooling\n\n💡 Instant Server Start ⚡️ Lightning Fast HMR 🛠️ Rich Features 📦 Optimized Build 🔩 Universal Plugin Interface 🔑 Fully Typed APIs",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65625612?v=4",
   "descriptionZh": "下一代前端工具。速度很快！"

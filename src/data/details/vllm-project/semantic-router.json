@@ -1,6 +1,6 @@
 {
   "fullName": "vllm-project/semantic-router",
-  "fetchedAt": "2026-12-22T12:17:42.573Z",
+  "fetchedAt": "2026-12-23T12:18:12.256Z",
   "topics": [
     "ai-gateway",
     "guardrails",
@@ -14,11 +14,11 @@
     "transformer",
     "vllm"
   ],
-  "openIssues": 850,
+  "openIssues": 855,
   "homepage": "https://vllm-sr.ai",
   "license": "Apache-2.0",
   "createdAt": "2025-08-26T21:49:50Z",
-  "pushedAt": "2026-12-22T11:36:29Z",
+  "pushedAt": "2026-12-23T12:07:03Z",
   "readmeExcerpt": "Intelligence beyond any one model.\n\nGive your agent harness one API for many models. vLLM Semantic Router selects or combines models for each call, guided by your policy.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
   "descriptionZh": "一个用于模型和计算的开放式、可编程决策层。"

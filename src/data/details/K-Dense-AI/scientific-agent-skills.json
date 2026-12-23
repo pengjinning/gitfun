@@ -1,6 +1,6 @@
 {
   "fullName": "K-Dense-AI/scientific-agent-skills",
-  "fetchedAt": "2026-12-22T12:16:20.321Z",
+  "fetchedAt": "2026-12-23T12:16:48.856Z",
   "topics": [
     "agent-skills",
     "ai-scientist",
@@ -20,7 +20,7 @@
     "scientific-computing",
     "scientific-visualization"
   ],
-  "openIssues": 124,
+  "openIssues": 125,
   "homepage": "https://arxiv.org/abs/2609.00065",
   "license": "MIT",
   "createdAt": "2025-10-19T20:54:15Z",
