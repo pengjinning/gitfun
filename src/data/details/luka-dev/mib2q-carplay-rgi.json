@@ -1,6 +1,6 @@
 {
   "fullName": "luka-dev/mib2q-carplay-rgi",
-  "fetchedAt": "2026-12-22T00:27:27.269Z",
+  "fetchedAt": "2026-12-23T00:28:06.122Z",
   "topics": [
     "altscreen",
     "apple-carplay",
@@ -23,7 +23,7 @@
     "vw",
     "wireless"
   ],
-  "openIssues": 99,
+  "openIssues": 112,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-03-06T15:16:18Z",

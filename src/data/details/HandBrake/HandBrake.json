@@ -1,16 +1,16 @@
 {
   "fullName": "HandBrake/HandBrake",
-  "fetchedAt": "2026-12-22T00:27:31.525Z",
+  "fetchedAt": "2026-12-23T00:28:01.709Z",
   "topics": [
     "gplv2",
     "multi-platform",
     "video-transcoding"
   ],
-  "openIssues": 301,
+  "openIssues": 304,
   "homepage": "https://handbrake.fr",
   "license": null,
   "createdAt": "2015-08-22T16:32:28Z",
-  "pushedAt": "2026-12-21T21:33:26Z",
+  "pushedAt": "2026-12-22T22:34:00Z",
   "readmeExcerpt": "HandBrake is an open-source video transcoder available for Linux, Mac, and Windows, licensed under the GNU General Public License (GPL) Version 2.\n\nHandBrake takes videos you already have and makes new ones that work on your mobile phone, tablet, TV media player, game console, computer, or web browser—nearly anything that supports modern video formats.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/627269?v=4",
   "descriptionZh": "HandBrake 的开发存储库"
