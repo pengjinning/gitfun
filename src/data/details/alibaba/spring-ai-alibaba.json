@@ -1,0 +1,23 @@
+{
+  "fullName": "alibaba/spring-ai-alibaba",
+  "fetchedAt": "2026-12-24T12:16:50.857Z",
+  "topics": [
+    "agentic",
+    "artificial-intelligence",
+    "context-engineering",
+    "graph",
+    "java",
+    "multi-agent",
+    "reactagent",
+    "spring-ai",
+    "workflow"
+  ],
+  "openIssues": 206,
+  "homepage": "https://java2ai.com",
+  "license": "Apache-2.0",
+  "createdAt": "2024-09-09T01:35:50Z",
+  "pushedAt": "2026-12-24T07:52:41Z",
+  "readmeExcerpt": "Build your first agent with ReactAgent, a model, and tools. Build a graph workflow with explicit state, nodes, and routing. Choose versions and dependencies for Spring AI Alibaba, Extensions, Spring AI, and Spring Boot.\n\nSpring AI Alibaba 2.1.0.1",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1961952?v=4",
+  "descriptionZh": "面向 Java 开发人员的代理 AI 框架"
+}

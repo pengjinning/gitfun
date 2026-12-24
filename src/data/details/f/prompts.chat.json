@@ -1,0 +1,32 @@
+{
+  "fullName": "f/prompts.chat",
+  "fetchedAt": "2026-12-24T12:16:22.727Z",
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "awesome-list",
+    "chatgpt",
+    "chatgpt-prompts",
+    "claude",
+    "gemini",
+    "gpt",
+    "gpt-4",
+    "llm",
+    "machine-learning",
+    "nextjs",
+    "open-source",
+    "openai",
+    "prompt-engineering",
+    "prompts",
+    "prompts-chat",
+    "typescript"
+  ],
+  "openIssues": 123,
+  "homepage": "https://prompts.chat",
+  "license": null,
+  "createdAt": "2022-12-05T13:54:13Z",
+  "pushedAt": "2026-12-24T07:09:33Z",
+  "readmeExcerpt": "A curated collection of prompts for AI chat models. Originally created for ChatGPT, these prompts work great with any modern AI assistant.\n\nWant to contribute? Add prompts at prompts.chat/prompts/new — they sync here automatically.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/196477?v=4",
+  "descriptionZh": "F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。"
+}

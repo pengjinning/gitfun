@@ -1,0 +1,17 @@
+{
+  "fullName": "apache/nifi",
+  "fetchedAt": "2026-12-24T12:17:31.308Z",
+  "topics": [
+    "apache",
+    "java",
+    "nifi"
+  ],
+  "openIssues": 27,
+  "homepage": "https://nifi.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2014-12-12T08:00:05Z",
+  "pushedAt": "2026-12-23T22:18:20Z",
+  "readmeExcerpt": "Apache NiFi is an easy to use, powerful, and reliable system to process and distribute data.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "阿帕奇NiFi"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "mrdoob/three.js",
-  "fetchedAt": "2026-12-23T12:16:44.860Z",
+  "fetchedAt": "2026-12-24T12:17:21.955Z",
   "topics": [
     "3d",
     "augmented-reality",
@@ -15,11 +15,11 @@
     "webgpu",
     "webxr"
   ],
-  "openIssues": 409,
+  "openIssues": 411,
   "homepage": "https://threejs.org/",
   "license": "MIT",
   "createdAt": "2010-03-23T18:58:01Z",
-  "pushedAt": "2026-12-23T10:35:14Z",
+  "pushedAt": "2026-12-24T10:06:48Z",
   "readmeExcerpt": "[![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url]\n\nJavaScript 3D library",
   "avatarUrl": "https://avatars.githubusercontent.com/u/97088?v=4",
   "descriptionZh": "JavaScript 3D 库。"

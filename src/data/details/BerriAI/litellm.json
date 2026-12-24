@@ -1,0 +1,30 @@
+{
+  "fullName": "BerriAI/litellm",
+  "fetchedAt": "2026-12-24T12:16:23.326Z",
+  "topics": [
+    "ai-gateway",
+    "anthropic",
+    "azure-openai",
+    "bedrock",
+    "gateway",
+    "langchain",
+    "litellm",
+    "llm",
+    "llm-gateway",
+    "llmops",
+    "mcp-gateway",
+    "openai",
+    "openai-proxy",
+    "rust",
+    "rust-ai",
+    "vertex-ai"
+  ],
+  "openIssues": 6433,
+  "homepage": "https://docs.litellm.ai/docs/",
+  "license": null,
+  "createdAt": "2023-07-27T00:09:52Z",
+  "pushedAt": "2026-12-24T12:15:37Z",
+  "readmeExcerpt": "LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format.\n\nUse it as a Python SDK for direct library integration, or deploy the AI Gateway (Proxy Server) as a centralized service for your team or organization.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/121462774?v=4",
+  "descriptionZh": "最快、最精简的AI网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]"
+}

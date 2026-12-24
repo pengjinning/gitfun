@@ -1,0 +1,30 @@
+{
+  "fullName": "e2e-inc/e2e",
+  "fetchedAt": "2026-12-24T12:16:28.674Z",
+  "topics": [
+    "agentic-testing",
+    "ai-testing",
+    "automation-testing",
+    "e2e",
+    "e2e-testing",
+    "end-to-end-testing",
+    "mobile",
+    "mobile-testing",
+    "playwright",
+    "qa",
+    "test-automation",
+    "testing",
+    "testing-framework",
+    "testing-tools",
+    "ui-testing",
+    "web"
+  ],
+  "openIssues": 152,
+  "homepage": "https://e2e.com",
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-22T09:29:04Z",
+  "pushedAt": "2026-12-24T11:37:19Z",
+  "readmeExcerpt": "e2e is an end-to-end testing framework for web and mobile apps. Describe a goal in natural language and an agent drives the app to reach it. Check the result with locators and assertions in the same test.\n\n// tests/checkout.e2e.ts import { test, expect } from 'e2e';",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/252887899?v=4",
+  "descriptionZh": "e2e (e2e.com) 是一个适用于 Web、移动和桌面的开源测试框架。使用精确定位器、简单语言步骤，或在一项测试中混合使用这两种方法。"
+}

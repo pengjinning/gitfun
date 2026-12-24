@@ -1,0 +1,32 @@
+{
+  "fullName": "islandmed/SculptForge",
+  "fetchedAt": "2026-12-24T12:16:59.621Z",
+  "topics": [
+    "3d",
+    "3d-sculpting",
+    "blender",
+    "blender-addon",
+    "cpp",
+    "dear-imgui",
+    "digital-sculpting",
+    "fbx",
+    "game-development",
+    "gaussian-splatting",
+    "gltf",
+    "image-to-3d",
+    "mcp",
+    "opengl",
+    "openusd",
+    "sculpting",
+    "text-to-3d",
+    "unreal-engine"
+  ],
+  "openIssues": 26,
+  "homepage": "https://islandmed.github.io/SculptForge/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-21T03:18:08Z",
+  "pushedAt": "2026-12-24T12:14:53Z",
+  "readmeExcerpt": "Sculpt with the brushes, symmetry and navigation you already know. Free, open source, no subscription, no account on Windows, macOS and Linux.\n\nFast and native: starts instantly, works offline, on Linux, macOS and Windows, free for everyone, and SculptForge for Android is being prepared for Google Play. Free AI, built in: describe a brush and Brush Lab builds it, or turn a sketch or a description into a sculptable model. Made for pipelines: LOD chains, blend shapes, Send to Unreal, Blender, OpenUSD, FBX and glTF.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/232726012?v=4",
+  "descriptionZh": "适用于 Windows、macOS 和 Linux 的免费开源 3D 雕刻：密集网格、重新网格化、绘画、内置 AI（图像/文本到 3D）、发送到 Unreal、游戏就绪 LOD、高斯图和 OpenUSD。 Google Play 和 App Store 的移动应用程序即将推出。"
+}

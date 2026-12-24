@@ -1,0 +1,22 @@
+{
+  "fullName": "pola-rs/polars",
+  "fetchedAt": "2026-12-24T12:16:41.568Z",
+  "topics": [
+    "arrow",
+    "dataframe",
+    "dataframe-library",
+    "dataframes",
+    "out-of-core",
+    "polars",
+    "python",
+    "rust"
+  ],
+  "openIssues": 3054,
+  "homepage": "https://docs.polars.io",
+  "license": "MIT",
+  "createdAt": "2020-05-13T19:45:33Z",
+  "pushedAt": "2026-12-24T11:48:25Z",
+  "readmeExcerpt": "Polars: Extremely fast Query Engine for DataFrames and SQL\n\nPolars is an analytical query engine written in Rust. Write your queries with the DataFrame API, in SQL, or mix both: they run through the same optimizer and the same engine. It is designed to be fast, easy to use and expressive. Key features are:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83768144?v=4",
+  "descriptionZh": "极快的 DataFrame 查询引擎，用 Rust 编写"
+}

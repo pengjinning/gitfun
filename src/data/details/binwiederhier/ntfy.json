@@ -1,0 +1,21 @@
+{
+  "fullName": "binwiederhier/ntfy",
+  "fetchedAt": "2026-12-24T12:16:47.305Z",
+  "topics": [
+    "curl",
+    "notifications",
+    "ntfy",
+    "ntfysh",
+    "pubsub",
+    "push-notifications",
+    "rest-api"
+  ],
+  "openIssues": 409,
+  "homepage": "https://ntfy.sh",
+  "license": "Apache-2.0",
+  "createdAt": "2021-10-23T19:25:32Z",
+  "pushedAt": "2026-12-24T03:12:49Z",
+  "readmeExcerpt": "notification service. With ntfy, you can send notifications to your phone or desktop via scripts from any computer, without having to sign up or pay any fees. If you'd like to run your own instance of the service, you can easily do so since ntfy is open source.\n\nYou can access the free version of ntfy at ntfy.sh. There is also an open-source Android app available on Google Play or F-Droid, as well as an open source iOS app available on the App Store.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/664597?v=4",
+  "descriptionZh": "使用 PUT/POST 将推送通知发送到您的手机或桌面"
+}

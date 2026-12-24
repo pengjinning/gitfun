@@ -1,0 +1,33 @@
+{
+  "fullName": "farion1231/cc-switch",
+  "fetchedAt": "2026-12-24T12:16:42.533Z",
+  "topics": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "desktop-app",
+    "grok",
+    "grokbuild",
+    "hermes",
+    "kimi-code",
+    "mcp",
+    "open-source",
+    "opencode",
+    "pi",
+    "provider-management",
+    "rust",
+    "skills",
+    "skills-management",
+    "tauri",
+    "wsl-support"
+  ],
+  "openIssues": 817,
+  "homepage": "https://ccswitch.io",
+  "license": "MIT",
+  "createdAt": "2025-08-04T14:16:16Z",
+  "pushedAt": "2026-12-23T16:15:04Z",
+  "readmeExcerpt": "AI coding tools like Claude Code, Codex, and Gemini CLI each have their own configuration format. Switching API providers means hand-editing JSON, TOML, YAML, or .env files, and MCP, Skills, and prompts have to be maintained separately in every tool.\n\nCC Switch brings all of this into a single desktop app: pick a preset, enter your key, and switch in one click. Switching replaces only the connection details — endpoint, key, and model — so plugins, hooks, MCP, and comments you added yourself stay as they are.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
+  "descriptionZh": "一款跨平台桌面一体式助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io"
+}

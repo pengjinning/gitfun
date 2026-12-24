@@ -1,0 +1,28 @@
+{
+  "fullName": "Vincentwei1021/video-shotcraft",
+  "fetchedAt": "2026-12-24T12:16:29.672Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "motion-design",
+    "motion-graphics",
+    "product-video",
+    "promo-video",
+    "remotion",
+    "video-generation",
+    "video-production"
+  ],
+  "openIssues": 10,
+  "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-19T11:44:41Z",
+  "pushedAt": "2026-12-23T07:36:15Z",
+  "readmeExcerpt": "Tell Claude Code or Codex \"make a promo for my product\". The agent captures your real pages, picks shots from a library of tuned motion recipes, storyboards the film, animates it with Remotion, cuts it to the beat, adds sound design, checks every frame and hands you a finished MP4 you can keep editing.\n\nIt is not a video generator. Every frame is drawn by code from your own screenshots and copy, so the result is sharp, on-brand and fully editable.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/18239147?v=4",
+  "descriptionZh": "Claude Code & Codex 的 AI 视频技能 — 使用 Remotion 进行电影化、可编辑的产品宣传片：124 个镜头配方卡、150 个动作预览、节拍同步、声音设计、Motion Workbench 和JianYing (CapCut CN) 导出。"
+}

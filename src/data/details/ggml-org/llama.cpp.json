@@ -1,14 +1,14 @@
 {
   "fullName": "ggml-org/llama.cpp",
-  "fetchedAt": "2026-12-23T12:17:12.036Z",
+  "fetchedAt": "2026-12-24T12:17:32.903Z",
   "topics": [
     "ggml"
   ],
-  "openIssues": 3358,
+  "openIssues": 3399,
   "homepage": "https://llama.app",
   "license": "MIT",
   "createdAt": "2023-03-10T18:58:00Z",
-  "pushedAt": "2026-12-23T12:05:36Z",
+  "pushedAt": "2026-12-24T11:38:59Z",
   "readmeExcerpt": "The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud.\n\nThe llama.cpp project is built on top of the ggml library.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/134263123?v=4",
   "descriptionZh": "C/C++ 中的 LLM 推理"

@@ -1,0 +1,20 @@
+{
+  "fullName": "confident-ai/deepeval",
+  "fetchedAt": "2026-12-24T12:16:35.704Z",
+  "topics": [
+    "evaluation-framework",
+    "evaluation-metrics",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-evaluation-metrics",
+    "python"
+  ],
+  "openIssues": 1263,
+  "homepage": "https://deepeval.com",
+  "license": "Apache-2.0",
+  "createdAt": "2023-08-10T05:35:04Z",
+  "pushedAt": "2026-12-21T08:12:12Z",
+  "readmeExcerpt": "DeepEval is a simple-to-use, open-source LLM evaluation framework, for evaluating large-language model systems. It is similar to Pytest but specialized for unit testing LLM apps. DeepEval incorporates the latest research to run evals via metrics such as G-Eval, task completion, answer relevancy, hallucination, etc., which use LLM-as-a-judge and other NLP models that run locally on your machine.\n\nWhether you're building AI agents, voice agents, multi-turn chatbots, RAG pipelines, or anything else, implemented via LangChain or OpenAI, DeepEval has you covered. With it, you can easily evaluate:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/130858411?v=4",
+  "descriptionZh": "法学硕士评估框架"
+}

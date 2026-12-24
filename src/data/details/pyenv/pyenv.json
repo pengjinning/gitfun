@@ -1,0 +1,16 @@
+{
+  "fullName": "pyenv/pyenv",
+  "fetchedAt": "2026-12-24T12:17:05.643Z",
+  "topics": [
+    "python",
+    "shell"
+  ],
+  "openIssues": 95,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2012-08-31T06:57:52Z",
+  "pushedAt": "2026-12-24T08:44:21Z",
+  "readmeExcerpt": "pyenv lets you easily switch between multiple versions of Python. It's simple, unobtrusive, and follows the UNIX tradition of single-purpose tools that do one thing well.\n\nThis project was forked from rbenv and ruby-build, and modified for Python.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16530698?v=4",
+  "descriptionZh": "简单的Python版本管理"
+}

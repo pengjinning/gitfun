@@ -1,0 +1,29 @@
+{
+  "fullName": "ulsklyc/yuvomi",
+  "fetchedAt": "2026-12-24T12:16:34.689Z",
+  "topics": [
+    "calendar",
+    "docker",
+    "family",
+    "family-planner",
+    "home-assistant",
+    "household",
+    "meal-planning",
+    "open-source",
+    "planner-app",
+    "privacy-first",
+    "proxmox",
+    "pwa",
+    "selfhosted",
+    "selfhosted-apps",
+    "yunohost"
+  ],
+  "openIssues": 281,
+  "homepage": "https://yuvomi.cloud/",
+  "license": "MIT",
+  "createdAt": "2026-03-24T12:46:14Z",
+  "pushedAt": "2026-12-23T15:35:23Z",
+  "readmeExcerpt": "Most households glue their life together from a dozen paid apps, each with its own account, its own subscription and its own copy of your data on someone else's server. Yuvomi puts all of it in one place that belongs to you, running as a container on any home server or NAS.\n\nMany apps, one place",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/108589275?v=4",
+  "descriptionZh": "一个家庭而不是许多订阅。 Yuvomi 是一款自托管家庭计划程序：任务、日历、预算、膳食、购物、健康等都集中在您自己的服务器或 NAS 上的一个 PWA 中。 Docker、Podman、TrueNAS、Umbrel、Unraid、Portainer、家庭助理、YunoHost、Proxmox。没有追踪，麻省理工学院。"
+}

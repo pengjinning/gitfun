@@ -1,0 +1,20 @@
+{
+  "fullName": "apache/pulsar",
+  "fetchedAt": "2026-12-24T12:16:52.455Z",
+  "topics": [
+    "event-streaming",
+    "messaging",
+    "pubsub",
+    "pulsar",
+    "queuing",
+    "streaming"
+  ],
+  "openIssues": 903,
+  "homepage": "https://pulsar.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2016-06-28T07:00:03Z",
+  "pushedAt": "2026-12-24T12:10:05Z",
+  "readmeExcerpt": "Pulsar is a distributed pub-sub messaging platform with a very flexible messaging model and an intuitive client API.\n\nLearn more about Pulsar at https://pulsar.apache.org",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Pulsar - 分布式发布-订阅消息系统"
+}

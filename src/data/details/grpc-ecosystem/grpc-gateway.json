@@ -1,0 +1,21 @@
+{
+  "fullName": "grpc-ecosystem/grpc-gateway",
+  "fetchedAt": "2026-12-24T12:16:45.707Z",
+  "topics": [
+    "go",
+    "grpc",
+    "grpc-gateway",
+    "openapi",
+    "rest-api",
+    "restful-api",
+    "swagger"
+  ],
+  "openIssues": 125,
+  "homepage": "https://grpc-ecosystem.github.io/grpc-gateway/",
+  "license": "BSD-3-Clause",
+  "createdAt": "2015-04-03T07:25:13Z",
+  "pushedAt": "2026-12-24T06:56:01Z",
+  "readmeExcerpt": "The gRPC-Gateway is a plugin of the Google protocol buffers compiler It reads protobuf service definitions and generates a reverse-proxy server which translates a RESTful HTTP API into gRPC. This server is generated according to the annotations in your service definitions.\n\nThis helps you provide your APIs in both gRPC and RESTful style at the same time.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19352526?v=4",
+  "descriptionZh": "遵循 gRPC HTTP 规范的 gRPC 到 JSON 代理生成器"
+}

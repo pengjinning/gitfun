@@ -1,0 +1,15 @@
+{
+  "fullName": "Water-Run/deepseek-harness-uncensored",
+  "fetchedAt": "2026-12-24T12:16:30.181Z",
+  "topics": [
+    "deepseek-harness"
+  ],
+  "openIssues": 5,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-22T06:42:14Z",
+  "pushedAt": "2026-12-24T09:31:35Z",
+  "readmeExcerpt": "https://github.com/user-attachments/assets/69f74147-3377-461c-8ec2-17169bd3ba71\n\nDeepSeek Harness Uncensored（DSHU） 是基于 DeepSeek Harness 的桌面智能体工作台。破甲提示词已经内置，装好就是开箱即用的破甲体验，不用再自己找提示词、改配置。软件开发、网络安全、逆向工程和创作写作各有一套专属模式，选好模式就能直接上手。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/127740919?v=4",
+  "descriptionZh": null
+}

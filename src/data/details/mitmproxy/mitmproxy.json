@@ -1,0 +1,25 @@
+{
+  "fullName": "mitmproxy/mitmproxy",
+  "fetchedAt": "2026-12-24T12:16:38.965Z",
+  "topics": [
+    "debugging",
+    "http",
+    "http2",
+    "man-in-the-middle",
+    "mitmproxy",
+    "proxy",
+    "python",
+    "security",
+    "ssl",
+    "tls",
+    "websocket"
+  ],
+  "openIssues": 622,
+  "homepage": "https://mitmproxy.org",
+  "license": "MIT",
+  "createdAt": "2010-02-16T04:10:13Z",
+  "pushedAt": "2026-12-18T14:30:42Z",
+  "readmeExcerpt": "mitmproxy is an interactive, SSL/TLS-capable intercepting proxy with a console interface for HTTP/1, HTTP/2, and WebSockets.\n\nmitmdump is the command-line version of mitmproxy. Think tcpdump for HTTP.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4652787?v=4",
+  "descriptionZh": "为渗透测试人员和软件开发人员提供的交互式、支持 TLS 的拦截 HTTP 代理。"
+}

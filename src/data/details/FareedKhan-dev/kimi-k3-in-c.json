@@ -1,6 +1,6 @@
 {
   "fullName": "FareedKhan-dev/kimi-k3-in-c",
-  "fetchedAt": "2026-12-20T18:13:56.547Z",
+  "fetchedAt": "2026-12-24T12:17:02.670Z",
   "topics": [
     "avx2",
     "c99",
@@ -30,5 +30,5 @@
   "pushedAt": "2026-11-16T10:23:21Z",
   "readmeExcerpt": "$ ./bin/k3 /k3model --trunk /k3trunk --preset laptop \\ --tok /k3model --prompt \"The capital of France is\" --gen 8 --incremental\n\n--- generated text --- \"The Eiffel 8 tokens in 261.5 s, 32.69 s/token average PEAK RSS for the whole run: 8.24 GB",
   "avatarUrl": "https://avatars.githubusercontent.com/u/63067900?v=4",
-  "descriptionZh": "一款拥有 2.78 万亿参数的 Kimi K3，在单个 CPU 上运行推理，RAM 为 8.24 GB。Portable C99：无 BLAS，无框架，无 GPU。"
+  "descriptionZh": "2.78 万亿参数的 Kimi K3 在 8.24 GB RAM 的单个 CPU 上运行推理。便携式 C99：无 BLAS、无框架、无 GPU。"
 }

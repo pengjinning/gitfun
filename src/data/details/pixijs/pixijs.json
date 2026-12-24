@@ -1,0 +1,29 @@
+{
+  "fullName": "pixijs/pixijs",
+  "fetchedAt": "2026-12-24T12:17:20.931Z",
+  "topics": [
+    "canvas",
+    "canvas2d",
+    "data-visualization",
+    "game",
+    "game-engine",
+    "glsl",
+    "javascript",
+    "pixi",
+    "pixijs",
+    "renderer",
+    "rendering",
+    "rendering-2d-graphics",
+    "rendering-engine",
+    "webgl",
+    "webgpu"
+  ],
+  "openIssues": 540,
+  "homepage": "http://pixijs.com",
+  "license": "MIT",
+  "createdAt": "2013-01-21T22:40:50Z",
+  "pushedAt": "2026-12-23T20:35:37Z",
+  "readmeExcerpt": "🚀 WebGL & WebGPU Renderers ⚡️ Unmatched Performance & Speed 🎨 Easy to use, yet powerful API 📦 Asset Loader ✋ Full Mouse & Multi-touch Support ✍️ Flexible Text Rendering 📐 Versatile Primitive and SVG Drawing 🖼️ Dynamic Textures 🪄 Powerful Filters 🌈 Advanced Blend Modes\n\nPixiJS is the fastest, most lightweight 2D library available for the web, working across all devices and allowing you to create rich, interactive graphics and cross-platform applications using WebGL and WebGPU.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5406849?v=4",
+  "descriptionZh": "HTML5 创建引擎：使用最快的 WebGPU/WebGL 引擎创建精美的游戏、应用程序和交互式数字内容。"
+}

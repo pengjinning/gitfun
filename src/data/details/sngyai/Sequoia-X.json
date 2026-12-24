@@ -1,0 +1,24 @@
+{
+  "fullName": "sngyai/Sequoia-X",
+  "fetchedAt": "2026-12-24T12:16:38.436Z",
+  "topics": [
+    "a-shares",
+    "akshare",
+    "baostock",
+    "pandas",
+    "python",
+    "stock-screening",
+    "ta-lib",
+    "tickflow",
+    "trading",
+    "turtle-trade"
+  ],
+  "openIssues": 45,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2018-07-20T16:33:48Z",
+  "pushedAt": "2026-12-21T08:09:45Z",
+  "readmeExcerpt": "A 股量化选股系统 V2 A-Share Quantitative Stock Selection System V2\n\nSequoia-X V2 是面向 A 股市场的量化选股系统，基于现代 Python 工程化标准从零重构。 系统以 OOP 架构、向量化计算和增量数据更新为核心设计原则，每日收盘后自动选股并推送至飞书群。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1306534?v=4",
+  "descriptionZh": null
+}

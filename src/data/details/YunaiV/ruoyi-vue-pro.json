@@ -1,0 +1,22 @@
+{
+  "fullName": "YunaiV/ruoyi-vue-pro",
+  "fetchedAt": "2026-12-24T12:16:51.413Z",
+  "topics": [
+    "flowable",
+    "mybatis-plus",
+    "mysql",
+    "redis",
+    "redisson",
+    "spring-security",
+    "springboot",
+    "vue"
+  ],
+  "openIssues": 5,
+  "homepage": "https://doc.iocoder.cn/",
+  "license": "MIT",
+  "createdAt": "2021-01-24T03:18:25Z",
+  "pushedAt": "2026-12-24T06:40:26Z",
+  "readmeExcerpt": "严肃声明：现在、未来都不会有商业版本，所有代码全部开源!！\n\n「我喜欢写代码，乐此不疲」 「我喜欢做开源，以此为乐」",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2015545?v=4",
+  "descriptionZh": null
+}

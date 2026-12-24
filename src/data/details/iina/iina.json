@@ -1,6 +1,6 @@
 {
   "fullName": "iina/iina",
-  "fetchedAt": "2026-12-23T12:17:33.539Z",
+  "fetchedAt": "2026-12-24T12:17:45.194Z",
   "topics": [
     "hacktoberfest",
     "macos",
@@ -9,12 +9,12 @@
     "video",
     "video-player"
   ],
-  "openIssues": 2043,
+  "openIssues": 2044,
   "homepage": "https://iina.io",
   "license": "GPL-3.0",
   "createdAt": "2016-12-19T07:18:45Z",
-  "pushedAt": "2026-12-22T19:23:06Z",
+  "pushedAt": "2026-12-24T10:18:27Z",
   "readmeExcerpt": "Based on mpv, which provides the best decoding capacity on macOS Designed with modern versions of macOS (12.0+) in mind All the features you need for video and music: subtitles, playlists, chapters…and much, much more! Force Touch, picture-in-picture and advanced Touch Bar support Customizable user interface including multiple color schemes and on screen controller (OSC) layout positioning Standalone Music Mode designed for audio files Video thumbnails Online subtitle searching and intelligent local subtitle matching Unlimited playback history Convenient and interactive settings for video/audio filters Fully customizable keyboard, mouse, trackpad, and gesture controls mpv configuration…\n\nYou…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/35151645?v=4",
-  "descriptionZh": "适用于 macOS 的现代视频播放器。"
+  "descriptionZh": "适用于 macOS 的现代化视频播放器。"
 }

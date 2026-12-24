@@ -1,0 +1,22 @@
+{
+  "fullName": "influxdata/influxdb",
+  "fetchedAt": "2026-12-24T12:17:26.126Z",
+  "topics": [
+    "database",
+    "go",
+    "influxdb",
+    "metrics",
+    "monitoring",
+    "react",
+    "rust",
+    "time-series"
+  ],
+  "openIssues": 2203,
+  "homepage": "https://influxdata.com",
+  "license": "Apache-2.0",
+  "createdAt": "2013-09-26T14:31:10Z",
+  "pushedAt": "2026-12-23T05:27:50Z",
+  "readmeExcerpt": "InfluxDB 3 Core is a database built to collect, process, transform, and store event and time series data. It is ideal for use cases that require real-time ingest and fast query response times to build user interfaces, monitoring, and automation solutions.\n\nCommon use cases include:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5713248?v=4",
+  "descriptionZh": "用于指标、事件和实时分析的可扩展数据存储"
+}

@@ -1,0 +1,19 @@
+{
+  "fullName": "JetBrains/intellij-community",
+  "fetchedAt": "2026-12-24T12:17:11.835Z",
+  "topics": [
+    "code-editor",
+    "ide",
+    "intellij",
+    "intellij-community",
+    "intellij-platform"
+  ],
+  "openIssues": 176,
+  "homepage": "https://jetbrains.com/idea",
+  "license": null,
+  "createdAt": "2011-09-30T13:33:05Z",
+  "pushedAt": "2026-12-24T11:23:36Z",
+  "readmeExcerpt": "This repository is the open-source part of the JetBrains IDEs codebase. It also serves as the basis for IntelliJ Platform development.\n\nThese instructions will help you build and run open source parts of IntelliJ Platform / IntelliJ IDEA / PyCharm.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/878437?v=4",
+  "descriptionZh": "IntelliJ IDEA 和 IntelliJ 平台"
+}

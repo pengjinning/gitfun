@@ -1,0 +1,13 @@
+{
+  "fullName": "FreeRTOS/FreeRTOS-Kernel",
+  "fetchedAt": "2026-12-24T12:17:04.112Z",
+  "topics": [],
+  "openIssues": 163,
+  "homepage": "https://www.FreeRTOS.org",
+  "license": "MIT",
+  "createdAt": "2019-09-09T16:28:01Z",
+  "pushedAt": "2026-12-01T01:14:13Z",
+  "readmeExcerpt": "This repository contains FreeRTOS kernel source/header files and kernel ports only. This repository is referenced as a submodule in repository, which contains pre-configured demo application projects under FreeRTOS/Demo directory.\n\nThe easiest way to use FreeRTOS is to start with one of the pre-configured demo application projects. That way you will have the correct FreeRTOS source files included, and the correct include paths configured. Once a demo application is building and executing you can remove the demo application files, and start to add in your own application source files. See the for detailed instructions and other useful links.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54647343?v=4",
+  "descriptionZh": "仅 FreeRTOS 内核文件，子模块为 https://github.com/FreeRTOS/FreeRTOS 和各种其他存储库。"
+}

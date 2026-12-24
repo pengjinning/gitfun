@@ -1,0 +1,21 @@
+{
+  "fullName": "apache/iotdb",
+  "fetchedAt": "2026-12-24T12:16:50.390Z",
+  "topics": [
+    "big-data",
+    "database",
+    "iot",
+    "java",
+    "nosql",
+    "timeseries",
+    "tsdb"
+  ],
+  "openIssues": 836,
+  "homepage": "https://iotdb.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2018-11-24T21:29:17Z",
+  "pushedAt": "2026-12-24T11:47:36Z",
+  "readmeExcerpt": "IoTDB (Internet of Things Database) is a data management system for time series data, which provides users with specific services, including data collection, storage and analysis. Due to its lightweight structure, high performance and usable features, together with its seamless integration with the Hadoop and Spark ecosystem, IoTDB meets the requirements of massive dataset storage, high throughput data input, and complex data analysis in the industrial IoT field.\n\nIoTDB depends on TsFile which is a columnar storage file format designed for time series data. The branch iotdb of TsFile project is used to deploy SNAPSHOT version for IoTDB project.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache物联网数据库"
+}

@@ -1,17 +1,17 @@
 {
   "fullName": "betaflight/betaflight",
-  "fetchedAt": "2026-12-21T12:17:40.465Z",
+  "fetchedAt": "2026-12-24T12:17:04.583Z",
   "topics": [
     "betaflight",
     "cleanflight",
     "flight-controller",
     "hacktoberfest"
   ],
-  "openIssues": 253,
+  "openIssues": 263,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2015-06-08T10:37:44Z",
-  "pushedAt": "2026-12-20T03:58:18Z",
+  "pushedAt": "2026-12-23T20:35:17Z",
   "readmeExcerpt": "Betaflight is free, open-source flight control software for every kind of drone, from racing and freestyle to cinematic filming, long range, micros and wings. It exists so that every pilot, whatever they fly and whoever made their hardware, gets precise, predictable and reliable flight, and so that the knowledge behind it stays open to everyone.\n\nThis repository holds the Betaflight firmware that runs on the flight controller.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19597933?v=4",
   "descriptionZh": "开源飞控固件"

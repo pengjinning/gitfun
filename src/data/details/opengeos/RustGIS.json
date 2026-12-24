@@ -1,0 +1,19 @@
+{
+  "fullName": "opengeos/RustGIS",
+  "fetchedAt": "2026-12-24T12:16:40.971Z",
+  "topics": [
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "rust",
+    "rust-lang"
+  ],
+  "openIssues": 239,
+  "homepage": "https://rustgis.app",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-10T18:45:41Z",
+  "pushedAt": "2026-12-24T12:13:18Z",
+  "readmeExcerpt": "Fast and small. One native program, drawn on the GPU, with no runtime to install and no server to run. Runs everywhere. The same app on Windows, macOS and Linux, compiled to WebAssembly at web.rustgis.app with nothing to install, and on Android and iOS phones and tablets for field work. Local and private. Your files are read and written on your machine, and nothing is uploaded on its own. The network is used only when you ask for it: web basemaps, plugins, the GeoLibre tools and the AI model you pick, which receives your questions and the data it reads to answer Everything is a command. Every button in the ribbon is a command with an id. Script it from rustgis-cli, chain it in notebooks and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/129896036?v=4",
+  "descriptionZh": "一个快速、免费、开源的纯 Rust GIS。"
+}

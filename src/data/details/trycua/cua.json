@@ -1,6 +1,6 @@
 {
   "fullName": "trycua/cua",
-  "fetchedAt": "2026-12-23T12:16:51.024Z",
+  "fetchedAt": "2026-12-24T12:17:27.613Z",
   "topics": [
     "agent",
     "ai-agent",
@@ -21,11 +21,11 @@
     "windows",
     "windows-sandbox"
   ],
-  "openIssues": 1605,
+  "openIssues": 1614,
   "homepage": "https://cua.ai",
   "license": "MIT",
   "createdAt": "2025-01-31T15:02:49Z",
-  "pushedAt": "2026-12-23T12:12:05Z",
+  "pushedAt": "2026-12-24T12:02:04Z",
   "readmeExcerpt": "Start locally with Cua Driver, then scale the same MCP workflow to Dedicated macOS environments on Cua Cloud when you need parallel runs or isolated macOS desktops.\n\nProduct Role Where it runs Get started Cua Driver Open-source native GUI and browser automation (CLI and MCP) for any agent Your macOS, Windows, or Linux computer (free, standalone) Install and quickstart Cua Cloud Dedicated macOS environments (desktop or headless) with the same cua-driver MCP tool schema Dedicated Apple silicon managed by Cua (single-tenant pool) Explore Cua Cloud Cua Spaces Free bring-your-own-computer desktop app (maintenance mode) Macs and other computers you own cua.ai/spaces",
   "avatarUrl": "https://avatars.githubusercontent.com/u/191107687?v=4",
   "descriptionZh": "通过开源驱动程序、跨操作系统沙箱以及训练、评估和数据生成基准来扩展计算机使用 2.0。"

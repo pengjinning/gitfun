@@ -1,0 +1,23 @@
+{
+  "fullName": "SysAdminDoc/HushFacebook",
+  "fetchedAt": "2026-12-24T12:16:51.958Z",
+  "topics": [
+    "ad-blocker",
+    "android",
+    "customization",
+    "facebook",
+    "morphe",
+    "morphe-patches",
+    "patches",
+    "privacy",
+    "revanced"
+  ],
+  "openIssues": 49,
+  "homepage": "https://github.com/SysAdminDoc/Hushfacebook/releases/latest",
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-24T22:34:55Z",
+  "pushedAt": "2026-12-24T02:15:47Z",
+  "readmeExcerpt": "Hushfacebook is a set of Morphe patches for the Facebook app on Android. You bring the Facebook APK, Morphe Manager patches it on your phone, and you get a Facebook with a settings screen of its own. Sponsored and suggested posts go away, and so do the ads in Stories, Reels, search and Marketplace. You can save reels, videos, stories and photos, open links in your own browser, hide the Reels tab and send Facebook less about what you do.\n\nEach row in the patch table says how its switch starts. The ad filters and a handful of others start on, and most of the rest start off until you turn them on. On a computer, HushFacebook Web is a separate userscript for Facebook in the browser.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4",
+  "descriptionZh": "Hushfacebook Morphe 的 Facebook 补丁。隐藏广告、建议的帖子、保存视频和照片、调整播放和卷轴以及使用集中的 Marketplace 模式等等。"
+}

@@ -1,0 +1,30 @@
+{
+  "fullName": "sgl-project/sglang-omni",
+  "fetchedAt": "2026-12-24T12:16:36.360Z",
+  "topics": [
+    "asr",
+    "audio-generation",
+    "cuda",
+    "distributed-inference",
+    "inference",
+    "interactive",
+    "model-serving",
+    "multimodal",
+    "music-generation",
+    "openai-api",
+    "pytorch",
+    "sglang",
+    "speech-recognition",
+    "streaming",
+    "text-to-speech",
+    "tts"
+  ],
+  "openIssues": 1562,
+  "homepage": "https://sgl-project.github.io/sglang-omni/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-01-07T06:58:29Z",
+  "pushedAt": "2026-12-24T12:16:16Z",
+  "readmeExcerpt": "[2026/12] 🎙️ Voxt 2.2.0 adds controls for splitting recordings and cleaning up transcripts on Mac. Our blog explains how Voxt runs speech recognition and text revision while you dictate. \\[Blog\\] \\[Changelog\\] [2026/12] 🚀 SGLang-Omni v0.3.0 is on PyPI. Install with uv pip install --prerelease=allow \"sglang-omni==0.3.0\". \\[Installation\\] [2026/11] 🗣️ With TTS as a tool, the model calls ttsstart to speak. If the user interrupts, the runtime stops playback and returns the words the user likely heard in heardprefix. \\[Blog\\] [2026/11] 🔁 OpenRSI × SGLang-Omni: recursive self-improvement (RSI) scaled to production AI infrastructure, with 14 merged PRs across 8 speech and omni models and +7.6%…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/147780389?v=4",
+  "descriptionZh": "交互式超级智能系统的高性能服务运行时"
+}

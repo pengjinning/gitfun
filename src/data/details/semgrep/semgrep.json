@@ -1,0 +1,27 @@
+{
+  "fullName": "semgrep/semgrep",
+  "fetchedAt": "2026-12-24T12:17:03.664Z",
+  "topics": [
+    "c",
+    "go",
+    "java",
+    "javascript",
+    "production",
+    "python",
+    "r2c",
+    "ruby",
+    "sast",
+    "semgrep",
+    "static-analysis",
+    "static-code-analysis",
+    "typescript"
+  ],
+  "openIssues": 1030,
+  "homepage": "https://semgrep.dev",
+  "license": "LGPL-2.1",
+  "createdAt": "2019-12-13T09:29:54Z",
+  "pushedAt": "2026-12-24T00:02:48Z",
+  "readmeExcerpt": "Semgrep is a fast, open-source, static analysis tool that searches code, finds bugs, and enforces secure guardrails and coding standards. Semgrep supports 30+ languages and can run in an IDE, as a pre-commit check, and as part of CI/CD workflows.\n\nSemgrep is semantic grep for code. While running grep \"2\" would only match the exact string 2, Semgrep would match x = 1; y = x + 1 when searching for 2. Semgrep rules look like the code you already write; no abstract syntax trees, regex wrestling, or painful DSLs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/29760937?v=4",
+  "descriptionZh": "适用于多种语言的轻量级静态分析。查找具有类似于源代码的模式的错误变体。"
+}

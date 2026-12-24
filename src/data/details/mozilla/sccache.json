@@ -1,0 +1,19 @@
+{
+  "fullName": "mozilla/sccache",
+  "fetchedAt": "2026-12-24T12:16:43.150Z",
+  "topics": [
+    "compilation",
+    "distributed",
+    "firefox",
+    "rust",
+    "rust-lang"
+  ],
+  "openIssues": 595,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2016-04-26T20:44:16Z",
+  "pushedAt": "2026-12-24T08:21:48Z",
+  "readmeExcerpt": "sccache - Shared Compilation Cache\n\nsccache is a ccache-like compiler caching tool. It is used as a compiler wrapper and avoids compilation when possible, storing cached results either on local disk or in one of several cloud storage backends. Multi-level caching with automatic backfill is supported for hierarchical cache architectures (see Multi-Level Cache).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131524?v=4",
+  "descriptionZh": "Sccache 是一个类似 ccache 的工具。它用作编译器包装器并尽可能避免编译。 Sccache 能够在远程存储环境（包括各种云存储选项）或本地存储中利用缓存。"
+}

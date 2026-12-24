@@ -1,0 +1,20 @@
+{
+  "fullName": "addyosmani/agent-skills",
+  "fetchedAt": "2026-12-24T12:16:31.234Z",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "skills"
+  ],
+  "openIssues": 138,
+  "homepage": "https://skills.addy.ie",
+  "license": "MIT",
+  "createdAt": "2026-02-15T20:20:26Z",
+  "pushedAt": "2026-12-23T22:32:00Z",
+  "readmeExcerpt": "Production-grade engineering skills for AI coding agents.\n\nSkills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/110953?v=4",
+  "descriptionZh": "AI 编码代理的生产级工程技能。"
+}

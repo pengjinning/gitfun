@@ -1,0 +1,21 @@
+{
+  "fullName": "fahadalijaved/OneOS",
+  "fetchedAt": "2026-12-24T12:17:14.285Z",
+  "topics": [
+    "android",
+    "container",
+    "gsi",
+    "kernelsu",
+    "one-ui",
+    "root",
+    "samsung"
+  ],
+  "openIssues": 131,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-24T05:56:45Z",
+  "pushedAt": "2026-12-22T00:09:32Z",
+  "readmeExcerpt": "OneOS runs a second Android system next to One UI on a rooted Samsung Galaxy and switches between the two without flashing anything. One UI stays installed; the other system lives in a folder on the phone and starts on One UI's kernel as a container with its own zygote and systemserver. You switch from the OneOS app and come back with Back to One UI (the OneOS app inside the other system) or by holding Volume Up + Volume Down for 3 seconds.\n\nOneOS started from OneLineage by WeWaffles, and builds its guest images with MysticGSI. See Credits.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/289961908?v=4",
+  "descriptionZh": "另一个 Android，靠近 One UI：将已 root 的三星 Galaxy 切换到另一个 Android 系统并返回，无需闪烁。"
+}

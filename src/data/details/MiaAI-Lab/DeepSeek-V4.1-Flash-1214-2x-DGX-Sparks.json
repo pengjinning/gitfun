@@ -1,0 +1,13 @@
+{
+  "fullName": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+  "fetchedAt": "2026-12-24T12:17:24.050Z",
+  "topics": [],
+  "openIssues": 21,
+  "homepage": "https://mia-ai.net",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-18T18:10:59Z",
+  "pushedAt": "2026-12-23T12:29:25Z",
+  "readmeExcerpt": "DeepSeek-V4.1-Flash-1214 EXL3 on 2x DGX Sparks\n\nServe DeepSeek-V4.1-Flash (EXL3 1.7.1, mul1 codebook, 2.92 bpw) on two NVIDIA DGX Sparks (GB10 sm121, 128 GB unified memory each, linked via dual-rail 200 GbE ConnectX-7 RoCEv2) through an OpenAI-compatible API, using upstream TensorFold (dsv41-serve) with GB10/TP2 optimization patches (zig/patches-upstream/0001–0135).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83042094?v=4",
+  "descriptionZh": "DeepSeek-V4.1-Flash-1017 EXL3 在 2x DGX Sparks 上使用 TensorFold"
+}

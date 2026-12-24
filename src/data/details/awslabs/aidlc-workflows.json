@@ -1,0 +1,13 @@
+{
+  "fullName": "awslabs/aidlc-workflows",
+  "fetchedAt": "2026-12-24T12:16:26.068Z",
+  "topics": [],
+  "openIssues": 438,
+  "homepage": "https://awslabs.github.io/aidlc-workflows/",
+  "license": "MIT-0",
+  "createdAt": "2025-11-13T22:05:08Z",
+  "pushedAt": "2026-12-24T10:22:07Z",
+  "readmeExcerpt": "AI-DLC (AI-Driven Development Life Cycle) turns AI coding assistants into structured, verifiable software-delivery workflows. One harness-neutral core runs natively in Claude Code, Kiro CLI, Kiro IDE, Codex CLI, Cursor, opencode, and GitHub Copilot.\n\nThe Quick Start below installs the latest stable AI-DLC release.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3299148?v=4",
+  "descriptionZh": "适用于 AI 编码代理的 AI 驱动生命周期 (AI-DLC) 自适应工作流引导规则"
+}

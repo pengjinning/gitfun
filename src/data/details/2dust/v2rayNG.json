@@ -1,0 +1,26 @@
+{
+  "fullName": "2dust/v2rayNG",
+  "fetchedAt": "2026-12-24T12:17:12.839Z",
+  "topics": [
+    "android",
+    "proxy",
+    "shadowsocks",
+    "socks5",
+    "trojan",
+    "v2fly",
+    "v2ray",
+    "vless",
+    "vmess",
+    "vpn",
+    "xray",
+    "xtls"
+  ],
+  "openIssues": 24,
+  "homepage": "https://v2rayng.2dust.link",
+  "license": "GPL-3.0",
+  "createdAt": "2019-05-15T02:15:31Z",
+  "pushedAt": "2026-12-23T11:46:34Z",
+  "readmeExcerpt": "A V2Ray client for Android, support Xray core and v2fly core\n\nDownload the latest release here:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31833384?v=4",
+  "descriptionZh": "一款适用于Android的V2Ray客户端，支持Xray核心和v2fly核心"
+}

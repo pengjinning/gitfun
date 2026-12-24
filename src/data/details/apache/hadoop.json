@@ -1,0 +1,15 @@
+{
+  "fullName": "apache/hadoop",
+  "fetchedAt": "2026-12-24T12:17:31.843Z",
+  "topics": [
+    "hadoop"
+  ],
+  "openIssues": 341,
+  "homepage": "https://hadoop.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2014-08-28T07:00:08Z",
+  "pushedAt": "2026-12-24T10:07:03Z",
+  "readmeExcerpt": "For the latest information about Hadoop, please visit our website at:\n\nhttp://hadoop.apache.org/",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "阿帕奇Hadoop"
+}

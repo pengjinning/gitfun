@@ -1,6 +1,6 @@
 {
   "fullName": "skydive-project/skydive",
-  "fetchedAt": "2026-12-20T06:17:42.717Z",
+  "fetchedAt": "2026-12-24T12:17:28.104Z",
   "topics": [
     "ebpf",
     "flow",
@@ -14,7 +14,7 @@
     "traffic-analysis",
     "traffic-monitoring"
   ],
-  "openIssues": 133,
+  "openIssues": 134,
   "homepage": "https://skydive.network",
   "license": "Apache-2.0",
   "createdAt": "2015-10-20T14:02:21Z",

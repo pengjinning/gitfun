@@ -1,0 +1,17 @@
+{
+  "fullName": "google-deepmind/mujoco",
+  "fetchedAt": "2026-12-24T12:16:54.950Z",
+  "topics": [
+    "mujoco",
+    "physics",
+    "robotics"
+  ],
+  "openIssues": 454,
+  "homepage": "https://mujoco.org",
+  "license": "Apache-2.0",
+  "createdAt": "2021-08-27T12:25:48Z",
+  "pushedAt": "2026-12-23T21:22:57Z",
+  "readmeExcerpt": "MuJoCo stands for Multi-Joint dynamics with Contact. It is a general purpose physics engine that aims to facilitate research and development in robotics, biomechanics, graphics and animation, machine learning, and other areas which demand fast and accurate simulation of articulated structures interacting with their environment.\n\nThis repository is maintained by Google DeepMind.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8596759?v=4",
+  "descriptionZh": "具有接触的多关节动力学。通用物理模拟器。"
+}

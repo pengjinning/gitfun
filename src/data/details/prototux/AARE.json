@@ -1,0 +1,13 @@
+{
+  "fullName": "prototux/AARE",
+  "fetchedAt": "2026-12-24T12:17:12.314Z",
+  "topics": [],
+  "openIssues": 103,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-23T01:25:32Z",
+  "pushedAt": "2026-12-24T09:01:20Z",
+  "readmeExcerpt": "Android Auto, without Google. AARE is an open-source replacement for the phone side of Android Auto. Plug your phone into the car, or connect wirelessly, and get your navigation, music, messages and voice assistant on the car's screen, with the apps you choose. No Google Play Services, no account.\n\nYour apps on the car screen",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1549232?v=4",
+  "descriptionZh": "Android Auto 手机端的开源重新实现"
+}

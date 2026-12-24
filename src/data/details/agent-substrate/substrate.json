@@ -1,0 +1,17 @@
+{
+  "fullName": "agent-substrate/substrate",
+  "fetchedAt": "2026-12-24T12:16:44.136Z",
+  "topics": [
+    "agents",
+    "cncf",
+    "sandboxing"
+  ],
+  "openIssues": 1140,
+  "homepage": "https://ate.dev/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-05-13T19:02:38Z",
+  "pushedAt": "2026-12-23T21:40:27Z",
+  "readmeExcerpt": "What is Agent Substrate?\n\nAgent Substrate is a security-hardened, zero-trust runtime for sandboxed agents, engineered to safely run millions of agents and tools with 10x higher density than standard containers. Purpose-built for the era of autonomous agents, Substrate delivers fast resume operations in less than 500ms, with more than 500 activations per second. Agents get isolated compute, identity, networking, and storage. Sensitive credentials are kept out of reach from untrusted code. It supports multiple sandbox technologies, including microVMs and gVisor, while enabling a consistent lifecycle and management of all sandboxes.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/280516639?v=4",
+  "descriptionZh": "Agent Substrate：核心系统"
+}

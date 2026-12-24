@@ -1,0 +1,13 @@
+{
+  "fullName": "EthanArbuckle/fairplay-decrypt",
+  "fetchedAt": "2026-12-24T12:17:02.155Z",
+  "topics": [],
+  "openIssues": 10,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-19T10:07:58Z",
+  "pushedAt": "2026-11-08T15:55:33Z",
+  "readmeExcerpt": "Decrypt FairPlay-encrypted apps using a 16-byte credential gets it from a supported jailbroken device and writes credential.bin to the chosen output directory.\n\nDecryption runs on macOS and Linux.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4250718?v=4",
+  "descriptionZh": "具有独立密钥派生功能的离线 FairPlay App Store IPA 解密"
+}

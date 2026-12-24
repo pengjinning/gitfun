@@ -1,0 +1,13 @@
+{
+  "fullName": "34736384/genshin-fps-unlock",
+  "fetchedAt": "2026-12-24T12:17:00.653Z",
+  "topics": [],
+  "openIssues": 143,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2021-05-01T07:25:28Z",
+  "pushedAt": "2026-12-17T01:12:35Z",
+  "readmeExcerpt": "### Cross Compiling on GNU/Linux You need dotnet-8 SDK for Linux for .NET apps and x8664-w64-mingw32 tool-chain for compiling the UnlockerStub to dll. Take Debian as an example, apt install mingw-w64 installs the MinGW tool-chain. Finally, use make to build.\n\n- Run the exe and click 'Start Game' - If it is your first time running, unlocker will attempt to find your game through the registry. If it fails, then it will ask you to either browse or run the game. - Make sure your game is closed—the unlocker will automatically start the game for you - Run the exe as administrator, and leave the exe running >It requires adminstrator because the game needs to be started by the unlocker and the game…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25654009?v=4",
+  "descriptionZh": "解锁 60 fps 上限"
+}

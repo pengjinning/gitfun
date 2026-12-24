@@ -1,0 +1,23 @@
+{
+  "fullName": "utmapp/UTM",
+  "fetchedAt": "2026-12-24T12:17:08.130Z",
+  "topics": [
+    "apple",
+    "emulation",
+    "ios",
+    "jailbreak",
+    "macos",
+    "qemu",
+    "utm",
+    "virtual-machines",
+    "vm"
+  ],
+  "openIssues": 1076,
+  "homepage": "https://getutm.app",
+  "license": "Apache-2.0",
+  "createdAt": "2019-04-12T16:09:24Z",
+  "pushedAt": "2026-11-18T09:02:56Z",
+  "readmeExcerpt": "It is possible to invent a single machine which can be used to compute any computable sequence.\n\n-- Alan Turing, 1936",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49966544?v=4",
+  "descriptionZh": "适用于 iOS 和 macOS 的虚拟机"
+}

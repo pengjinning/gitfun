@@ -1,0 +1,27 @@
+{
+  "fullName": "Effect-TS/effect",
+  "fetchedAt": "2026-12-24T12:16:28.093Z",
+  "topics": [
+    "cli",
+    "clustering",
+    "concurrency",
+    "dependency-injection",
+    "effect",
+    "error-handling",
+    "javascript",
+    "observability",
+    "opentelemetry",
+    "platform",
+    "schema",
+    "typescript",
+    "workflows"
+  ],
+  "openIssues": 290,
+  "homepage": "https://effect.website",
+  "license": "MIT",
+  "createdAt": "2019-11-13T12:49:21Z",
+  "pushedAt": "2026-12-24T09:02:25Z",
+  "readmeExcerpt": "Effect is a comprehensive ecosystem for building reliable, production-grade software in TypeScript. It combines a rich standard library, a powerful runtime, and a growing collection of application frameworks, all built around a single, composable programming model.\n\nFrom everyday data transformations to distributed systems, Effect gives you the tools to tackle complexity at every scale.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/77678942?v=4",
+  "descriptionZh": "在 TypeScript 中构建生产就绪的应用程序"
+}

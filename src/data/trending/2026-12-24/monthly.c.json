@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T06:18:30.439Z",
+  "fetchedAt": "2026-12-24T12:15:10.299Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158992,
-      "forks": 14524,
+      "totalStars": 159021,
+      "forks": 14525,
       "starsToday": 3739,
       "rank": 1
-    },
-    {
-      "fullName": "meta/zstd",
-      "owner": "meta",
-      "name": "zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 28555,
-      "forks": 2788,
-      "starsToday": 383,
-      "rank": 2
     },
     {
       "fullName": "microsoft/PowerToys",
@@ -38,10 +25,10 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142857,
-      "forks": 8790,
+      "totalStars": 142873,
+      "forks": 8789,
       "starsToday": 1854,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "openwrt/openwrt",
@@ -51,23 +38,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29853,
-      "forks": 13765,
+      "totalStars": 29860,
+      "forks": 13766,
       "starsToday": 581,
-      "rank": 4
-    },
-    {
-      "fullName": "VirtualBox/virtualbox",
-      "owner": "VirtualBox",
-      "name": "virtualbox",
-      "url": "https://github.com/VirtualBox/virtualbox",
-      "description": "Source code for Oracle VirtualBox",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 1750,
-      "forks": 419,
-      "starsToday": 250,
-      "rank": 5
+      "rank": 3
     },
     {
       "fullName": "libsdl-org/SDL",
@@ -77,36 +51,10 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17276,
+      "totalStars": 17280,
       "forks": 3262,
       "starsToday": 261,
-      "rank": 6
-    },
-    {
-      "fullName": "nginx/nginx",
-      "owner": "nginx",
-      "name": "nginx",
-      "url": "https://github.com/nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 34615,
-      "forks": 8434,
-      "starsToday": 1707,
-      "rank": 7
-    },
-    {
-      "fullName": "shirudo-dev/shirudo",
-      "owner": "shirudo-dev",
-      "name": "shirudo",
-      "url": "https://github.com/shirudo-dev/shirudo",
-      "description": "eBPF-based security platform",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 2956,
-      "forks": 335,
-      "starsToday": 2716,
-      "rank": 8
+      "rank": 4
     },
     {
       "fullName": "valkey-io/valkey",
@@ -116,10 +64,49 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28153,
-      "forks": 1608,
+      "totalStars": 28155,
+      "forks": 1609,
       "starsToday": 442,
-      "rank": 9
+      "rank": 5
+    },
+    {
+      "fullName": "VirtualBox/virtualbox",
+      "owner": "VirtualBox",
+      "name": "virtualbox",
+      "url": "https://github.com/VirtualBox/virtualbox",
+      "description": "Source code for Oracle VirtualBox",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 1754,
+      "forks": 422,
+      "starsToday": 250,
+      "rank": 6
+    },
+    {
+      "fullName": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 3246,
+      "forks": 293,
+      "starsToday": 1560,
+      "rank": 7
+    },
+    {
+      "fullName": "madler/zlib",
+      "owner": "madler",
+      "name": "zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 7457,
+      "forks": 2968,
+      "starsToday": 219,
+      "rank": 8
     },
     {
       "fullName": "luka-dev/mib2q-carplay-rgi",
@@ -132,72 +119,7 @@
       "totalStars": 770,
       "forks": 110,
       "starsToday": 242,
-      "rank": 10
-    },
-    {
-      "fullName": "Gamer92000/echo-dot-assist",
-      "owner": "Gamer92000",
-      "name": "echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 3187,
-      "forks": 286,
-      "starsToday": 1560,
-      "rank": 11
-    },
-    {
-      "fullName": "LiberNT/LiberNT",
-      "owner": "LiberNT",
-      "name": "LiberNT",
-      "url": "https://github.com/LiberNT/LiberNT",
-      "description": "A free Windows-compatible Operating System",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 3174,
-      "forks": 230,
-      "starsToday": 1124,
-      "rank": 12
-    },
-    {
-      "fullName": "madler/zlib",
-      "owner": "madler",
-      "name": "zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7458,
-      "forks": 2968,
-      "starsToday": 219,
-      "rank": 13
-    },
-    {
-      "fullName": "bol-van/zapret2",
-      "owner": "bol-van",
-      "name": "zapret2",
-      "url": "https://github.com/bol-van/zapret2",
-      "description": "anti-dpi software",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7061,
-      "forks": 346,
-      "starsToday": 659,
-      "rank": 14
-    },
-    {
-      "fullName": "daijro/camoucat",
-      "owner": "daijro",
-      "name": "camoucat",
-      "url": "https://github.com/daijro/camoucat",
-      "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 15074,
-      "forks": 1361,
-      "starsToday": 1524,
-      "rank": 15
+      "rank": 9
     },
     {
       "fullName": "git/git",
@@ -207,10 +129,23 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 64898,
-      "forks": 28773,
+      "totalStars": 64901,
+      "forks": 28772,
       "starsToday": 615,
-      "rank": 16
+      "rank": 10
+    },
+    {
+      "fullName": "Dr-TSNG/ZygiskNext",
+      "owner": "Dr-TSNG",
+      "name": "ZygiskNext",
+      "url": "https://github.com/Dr-TSNG/ZygiskNext",
+      "description": "Standalone implementation of Zygisk",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 11740,
+      "forks": 653,
+      "starsToday": 640,
+      "rank": 11
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -220,10 +155,49 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25531,
-      "forks": 1803,
+      "totalStars": 25535,
+      "forks": 1804,
       "starsToday": 477,
-      "rank": 17
+      "rank": 12
+    },
+    {
+      "fullName": "meta/zstd",
+      "owner": "meta",
+      "name": "zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 28559,
+      "forks": 2788,
+      "starsToday": 383,
+      "rank": 13
+    },
+    {
+      "fullName": "pgvector/pgvector",
+      "owner": "pgvector",
+      "name": "pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "description": "Open-source vector similarity search for Postgres",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 24106,
+      "forks": 1444,
+      "starsToday": 340,
+      "rank": 14
+    },
+    {
+      "fullName": "micropython/micropython",
+      "owner": "micropython",
+      "name": "micropython",
+      "url": "https://github.com/micropython/micropython",
+      "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 22377,
+      "forks": 9138,
+      "starsToday": 187,
+      "rank": 15
     }
   ]
 }

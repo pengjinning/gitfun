@@ -1,0 +1,18 @@
+{
+  "fullName": "micropython/micropython",
+  "fetchedAt": "2026-12-24T12:17:01.700Z",
+  "topics": [
+    "embedded",
+    "microcontroller",
+    "micropython",
+    "python"
+  ],
+  "openIssues": 1636,
+  "homepage": "https://micropython.org",
+  "license": null,
+  "createdAt": "2013-12-20T11:47:07Z",
+  "pushedAt": "2026-12-23T13:44:12Z",
+  "readmeExcerpt": "The MicroPython project\n\nThis is the MicroPython project, an implementation of Python 3.x for microcontrollers, embedded systems and other constrained platforms. You can find the official website at micropython.org.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6298560?v=4",
+  "descriptionZh": "MicroPython - 适用于微控制器和受限系统的精益且高效的 Python 实现"
+}

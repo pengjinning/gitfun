@@ -1,0 +1,18 @@
+{
+  "fullName": "pydantic/monty",
+  "fetchedAt": "2026-12-24T12:16:24.399Z",
+  "topics": [
+    "python",
+    "rust",
+    "sandbox",
+    "sandboxing"
+  ],
+  "openIssues": 316,
+  "homepage": "https://pydantic.dev/docs/monty/",
+  "license": "MIT",
+  "createdAt": "2023-05-28T11:13:38Z",
+  "pushedAt": "2026-12-24T09:17:35Z",
+  "readmeExcerpt": "Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty, the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes, the same sandbox hosted in Pydantic Logfire.\n\ncompared to around 1500ms for a sandbox service.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/110818415?v=4",
+  "descriptionZh": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。"
+}

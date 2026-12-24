@@ -1,0 +1,28 @@
+{
+  "fullName": "OpenBMB/VoxCPM",
+  "fetchedAt": "2026-12-24T12:16:36.839Z",
+  "topics": [
+    "audio",
+    "deeplearning",
+    "minicpm",
+    "multilingual",
+    "python",
+    "pytorch",
+    "speech",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "tts-model",
+    "voice-cloning",
+    "voice-design",
+    "voxcpm"
+  ],
+  "openIssues": 204,
+  "homepage": "https://voxcpm.com",
+  "license": "Apache-2.0",
+  "createdAt": "2025-09-16T03:41:49Z",
+  "pushedAt": "2026-11-09T07:36:59Z",
+  "readmeExcerpt": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\nVoxCPM is a tokenizer-free Text-to-Speech system that directly generates continuous speech representations via an end-to-end diffusion autoregressive architecture, bypassing discrete tokenization to achieve highly natural and expressive synthesis.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/89920203?v=4",
+  "descriptionZh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS"
+}

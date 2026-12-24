@@ -1,0 +1,31 @@
+{
+  "fullName": "elvisc06/antigravity-context-viewer",
+  "fetchedAt": "2026-12-24T12:16:32.792Z",
+  "topics": [
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-extension",
+    "antigravity-i18n",
+    "antigravity-ide",
+    "antigravity-plugin",
+    "antigravity-plugins",
+    "context-window",
+    "context-windows",
+    "gemini",
+    "google-antigravity",
+    "llm-monitoring",
+    "quota-monitor",
+    "quota-monitoring",
+    "token-usage",
+    "token-usage-analytics",
+    "token-usage-monitor"
+  ],
+  "openIssues": 8,
+  "homepage": "https://github.com/elviscjn-cjn/antigravity-context-viewer/releases/latest",
+  "license": "MIT",
+  "createdAt": "2025-10-20T12:53:36Z",
+  "pushedAt": "2026-12-24T12:14:11Z",
+  "readmeExcerpt": "&nbsp;Antigravity Context Viewer\n\nSee what fills your context window",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/222974762?v=4",
+  "descriptionZh": "实时上下文窗口检查器、5H/7D 模型配额跟踪器、多帐户自动切换器、生成速度以及 Google Antigravity Desktop 和 CLI（21 种 UI 语言）的 52 周令牌分析。"
+}

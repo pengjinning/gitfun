@@ -1,0 +1,13 @@
+{
+  "fullName": "x119/OpenIHU",
+  "fetchedAt": "2026-12-24T12:16:24.993Z",
+  "topics": [],
+  "openIssues": 5,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2025-01-22T14:09:51Z",
+  "pushedAt": "2026-12-23T09:38:42Z",
+  "readmeExcerpt": "Take control of your Volvo. An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars.\n\nVolvo has decommissioned several connected apps on the older SPA1 Sensus platform: Local Search, Weather, Wikilocation, Yelp and Internet Maps. The HERE services they relied on are gone, and Volvo has said there will be no replacement apps.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/102171370?v=4",
+  "descriptionZh": "掌控您的沃尔沃。"
+}

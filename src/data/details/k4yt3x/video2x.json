@@ -1,0 +1,24 @@
+{
+  "fullName": "k4yt3x/video2x",
+  "fetchedAt": "2026-12-24T12:16:57.036Z",
+  "topics": [
+    "anime4k",
+    "frame-interpolation",
+    "machine-learning",
+    "neural-networks",
+    "realcugan",
+    "realesrgan",
+    "rife",
+    "super-resoluion",
+    "upscale-video",
+    "vulkan"
+  ],
+  "openIssues": 159,
+  "homepage": "https://docs.video2x.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2018-02-24T16:34:41Z",
+  "pushedAt": "2026-03-07T15:39:42Z",
+  "readmeExcerpt": "Video2X 6.0.0 highlights:\n\nComplete rewrite of the Video2X project in C/C++. Faster and more efficient architecture. Cross-platform support for Windows and Linux. Vastly improved output quality. New GUI and installer for easy setup on Windows.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/21986859?v=4",
+  "descriptionZh": "基于机器学习的视频超分辨率和帧插值框架。预计。黑客山谷 II，2018。"
+}

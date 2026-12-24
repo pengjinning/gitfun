@@ -1,0 +1,22 @@
+{
+  "fullName": "groue/GRDB.swift",
+  "fetchedAt": "2026-12-24T12:17:08.620Z",
+  "topics": [
+    "database",
+    "database-observation",
+    "grdb",
+    "spm",
+    "sql",
+    "sql-builder",
+    "sqlite",
+    "sqlite-databases"
+  ],
+  "openIssues": 25,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2015-06-30T11:17:06Z",
+  "pushedAt": "2026-12-11T11:53:19Z",
+  "readmeExcerpt": "Latest release: November 30, 2026 • version 7.12.1 • CHANGELOG • Migrating From GRDB 6 to GRDB 7\n\nRequirements: iOS 13.0+ / macOS 10.15+ / tvOS 13.0+ / watchOS 7.0+ &bull; SQLite 3.20.0+ &bull; Swift 6.1+ / Xcode 16.3+",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54219?v=4",
+  "descriptionZh": "SQLite 数据库工具包，重点关注应用程序开发"
+}

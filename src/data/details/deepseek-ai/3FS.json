@@ -1,6 +1,6 @@
 {
   "fullName": "deepseek-ai/3FS",
-  "fetchedAt": "2026-12-23T12:16:24.409Z",
+  "fetchedAt": "2026-12-24T12:16:54.416Z",
   "topics": [
     "ai-infra",
     "distributed-file-system",
@@ -8,7 +8,7 @@
     "kvcache",
     "rdma"
   ],
-  "openIssues": 238,
+  "openIssues": 239,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2025-02-27T13:36:53Z",

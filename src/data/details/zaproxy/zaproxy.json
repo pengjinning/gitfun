@@ -1,0 +1,23 @@
+{
+  "fullName": "zaproxy/zaproxy",
+  "fetchedAt": "2026-12-24T12:16:52.915Z",
+  "topics": [
+    "appsec",
+    "dast",
+    "hacktoberfest",
+    "opensource",
+    "security",
+    "security-scanner",
+    "zap",
+    "zap-development",
+    "zaproxy"
+  ],
+  "openIssues": 910,
+  "homepage": "https://www.zaproxy.org",
+  "license": "Apache-2.0",
+  "createdAt": "2015-06-03T16:55:01Z",
+  "pushedAt": "2026-12-23T17:02:20Z",
+  "readmeExcerpt": "The Zed Attack Proxy (ZAP) by Checkmarx is the world’s most widely used web app scanner. Free and open source. A community based GitHub Top 1000 project that anyone can contribute to.\n\nIt can help you automatically find security vulnerabilities in your web applications while you are developing and testing your applications. It's also a great tool for experienced pentesters to use for manual security testing.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6716868?v=4",
+  "descriptionZh": "Checkmarx 核心项目的 ZAP"
+}

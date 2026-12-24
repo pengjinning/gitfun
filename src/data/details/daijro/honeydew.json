@@ -1,0 +1,13 @@
+{
+  "fullName": "daijro/honeydew",
+  "fetchedAt": "2026-12-24T12:16:43.615Z",
+  "topics": [],
+  "openIssues": 115,
+  "homepage": "https://playground.daijro.dev/honeydew",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-14T14:24:31Z",
+  "pushedAt": "2026-12-01T23:42:27Z",
+  "readmeExcerpt": "FL Studio Mobile demo projects, opened as .flm files.\n\nGet the latest build from Releases.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72637910?v=4",
+  "descriptionZh": "FL Studio Mobile 的开源、洁净室重新实现，用纯 Rust 重建。"
+}

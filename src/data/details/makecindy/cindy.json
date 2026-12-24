@@ -1,0 +1,27 @@
+{
+  "fullName": "makecindy/cindy",
+  "fetchedAt": "2026-12-24T12:16:25.496Z",
+  "topics": [
+    "agent",
+    "ai-agent",
+    "ai-assistant",
+    "android",
+    "claude-code",
+    "codex",
+    "electron",
+    "ios",
+    "llm",
+    "macos",
+    "react-native",
+    "typescript",
+    "windows"
+  ],
+  "openIssues": 3243,
+  "homepage": "https://cindy.app",
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-22T17:49:34Z",
+  "pushedAt": "2026-12-24T12:11:05Z",
+  "readmeExcerpt": "Cindy is a free, open-source (Apache-2.0) AI agent for your computers and phone.\n\nStart on your computer, keep going from your phone. Continue the conversation, open the task's files, or take over the whole screen with built-in remote desktop. Switch from Claude Code to Codex or Pi halfway through a task. The next harness picks up from a handoff of the work so far — on the subscriptions you already have, your own API keys, local models or Cindy's model service. Set a model up once, use it from every device. A provider configured on one of your computers can serve the others.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/306974279?v=4",
+  "descriptionZh": null
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "a2aproject/A2A",
-  "fetchedAt": "2026-12-23T12:17:27.411Z",
+  "fetchedAt": "2026-12-24T12:17:44.197Z",
   "topics": [
     "a2a",
     "a2a-mcp",
@@ -10,12 +10,12 @@
     "generative-ai",
     "linux-foundation"
   ],
-  "openIssues": 428,
+  "openIssues": 430,
   "homepage": "https://a2a-protocol.org/",
   "license": "Apache-2.0",
   "createdAt": "2025-03-25T18:44:21Z",
   "pushedAt": "2026-12-16T11:10:35Z",
   "readmeExcerpt": "An open protocol enabling communication and interoperability between opaque agentic applications.\n\nThe Agent2Agent (A2A) protocol addresses a critical challenge in the AI landscape: enabling gen AI agents, built on diverse frameworks by different companies running on separate servers, to communicate and collaborate effectively - as agents, not just as tools. A2A aims to provide a common language for agents, fostering a more interconnected, powerful, and innovative AI ecosystem.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/217270365?v=4",
-  "descriptionZh": "Agent2Agent (A2A) 是一种开放协议，支持不透明的代理应用程序之间的通信和互操作性。"
+  "descriptionZh": "Agent2Agent (A2A) 是一种开放协议，支持不透明代理应用程序之间的通信和互操作性。"
 }

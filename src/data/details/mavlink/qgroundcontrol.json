@@ -1,0 +1,23 @@
+{
+  "fullName": "mavlink/qgroundcontrol",
+  "fetchedAt": "2026-12-24T12:16:57.999Z",
+  "topics": [
+    "ardupilot",
+    "drone",
+    "hacktoberfest",
+    "mavlink",
+    "pixhawk",
+    "px4",
+    "qt",
+    "uas",
+    "uav"
+  ],
+  "openIssues": 449,
+  "homepage": "http://qgroundcontrol.io",
+  "license": "Apache-2.0",
+  "createdAt": "2011-10-13T07:31:07Z",
+  "pushedAt": "2026-12-23T21:49:25Z",
+  "readmeExcerpt": "QGroundControl (QGC) is a Ground Control Station (GCS) for UAVs, providing full flight control and mission planning for any MAVLink-enabled drone, including PX4 and ArduPilot platforms.\n\nMission planning — plan, edit, and fly autonomous waypoint, survey, and structure-scan missions. Live Fly View — real-time flight display with map, instruments, and full vehicle telemetry. Vehicle setup — guided wizards for sensor calibration, radio, flight modes, and power. Parameter tuning — inspect and edit every vehicle parameter through the Fact System. Video streaming — GStreamer-based UDP RTP / RTSP video with recording in the Flight Display. Multi-vehicle — connect to and monitor multiple vehicles…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/961247?v=4",
+  "descriptionZh": "无人机跨平台地面控制站（Android、iOS、Mac OS、Linux、Windows）"
+}

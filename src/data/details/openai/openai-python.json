@@ -1,0 +1,16 @@
+{
+  "fullName": "openai/openai-python",
+  "fetchedAt": "2026-12-24T12:17:24.579Z",
+  "topics": [
+    "openai",
+    "python"
+  ],
+  "openIssues": 65,
+  "homepage": "https://pypi.org/project/openai/",
+  "license": "Apache-2.0",
+  "createdAt": "2020-10-25T23:23:54Z",
+  "pushedAt": "2026-12-23T11:09:44Z",
+  "readmeExcerpt": "The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+ application. The library includes type definitions for all request params and response fields, and offers both synchronous and asynchronous clients powered by HTTPX2.\n\nIt is generated from our OpenAPI specification.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "descriptionZh": "OpenAI API 的官方 Python 库"
+}

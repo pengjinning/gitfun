@@ -1,0 +1,30 @@
+{
+  "fullName": "tisfeng/Easydict",
+  "fetchedAt": "2026-12-24T12:17:10.172Z",
+  "topics": [
+    "ai-translation",
+    "codex",
+    "deepl",
+    "deepseek",
+    "dictionary",
+    "gemini",
+    "google",
+    "macos",
+    "mdict",
+    "ocr",
+    "ollama",
+    "openai",
+    "shortcuts",
+    "translate",
+    "translator",
+    "youdao"
+  ],
+  "openIssues": 211,
+  "homepage": "https://easydict.app",
+  "license": "GPL-3.0",
+  "createdAt": "2022-11-15T12:41:53Z",
+  "pushedAt": "2026-12-24T11:43:08Z",
+  "readmeExcerpt": "Easydict is a free, open-source dictionary and translator for macOS.\n\nIt works out of the box and detects the language automatically. Type a word, select a passage, or use OCR to capture text on screen to compare definitions, translations, and AI explanations in one window.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25194972?v=4",
+  "descriptionZh": null
+}

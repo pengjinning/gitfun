@@ -1,13 +1,13 @@
 {
   "fullName": "rxhanson/Rectangle",
-  "fetchedAt": "2026-12-23T12:17:37.140Z",
+  "fetchedAt": "2026-12-24T12:17:44.671Z",
   "topics": [],
-  "openIssues": 28,
+  "openIssues": 30,
   "homepage": "https://rectangleapp.com",
   "license": null,
   "createdAt": "2019-06-21T21:34:53Z",
   "pushedAt": "2026-12-22T20:55:53Z",
   "readmeExcerpt": "Rectangle is a window management app for macOS based on Spectacle.\n\nRectangle supports macOS v14+.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13651296?v=4",
-  "descriptionZh": "使用键盘快捷键和贴靠区域在 macOS 上移动和调整窗口大小"
+  "descriptionZh": "使用键盘快捷键和捕捉区域在 macOS 上移动窗口并调整窗口大小"
 }

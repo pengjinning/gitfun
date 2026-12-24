@@ -1,0 +1,16 @@
+{
+  "fullName": "containers/bubblewrap",
+  "fetchedAt": "2026-12-24T12:17:00.166Z",
+  "topics": [
+    "linux-containers",
+    "user-namespaces"
+  ],
+  "openIssues": 235,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2016-02-16T20:36:10Z",
+  "pushedAt": "2026-11-25T09:11:36Z",
+  "readmeExcerpt": "Many container runtime tools like systemd-nspawn, docker, etc. focus on providing infrastructure for system administrators and orchestration tools (e.g. Kubernetes) to run containers.\n\nThese tools are not suitable to give to unprivileged users, because it is trivial to turn such access into a fully privileged root shell on the host.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5874934?v=4",
+  "descriptionZh": "Flatpak 和类似项目使用的低级非特权沙盒工具"
+}

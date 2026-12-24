@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T06:18:30.439Z",
+  "fetchedAt": "2026-12-24T12:15:10.299Z",
   "period": "monthly",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 14298,
-      "forks": 644,
+      "totalStars": 14353,
+      "forks": 648,
       "starsToday": 6430,
       "rank": 1
     },
@@ -25,36 +25,10 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 137296,
-      "forks": 22709,
+      "totalStars": 137358,
+      "forks": 22719,
       "starsToday": 6628,
       "rank": 2
-    },
-    {
-      "fullName": "longbridge/nsh",
-      "owner": "longbridge",
-      "name": "nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 5515,
-      "forks": 480,
-      "starsToday": 2231,
-      "rank": 3
-    },
-    {
-      "fullName": "LadybirdBrowser/ladybird",
-      "owner": "LadybirdBrowser",
-      "name": "ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 72719,
-      "forks": 3506,
-      "starsToday": 5794,
-      "rank": 4
     },
     {
       "fullName": "ruvnet/RuView",
@@ -64,23 +38,36 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 110200,
-      "forks": 14188,
+      "totalStars": 110317,
+      "forks": 14202,
       "starsToday": 5411,
-      "rank": 5
+      "rank": 3
     },
     {
-      "fullName": "magnitudedev/magnitude",
-      "owner": "magnitudedev",
-      "name": "magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "fullName": "longbridge/nsh",
+      "owner": "longbridge",
+      "name": "nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24776,
-      "forks": 2094,
-      "starsToday": 16573,
-      "rank": 6
+      "totalStars": 5533,
+      "forks": 484,
+      "starsToday": 2231,
+      "rank": 4
+    },
+    {
+      "fullName": "LadybirdBrowser/ladybird",
+      "owner": "LadybirdBrowser",
+      "name": "ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 72733,
+      "forks": 3508,
+      "starsToday": 5794,
+      "rank": 5
     },
     {
       "fullName": "Ray-lea/Argus",
@@ -90,9 +77,22 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 35053,
-      "forks": 1144,
+      "totalStars": 35560,
+      "forks": 1156,
       "starsToday": 31784,
+      "rank": 6
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 24849,
+      "forks": 2101,
+      "starsToday": 16573,
       "rank": 7
     },
     {
@@ -103,8 +103,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6637,
-      "forks": 362,
+      "totalStars": 6685,
+      "forks": 365,
       "starsToday": 5337,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": null,
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24179,
-      "forks": 3407,
+      "totalStars": 24185,
+      "forks": 3410,
       "starsToday": 4703,
       "rank": 9
     },
@@ -129,23 +129,10 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 50789,
+      "totalStars": 50799,
       "forks": 5251,
       "starsToday": 930,
       "rank": 10
-    },
-    {
-      "fullName": "CapSoftware/Cap",
-      "owner": "CapSoftware",
-      "name": "Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 27043,
-      "forks": 2713,
-      "starsToday": 1611,
-      "rank": 11
     },
     {
       "fullName": "1jehuang/jcode",
@@ -155,9 +142,22 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23979,
-      "forks": 2792,
+      "totalStars": 23990,
+      "forks": 2795,
       "starsToday": 2037,
+      "rank": 11
+    },
+    {
+      "fullName": "CapSoftware/Cap",
+      "owner": "CapSoftware",
+      "name": "Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 27065,
+      "forks": 2712,
+      "starsToday": 1611,
       "rank": 12
     },
     {
@@ -174,6 +174,32 @@
       "rank": 13
     },
     {
+      "fullName": "dani-garcia/vaultwarden",
+      "owner": "dani-garcia",
+      "name": "vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 73220,
+      "forks": 3686,
+      "starsToday": 2093,
+      "rank": 14
+    },
+    {
+      "fullName": "hyperium/hyper",
+      "owner": "hyperium",
+      "name": "hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 16604,
+      "forks": 1888,
+      "starsToday": 281,
+      "rank": 15
+    },
+    {
       "fullName": "dmtrKovalenko/fframes",
       "owner": "dmtrKovalenko",
       "name": "fframes",
@@ -181,10 +207,23 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7639,
-      "forks": 305,
+      "totalStars": 7668,
+      "forks": 306,
       "starsToday": 4629,
-      "rank": 14
+      "rank": 16
+    },
+    {
+      "fullName": "windmill-labs/windmill",
+      "owner": "windmill-labs",
+      "name": "windmill",
+      "url": "https://github.com/windmill-labs/windmill",
+      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 19237,
+      "forks": 1214,
+      "starsToday": 552,
+      "rank": 17
     }
   ]
 }

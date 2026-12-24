@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2026-12-23T12:16:26.276Z",
+  "fetchedAt": "2026-12-24T12:16:37.859Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -13,12 +13,12 @@
     "quantitative-finance",
     "trading"
   ],
-  "openIssues": 94,
+  "openIssues": 101,
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2026-12-23T03:35:59Z",
-  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-23 🔎 Find a previous answer even if you forgot the chat title. Search message text from the sidebar or press Ctrl+K (⌘K on Mac). In a long chat, open Jump to a question beside the model picker, type a keyword and press Enter to go to the most recent matching question. - Daily prices in chat. When a lookup returns a complete, verified daily series, the chart shows the source, dates and first and last closing prices. It leaves out warm-up data and prices after the requested end date. - Backtests and reports. Follow how many symbols have data and see when the engine switches sources. Reports distinguish the input range, evaluation window and…",
+  "pushedAt": "2026-12-23T16:32:58Z",
+  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-24 📊 Compare strategies and closing prices on shared dates. Choose two dates below the equity chart to see each strategy’s return and the gap in percentage points. In chat, move the end date to compare verified daily closes in their original currencies. Each comparison uses dates with observations for every series. - Research and options. Explore the strongest positive or negative correlations. In Desk, see which required steps are still open and how many attempts were made. In Options Lab, choose a spot price and implied volatility to inspect the pre-expiry P&L and the difference from the baseline strategy. - Trades and accounts. Filter…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"
 }

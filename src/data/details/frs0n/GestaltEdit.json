@@ -1,0 +1,13 @@
+{
+  "fullName": "frs0n/GestaltEdit",
+  "fetchedAt": "2026-12-24T12:17:11.323Z",
+  "topics": [],
+  "openIssues": 99,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-08-11T05:37:17Z",
+  "pushedAt": "2026-12-22T14:42:13Z",
+  "readmeExcerpt": "Edit com.apple.MobileGestalt.plist on-device. Capability presets, a full field editor, and backup/restore.\n\nPresets — Configure Siri AI, Dynamic Island, display, iPad features and more. Field editor — Search and edit MobileGestalt keys directly. Backups — Automatic backups with detailed before-and-after changes.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/222780129?v=4",
+  "descriptionZh": "iOS 27 移动格式塔编辑器"
+}

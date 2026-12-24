@@ -1,0 +1,31 @@
+{
+  "fullName": "firebase/firebase-ios-sdk",
+  "fetchedAt": "2026-12-24T12:17:10.771Z",
+  "topics": [
+    "ai",
+    "analytics",
+    "authentication",
+    "crash-reporting",
+    "database",
+    "database-as-a-service",
+    "firebase",
+    "firebase-auth",
+    "firebase-authentication",
+    "firebase-database",
+    "firebase-messaging",
+    "firebase-storage",
+    "gemini",
+    "ios-sdk",
+    "objective-c",
+    "push-notifications",
+    "storage-service"
+  ],
+  "openIssues": 346,
+  "homepage": "https://firebase.google.com",
+  "license": "Apache-2.0",
+  "createdAt": "2017-04-22T00:26:50Z",
+  "pushedAt": "2026-12-24T05:05:09Z",
+  "readmeExcerpt": "CocoaPods: CocoaPods is now read-only, and Firebase 12 is the final major version published to the CocoaPods registry. Existing versions remain available and installations remain functional. See the for more information.\n\nPreview Release: Firebase AI Logic's Gemini Foundation Models framework adapter is now available in preview. Get started by visiting the",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1335026?v=4",
+  "descriptionZh": "用于 Apple 应用开发的 Firebase SDK"
+}
