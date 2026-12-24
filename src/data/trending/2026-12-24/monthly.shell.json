@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3785,
+      "totalStars": 3793,
       "forks": 375,
       "starsToday": 1007,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 342903,
-      "forks": 30357,
+      "totalStars": 343008,
+      "forks": 30361,
       "starsToday": 20650,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177535,
-      "forks": 29047,
+      "totalStars": 177641,
+      "forks": 29053,
       "starsToday": 8088,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4815,
-      "forks": 783,
+      "totalStars": 4816,
+      "forks": 784,
       "starsToday": 793,
       "rank": 4
     },
@@ -77,7 +77,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3767,
+      "totalStars": 3769,
       "forks": 399,
       "starsToday": 343,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 356206,
-      "forks": 30164,
+      "totalStars": 356414,
+      "forks": 30181,
       "starsToday": 25989,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22164,
+      "totalStars": 22166,
       "forks": 1168,
       "starsToday": 454,
       "rank": 8
@@ -129,7 +129,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13905,
+      "totalStars": 13904,
       "forks": 3239,
       "starsToday": 109,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27485,
+      "totalStars": 27489,
       "forks": 3152,
       "starsToday": 804,
       "rank": 11
@@ -156,7 +156,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 3359,
-      "forks": 284,
+      "forks": 285,
       "starsToday": 241,
       "rank": 12
     },
@@ -181,8 +181,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27060,
-      "forks": 2779,
+      "totalStars": 27063,
+      "forks": 2780,
       "starsToday": 446,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17014,
+      "totalStars": 17019,
       "forks": 1670,
       "starsToday": 286,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6239,
+      "totalStars": 6244,
       "forks": 402,
       "starsToday": 227,
       "rank": 16

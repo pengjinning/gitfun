@@ -1,0 +1,24 @@
+{
+  "fullName": "hugohe3/ppt-master",
+  "fetchedAt": "2026-12-24T06:19:44.140Z",
+  "topics": [
+    "ai-agent",
+    "aippt",
+    "office",
+    "powerpoint",
+    "powerpoint-generation",
+    "ppt",
+    "pptx",
+    "presentation",
+    "slide",
+    "slides"
+  ],
+  "openIssues": 5,
+  "homepage": "https://hugohe3.github.io/ppt-master-examples/",
+  "license": "MIT",
+  "createdAt": "2025-12-10T06:54:33Z",
+  "pushedAt": "2026-12-24T05:53:51Z",
+  "readmeExcerpt": "📢 Upgrade strongly recommended (v8.x and later): As modern models grow steadily stronger in reasoning and visual design, older architectures built around heavy upfront planning and rigid style catalogs no longer fit how new models perform best. v8.0 rebuilds the core workflow and local Python slide engine — one-pass generation by default, leaner context, and unrestricted creative headroom — producing higher-quality, more consistent native PowerPoint decks with significantly fewer tokens than before. Existing users should update promptly (see Updating Later).\n\n💼 I'm open to new opportunities. Investment background (CPA · CPV · Consulting Engineer), also building AI tools and open source.…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/188330578?v=4",
+  "descriptionZh": "AI 将文档或主题转化为真实的原生 PowerPoint 演示文稿 - 具有原生形状、过渡和动画、按需提供数据支持的图表和表格、演讲者笔记的音频旁白以及对您自己的 .pptx 模板的支持。 ·何雨果"
+}

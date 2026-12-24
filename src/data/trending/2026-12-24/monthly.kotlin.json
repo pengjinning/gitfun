@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10386,
-      "forks": 368,
+      "totalStars": 10454,
+      "forks": 370,
       "starsToday": 8131,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1628,
-      "forks": 142,
+      "totalStars": 1629,
+      "forks": 145,
       "starsToday": 1238,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3801,
+      "totalStars": 3803,
       "forks": 368,
       "starsToday": 1224,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37646,
-      "forks": 4138,
+      "totalStars": 37670,
+      "forks": 4143,
       "starsToday": 3343,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1336,
-      "forks": 148,
+      "totalStars": 1337,
+      "forks": 149,
       "starsToday": 773,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2928,
-      "forks": 413,
+      "totalStars": 2938,
+      "forks": 415,
       "starsToday": 1325,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5014,
+      "totalStars": 5018,
       "forks": 187,
       "starsToday": 660,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22508,
-      "forks": 5754,
+      "totalStars": 22517,
+      "forks": 5756,
       "starsToday": 1633,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29773,
-      "forks": 3629,
+      "totalStars": 29776,
+      "forks": 3630,
       "starsToday": 840,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15105,
+      "totalStars": 15111,
       "forks": 917,
       "starsToday": 1412,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4208,
+      "totalStars": 4217,
       "forks": 161,
       "starsToday": 2001,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12521,
-      "forks": 472,
+      "totalStars": 12528,
+      "forks": 473,
       "starsToday": 474,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 53701,
-      "forks": 6532,
+      "forks": 6534,
       "starsToday": 399,
       "rank": 13
     },
@@ -181,10 +181,23 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2269,
+      "totalStars": 2271,
       "forks": 127,
       "starsToday": 411,
       "rank": 14
+    },
+    {
+      "fullName": "AbrahamPaulJ/nightmare-mobile",
+      "owner": "AbrahamPaulJ",
+      "name": "nightmare-mobile",
+      "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+      "description": "On-device, ComfyUI-style node graph for image, video and music generation on Android, on the Qualcomm Hexagon NPU with INT8. MiniMax H3, Wan 2.2 14B, SD1.5, SDXL, FLUX.2, Z-Image, Anima, Qwen Image 2.1, Krea 2, MOSS-Image; music with ACE-Step, YuE2 and ACE-Music Flash. Inpainting, ControlNet, LoRA, IP-Adapter. Fully offline, no account.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 519,
+      "forks": 53,
+      "starsToday": 221,
+      "rank": 15
     },
     {
       "fullName": "Kyant0/AndroidLiquidGlass",
@@ -194,10 +207,10 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5261,
-      "forks": 435,
+      "totalStars": 5263,
+      "forks": 437,
       "starsToday": 524,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "MorpheApp/morphe-manager",
@@ -207,10 +220,10 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11935,
-      "forks": 345,
+      "totalStars": 11944,
+      "forks": 347,
       "starsToday": 1219,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

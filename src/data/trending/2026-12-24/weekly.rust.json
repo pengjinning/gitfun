@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "weekly",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 13811,
-      "forks": 1033,
+      "totalStars": 13853,
+      "forks": 1035,
       "starsToday": 3416,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 34620,
-      "forks": 1127,
+      "totalStars": 35051,
+      "forks": 1144,
       "starsToday": 11651,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 14256,
-      "forks": 642,
+      "totalStars": 14298,
+      "forks": 644,
       "starsToday": 3396,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 23956,
-      "forks": 2791,
+      "totalStars": 23979,
+      "forks": 2792,
       "starsToday": 1315,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24719,
-      "forks": 2088,
+      "totalStars": 24776,
+      "forks": 2094,
       "starsToday": 3718,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7926,
-      "forks": 686,
+      "totalStars": 7949,
+      "forks": 688,
       "starsToday": 301,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Minecraft 26.4 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15971,
-      "forks": 2653,
+      "totalStars": 15983,
+      "forks": 2658,
       "starsToday": 1456,
       "rank": 7
     },
@@ -103,23 +103,10 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3857,
-      "forks": 420,
+      "totalStars": 3864,
+      "forks": 424,
       "starsToday": 1597,
       "rank": 8
-    },
-    {
-      "fullName": "fabio-rovai/open-ontologies",
-      "owner": "fabio-rovai",
-      "name": "open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "totalStars": 3564,
-      "forks": 404,
-      "starsToday": 319,
-      "rank": 9
     },
     {
       "fullName": "anomalyco/opencode",
@@ -129,10 +116,10 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 235677,
-      "forks": 32540,
+      "totalStars": 235751,
+      "forks": 32548,
       "starsToday": 2339,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "trycua/cua",
@@ -142,10 +129,10 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 36927,
-      "forks": 2802,
+      "totalStars": 36950,
+      "forks": 2806,
       "starsToday": 932,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "ardia-browser/ardia",
@@ -155,10 +142,10 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5825,
-      "forks": 721,
+      "totalStars": 5848,
+      "forks": 723,
       "starsToday": 1374,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "ruvnet/RuView",
@@ -168,10 +155,10 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 110038,
-      "forks": 14179,
+      "totalStars": 110200,
+      "forks": 14188,
       "starsToday": 2572,
-      "rank": 13
+      "rank": 12
     }
   ]
 }

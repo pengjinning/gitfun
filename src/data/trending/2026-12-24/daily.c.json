@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50954,
-      "forks": 3128,
+      "totalStars": 50956,
+      "forks": 3129,
       "starsToday": 20,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142830,
-      "forks": 8796,
+      "totalStars": 142857,
+      "forks": 8790,
       "starsToday": 93,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28151,
-      "forks": 1615,
+      "totalStars": 28153,
+      "forks": 1608,
       "starsToday": 11,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29846,
-      "forks": 13761,
+      "totalStars": 29853,
+      "forks": 13765,
       "starsToday": 32,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3119,
-      "forks": 279,
+      "totalStars": 3187,
+      "forks": 286,
       "starsToday": 128,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 16923,
+      "totalStars": 16926,
       "forks": 2904,
       "starsToday": 17,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1992,
+      "totalStars": 2007,
       "forks": 293,
       "starsToday": 77,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25524,
+      "totalStars": 25531,
       "forks": 1803,
       "starsToday": 25,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Command-line JSON processor",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 36534,
-      "forks": 2047,
+      "totalStars": 36536,
+      "forks": 2036,
       "starsToday": 8,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13792,
+      "totalStars": 13795,
       "forks": 1562,
       "starsToday": 38,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 78006,
-      "forks": 25013,
+      "totalStars": 78011,
+      "forks": 24995,
       "starsToday": 34,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 42053,
-      "forks": 8587,
+      "forks": 8578,
       "starsToday": 6,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17418,
-      "forks": 10804,
+      "totalStars": 17420,
+      "forks": 10806,
       "starsToday": 5,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "A new bootable USB solution.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 82308,
+      "totalStars": 82332,
       "forks": 5181,
       "starsToday": 72,
       "rank": 14

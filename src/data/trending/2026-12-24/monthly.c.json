@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 158957,
-      "forks": 14523,
+      "totalStars": 158992,
+      "forks": 14524,
       "starsToday": 3739,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28553,
+      "totalStars": 28555,
       "forks": 2788,
       "starsToday": 383,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142830,
-      "forks": 8796,
+      "totalStars": 142857,
+      "forks": 8790,
       "starsToday": 1854,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29846,
-      "forks": 13761,
+      "totalStars": 29853,
+      "forks": 13765,
       "starsToday": 581,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 1750,
-      "forks": 418,
+      "forks": 419,
       "starsToday": 250,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17273,
-      "forks": 3261,
+      "totalStars": 17276,
+      "forks": 3262,
       "starsToday": 261,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 34608,
-      "forks": 8445,
+      "totalStars": 34615,
+      "forks": 8434,
       "starsToday": 1707,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "eBPF-based security platform",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2954,
-      "forks": 336,
+      "totalStars": 2956,
+      "forks": 335,
       "starsToday": 2716,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28151,
-      "forks": 1615,
+      "totalStars": 28153,
+      "forks": 1608,
       "starsToday": 442,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 767,
+      "totalStars": 770,
       "forks": 110,
       "starsToday": 242,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3119,
-      "forks": 279,
+      "totalStars": 3187,
+      "forks": 286,
       "starsToday": 1560,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3172,
+      "totalStars": 3174,
       "forks": 230,
       "starsToday": 1124,
       "rank": 12
@@ -168,10 +168,23 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7455,
+      "totalStars": 7458,
       "forks": 2968,
       "starsToday": 219,
       "rank": 13
+    },
+    {
+      "fullName": "bol-van/zapret2",
+      "owner": "bol-van",
+      "name": "zapret2",
+      "url": "https://github.com/bol-van/zapret2",
+      "description": "anti-dpi software",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 7061,
+      "forks": 346,
+      "starsToday": 659,
+      "rank": 14
     },
     {
       "fullName": "daijro/camoucat",
@@ -181,10 +194,10 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 15070,
+      "totalStars": 15074,
       "forks": 1361,
       "starsToday": 1524,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "git/git",
@@ -195,9 +208,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 64898,
-      "forks": 28788,
+      "forks": 28773,
       "starsToday": 615,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -207,10 +220,10 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25524,
+      "totalStars": 25531,
       "forks": 1803,
       "starsToday": 477,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

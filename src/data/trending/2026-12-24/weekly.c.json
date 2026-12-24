@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25253,
-      "forks": 2476,
+      "totalStars": 25264,
+      "forks": 2477,
       "starsToday": 656,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 42053,
-      "forks": 8587,
+      "forks": 8578,
       "starsToday": 162,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1992,
+      "totalStars": 2007,
       "forks": 293,
       "starsToday": 517,
       "rank": 3
@@ -52,7 +52,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 1750,
-      "forks": 418,
+      "forks": 419,
       "starsToday": 149,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3558,
-      "forks": 303,
+      "totalStars": 3559,
+      "forks": 304,
       "starsToday": 288,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11859,
+      "totalStars": 11867,
       "forks": 668,
       "starsToday": 224,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5317,
-      "forks": 1391,
+      "totalStars": 5318,
+      "forks": 1390,
       "starsToday": 109,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29846,
-      "forks": 13761,
+      "totalStars": 29853,
+      "forks": 13765,
       "starsToday": 183,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3119,
-      "forks": 279,
+      "totalStars": 3187,
+      "forks": 286,
       "starsToday": 643,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3413,
+      "totalStars": 3421,
       "forks": 844,
       "starsToday": 141,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13792,
+      "totalStars": 13795,
       "forks": 1562,
       "starsToday": 160,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25524,
+      "totalStars": 25531,
       "forks": 1803,
       "starsToday": 129,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 8106,
-      "forks": 1438,
+      "totalStars": 8109,
+      "forks": 1439,
       "starsToday": 41,
       "rank": 13
     }

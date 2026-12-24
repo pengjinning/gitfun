@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38572,
-      "forks": 9415,
+      "totalStars": 38661,
+      "forks": 9422,
       "starsToday": 610,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34440,
-      "forks": 15789,
+      "totalStars": 34495,
+      "forks": 15793,
       "starsToday": 494,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 792,
+      "totalStars": 797,
       "forks": 81,
       "starsToday": 478,
       "rank": 3
@@ -64,8 +64,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67736,
-      "forks": 8833,
+      "totalStars": 67748,
+      "forks": 8832,
       "starsToday": 2368,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5802,
+      "totalStars": 5808,
       "forks": 547,
       "starsToday": 745,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1168,
+      "totalStars": 1170,
       "forks": 160,
       "starsToday": 506,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 839,
-      "forks": 257,
+      "totalStars": 841,
+      "forks": 260,
       "starsToday": 113,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4916,
+      "totalStars": 4917,
       "forks": 1089,
       "starsToday": 223,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41583,
-      "forks": 4139,
+      "totalStars": 41588,
+      "forks": 4143,
       "starsToday": 798,
       "rank": 10
     },
@@ -143,7 +143,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 16059,
-      "forks": 3460,
+      "forks": 3461,
       "starsToday": 99,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6374,
-      "forks": 1273,
+      "totalStars": 6376,
+      "forks": 1274,
       "starsToday": 158,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Telegram client based on Android sources with new features",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2089,
-      "forks": 657,
+      "totalStars": 2088,
+      "forks": 658,
       "starsToday": 643,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5879,
-      "forks": 5211,
+      "totalStars": 5880,
+      "forks": 5212,
       "starsToday": 261,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15910,
-      "forks": 3488,
+      "totalStars": 15917,
+      "forks": 3491,
       "starsToday": 552,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2530,
+      "totalStars": 2532,
       "forks": 378,
       "starsToday": 405,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60392,
-      "forks": 39834,
+      "totalStars": 60391,
+      "forks": 39832,
       "starsToday": 161,
       "rank": 17
     },
@@ -234,7 +234,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 10203,
-      "forks": 4025,
+      "forks": 4022,
       "starsToday": 96,
       "rank": 18
     },
@@ -247,7 +247,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2994,
-      "forks": 1432,
+      "forks": 1433,
       "starsToday": 183,
       "rank": 19
     },
@@ -272,8 +272,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25669,
-      "forks": 6548,
+      "totalStars": 25670,
+      "forks": 6550,
       "starsToday": 174,
       "rank": 21
     }

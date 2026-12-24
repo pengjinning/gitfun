@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 70744,
-      "forks": 10972,
+      "forks": 10971,
       "starsToday": 4,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52776,
-      "forks": 1819,
+      "totalStars": 52779,
+      "forks": 1817,
       "starsToday": 42,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19567,
+      "totalStars": 19590,
       "forks": 1390,
       "starsToday": 136,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8761,
+      "totalStars": 8774,
       "forks": 503,
       "starsToday": 37,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1740,
+      "totalStars": 1757,
       "forks": 466,
       "starsToday": 150,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 25185,
-      "forks": 2182,
+      "totalStars": 25188,
+      "forks": 2181,
       "starsToday": 11,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 17670,
+      "totalStars": 17678,
       "forks": 2070,
       "starsToday": 65,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 39833,
-      "forks": 2240,
+      "totalStars": 39858,
+      "forks": 2243,
       "starsToday": 117,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Local LLM, image&video&music generator, run 26b moe models on 8gb phones",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 721,
+      "totalStars": 722,
       "forks": 186,
       "starsToday": 2,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121595,
-      "forks": 11724,
+      "totalStars": 121613,
+      "forks": 11731,
       "starsToday": 72,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 271,
-      "forks": 340,
+      "totalStars": 273,
+      "forks": 343,
       "starsToday": 25,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 23882,
-      "forks": 2354,
+      "totalStars": 23885,
+      "forks": 2357,
       "starsToday": 12,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3981,
-      "forks": 720,
+      "totalStars": 3983,
+      "forks": 721,
       "starsToday": 5,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3452,
+      "totalStars": 3453,
       "forks": 582,
       "starsToday": 4,
       "rank": 14

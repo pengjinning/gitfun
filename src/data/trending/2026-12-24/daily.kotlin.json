@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 53701,
-      "forks": 6532,
+      "forks": 6534,
       "starsToday": 1,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6234,
-      "forks": 1127,
+      "totalStars": 6239,
+      "forks": 1128,
       "starsToday": 48,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14916,
-      "forks": 1916,
+      "totalStars": 14928,
+      "forks": 1921,
       "starsToday": 42,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2986,
-      "forks": 641,
+      "totalStars": 2988,
+      "forks": 643,
       "starsToday": 24,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4754,
-      "forks": 453,
+      "totalStars": 4788,
+      "forks": 458,
       "starsToday": 168,
       "rank": 5
     },
@@ -90,8 +90,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3926,
-      "forks": 413,
+      "totalStars": 3933,
+      "forks": 414,
       "starsToday": 25,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 31919,
-      "forks": 1680,
+      "totalStars": 31928,
+      "forks": 1681,
       "starsToday": 32,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5923,
-      "forks": 481,
+      "totalStars": 5934,
+      "forks": 482,
       "starsToday": 57,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Painless E2E Automation for Mobile and Web",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 16843,
+      "totalStars": 16846,
       "forks": 1079,
       "starsToday": 19,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Infinitely customisable Android launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 821,
+      "totalStars": 826,
       "forks": 72,
       "starsToday": 21,
       "rank": 11
@@ -168,7 +168,7 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 623,
+      "totalStars": 627,
       "forks": 16,
       "starsToday": 16,
       "rank": 13

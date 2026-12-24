@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T00:26:35.856Z",
+  "fetchedAt": "2026-12-24T06:18:30.439Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34440,
-      "forks": 15789,
+      "totalStars": 34495,
+      "forks": 15793,
       "starsToday": 17,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38572,
-      "forks": 9415,
+      "totalStars": 38661,
+      "forks": 9422,
       "starsToday": 23,
       "rank": 2
     },
@@ -39,7 +39,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 16059,
-      "forks": 3460,
+      "forks": 3461,
       "starsToday": 2,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60392,
-      "forks": 39834,
+      "totalStars": 60391,
+      "forks": 39832,
       "starsToday": 6,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25669,
-      "forks": 6548,
+      "totalStars": 25670,
+      "forks": 6550,
       "starsToday": 6,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Graphs for Everyone",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 17620,
-      "forks": 2779,
+      "totalStars": 17621,
+      "forks": 2771,
       "starsToday": 4,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30579,
-      "forks": 3551,
+      "totalStars": 30583,
+      "forks": 3547,
       "starsToday": 28,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "An Application Framework for AI Engineering",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9780,
-      "forks": 3177,
+      "totalStars": 9781,
+      "forks": 3179,
       "starsToday": 5,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5879,
-      "forks": 5211,
+      "totalStars": 5880,
+      "forks": 5212,
       "starsToday": 7,
       "rank": 9
     },
@@ -143,7 +143,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 10203,
-      "forks": 4025,
+      "forks": 4022,
       "starsToday": 2,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5802,
+      "totalStars": 5808,
       "forks": 547,
       "starsToday": 23,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 23702,
+      "totalStars": 23705,
       "forks": 2082,
       "starsToday": 6,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 79550,
-      "forks": 26135,
+      "totalStars": 79556,
+      "forks": 26105,
       "starsToday": 17,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16339,
-      "forks": 4075,
+      "totalStars": 16341,
+      "forks": 4076,
       "starsToday": 4,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 792,
+      "totalStars": 797,
       "forks": 81,
       "starsToday": 20,
       "rank": 16
@@ -220,7 +220,7 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44068,
+      "totalStars": 44074,
       "forks": 9030,
       "starsToday": 20,
       "rank": 17
@@ -247,7 +247,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 6400,
-      "forks": 320,
+      "forks": 321,
       "starsToday": 7,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7575,
-      "forks": 1391,
+      "totalStars": 7580,
+      "forks": 1392,
       "starsToday": 19,
       "rank": 20
     }
