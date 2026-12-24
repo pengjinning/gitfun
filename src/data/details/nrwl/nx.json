@@ -1,0 +1,31 @@
+{
+  "fullName": "nrwl/nx",
+  "fetchedAt": "2026-12-24T00:27:53.332Z",
+  "topics": [
+    "angular",
+    "build",
+    "build-system",
+    "build-tool",
+    "building-tool",
+    "cli",
+    "cypress",
+    "hacktoberfest",
+    "javascript",
+    "monorepo",
+    "nextjs",
+    "nodejs",
+    "nx",
+    "nx-workspaces",
+    "react",
+    "storybook",
+    "typescript"
+  ],
+  "openIssues": 405,
+  "homepage": "https://nx.dev",
+  "license": "MIT",
+  "createdAt": "2017-08-11T18:50:23Z",
+  "pushedAt": "2026-12-23T23:50:09Z",
+  "readmeExcerpt": "Nx is a monorepo solution for TypeScript and polyglot codebases. Built with Rust for performance, extensible via TypeScript. Caches what didn't change, runs only what's affected, and comes with an integrated CI solution. Start simple, scale as you grow.\n\nVisit the Nx quickstart docs to get started.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/23692104?v=4",
+  "descriptionZh": "Monorepo 平台可以增强开发人员和人工智能代理的能力。 Nx 会优化您的构建、扩展您的 CI 并自动修复失败的 PR。发货时间缩短一半。"
+}

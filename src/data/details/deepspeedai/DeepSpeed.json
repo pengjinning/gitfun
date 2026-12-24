@@ -1,0 +1,27 @@
+{
+  "fullName": "deepspeedai/DeepSpeed",
+  "fetchedAt": "2026-12-24T00:28:04.641Z",
+  "topics": [
+    "billion-parameters",
+    "compression",
+    "data-parallelism",
+    "deep-learning",
+    "gpu",
+    "inference",
+    "machine-learning",
+    "mixture-of-experts",
+    "model-parallelism",
+    "pipeline-parallelism",
+    "pytorch",
+    "trillion-parameters",
+    "zero"
+  ],
+  "openIssues": 1641,
+  "homepage": "https://www.deepspeed.ai/",
+  "license": "Apache-2.0",
+  "createdAt": "2020-01-23T18:35:18Z",
+  "pushedAt": "2026-12-23T23:53:38Z",
+  "readmeExcerpt": "DeepSpeed hosts regular office hours on the last Tuesday of each month at 12:00 America/NewYork to discuss development plans, features, etc. This meeting is public for anyone to join and ask questions. The meeting is hosted on Zoom and can be joined here.\n\n[2026/11] Cross-Layer Energy Analysis of Multimodal Training on Grace Hopper Superchips, presented at SC 2026 in Chicago",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/74068820?v=4",
+  "descriptionZh": "DeepSpeed 是一个深度学习优化库，使分布式训练和推理变得简单、高效、有效。"
+}

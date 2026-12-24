@@ -1,13 +1,13 @@
 {
   "fullName": "Varun7009/Obsidian-Music",
-  "fetchedAt": "2026-12-21T06:26:18.688Z",
+  "fetchedAt": "2026-12-24T00:29:03.824Z",
   "topics": [],
-  "openIssues": 68,
+  "openIssues": 70,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-07-29T10:44:31Z",
-  "pushedAt": "2026-12-21T06:02:30Z",
+  "pushedAt": "2026-12-23T16:55:23Z",
   "readmeExcerpt": "Obsidian Music is an independent third-party audio player and client. It is not affiliated with, endorsed by, or connected to YouTube, Google, Spotify, or any third-party service in any way. Use it at your own discretion.\n\nCommunity & Support: Have a feature request or found a bug? Join our Telegram group or open an issue on GitHub.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/172420519?v=4",
-  "descriptionZh": "🌌 Obsidian Music：一款精心打造的优质本地音乐播放器，适用于 Android。采用 Jetpack Compose、ExoPlayer 构建，并具备令人惊叹的现代美感🎧✨"
+  "descriptionZh": "🌌 Obsidian Music：一款优质、制作精美的 Android 本地音乐播放器。采用 Jetpack Compose、ExoPlayer 和令人惊叹的现代美学构建🎧✨"
 }

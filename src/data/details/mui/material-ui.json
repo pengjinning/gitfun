@@ -1,0 +1,19 @@
+{
+  "fullName": "mui/material-ui",
+  "fetchedAt": "2026-12-24T00:27:59.731Z",
+  "topics": [
+    "design-system",
+    "material-design",
+    "material-ui",
+    "react",
+    "react-components"
+  ],
+  "openIssues": 1545,
+  "homepage": "https://mui.com/material-ui/",
+  "license": "MIT",
+  "createdAt": "2014-08-18T19:11:54Z",
+  "pushedAt": "2026-12-24T00:27:10Z",
+  "readmeExcerpt": "Material UI is a comprehensive library of React components that features our independent implementation of Google's Material Design system. It's trusted by some of the world's greatest product teams because it's been rigorously battle-tested through more than a decade of development by thousands of open-source contributors.\n\nMaterial UI's core functionality is extended by MUI X, a suite of complex components for advanced use cases.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33663932?v=4",
+  "descriptionZh": "Material UI：实现 Google Material Design 的综合 React 组件库。永远免费。"
+}

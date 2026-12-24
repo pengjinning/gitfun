@@ -1,0 +1,21 @@
+{
+  "fullName": "openai/openai-agents-python",
+  "fetchedAt": "2026-12-24T00:28:52.449Z",
+  "topics": [
+    "agents",
+    "ai",
+    "framework",
+    "harness",
+    "llm",
+    "openai",
+    "python"
+  ],
+  "openIssues": 31,
+  "homepage": "https://openai.github.io/openai-agents-python/",
+  "license": "MIT",
+  "createdAt": "2025-03-11T03:42:36Z",
+  "pushedAt": "2026-12-23T23:25:02Z",
+  "readmeExcerpt": "The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agnostic, supporting the OpenAI Responses and Chat Completions APIs, as well as 100+ other LLMs.\n\nLooking for the JavaScript/TypeScript version? Check out Agents SDK JS/TS.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "descriptionZh": "用于多代理工作流程的轻量级、强大的框架"
+}

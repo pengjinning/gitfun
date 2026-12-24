@@ -1,0 +1,13 @@
+{
+  "fullName": "ozyern/exhale",
+  "fetchedAt": "2026-12-24T00:28:45.902Z",
+  "topics": [],
+  "openIssues": 11,
+  "homepage": "https://exhale.ozyern.me/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-07-06T14:30:30Z",
+  "pushedAt": "2026-12-23T18:50:22Z",
+  "readmeExcerpt": "Welcome to Exhale. Honestly, I just got tired of music apps that look clunky and run poorly, so I built this.\n\nThe goal was simple: combine the slick, glassy look of Apple Music with the straightforward layout of Spotify. I added what I'm calling a \"Brina Glass\" effect — the background is a slow, moving gradient that blurs behind frosted glass panels. It looks great while music is playing.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/239429285?v=4",
+  "descriptionZh": "为您的音乐带来一股新鲜空气。一款优质的开源 Android 音乐播放器，具有流畅的 Liquid Glass UI。"
+}

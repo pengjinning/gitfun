@@ -1,0 +1,33 @@
+{
+  "fullName": "supabase/supabase",
+  "fetchedAt": "2026-12-24T00:27:57.383Z",
+  "topics": [
+    "ai",
+    "alternative",
+    "auth",
+    "database",
+    "deno",
+    "embeddings",
+    "example",
+    "firebase",
+    "nextjs",
+    "oauth2",
+    "pgvector",
+    "postgis",
+    "postgres",
+    "postgresql",
+    "postgrest",
+    "realtime",
+    "supabase",
+    "vectors",
+    "websockets"
+  ],
+  "openIssues": 1554,
+  "homepage": "https://supabase.com",
+  "license": "Apache-2.0",
+  "createdAt": "2019-10-12T05:56:49Z",
+  "pushedAt": "2026-12-24T00:06:22Z",
+  "readmeExcerpt": "Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open source tools.\n\nHosted Postgres Database. Docs Authentication and Authorization. Docs Auto-generated APIs. - [x] REST. Docs - [x] GraphQL. Docs - [x] Realtime subscriptions. Docs - [x] Database Functions. Docs - [x] Edge Functions. Docs File Storage. Docs AI + Vector/Embeddings Toolkit. Docs",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54469796?v=4",
+  "descriptionZh": "Postgres 开发平台。 Supabase 为您提供专用的 Postgres 数据库来构建您的 Web、移动和 AI 应用程序。"
+}

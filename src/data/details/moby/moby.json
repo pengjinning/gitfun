@@ -1,0 +1,18 @@
+{
+  "fullName": "moby/moby",
+  "fetchedAt": "2026-12-24T00:28:16.220Z",
+  "topics": [
+    "containers",
+    "docker",
+    "go",
+    "golang"
+  ],
+  "openIssues": 4032,
+  "homepage": "https://mobyproject.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2013-01-18T18:10:57Z",
+  "pushedAt": "2026-12-23T17:45:29Z",
+  "readmeExcerpt": "Moby is an open-source project created by Docker to enable and accelerate software containerization.\n\nIt provides a \"Lego set\" of toolkit components, the framework for assembling them into custom container-based systems, and a place for all container enthusiasts and professionals to experiment and exchange ideas. Components include container build tools, a container registry, orchestration tools, a runtime and more, and these can be used as building blocks in conjunction with other tools and projects.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/27259197?v=4",
+  "descriptionZh": "Moby 项目 - 容器生态系统的协作项目，用于组装基于容器的系统"
+}

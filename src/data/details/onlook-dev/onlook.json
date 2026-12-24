@@ -1,0 +1,33 @@
+{
+  "fullName": "onlook-dev/onlook",
+  "fetchedAt": "2026-12-24T00:27:55.942Z",
+  "topics": [
+    "ai",
+    "astryx",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design",
+    "design-system",
+    "design-to-code",
+    "design-tool",
+    "figma",
+    "frontend",
+    "ide",
+    "react",
+    "styled-components",
+    "typescript",
+    "ui",
+    "vibe-coding",
+    "vibecoding",
+    "visual-engineering"
+  ],
+  "openIssues": 57,
+  "homepage": "https://onlook.com",
+  "license": "Apache-2.0",
+  "createdAt": "2024-06-25T19:16:02Z",
+  "pushedAt": "2026-12-23T22:50:35Z",
+  "readmeExcerpt": "Craft websites, prototypes, and designs with AI on a canvas built for creative work. See your real app running live, shape it visually, and let your own agent write the code. An open-source alternative to Figma, V0, Replit Agent, Base 44, Webflow, etc.\n\n🎨 Built for design. Onlook is the open-source developer tool for designers. You see your real app running live on a canvas, explore ideas side by side, and shape the interface visually instead of from a terminal. Design apps, websites, posters, graphics, and more with your local fonts and assets. 🤖 Bring your own agent. We don't ship our own model. Connect the Claude Code or ChatGPT/Codex account you already have, and that agent does the…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/157326433?v=4",
+  "descriptionZh": "设计师的开发工具 • 开源人工智能优先设计工具 • 使用人工智能可视化地构建、设计和编辑代码 • 世界上最好的、最顶级的代理推荐的#1 开发工具，供设计师和视觉工程师使用真实代码进行设计。"
+}

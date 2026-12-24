@@ -1,0 +1,33 @@
+{
+  "fullName": "huggingface/transformers",
+  "fetchedAt": "2026-12-24T00:28:02.464Z",
+  "topics": [
+    "audio",
+    "deep-learning",
+    "deepseek",
+    "gemma",
+    "glm",
+    "hacktoberfest",
+    "llm",
+    "machine-learning",
+    "model-hub",
+    "natural-language-processing",
+    "nlp",
+    "pretrained-models",
+    "python",
+    "pytorch",
+    "pytorch-transformers",
+    "qwen",
+    "speech-recognition",
+    "transformer",
+    "vlm"
+  ],
+  "openIssues": 1239,
+  "homepage": "https://huggingface.co/transformers",
+  "license": "Apache-2.0",
+  "createdAt": "2018-10-29T13:56:00Z",
+  "pushedAt": "2026-12-23T23:30:19Z",
+  "readmeExcerpt": "Transformers is the model-definition framework for machine learning models in text, computer vision, audio, video, and multimodal tasks. It defines each model once, in PyTorch, and you use that definition for both inference and training.\n\nTraining frameworks, inference engines, and local runtimes build on that definition instead of writing their own. Transformers adds new architectures as they're released and matches each one to its original results, so those tools get each new model as soon as it's added.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "descriptionZh": "🤗 Transformers：文本、视觉、音频和多模态模型中最先进的机器学习模型的模型定义框架，用于推理和训练。"
+}

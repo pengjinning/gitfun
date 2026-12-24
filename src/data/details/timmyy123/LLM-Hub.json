@@ -1,0 +1,33 @@
+{
+  "fullName": "timmyy123/LLM-Hub",
+  "fetchedAt": "2026-12-24T00:28:40.287Z",
+  "topics": [
+    "ai",
+    "calude-code",
+    "codex",
+    "gemma4",
+    "gptoss",
+    "imagegeneration",
+    "inkling-2-mini",
+    "litertlm",
+    "llama",
+    "llama-cpp",
+    "llm",
+    "mistral",
+    "music",
+    "musicgeneration",
+    "rag",
+    "stable-diffusion",
+    "videogeneration",
+    "voice-cloning",
+    "whisper"
+  ],
+  "openIssues": 9,
+  "homepage": "https://llm-hub.app",
+  "license": null,
+  "createdAt": "2025-07-08T09:40:31Z",
+  "pushedAt": "2026-12-19T00:51:44Z",
+  "readmeExcerpt": "LLM Hub is an open-source app for on-device LLM chat, image generation, video generation, and music generation, available for both Android and iOS, and now on Windows, macOS and Linux as LLM Hub Desktop. It's optimized for mobile usage (CPU/GPU/NPU acceleration) and supports multiple model formats so you can run powerful models locally and privately.\n\nFeatured: Featured by RunAnywhere on their website. Read the LLM Hub iOS Case Study!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/164847362?v=4",
+  "descriptionZh": "本地LLM，图像&视频&音乐生成器，在8GB手机上运行26b moe模型"
+}

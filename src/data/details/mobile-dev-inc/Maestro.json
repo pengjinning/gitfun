@@ -1,0 +1,18 @@
+{
+  "fullName": "mobile-dev-inc/Maestro",
+  "fetchedAt": "2026-12-24T00:28:45.019Z",
+  "topics": [
+    "android",
+    "blackbox-testing",
+    "ios",
+    "ui-automation"
+  ],
+  "openIssues": 495,
+  "homepage": "https://maestro.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2022-03-31T18:17:40Z",
+  "pushedAt": "2026-12-23T10:36:14Z",
+  "readmeExcerpt": "Maestro is an open-source framework that makes UI and end-to-end testing for Android, iOS, and web apps simple and fast.\n\nHand-write your first YAML flow with the CLI in under 5 minutes, build flows visually in Maestro Studio, or add Maestro MCP to your coding agent for agentic UI testing.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65870663?v=4",
+  "descriptionZh": "适用于移动和 Web 的无痛 E2E 自动化"
+}

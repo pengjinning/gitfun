@@ -1,0 +1,29 @@
+{
+  "fullName": "mikefarah/yq",
+  "fetchedAt": "2026-12-24T00:28:16.710Z",
+  "topics": [
+    "bash",
+    "cli",
+    "csv",
+    "devops-tools",
+    "golang",
+    "hcl",
+    "json",
+    "portable",
+    "properties",
+    "splat",
+    "terraform",
+    "toml",
+    "xml",
+    "yaml",
+    "yaml-processor"
+  ],
+  "openIssues": 341,
+  "homepage": "https://mikefarah.gitbook.io/yq/",
+  "license": "MIT",
+  "createdAt": "2015-09-26T22:14:44Z",
+  "pushedAt": "2026-12-24T00:25:01Z",
+  "readmeExcerpt": "A lightweight and portable command-line YAML, JSON, INI and XML processor. yq uses jq (a popular JSON processor) like syntax but works with yaml files as well as json, kyaml, xml, ini, properties, csv and tsv. It doesn't yet support everything jq does - but it does support the most common operations and functions, and more is being added continuously.\n\nyq is written in Go - so you can download a dependency free binary for your platform and you are good to go! If you prefer there are a variety of package managers that can be used as well as Docker and Podman, all listed below.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1151925?v=4",
+  "descriptionZh": "yq 是一个可移植的命令行 YAML、JSON、XML、CSV、TOML、HCL 和属性处理器"
+}

@@ -1,0 +1,24 @@
+{
+  "fullName": "jitsi/jitsi-meet",
+  "fetchedAt": "2026-12-24T00:27:52.947Z",
+  "topics": [
+    "debian",
+    "deep-video",
+    "jitsi",
+    "jitsi-meet",
+    "scalable-video-conferences",
+    "sfu",
+    "video",
+    "video-communication",
+    "video-conferencing",
+    "webrtc"
+  ],
+  "openIssues": 237,
+  "homepage": "https://jitsi.org/meet",
+  "license": "Apache-2.0",
+  "createdAt": "2013-12-16T12:51:09Z",
+  "pushedAt": "2026-12-24T00:19:52Z",
+  "readmeExcerpt": "Jitsi Meet is a set of Open Source projects which empower users to use and deploy video conferencing platforms with state-of-the-art video quality and features.\n\nAmongst others here are the main features Jitsi Meet offers:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3671647?v=4",
+  "descriptionZh": "Jitsi Meet - 安全、简单且可扩展的视频会议，您可以将其用作独立应用程序或嵌入到您的 Web 应用程序中。"
+}

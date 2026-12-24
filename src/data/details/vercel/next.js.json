@@ -1,6 +1,6 @@
 {
   "fullName": "vercel/next.js",
-  "fetchedAt": "2026-12-20T02:49:13.040Z",
+  "fetchedAt": "2026-12-24T00:27:59.256Z",
   "topics": [
     "blog",
     "browser",
@@ -17,11 +17,12 @@
     "universal",
     "vercel"
   ],
-  "openIssues": 4286,
+  "openIssues": 4343,
   "homepage": "https://nextjs.org",
   "license": "MIT",
   "createdAt": "2016-10-05T23:32:51Z",
-  "pushedAt": "2026-12-20T02:46:31Z",
-  "readmeExcerpt": "Next.js\n\nUsed by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds. Visit our Learn Next.js course to get started with Next.js. Visit the Next.js Showcase to see more sites built with Next.js.\n\nVisit https://nextjs.org/docs to view the full documentation.\n\nThe Next.js community can be found on GitHub Discussions where you can ask questions, voice ideas, and share your projects with other people. To chat with other community members, you can join the Next.js Discord server. Do note that our Code of Conduct applies to all Next.js c",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/14985020?v=4"
+  "pushedAt": "2026-12-24T00:18:48Z",
+  "readmeExcerpt": "Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds.\n\nVisit our Learn Next.js course to get started with Next.js. Visit the Next.js Showcase to see more sites built with Next.js.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14985020?v=4",
+  "descriptionZh": "反应框架"
 }

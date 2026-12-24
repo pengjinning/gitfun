@@ -1,0 +1,29 @@
+{
+  "fullName": "caddyserver/caddy",
+  "fetchedAt": "2026-12-24T00:28:21.521Z",
+  "topics": [
+    "acme",
+    "automatic-https",
+    "caddy",
+    "caddyfile",
+    "go",
+    "golang",
+    "http",
+    "http-server",
+    "http3",
+    "https",
+    "privacy",
+    "reverse-proxy",
+    "security",
+    "tls",
+    "web-server"
+  ],
+  "openIssues": 389,
+  "homepage": "https://caddyserver.com",
+  "license": "Apache-2.0",
+  "createdAt": "2015-01-13T19:45:03Z",
+  "pushedAt": "2026-12-23T19:38:07Z",
+  "readmeExcerpt": "Config adapters if you don't like JSON Automatic HTTPS by default - ZeroSSL and Let's Encrypt for public names - Fully-managed local CA for internal names & IPs - Can coordinate with other Caddy instances in a cluster - Multi-issuer fallback - Encrypted ClientHello (ECH) support Stays up when other servers go down due to TLS/OCSP/certificate-related issues Production-ready after serving trillions of requests and managing millions of TLS certificates Scales to hundreds of thousands of sites as proven in production HTTP/1.1, HTTP/2, and HTTP/3 all supported by default Highly extensible modular architecture lets Caddy do anything without bloat Written in Go, a language with higher memory…\n\nThe…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12955528?v=4",
+  "descriptionZh": "具有自动 HTTPS 功能的快速且可扩展的多平台 HTTP/1-2-3 Web 服务器"
+}

@@ -1,13 +1,13 @@
 {
   "fullName": "compose-miuix-ui/miuix",
-  "fetchedAt": "2026-12-22T18:14:50.504Z",
+  "fetchedAt": "2026-12-24T00:29:05.169Z",
   "topics": [
     "compose-multiplatform",
     "compose-multiplatform-library",
     "compose-ui",
     "miuix"
   ],
-  "openIssues": 12,
+  "openIssues": 13,
   "homepage": "http://compose-miuix-ui.github.io/miuix/",
   "license": "Apache-2.0",
   "createdAt": "2024-08-06T09:36:19Z",

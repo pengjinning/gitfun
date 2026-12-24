@@ -1,0 +1,13 @@
+{
+  "fullName": "docker-library/official-images",
+  "fetchedAt": "2026-12-24T00:29:00.531Z",
+  "topics": [],
+  "openIssues": 57,
+  "homepage": "https://hub.docker.com/u/library",
+  "license": "Apache-2.0",
+  "createdAt": "2013-10-17T17:27:12Z",
+  "pushedAt": "2026-12-22T00:36:32Z",
+  "readmeExcerpt": "What are \"Official Images\"?\n\nThe Docker Official Images are curated images hosted on Docker Hub. The main tenets are:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7739233?v=4",
+  "descriptionZh": "Docker“官方镜像”计划的主要真相来源"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "neo4j/neo4j",
+  "fetchedAt": "2026-12-24T00:28:22.892Z",
+  "topics": [
+    "cypher",
+    "database",
+    "graph",
+    "graph-database",
+    "graphdb",
+    "neo4j",
+    "nosql"
+  ],
+  "openIssues": 304,
+  "homepage": "http://neo4j.com",
+  "license": "GPL-3.0",
+  "createdAt": "2012-11-12T08:46:15Z",
+  "pushedAt": "2026-12-10T11:50:24Z",
+  "readmeExcerpt": "= Neo4j: Graphs for Everyone =\n\nhttps://neo4j.com[Neo4j] is the world's leading Graph Database. It is a high performance graph store with all the features expected of a mature and robust database, like a friendly query language and ACID transactions. The programmer works with a flexible network structure of nodes and relationships rather than static tables -- yet enjoys all the benefits of enterprise-quality database. For many applications, Neo4j offers orders of magnitude performance benefits compared to relational DBs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/201120?v=4",
+  "descriptionZh": "适合所有人的图表"
+}

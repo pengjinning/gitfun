@@ -1,0 +1,25 @@
+{
+  "fullName": "astral-sh/ruff",
+  "fetchedAt": "2026-12-24T00:28:10.375Z",
+  "topics": [
+    "linter",
+    "pep8",
+    "python",
+    "python3",
+    "ruff",
+    "rust",
+    "rustpython",
+    "static-analysis",
+    "static-code-analysis",
+    "style-guide",
+    "styleguide"
+  ],
+  "openIssues": 2357,
+  "homepage": "https://docs.astral.sh/ruff",
+  "license": "MIT",
+  "createdAt": "2022-08-09T17:17:44Z",
+  "pushedAt": "2026-12-23T22:29:26Z",
+  "readmeExcerpt": "An extremely fast Python linter and code formatter, written in Rust.\n\n🐍 Installable via pip 🛠️ pyproject.toml support 🤝 Python 3.15 compatibility ⚖️ Drop-in parity with Flake8, isort, and Black 📦 Built-in caching, to avoid re-analyzing unchanged files 📏 Over 900 built-in rules, with native re-implementations of popular Flake8 plugins, like flake8-bugbear ⌨️ First-party editor integrations for VS Code and more",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/115962839?v=4",
+  "descriptionZh": "一个非常快的 Python linter 和代码格式化程序，用 Rust 编写。"
+}

@@ -1,0 +1,15 @@
+{
+  "fullName": "jquery/jquery",
+  "fetchedAt": "2026-12-24T00:28:00.597Z",
+  "topics": [
+    "jquery"
+  ],
+  "openIssues": 102,
+  "homepage": "https://jquery.com",
+  "license": "MIT",
+  "createdAt": "2009-04-03T15:20:14Z",
+  "pushedAt": "2026-12-07T23:02:18Z",
+  "readmeExcerpt": "Meetings are currently held on the matrix.org platform.\n\nMeeting minutes can be found at meetings.jquery.org.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/70142?v=4",
+  "descriptionZh": "jQuery JavaScript 库"
+}

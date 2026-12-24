@@ -1,6 +1,6 @@
 {
   "fullName": "fabio-rovai/open-ontologies",
-  "fetchedAt": "2026-12-22T18:14:41.452Z",
+  "fetchedAt": "2026-12-24T00:28:53.736Z",
   "topics": [
     "ai-native",
     "description-logics",
@@ -21,12 +21,12 @@
     "sparql",
     "theorem-proving"
   ],
-  "openIssues": 17,
+  "openIssues": 6,
   "homepage": "https://tesseractsemantics.com",
   "license": "MIT",
   "createdAt": "2026-03-09T09:08:58Z",
-  "pushedAt": "2026-12-21T21:51:31Z",
-  "readmeExcerpt": "See the engine at work\n\nThree triples go in, and three triples come out. A person asserted only that ex:Northwind is in a sanctioned jurisdiction, and the engine derived that it needs enhanced due diligence. Someone else can check that derivation without having to trust you or this engine, or even the model that wrote the ontology.",
+  "pushedAt": "2026-12-23T23:53:57Z",
+  "readmeExcerpt": "See the engine at work\n\nIn the demo, three triples go in, and three come out. A person asserts only that ex:Northwind is in a sanctioned jurisdiction. The engine derives that it needs enhanced due diligence. Someone else can check the derivation without having to trust you, this engine, or the model that wrote the ontology.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/146086869?v=4",
   "descriptionZh": "计划、应用和回滚对生产本体的更改，并提供爆炸半径报告和审核员可以重新检查的证据。"
 }

@@ -1,0 +1,13 @@
+{
+  "fullName": "newo-ether/Agora",
+  "fetchedAt": "2026-12-24T00:28:43.484Z",
+  "topics": [],
+  "openIssues": 136,
+  "homepage": "https://agora.newoether.com/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-02-21T10:38:33Z",
+  "pushedAt": "2026-12-23T10:59:34Z",
+  "readmeExcerpt": "Agora is an open-source AI client for Android. Chat history lives on your device. Bring your own provider, connect to a server or run a GGUF model on the phone.\n\nFrom your phone What you can do Cross-device sync Pick up a Windows chat on Android with its branches, attachments and tool history. Switch models and keep going. Multi-device shell access Ask one agent to check a render on your workstation, copy a preview to your file server and show it in chat. Phone Use Let the agent operate Android apps. With Shizuku it can work on a separate screen while you use yours. Available in the F-Droid and GitHub builds. Remote Codex and Claude Code sessions Step away from your computer, follow a coding…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173235011?v=4",
+  "descriptionZh": "Android BYOK LLM 客户端具有多提供商访问、代理工作流程和远程设备控制。"
+}

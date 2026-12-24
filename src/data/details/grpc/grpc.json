@@ -1,0 +1,13 @@
+{
+  "fullName": "grpc/grpc",
+  "fetchedAt": "2026-12-24T00:28:28.395Z",
+  "topics": [],
+  "openIssues": 1431,
+  "homepage": "https://grpc.io",
+  "license": "Apache-2.0",
+  "createdAt": "2014-12-08T18:58:53Z",
+  "pushedAt": "2026-12-23T22:54:34Z",
+  "readmeExcerpt": "framework that can run anywhere. gRPC enables client and server applications to communicate transparently, and simplifies the building of connected systems.\n\nTo maximize usability, gRPC supports the standard method for adding dependencies to a user's chosen language (if there is one). In most languages, the gRPC runtime comes as a package available in a user's language package manager.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7802525?v=4",
+  "descriptionZh": "基于 C++ 的 gRPC（C++、Python、Ruby、Objective-C、PHP、C#）"
+}

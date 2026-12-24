@@ -1,0 +1,26 @@
+{
+  "fullName": "zephyrproject-rtos/zephyr",
+  "fetchedAt": "2026-12-24T00:28:33.431Z",
+  "topics": [
+    "bluetooth",
+    "bluetooth-le",
+    "embedded",
+    "embedded-c",
+    "iot",
+    "mcu",
+    "microcontroller",
+    "real-time",
+    "rtos",
+    "zephyr",
+    "zephyr-rtos",
+    "zephyros"
+  ],
+  "openIssues": 5388,
+  "homepage": "https://docs.zephyrproject.org",
+  "license": "Apache-2.0",
+  "createdAt": "2016-05-26T17:54:19Z",
+  "pushedAt": "2026-12-23T18:15:26Z",
+  "readmeExcerpt": "The Zephyr Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, and built with security in mind.\n\nThe Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained systems: from simple embedded environmental sensors and LED wearables to sophisticated smart watches and IoT wireless gateways.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19595895?v=4",
+  "descriptionZh": "Zephyr 项目的主要 Git 存储库。 Zephyr 是适用于多种硬件架构的新一代、可扩展、优化、安全的 RTOS。"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "steipete/CodexBar",
+  "fetchedAt": "2026-12-24T00:28:40.714Z",
+  "topics": [
+    "ai",
+    "claude-code",
+    "codex",
+    "swift"
+  ],
+  "openIssues": 13,
+  "homepage": "https://codex.bar",
+  "license": "MIT",
+  "createdAt": "2025-11-16T17:00:44Z",
+  "pushedAt": "2026-12-24T00:10:56Z",
+  "readmeExcerpt": "Every AI coding limit, in your menu bar.\n\nTiny macOS 14+ menu bar app that keeps AI coding-provider limits visible and shows when each window resets. See the supported providers below. One status item per provider, or Merge Icons mode with a provider switcher. No Dock icon, minimal UI, dynamic bar icons.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/58493?v=4",
+  "descriptionZh": "显示 OpenAI Codex 和 Claude Code 的使用统计信息，无需登录。"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "vercel-labs/zerolang",
+  "fetchedAt": "2026-12-24T00:27:55.553Z",
+  "topics": [],
+  "openIssues": 17,
+  "homepage": "https://zerolang.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2026-05-15T16:55:16Z",
+  "pushedAt": "2026-12-23T21:42:28Z",
+  "readmeExcerpt": "Write the intent in plain English, and let agents write the machine code.\n\nNo compiler, no build step. Agents write the machine code directly, and zerolang checks it before it runs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4",
+  "descriptionZh": "代理编写机器代码的工具链"
+}

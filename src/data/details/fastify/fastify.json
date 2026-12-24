@@ -1,0 +1,21 @@
+{
+  "fullName": "fastify/fastify",
+  "fetchedAt": "2026-12-24T00:28:00.184Z",
+  "topics": [
+    "fastify",
+    "fastify-core",
+    "hacktoberfest",
+    "nodejs",
+    "performance",
+    "speed",
+    "webframework"
+  ],
+  "openIssues": 279,
+  "homepage": "https://www.fastify.dev",
+  "license": "MIT",
+  "createdAt": "2016-09-28T19:10:14Z",
+  "pushedAt": "2026-12-23T12:56:46Z",
+  "readmeExcerpt": "An efficient server implies a lower cost of the infrastructure, better responsiveness under load, and happy users. How can you efficiently handle the resources of your server, knowing that you are serving the highest number of requests possible, without sacrificing security validations and handy\n\nEnter Fastify. Fastify is a web framework highly focused on providing the best developer experience with the least overhead and a powerful plugin architecture. It is inspired by Hapi and Express and as far as we know, it is one of the fastest web frameworks in town.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24939410?v=4",
+  "descriptionZh": "适用于 Node.js 的快速且低开销的 Web 框架"
+}

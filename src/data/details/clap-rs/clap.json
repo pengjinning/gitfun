@@ -1,0 +1,22 @@
+{
+  "fullName": "clap-rs/clap",
+  "fetchedAt": "2026-12-24T00:28:12.746Z",
+  "topics": [
+    "argument-parser",
+    "argument-parsing",
+    "command-line",
+    "command-line-parser",
+    "parsed-arguments",
+    "positional-arguments",
+    "rust",
+    "subcommands"
+  ],
+  "openIssues": 466,
+  "homepage": "docs.rs/clap",
+  "license": "Apache-2.0",
+  "createdAt": "2015-02-25T13:36:33Z",
+  "pushedAt": "2026-12-01T01:45:09Z",
+  "readmeExcerpt": "Command Line Argument Parser for Rust\n\nDual-licensed under Apache 2.0 or MIT.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39927937?v=4",
+  "descriptionZh": "一个功能齐全、快速的 Rust 命令行参数解析器"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "official-stockfish/Stockfish",
-  "fetchedAt": "2026-12-22T18:14:59.028Z",
+  "fetchedAt": "2026-12-24T00:29:09.097Z",
   "topics": [
     "chess",
     "chess-engine",
@@ -8,11 +8,11 @@
     "stockfish",
     "uci"
   ],
-  "openIssues": 40,
+  "openIssues": 36,
   "homepage": "https://stockfishchess.org/",
   "license": "GPL-3.0",
   "createdAt": "2014-06-18T19:59:53Z",
-  "pushedAt": "2026-12-21T14:56:13Z",
+  "pushedAt": "2026-12-23T23:30:51Z",
   "readmeExcerpt": "[Stockfish][website-link] is a free and strong UCI chess engine derived from Glaurung 2.1 that analyzes chess positions and computes the optimal moves.\n\nStockfish does not include a graphical user interface (GUI) that is required to display a chessboard and to make it easy to input moves. These GUIs are developed independently from Stockfish and are available online. Read the documentation for your GUI of choice for information about how to use Stockfish with it.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7926882?v=4",
   "descriptionZh": "一个免费且强大的 UCI 国际象棋引擎"

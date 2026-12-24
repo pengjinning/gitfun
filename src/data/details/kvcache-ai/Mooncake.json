@@ -1,0 +1,24 @@
+{
+  "fullName": "kvcache-ai/Mooncake",
+  "fetchedAt": "2026-12-24T00:28:30.245Z",
+  "topics": [
+    "disaggregation",
+    "inference",
+    "kvcache",
+    "llm",
+    "rdma",
+    "reinforcement-learning",
+    "sglang",
+    "tokenspeed",
+    "trt-llm",
+    "vllm"
+  ],
+  "openIssues": 1466,
+  "homepage": "https://kvcache-ai.github.io/Mooncake/",
+  "license": "Apache-2.0",
+  "createdAt": "2024-06-25T05:21:05Z",
+  "pushedAt": "2026-12-23T15:28:08Z",
+  "readmeExcerpt": "Mooncake is the serving platform for Kimi , a leading LLM service provided by Moonshot AI . Under real workloads, Mooncake’s innovative architecture enables Kimi to handle 75% more requests while adhering to SLOs.\n\nDec 18, 2026: PyTorch 2.16 introduces Mooncake Transfer Engine as a backend for torch.distributed.transport, enabling one-sided tensor transfers for distributed workloads such as trainer-to-inference weight synchronization. Dec 11, 2026: Cloudflare open-sourced Infire, a Rust-based LLM inference engine that leverages Mooncake Transfer Engine for GPU-to-GPU KV cache transfer over RDMA in PD-disaggregated serving. Nov 28, 2026: vLLM added Mooncake EP as an all-to-all communication…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/170996193?v=4",
+  "descriptionZh": "Mooncake是Moonshot AI提供的领先LLM服务Kimi的服务平台。"
+}

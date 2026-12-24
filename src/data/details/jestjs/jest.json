@@ -1,0 +1,23 @@
+{
+  "fullName": "jestjs/jest",
+  "fetchedAt": "2026-12-24T00:27:57.898Z",
+  "topics": [
+    "easy",
+    "expectation",
+    "facebook",
+    "immersive",
+    "javascript",
+    "painless",
+    "painless-javascript-testing",
+    "snapshot",
+    "testing"
+  ],
+  "openIssues": 312,
+  "homepage": "https://jestjs.io",
+  "license": "MIT",
+  "createdAt": "2013-12-10T00:18:04Z",
+  "pushedAt": "2026-12-24T00:22:56Z",
+  "readmeExcerpt": "🃏 Delightful JavaScript Testing\n\n👩🏻‍💻 Developer Ready: A comprehensive JavaScript testing solution. Works out of the box for most JavaScript projects.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/103283236?v=4",
+  "descriptionZh": "令人愉快的 JavaScript 测试。"
+}

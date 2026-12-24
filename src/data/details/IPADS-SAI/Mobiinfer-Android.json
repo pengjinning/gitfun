@@ -1,6 +1,6 @@
 {
   "fullName": "IPADS-SAI/Mobiinfer-Android",
-  "fetchedAt": "2026-12-22T18:14:45.635Z",
+  "fetchedAt": "2026-12-24T00:28:30.754Z",
   "topics": [
     "hexagon-npu",
     "local-llm",
@@ -10,8 +10,8 @@
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2026-10-15T04:30:02Z",
-  "pushedAt": "2026-12-22T16:59:54Z",
-  "readmeExcerpt": "[2026.12.21] 🚀 发布 MobiInfer-Android v0.5.10：新增手机多模态LLM API服务，新增闪退日志上传和 HTP 失败降级保护，修复输出过长截断bug。 [2026.12.20] 🔥 发布 MobiInfer-Android v0.5.9：新增无限制模式。新增MiniCPM5-15B-A2.5B模型支持，骁龙 8 Elite Gen 5 Decode最高 100+ tok/s。 [2026.12.17] 🚀 发布 MobiInfer-Android v0.5.7：骁龙 8 Elite Gen 6 Q2K 长上下文 Prefill 最高达 767.8 tok/s、骁龙 8 Elite Gen 5 Q2K Decode最高 76.7 tok/s、Q3K Decode 52.6 tok/s、Q40 Decode 38.6 tok/s [2026.12.16] 🚀 Qwen4-35B-A3B 全面提速：Q2K 量化版本 Decode 速度最高可达 60+ tok/s，支持 1K–10K 长上下文 Prefill 速度达 500+ tok/s [2026.12.11] 🌍 全平台 Android 后端与 Qwen4 DFlash2 草稿升级 [2026.12.10] 🚀 发布 MobiInfer-Android v0.4.9：Qwen4-35B-A3B（Q2K）成为默认主线模型，骁龙 8 Elite Gen5 解码达 34.1 tok/s、长上下文 Prefill 达 253–509 tok/s；新增弹性专家缓存与自适应 DMA…\n\n用骁龙手机…",
+  "pushedAt": "2026-12-23T17:35:39Z",
+  "readmeExcerpt": "[2026.12.23] 🚀 发布 MobiInfer-Android v0.5.11：长上下文推理全面提速（Hexagon FlashAttention/QSA/GDN/SwiGLU 融合加速、Attention-Sink 无损 SWA、N-gram + 自适应投机解码与 Q80 KV 自动切换）、小米设备默认关闭弹性扩缩容并新增 NPU 内存映射提示、修复长上下文 HTP 崩溃与多模态对话恢复/工具调用/上下文溢出恢复、新增德语（de）及 Android 13+ 应用内语言支持。 [2026.12.21] 🚀 发布 MobiInfer-Android v0.5.10：新增手机多模态LLM API服务，新增闪退日志上传和 HTP 失败降级保护，修复输出过长截断bug。 [2026.12.20] 🔥 发布 MobiInfer-Android v0.5.9：新增无限制模式。新增MiniCPM5-15B-A2.5B模型支持，骁龙 8 Elite Gen 5 Decode最高 100+ tok/s。 [2026.12.17] 🚀 发布 MobiInfer-Android v0.5.7：骁龙 8 Elite Gen 6 Q2K 长上下文 Prefill 最高达 767.8 tok/s、骁龙 8 Elite Gen 5 Q2K Decode最高 76.7 tok/s、Q3K Decode 52.6 tok/s、Q40 Decode 38.6 tok/s [2026.12.16] 🚀 Qwen4-35B-A3B 全面提速：Q2K 量化版本 Decode 速度最高可达 60+…\n\n用骁…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/228519809?v=4",
   "descriptionZh": "适用于 Android 的设备端 AI 推理引擎，支持跨 NPU、GPU 和 CPU 后端的大规模 MoE 和多模式模型，并针对 Qualcomm Hexagon NPU 进行了优化。"
 }

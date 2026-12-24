@@ -1,0 +1,28 @@
+{
+  "fullName": "airbnb/javascript",
+  "fetchedAt": "2026-12-24T00:28:01.121Z",
+  "topics": [
+    "arrow-functions",
+    "es2015",
+    "es2016",
+    "es2017",
+    "es2018",
+    "es6",
+    "eslint",
+    "javascript",
+    "linting",
+    "naming-conventions",
+    "style-guide",
+    "style-linter",
+    "styleguide",
+    "tc39"
+  ],
+  "openIssues": 172,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2012-11-01T23:13:50Z",
+  "pushedAt": "2026-04-16T19:24:09Z",
+  "readmeExcerpt": "A mostly reasonable approach to JavaScript\n\nNote: this guide assumes you are using Babel, and requires that you use babel-preset-airbnb or the equivalent. It also assumes you are installing shims/polyfills in your app, with airbnb-browser-shims or the equivalent.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/698437?v=4",
+  "descriptionZh": "JavaScript 风格指南"
+}

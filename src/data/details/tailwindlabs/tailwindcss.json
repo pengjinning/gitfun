@@ -1,0 +1,21 @@
+{
+  "fullName": "tailwindlabs/tailwindcss",
+  "fetchedAt": "2026-12-24T00:27:56.933Z",
+  "topics": [
+    "css",
+    "css-framework",
+    "functional-css",
+    "postcss",
+    "responsive",
+    "tailwindcss",
+    "utility-classes"
+  ],
+  "openIssues": 161,
+  "homepage": "https://tailwindcss.com/",
+  "license": "MIT",
+  "createdAt": "2017-10-06T14:59:14Z",
+  "pushedAt": "2026-12-09T17:44:28Z",
+  "readmeExcerpt": "For full documentation, visit tailwindcss.com.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/67109815?v=4",
+  "descriptionZh": "用于快速 UI 开发的实用程序优先 CSS 框架。"
+}

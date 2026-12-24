@@ -1,0 +1,21 @@
+{
+  "fullName": "servo/servo",
+  "fetchedAt": "2026-12-24T00:28:13.632Z",
+  "topics": [
+    "browser",
+    "rust",
+    "servo",
+    "web",
+    "webbrowser",
+    "webengine",
+    "webplatform"
+  ],
+  "openIssues": 3151,
+  "homepage": "https://servo.org",
+  "license": "MPL-2.0",
+  "createdAt": "2012-02-08T19:07:25Z",
+  "pushedAt": "2026-12-23T23:39:56Z",
+  "readmeExcerpt": "Servo is a prototype web browser engine written in the Rust language. It is currently developed on 64-bit macOS, 64-bit Linux, 64-bit Windows, 64-bit OpenHarmony, and Android.\n\nServo welcomes contribution from everyone. Check out:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2566135?v=4",
+  "descriptionZh": "Servo 旨在为开发人员提供一种轻量级、高性能的替代方案，用于将 Web 技术嵌入到应用程序中。"
+}

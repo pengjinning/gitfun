@@ -1,0 +1,28 @@
+{
+  "fullName": "keploy/keploy",
+  "fetchedAt": "2026-12-24T00:28:55.488Z",
+  "topics": [
+    "agentic-ai",
+    "ai-testing-tool",
+    "api-testing",
+    "code-quality",
+    "mock",
+    "mock-data-generator",
+    "mock-framework",
+    "test-automation",
+    "test-automation-framework",
+    "test-generation",
+    "testing",
+    "testing-library",
+    "testing-tool",
+    "testing-tools"
+  ],
+  "openIssues": 968,
+  "homepage": "https://keploy.io",
+  "license": "Apache-2.0",
+  "createdAt": "2022-01-19T10:40:31Z",
+  "pushedAt": "2026-12-24T00:28:19Z",
+  "readmeExcerpt": "⚡️ API tests faster than unit tests, from user traffic ⚡️\n\nKeploy is a developer‑centric API and integration testing tool that auto‑generates tests and data‑mocks faster than unit tests.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/92252339?v=4",
+  "descriptionZh": "用于为 API、集成和 E2E 测试创建安全、隔离的生产沙箱的开源平台。"
+}

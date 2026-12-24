@@ -1,6 +1,6 @@
 {
   "fullName": "open-saas-directory/awesome-native-macosx-apps",
-  "fetchedAt": "2026-12-21T06:27:01.899Z",
+  "fetchedAt": "2026-12-24T00:28:59.639Z",
   "topics": [
     "awesome-list",
     "awesome-mac",
@@ -15,12 +15,12 @@
     "open-source",
     "productivity"
   ],
-  "openIssues": 252,
+  "openIssues": 265,
   "homepage": "https://macnative.io",
   "license": "MIT",
   "createdAt": "2025-02-28T13:04:01Z",
   "pushedAt": "2026-12-20T16:32:00Z",
   "readmeExcerpt": "Discover high-quality macOS apps built with Swift, SwiftUI, and AppKit — fast, lightweight, and made for your Mac.\n\nCurated by MacNative.io — discover more great Mac apps in our directory.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/191718198?v=4",
-  "descriptionZh": "探索最佳的Mac应用"
+  "descriptionZh": "发现最好的 Mac 应用"
 }

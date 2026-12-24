@@ -1,12 +1,12 @@
 {
   "fullName": "NVIDIA/NOCA",
-  "fetchedAt": "2026-12-22T18:14:31.792Z",
+  "fetchedAt": "2026-12-24T00:27:50.847Z",
   "topics": [],
-  "openIssues": 45,
+  "openIssues": 98,
   "homepage": "https://docs.nvidia.com/noca/docs/overview",
   "license": "Apache-2.0",
   "createdAt": "2026-07-21T22:04:12Z",
-  "pushedAt": "2026-12-22T17:51:06Z",
+  "pushedAt": "2026-12-23T04:48:08Z",
   "readmeExcerpt": "Run AI agents across multiple desktops from one terminal.\n\nNOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
   "descriptionZh": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。"

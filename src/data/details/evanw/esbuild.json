@@ -1,0 +1,25 @@
+{
+  "fullName": "evanw/esbuild",
+  "fetchedAt": "2026-12-24T00:27:51.596Z",
+  "topics": [
+    "bundler",
+    "commonjs",
+    "compiler",
+    "css",
+    "esm",
+    "javascript",
+    "jsx",
+    "minifier",
+    "react",
+    "tsx",
+    "typescript"
+  ],
+  "openIssues": 771,
+  "homepage": "https://esbuild.github.io/",
+  "license": "MIT",
+  "createdAt": "2016-06-14T16:08:50Z",
+  "pushedAt": "2026-08-09T17:20:12Z",
+  "readmeExcerpt": "Our current build tools for the web are 10-100x slower than they could be:\n\nThe main goal of the esbuild bundler project is to bring about a new era of build tool performance, and create an easy-to-use modern bundler along the way.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/406394?v=4",
+  "descriptionZh": "速度极快的网络捆绑器"
+}

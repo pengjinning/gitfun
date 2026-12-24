@@ -1,0 +1,22 @@
+{
+  "fullName": "envoyproxy/envoy",
+  "fetchedAt": "2026-12-24T00:28:27.465Z",
+  "topics": [
+    "cars",
+    "cats",
+    "cats-over-dogs",
+    "cncf",
+    "corgis",
+    "more-cats",
+    "nanoservices",
+    "rocket-ships"
+  ],
+  "openIssues": 1948,
+  "homepage": "https://www.envoyproxy.io",
+  "license": "Apache-2.0",
+  "createdAt": "2016-08-08T15:07:24Z",
+  "pushedAt": "2026-12-23T23:58:23Z",
+  "readmeExcerpt": "Envoy is hosted by the Cloud Native Computing Foundation (CNCF). If you are a company that wants to help shape the evolution of technologies that are container-packaged, dynamically-scheduled and microservices-oriented, consider joining the CNCF. For details about who's involved and how Envoy plays a role, read the CNCF\n\nBlog about the threading model Blog about hot restart Blog about stats architecture Blog about universal data plane API Blog on Lyft's Envoy dashboards",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30125649?v=4",
+  "descriptionZh": "云原生高性能边缘/中台/服务代理"
+}

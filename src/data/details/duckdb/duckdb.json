@@ -1,0 +1,19 @@
+{
+  "fullName": "duckdb/duckdb",
+  "fetchedAt": "2026-12-24T00:28:27.908Z",
+  "topics": [
+    "analytics",
+    "database",
+    "embedded-database",
+    "olap",
+    "sql"
+  ],
+  "openIssues": 1286,
+  "homepage": "http://www.duckdb.org",
+  "license": "MIT",
+  "createdAt": "2018-06-26T15:04:45Z",
+  "pushedAt": "2026-12-23T15:51:08Z",
+  "readmeExcerpt": "DuckDB is a high-performance analytical database system. It is designed to be fast, reliable, portable, and easy to use. DuckDB runs in-process inside your application, so there is no separate server to manage and no external dependencies. It can also read remote files, query other databases, and connect to other DuckDB instances when needed. It provides a rich SQL dialect with support far beyond basic SQL: arbitrary and nested correlated subqueries, window functions, collations, and complex types (arrays, structs, maps). Its friendly SQL extensions add syntax that makes queries shorter and easier to write.\n\nDuckDB is available as a standalone CLI application and has clients for Python, R,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/82039556?v=4",
+  "descriptionZh": "DuckDB是一个高性能分析数据库系统"
+}

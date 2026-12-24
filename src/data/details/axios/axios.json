@@ -1,0 +1,19 @@
+{
+  "fullName": "axios/axios",
+  "fetchedAt": "2026-12-24T00:27:58.362Z",
+  "topics": [
+    "hacktoberfest",
+    "http-client",
+    "javascript",
+    "nodejs",
+    "promise"
+  ],
+  "openIssues": 192,
+  "homepage": "https://axios-http.com",
+  "license": "MIT",
+  "createdAt": "2014-08-18T22:30:27Z",
+  "pushedAt": "2026-12-23T06:33:17Z",
+  "readmeExcerpt": "💎 Platinum sponsors\n\nMake XMLHttpRequests from the browser. Make http requests from Node.js. Use the Promise API for asynchronous request handling. Intercept requests and responses to add custom logic or transform data. Transform request and response data. Cancel requests with built-in cancellation APIs. Serialize and parse JSON data. Serialize data objects to multipart/form-data or application/x-www-form-urlencoded. Add client-side protection against Cross-Site Request Forgery.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32372333?v=4",
+  "descriptionZh": "适用于浏览器和 Node.js 的基于 Promise 的 HTTP 客户端"
+}

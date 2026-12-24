@@ -1,0 +1,20 @@
+{
+  "fullName": "shirudo-dev/shirudo",
+  "fetchedAt": "2026-12-24T00:29:10.021Z",
+  "topics": [
+    "bpf",
+    "kernel",
+    "live-patching",
+    "lsm",
+    "observability",
+    "security"
+  ],
+  "openIssues": 210,
+  "homepage": "shirudo.dev",
+  "license": "BSD-2-Clause",
+  "createdAt": "2026-10-13T16:06:37Z",
+  "pushedAt": "2026-12-23T21:48:21Z",
+  "readmeExcerpt": "shirudo is a BPF-based security platform for Linux. Operators ship signed micropatches, called upatches, and verify a target node's measured upatch state where they got deployed with TPM-signed evidence.\n\nupatches contain BPF programs which are deployed on the target nodes, but they are not limited to just BPF. For example, they can contain kernel Livepatches or various userspace runtime patching code as well. After boot-time initialization of shirudo, the latter locks down the target node for integrity, enforces signed BPF, and protects its deployed upatch assets.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/314343608?v=4",
+  "descriptionZh": "基于eBPF的安全平台"
+}

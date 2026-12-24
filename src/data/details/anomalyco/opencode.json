@@ -1,12 +1,12 @@
 {
   "fullName": "anomalyco/opencode",
-  "fetchedAt": "2026-12-20T06:17:30.541Z",
+  "fetchedAt": "2026-12-24T00:28:54.175Z",
   "topics": [],
-  "openIssues": 4512,
+  "openIssues": 4714,
   "homepage": "https://opencode.ai",
   "license": "MIT",
   "createdAt": "2025-04-30T20:08:00Z",
-  "pushedAt": "2026-12-20T06:17:24Z",
+  "pushedAt": "2026-12-24T00:01:42Z",
   "readmeExcerpt": "Remove versions older than 0.1.x before installing.\n\nOpenCode is also available as a desktop application. Download it from opencode.ai/download.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
   "descriptionZh": "开源编码代理。"

@@ -1,0 +1,17 @@
+{
+  "fullName": "rust-lang/cargo",
+  "fetchedAt": "2026-12-24T00:28:11.343Z",
+  "topics": [
+    "cargo",
+    "package-manager",
+    "rust"
+  ],
+  "openIssues": 1759,
+  "homepage": "https://doc.rust-lang.org/cargo",
+  "license": "Apache-2.0",
+  "createdAt": "2014-03-04T23:20:42Z",
+  "pushedAt": "2026-12-24T00:27:07Z",
+  "readmeExcerpt": "Cargo downloads your Rust project’s dependencies and compiles your project.\n\nTo start using Cargo, learn more at [The Cargo Book].",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5430905?v=4",
+  "descriptionZh": "Rust 包管理器"
+}

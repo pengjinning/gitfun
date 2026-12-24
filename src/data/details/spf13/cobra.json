@@ -1,0 +1,30 @@
+{
+  "fullName": "spf13/cobra",
+  "fetchedAt": "2026-12-24T00:28:19.765Z",
+  "topics": [
+    "cli",
+    "cli-app",
+    "cobra",
+    "cobra-generator",
+    "cobra-library",
+    "command",
+    "command-cobra",
+    "command-line",
+    "commandline",
+    "go",
+    "golang",
+    "golang-application",
+    "golang-library",
+    "posix",
+    "posix-compliant-flags",
+    "subcommands"
+  ],
+  "openIssues": 536,
+  "homepage": "https://cobra.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2013-09-03T20:40:26Z",
+  "pushedAt": "2026-12-19T18:12:35Z",
+  "readmeExcerpt": "\"github.com/spf13/cobra\"\n\nfunc main() { root := &cobra.Command{Use: \"greet\", Short: \"Print a greeting\", Run: func(cobra.Command, []string) { fmt.Println(\"Hello, Cobra!\") }} if err := root.Execute(); err != nil {",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173412?v=4",
+  "descriptionZh": "现代 Go CLI 交互的 Commander"
+}

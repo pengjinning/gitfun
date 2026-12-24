@@ -1,0 +1,16 @@
+{
+  "fullName": "numpy/numpy",
+  "fetchedAt": "2026-12-24T00:28:03.626Z",
+  "topics": [
+    "numpy",
+    "python"
+  ],
+  "openIssues": 2240,
+  "homepage": "https://numpy.org",
+  "license": null,
+  "createdAt": "2010-09-13T23:02:39Z",
+  "pushedAt": "2026-12-23T19:52:06Z",
+  "readmeExcerpt": "NumPy is the fundamental package for scientific computing with Python.\n\nDocumentation: https://numpy.org/doc Mailing list: https://mail.python.org/mailman/listinfo/numpy-discussion Source code: https://github.com/numpy/numpy Contributing: https://numpy.org/devdocs/dev/index.html Bug reports: https://github.com/numpy/numpy/issues",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/288276?v=4",
+  "descriptionZh": "使用 Python 进行科学计算的基础包。"
+}

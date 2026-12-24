@@ -1,6 +1,6 @@
 {
   "fullName": "manaflow-ai/cmux",
-  "fetchedAt": "2026-12-20T18:14:14.455Z",
+  "fetchedAt": "2026-12-24T00:29:02.339Z",
   "topics": [
     "amp",
     "claude-code",
@@ -21,12 +21,12 @@
     "tmux",
     "workspace-manager"
   ],
-  "openIssues": 16017,
+  "openIssues": 16249,
   "homepage": "https://cmux.com",
   "license": null,
   "createdAt": "2026-01-28T10:03:24Z",
-  "pushedAt": "2026-12-20T18:13:45Z",
+  "pushedAt": "2026-12-24T00:28:52Z",
   "readmeExcerpt": "Browser import — Import cookies, history, and sessions from Chrome, Firefox, Arc, and 20+ browsers so browser panes start authenticated Custom commands — Define project-specific actions in cmux.json that launch from the command palette Programmable — CLI and socket API to create workspaces, split panes, send keystrokes, and automate the browser Native macOS app — Built with Swift and AppKit, not Electron. Fast startup, low memory. Ghostty compatible — Reads your existing /.config/ghostty/config for themes, fonts, and colors GPU-accelerated — Powered by libghostty for smooth rendering Keyboard shortcuts — Extensive shortcuts for workspaces, splits, browser, and more Open source — Free and…\n\nOpe…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/171392238?v=4",
-  "descriptionZh": "基于 Ghostty 的开源 macOS 终端，具有垂直选项卡和针对 AI 编程代理的通知功能。专为多任务处理、组织和可编程性而打造。"
+  "descriptionZh": "基于 Ghostty 的开源 macOS 终端，带有垂直选项卡和 AI 编码代理通知。专为多任务处理、组织和可编程性而构建。"
 }

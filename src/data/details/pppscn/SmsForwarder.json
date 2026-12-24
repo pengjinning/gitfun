@@ -1,6 +1,6 @@
 {
   "fullName": "pppscn/SmsForwarder",
-  "fetchedAt": "2026-12-21T12:18:06.576Z",
+  "fetchedAt": "2026-12-24T00:29:11.356Z",
   "topics": [
     "android",
     "api",
@@ -20,11 +20,11 @@
     "webhook",
     "wechatapp"
   ],
-  "openIssues": 29,
+  "openIssues": 30,
   "homepage": null,
   "license": "BSD-2-Clause",
   "createdAt": "2021-02-10T02:23:07Z",
-  "pushedAt": "2026-12-21T01:23:39Z",
+  "pushedAt": "2026-12-23T01:18:30Z",
   "readmeExcerpt": "短信转发器——不仅只转发短信，备用机必备神器！\n\n监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、企业微信应用消息、飞书群机器人、飞书企业应用、邮箱、bark、webhook、Tele机器人、Server酱、PushPlus、手机短信等。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5105854?v=4",
   "descriptionZh": null

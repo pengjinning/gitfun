@@ -1,0 +1,17 @@
+{
+  "fullName": "Coding-Solo/godot-mcp",
+  "fetchedAt": "2026-12-24T00:28:49.831Z",
+  "topics": [
+    "ai",
+    "godot",
+    "mcp"
+  ],
+  "openIssues": 75,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-02-26T21:58:45Z",
+  "pushedAt": "2026-04-16T23:37:00Z",
+  "readmeExcerpt": "A Model Context Protocol (MCP) server for interacting with the Godot game engine.\n\nGodot MCP enables AI agents to launch the Godot editor, run projects, capture debug output, and control project execution. This direct feedback loop helps agents understand what works and what doesn't in real Godot projects, leading to better code generation and debugging assistance.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/60202842?v=4",
+  "descriptionZh": "用于与 Godot 游戏引擎连接的 MCP 服务器。提供用于启动编辑器、运行项目和捕获调试输出的工具。"
+}

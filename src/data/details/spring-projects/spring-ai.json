@@ -1,0 +1,17 @@
+{
+  "fullName": "spring-projects/spring-ai",
+  "fetchedAt": "2026-12-24T00:28:23.794Z",
+  "topics": [
+    "artificial-intelligence",
+    "java",
+    "spring-ai"
+  ],
+  "openIssues": 1768,
+  "homepage": "https://spring.io/projects/spring-ai",
+  "license": "Apache-2.0",
+  "createdAt": "2023-06-27T18:57:29Z",
+  "pushedAt": "2026-12-21T10:30:27Z",
+  "readmeExcerpt": "The Spring AI project provides a Spring-friendly API and abstractions for developing AI applications.\n\nIts goal is to apply Spring ecosystem design principles, such as portability and modular design, to the AI domain and promote using strongly-typed data structures and APIs as the building blocks of an application.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/317776?v=4",
+  "descriptionZh": "人工智能工程应用框架"
+}

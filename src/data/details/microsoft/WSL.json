@@ -1,0 +1,13 @@
+{
+  "fullName": "microsoft/WSL",
+  "fetchedAt": "2026-12-24T00:28:29.723Z",
+  "topics": [],
+  "openIssues": 1016,
+  "homepage": "https://wsl.dev/",
+  "license": "MIT",
+  "createdAt": "2016-04-06T17:32:56Z",
+  "pushedAt": "2026-12-23T23:57:03Z",
+  "readmeExcerpt": "Windows Subsystem for Linux (WSL) is a powerful way for you to run your Linux command-line tools, utilities and applications, all unmodified and directly on Windows without the overhead of a traditional virtual machine or dual boot setup.\n\nYou can install WSL right away by running this command inside of your Windows command line:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "Linux 的 Windows 子系统"
+}

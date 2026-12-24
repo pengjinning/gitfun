@@ -1,0 +1,26 @@
+{
+  "fullName": "Yigder/Prism",
+  "fetchedAt": "2026-12-24T00:29:04.267Z",
+  "topics": [
+    "android",
+    "android-auto",
+    "jetpack-compose",
+    "karaoke",
+    "kotlin",
+    "lyrics",
+    "lyrics-player",
+    "material-you",
+    "music",
+    "music-player",
+    "open-source",
+    "youtube-music"
+  ],
+  "openIssues": 202,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-04T07:19:25Z",
+  "pushedAt": "2026-12-19T12:25:46Z",
+  "readmeExcerpt": "Prism is an independent, unofficial app. It is not affiliated with, endorsed by, or connected to Google, YouTube or YouTube Music.\n\nPrism, everywhere: Prism comes to your computer, and your music follows you.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66482872?v=4",
+  "descriptionZh": "适用于 Android 的免费开源 YouTube 音乐客户端：逐字歌词、设备上混音、卡拉 OK、DJ 模式、重播和 Android Auto。没有广告，没有跟踪。"
+}

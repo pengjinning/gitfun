@@ -1,0 +1,21 @@
+{
+  "fullName": "outline/outline",
+  "fetchedAt": "2026-12-24T00:27:52.528Z",
+  "topics": [
+    "docker",
+    "javascript",
+    "mobx",
+    "nodejs",
+    "react",
+    "slack",
+    "wiki"
+  ],
+  "openIssues": 60,
+  "homepage": "https://www.getoutline.com",
+  "license": null,
+  "createdAt": "2016-05-22T21:31:47Z",
+  "pushedAt": "2026-12-23T16:26:33Z",
+  "readmeExcerpt": "This is the source code that runs Outline and all the associated services. If you want to use Outline then you don't need to run this code, A hosted version of the app is offered at getoutline.com. You can also find documentation on using Outline in our guide.\n\nIf you'd like to run your own copy of Outline then this is the place for you.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1765001?v=4",
+  "descriptionZh": "成长型团队最快的知识库。美观、实时协作、功能丰富且兼容 Markdown。"
+}

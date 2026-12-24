@@ -1,6 +1,6 @@
 {
   "fullName": "1jehuang/jcode",
-  "fetchedAt": "2026-12-22T18:14:34.866Z",
+  "fetchedAt": "2026-12-24T00:28:09.880Z",
   "topics": [
     "ai",
     "ai-agent",
@@ -15,11 +15,11 @@
     "terminal",
     "tui"
   ],
-  "openIssues": 1242,
+  "openIssues": 1257,
   "homepage": "https://jcode.sh",
   "license": "MIT",
   "createdAt": "2026-01-05T09:43:36Z",
-  "pushedAt": "2026-12-22T16:54:53Z",
+  "pushedAt": "2026-12-24T00:22:38Z",
   "readmeExcerpt": "macOS & Linux curl -fsSL https://jcode.sh/install bash\n\nWindows: Open PowerShell (not Git Bash) and run:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/94247773?v=4",
   "descriptionZh": "用 Rust 编写的高性能编码代理工具，专为重型多代理开发工作流程而构建"

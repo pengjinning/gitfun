@@ -1,0 +1,23 @@
+{
+  "fullName": "ob-f/OpenBot",
+  "fetchedAt": "2026-12-24T00:28:41.195Z",
+  "topics": [
+    "android",
+    "arduino",
+    "deeplearning",
+    "education",
+    "openbot",
+    "research",
+    "robot",
+    "robotics",
+    "smartphone"
+  ],
+  "openIssues": 32,
+  "homepage": "https://www.openbot.org",
+  "license": "MIT",
+  "createdAt": "2020-07-31T09:46:23Z",
+  "pushedAt": "2026-12-22T03:44:55Z",
+  "readmeExcerpt": "Turning Smartphones into Robots\n\nOpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/194089523?v=4",
+  "descriptionZh": "OpenBot 利用智能手机作为低成本机器人的大脑。我们设计了一款小型电动汽车，成本约为 50 美元，用作机器人身体。我们适用于 Android 智能手机的软件堆栈支持先进的机器人工作负载，例如人员跟踪和实时自主导航。"
+}

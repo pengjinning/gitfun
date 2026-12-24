@@ -1,0 +1,19 @@
+{
+  "fullName": "go-gorm/gorm",
+  "fetchedAt": "2026-12-24T00:28:18.004Z",
+  "topics": [
+    "go",
+    "golang",
+    "gorm",
+    "orm",
+    "web"
+  ],
+  "openIssues": 590,
+  "homepage": "https://gorm.io",
+  "license": "MIT",
+  "createdAt": "2013-10-25T08:31:38Z",
+  "pushedAt": "2026-12-09T03:43:41Z",
+  "readmeExcerpt": "The fantastic ORM library for Golang, aims to be developer friendly.\n\nFull-Featured ORM Eager loading with Preload, Joins Transactions, Nested Transactions, Save Point, RollbackTo to Saved Point Context, Prepared Statement Mode, DryRun Mode Batch Insert, FindInBatches, Find To Map SQL Builder, Upsert, Locking, Optimizer/Index/Comment Hints, NamedArg, Search/Update/Create with SQL Expr Composite Primary Key Auto Migrations Extendable, flexible plugin API: Database Resolver (Multiple Databases, Read/Write Splitting) / Prometheus… Every feature comes with tests Developer Friendly",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/15127678?v=4",
+  "descriptionZh": "用于 Golang 的出色 ORM 库，旨在对开发人员友好"
+}

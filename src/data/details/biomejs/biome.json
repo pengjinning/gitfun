@@ -1,6 +1,6 @@
 {
   "fullName": "biomejs/biome",
-  "fetchedAt": "2026-12-20T06:19:59.889Z",
+  "fetchedAt": "2026-12-24T00:28:13.183Z",
   "topics": [
     "css",
     "formatter",
@@ -12,11 +12,12 @@
     "typescript",
     "web"
   ],
-  "openIssues": 584,
+  "openIssues": 563,
   "homepage": "https://biomejs.dev",
   "license": "Apache-2.0",
   "createdAt": "2023-07-27T20:30:22Z",
-  "pushedAt": "2026-12-19T20:36:13Z",
+  "pushedAt": "2026-12-23T21:21:31Z",
   "readmeExcerpt": "[![CI on main][ci-badge]][ci-url] [![Discord chat][discord-badge]][discord-url] [![npm version][npm-badge]][npm-url] [![VSCode version][vscode-badge]][vscode-url] [![Open VSX version][open-vsx-badge]][open-vsx-url]\n\n[ci-badge]: https://github.com/biomejs/biome/actions/workflows/main.yml/badge.svg [ci-url]: https://github.com/biomejs/biome/actions/workflows/main.yml [discord-badge]: https://badgen.net/discord/online-members/BypW39g6Yc?icon=discord&label=discord&color=60a5fa [discord-url]: https://biomejs.dev/chat [npm-badge]: https://npmx.dev/api/registry/badge/version/@biomejs/biome?color=60a5fa&style=shieldsio&label=%40biomejs%2Fbiome [npm-url]: https://npmx.dev/package/@biomejs/biome…",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/140182603?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/140182603?v=4",
+  "descriptionZh": "用于网络项目的工具链，旨在提供维护它们的功能。 Biome 提供格式化程序和 linter，可通过 CLI 和 LSP 使用。"
 }

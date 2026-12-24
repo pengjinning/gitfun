@@ -1,0 +1,13 @@
+{
+  "fullName": "jay3-yy/BiliPai",
+  "fetchedAt": "2026-12-24T00:28:44.531Z",
+  "topics": [],
+  "openIssues": 612,
+  "homepage": "https://t.me/bilipai666",
+  "license": "GPL-3.0",
+  "createdAt": "2025-11-28T11:17:48Z",
+  "pushedAt": "2026-12-23T14:34:21Z",
+  "readmeExcerpt": "基于 Kotlin 与 Jetpack Compose 打造，支持视频、番剧、直播、动态、消息与离线缓存，适配手机、平板与折叠屏。\n\n功能 说明 视频播放 DASH、高清画质、弹幕、手势、倍速、播放记忆、后台播放与画中画 听视频 沉浸式与黑胶模式、歌词、队列、定时关闭、系统媒体控制与 Android Auto 桌面小组件 当前标题、播放控制、音频续播，以及稍后再看与搜索快捷入口 字幕与笔记 本地字幕导入导出、样式与时间调整；私有笔记、时间点与 AI 总结草稿 番剧与直播 追番、自适应选集、大屏分栏与横屏布局；直播分区与实时弹幕 动态与消息 关注动态、评论回复、图片预览与私信 搜索与缓存 视频、UP 主与番剧搜索；离线下载、断点续传与本地播放 外观与布局 Google Material 3、Miuix、可选液态玻璃与弹性动效、动态取色、首页规则网格与大屏布局 扩展能力 插件、DLNA / Google Cast 投屏、WebDAV 设置备份",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173592055?v=4",
+  "descriptionZh": null
+}

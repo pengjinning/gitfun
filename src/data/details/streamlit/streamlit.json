@@ -1,0 +1,27 @@
+{
+  "fullName": "streamlit/streamlit",
+  "fetchedAt": "2026-12-24T00:28:03.089Z",
+  "topics": [
+    "agents",
+    "business-intelligence",
+    "dashboards",
+    "data-analysis",
+    "data-apps",
+    "data-science",
+    "data-visualization",
+    "developer-tools",
+    "internal-tools",
+    "machine-learning",
+    "python",
+    "streamlit",
+    "web-apps"
+  ],
+  "openIssues": 1205,
+  "homepage": "https://streamlit.io",
+  "license": "Apache-2.0",
+  "createdAt": "2019-08-24T00:14:52Z",
+  "pushedAt": "2026-12-24T00:27:58Z",
+  "readmeExcerpt": "Built in Python. Made for people and agents.\n\nStreamlit is the agent-native data app framework. Use it for dashboards, forecasting apps, workflow apps, and any other app built around your data.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45109972?v=4",
+  "descriptionZh": "Streamlit — 用于数据应用程序和仪表板的代理本机框架。"
+}

@@ -1,17 +1,17 @@
 {
   "fullName": "apache/cassandra",
-  "fetchedAt": "2026-12-20T06:19:06.671Z",
+  "fetchedAt": "2026-12-24T00:28:24.701Z",
   "topics": [
     "cassandra",
     "database",
     "java"
   ],
-  "openIssues": 457,
+  "openIssues": 455,
   "homepage": "https://cassandra.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2009-05-21T02:10:09Z",
-  "pushedAt": "2026-12-19T18:44:14Z",
+  "pushedAt": "2026-12-22T12:01:40Z",
   "readmeExcerpt": "image:https://img.shields.io/badge/License-Apache%202.0-blue.svg[License, link=https://github.com/apache/cassandra/blob/trunk/LICENSE.txt] image:https://ci-cassandra.apache.org/job/Cassandra-trunk/badge/icon[Build Status, link=https://ci-cassandra.apache.org/job/Cassandra-trunk/] image:https://img.shields.io/badge/Official-Downloads-brightgreen[Official Downloads, link=https://cassandra.apache.org/$$$$/download.html] image:https://img.shields.io/docker/pulls/$$$$/cassandra[Docker Pulls, link=https://hub.docker.com/r/$$$$/cassandra] image:https://img.shields.io/badge/Slack-4A154B?style=flat&logo=slack&logoColor=white[Slack, link=https://infra.apache.org/slack.html]…\n\nApache Cassandra is a…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
-  "descriptionZh": "开源事务型分布式数据库。在商用硬件或云基础设施上实现线性可扩展性和经过验证的容错能力，且不影响性能。"
+  "descriptionZh": "开源事务分布式数据库。在商用硬件或云基础设施上提供线性可扩展性和经过验证的容错能力，而不会影响性能。"
 }

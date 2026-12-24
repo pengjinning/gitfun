@@ -1,0 +1,21 @@
+{
+  "fullName": "Lightning-AI/pytorch-lightning",
+  "fetchedAt": "2026-12-24T00:28:04.154Z",
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "data-science",
+    "deep-learning",
+    "machine-learning",
+    "python",
+    "pytorch"
+  ],
+  "openIssues": 1273,
+  "homepage": "https://lightning.ai/pytorch-lightning/?utm_source=ptl_readme&utm_medium=referral&utm_campaign=ptl_readme",
+  "license": "Apache-2.0",
+  "createdAt": "2019-03-31T00:45:57Z",
+  "pushedAt": "2026-12-21T01:15:17Z",
+  "readmeExcerpt": "Why PyTorch Lightning? Training models in plain PyTorch requires writing and maintaining a lot of repetitive engineering code. Handling backpropagation, mixed precision, multi-GPU, and distributed training is error-prone and often reimplemented for every project. PyTorch Lightning organizes PyTorch code to automate this infrastructure while keeping full control over your model logic. You write the science. Lightning handles the engineering, and scales from CPU to multi-node GPUs without changing your core code. PyTorch experts can still opt into expert-level control.\n\nFun analogy: If PyTorch is Javascript, PyTorch Lightning is ReactJS or NextJS.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/58386951?v=4",
+  "descriptionZh": "在 1 个或 10,000 多个 GPU 上预训练、微调任何大小的任何 AI 模型，并且零代码更改。"
+}

@@ -1,0 +1,22 @@
+{
+  "fullName": "trekhleb/javascript-algorithms",
+  "fetchedAt": "2026-12-24T00:28:01.626Z",
+  "topics": [
+    "algorithm",
+    "algorithms",
+    "computer-science",
+    "data-structures",
+    "interview",
+    "interview-preparation",
+    "javascript",
+    "javascript-algorithms"
+  ],
+  "openIssues": 451,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2018-03-24T07:47:04Z",
+  "pushedAt": "2026-07-26T02:43:08Z",
+  "readmeExcerpt": "🇺🇦 UKRAINE IS BEING ATTACKED BY RUSSIAN ARMY. CIVILIANS ARE GETTING KILLED. RESIDENTIAL AREAS ARE GETTING BOMBED. Help Ukraine via: More info on war.ukraine.ua and MFA of Ukraine\n\nThis repository contains JavaScript based examples of many popular algorithms and data structures.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3000285?v=4",
+  "descriptionZh": "📝 用 Ja​​vaScript 实现的算法和数据结构，并附有解释和进一步阅读的链接"
+}
