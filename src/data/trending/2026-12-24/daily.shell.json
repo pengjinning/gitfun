@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2239,
+      "totalStars": 2241,
       "forks": 255,
       "starsToday": 23,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 48980,
-      "forks": 6807,
+      "totalStars": 48998,
+      "forks": 6817,
       "starsToday": 69,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44275,
-      "forks": 5874,
+      "totalStars": 44301,
+      "forks": 5881,
       "starsToday": 164,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 45200,
-      "forks": 3304,
+      "forks": 3303,
       "starsToday": 4,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17660,
-      "forks": 4663,
+      "totalStars": 17662,
+      "forks": 4662,
       "starsToday": 13,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343122,
-      "forks": 30375,
+      "totalStars": 343238,
+      "forks": 30384,
       "starsToday": 591,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96608,
+      "totalStars": 96629,
       "forks": 10705,
       "starsToday": 47,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6844,
+      "totalStars": 6847,
       "forks": 1120,
       "starsToday": 9,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28773,
+      "totalStars": 28778,
       "forks": 2373,
       "starsToday": 31,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Open-source firmware for Ingenic SoC IP cameras",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2463,
+      "totalStars": 2464,
       "forks": 430,
       "starsToday": 3,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Signed builds of magpie",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 492,
+      "totalStars": 496,
       "forks": 39,
       "starsToday": 4,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 10486,
-      "forks": 3323,
+      "totalStars": 10490,
+      "forks": 3322,
       "starsToday": 5,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63008,
-      "forks": 3437,
+      "totalStars": 63012,
+      "forks": 3438,
       "starsToday": 35,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 356607,
-      "forks": 30199,
+      "totalStars": 356809,
+      "forks": 30208,
       "starsToday": 811,
       "rank": 14
     }

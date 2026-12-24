@@ -1,13 +1,13 @@
 {
   "fullName": "betterleaks/betterleaks",
-  "fetchedAt": "2026-12-23T12:18:07.421Z",
+  "fetchedAt": "2026-12-24T18:14:28.879Z",
   "topics": [],
-  "openIssues": 222,
+  "openIssues": 218,
   "homepage": "https://betterleaks.com",
   "license": "MIT",
   "createdAt": "2026-02-03T18:21:41Z",
-  "pushedAt": "2026-12-23T03:39:01Z",
+  "pushedAt": "2026-12-24T15:11:45Z",
   "readmeExcerpt": "Betterleaks is a better secrets scanner. Development supported by\n\nbetterleaks fs ohmygodddddd.txt -a",
   "avatarUrl": "https://avatars.githubusercontent.com/u/249348939?v=4",
-  "descriptionZh": "到处都能发现泄露的机密。"
+  "descriptionZh": "到处寻找泄露的秘密。"
 }

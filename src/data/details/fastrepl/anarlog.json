@@ -1,6 +1,6 @@
 {
   "fullName": "fastrepl/anarlog",
-  "fetchedAt": "2026-12-23T12:16:29.256Z",
+  "fetchedAt": "2026-12-24T18:13:55.206Z",
   "topics": [
     "ai-notetaker",
     "byok",
@@ -16,11 +16,11 @@
     "typescript",
     "whisper"
   ],
-  "openIssues": 56,
+  "openIssues": 61,
   "homepage": "https://anarlog.so",
   "license": "MIT",
   "createdAt": "2024-12-09T02:51:21Z",
-  "pushedAt": "2026-12-23T12:02:55Z",
+  "pushedAt": "2026-12-24T18:11:13Z",
   "readmeExcerpt": "anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nOn macOS 15 or later:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
   "descriptionZh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"

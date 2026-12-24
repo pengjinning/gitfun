@@ -1,6 +1,6 @@
 {
   "fullName": "jackwener/OpenCLI",
-  "fetchedAt": "2026-12-23T12:19:02.936Z",
+  "fetchedAt": "2026-12-24T18:14:59.522Z",
   "topics": [
     "agent-browser",
     "ai-agent",
@@ -19,7 +19,7 @@
     "playwright",
     "web-automation"
   ],
-  "openIssues": 137,
+  "openIssues": 154,
   "homepage": "https://opencli.info/",
   "license": "Apache-2.0",
   "createdAt": "2026-03-14T22:10:23Z",

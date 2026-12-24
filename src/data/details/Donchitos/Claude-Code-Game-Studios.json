@@ -1,6 +1,6 @@
 {
   "fullName": "Donchitos/Claude-Code-Game-Studios",
-  "fetchedAt": "2026-12-23T12:17:31.665Z",
+  "fetchedAt": "2026-12-24T18:14:11.649Z",
   "topics": [
     "ai-agents",
     "ai-assisted-development",
@@ -22,5 +22,5 @@
   "pushedAt": "2026-11-09T23:33:14Z",
   "readmeExcerpt": "Open Claude Code in a copy of this repository and say what you want:\n\nA few questions. One round, picked from the genre: the choices that shape the game, how it should feel, how it looks, how hard it is, the goal. gets two or three one-line pitches to choose from first. A one-page brief. design/game-brief.md: your words kept as you typed them, the look, the first minute, the challenge, the features and what is left for later. You read it and say Build it, or change something first. A first build. A browser game in prototypes/ / that opens with a double-click: every figure drawn, no emoji art, no copy of another game, and not trivially easy. Your session builds it at its own effort (\"build it…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/150119193?v=4",
-  "descriptionZh": "将 Claude Code 打造为全功能游戏开发工作室——49 个 AI 代理、75 项工作流技能，以及一个完整协调系统，完美复现真实工作室的层级结构。"
+  "descriptionZh": "将 Claude Code 转变为完整的游戏开发工作室 — 49 个 AI 代理、75 种工作流程技能以及反映真实工作室层次结构的完整协调系统。"
 }

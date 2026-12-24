@@ -1,6 +1,6 @@
 {
   "fullName": "Gamer92000/echo-dot-assist",
-  "fetchedAt": "2026-12-23T12:17:23.219Z",
+  "fetchedAt": "2026-12-24T18:14:08.340Z",
   "topics": [
     "assist",
     "echo-dot",
@@ -10,12 +10,12 @@
     "sendspin",
     "voice-assistant"
   ],
-  "openIssues": 130,
+  "openIssues": 131,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-21T22:04:22Z",
-  "pushedAt": "2026-12-21T22:21:09Z",
+  "pushedAt": "2026-12-24T12:50:28Z",
   "readmeExcerpt": "Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/42619277?v=4",
-  "descriptionZh": "将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个使用 ESPHome 或 Wyoming 的小型 C 守护进程取代 Alexa。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。"
+  "descriptionZh": "将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州的小型 C 守护进程取代 Alexa。通过音乐助手、蓝牙扬声器和代理进行多房间音乐，无需云。"
 }

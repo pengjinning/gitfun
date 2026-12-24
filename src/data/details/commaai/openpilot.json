@@ -1,17 +1,17 @@
 {
   "fullName": "commaai/openpilot",
-  "fetchedAt": "2026-12-23T12:17:47.294Z",
+  "fetchedAt": "2026-12-24T18:14:18.790Z",
   "topics": [
     "advanced-driver-assistance-systems",
     "driver-assistance-systems",
     "robotics"
   ],
-  "openIssues": 243,
+  "openIssues": 251,
   "homepage": "https://comma.ai/openpilot",
   "license": "MIT",
   "createdAt": "2016-11-24T01:33:30Z",
-  "pushedAt": "2026-12-23T11:03:23Z",
+  "pushedAt": "2026-12-24T10:07:17Z",
   "readmeExcerpt": "Using openpilot in a car\n\nTo use openpilot in a car, you need four things: Supported Device: a comma four, available at comma.ai/shop/comma-four. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. Supported Car: Ensure that you have one of the 325+ supported cars. Car Harness: You will also need a car harness to connect your comma four to your car.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16128714?v=4",
-  "descriptionZh": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。"
+  "descriptionZh": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。"
 }

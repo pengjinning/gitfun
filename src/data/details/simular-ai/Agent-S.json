@@ -1,6 +1,6 @@
 {
   "fullName": "simular-ai/Agent-S",
-  "fetchedAt": "2026-12-23T12:18:37.361Z",
+  "fetchedAt": "2026-12-24T18:14:43.204Z",
   "topics": [
     "agent-computer-interface",
     "ai-agents",
@@ -16,11 +16,11 @@
     "planning",
     "retrieval-augmented-generation"
   ],
-  "openIssues": 98,
+  "openIssues": 99,
   "homepage": "https://www.simular.ai",
   "license": "Apache-2.0",
   "createdAt": "2024-10-09T15:43:12Z",
-  "pushedAt": "2026-12-23T10:51:48Z",
+  "pushedAt": "2026-12-24T08:39:23Z",
   "readmeExcerpt": "Agent S is an open-source computer use agent framework from Simular. Give it a task in plain English. It looks at the screen and completes the task by clicking, typing, and scrolling in ordinary desktop and web apps. It runs on macOS, Windows, and Linux.\n\n2026/11/27 — Released Agent S v0.3.8 for macOS with chat attachments, contextual handoff drafts, and a redesigned floating chat. 2026/11/27 — Released Agent S v0.3.7 for macOS with agent handoffs, inline sharing approvals, a Passwords menu, and security fixes. 2026/11/26 — Released Agent S v0.3.6 for macOS with model pricing, OpenRouter spend, expandable prompts, and a sandbox shutdown fix. 2026/11/26 — Released Agent S v0.3.5 for macOS with…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/99358647?v=4",
   "descriptionZh": "Agent S：最先进的开源计算机使用代理"

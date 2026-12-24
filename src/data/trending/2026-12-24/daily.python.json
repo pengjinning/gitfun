@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 169174,
-      "forks": 17646,
+      "totalStars": 169653,
+      "forks": 17687,
       "starsToday": 1267,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 27230,
-      "forks": 2259,
+      "totalStars": 27332,
+      "forks": 2266,
       "starsToday": 265,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11717,
-      "forks": 973,
+      "totalStars": 12049,
+      "forks": 1005,
       "starsToday": 1654,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9296,
-      "forks": 889,
+      "totalStars": 9687,
+      "forks": 917,
       "starsToday": 851,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 101597,
-      "forks": 14825,
+      "totalStars": 101762,
+      "forks": 14834,
       "starsToday": 447,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 65669,
-      "forks": 14361,
+      "totalStars": 65740,
+      "forks": 14376,
       "starsToday": 80,
       "rank": 6
     },
@@ -90,10 +90,23 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 211525,
-      "forks": 24677,
+      "totalStars": 211722,
+      "forks": 24690,
       "starsToday": 417,
       "rank": 7
+    },
+    {
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 16788,
+      "forks": 2447,
+      "starsToday": 360,
+      "rank": 8
     },
     {
       "fullName": "x119/OpenIHU",
@@ -103,10 +116,10 @@
       "description": "Take control of your Volvo.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 173,
-      "forks": 47,
+      "totalStars": 207,
+      "forks": 50,
       "starsToday": 37,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -116,10 +129,10 @@
       "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 21280,
-      "forks": 1683,
+      "totalStars": 21293,
+      "forks": 1685,
       "starsToday": 43,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "confident-ai/deepeval",
@@ -129,10 +142,10 @@
       "description": "The LLM Evaluation Framework",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 20457,
-      "forks": 2536,
+      "totalStars": 20464,
+      "forks": 2542,
       "starsToday": 18,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "sgl-project/sglang-omni",
@@ -142,10 +155,10 @@
       "description": "High Performance Serving Runtime For Interactive Super Intelligence System",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 2407,
-      "forks": 995,
+      "totalStars": 2416,
+      "forks": 999,
       "starsToday": 37,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "OpenBMB/VoxCPM",
@@ -155,10 +168,10 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 44596,
-      "forks": 5089,
+      "totalStars": 44610,
+      "forks": 5088,
       "starsToday": 104,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "Shubhamsaboo/awesome-llm-apps",
@@ -168,10 +181,10 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 149222,
-      "forks": 22029,
+      "totalStars": 149262,
+      "forks": 22037,
       "starsToday": 171,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -181,10 +194,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 43294,
-      "forks": 6814,
+      "totalStars": 43357,
+      "forks": 6823,
       "starsToday": 485,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "sngyai/Sequoia-X",
@@ -194,10 +207,10 @@
       "description": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9518,
+      "totalStars": 9530,
       "forks": 1831,
-      "starsToday": 62,
-      "rank": 15
+      "starsToday": 35,
+      "rank": 16
     },
     {
       "fullName": "mitmproxy/mitmproxy",
@@ -207,10 +220,10 @@
       "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 48009,
-      "forks": 5202,
+      "totalStars": 48021,
+      "forks": 5205,
       "starsToday": 130,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "docling-project/docling",
@@ -220,10 +233,10 @@
       "description": "Get your documents ready for gen AI",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 72389,
-      "forks": 5732,
+      "totalStars": 72404,
+      "forks": 5734,
       "starsToday": 47,
-      "rank": 17
+      "rank": 18
     }
   ]
 }

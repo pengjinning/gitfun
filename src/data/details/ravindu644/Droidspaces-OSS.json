@@ -1,6 +1,6 @@
 {
   "fullName": "ravindu644/Droidspaces-OSS",
-  "fetchedAt": "2026-12-23T12:19:57.479Z",
+  "fetchedAt": "2026-12-24T18:15:36.618Z",
   "topics": [
     "android",
     "containerization",
@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-20T11:52:25Z",
   "readmeExcerpt": "Droidspaces runs full Linux distributions as containers on a rooted Android phone or a Linux PC. Each container boots its own init system, whether systemd, OpenRC or any other, on the host's kernel.\n\nThere is no emulation and no virtual machine, so programs run at native speed. One static binary of about 450 KB does all of it, and the Android app drives that binary so you never need a terminal to get started.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/126038496?v=4",
-  "descriptionZh": "一款适用于Android和Linux的轻量级、类似LXC的容器运行时。以原生方式运行完整的Linux发行版，且不会造成任何性能损失"
+  "descriptionZh": "一款适用于 Android 和 Linux 的轻量级、类似 LXC 的容器运行时。以原生方式运行完整的 Linux 发行版，且不会造成任何性能损失"
 }

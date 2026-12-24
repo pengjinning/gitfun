@@ -1,17 +1,17 @@
 {
   "fullName": "HMCL-dev/HMCL",
-  "fetchedAt": "2026-12-23T12:18:17.021Z",
+  "fetchedAt": "2026-12-24T18:14:32.205Z",
   "topics": [
     "javafx",
     "minecraft",
     "minecraft-launcher"
   ],
-  "openIssues": 547,
+  "openIssues": 541,
   "homepage": "https://hmcl.huangyuhui.net",
   "license": "GPL-3.0",
   "createdAt": "2015-06-22T08:06:03Z",
-  "pushedAt": "2026-12-23T12:17:07Z",
+  "pushedAt": "2026-12-24T13:35:17Z",
   "readmeExcerpt": "Hello Minecraft! Launcher\n\nEnglish (Standard, uʍoᗡ ǝpᴉsd∩) 中文 (简体, 繁體, 文言) 日本語 Deutsch español português русский українська",
   "avatarUrl": "https://avatars.githubusercontent.com/u/155959482?v=4",
-  "descriptionZh": "一款多功能、跨平台且广受欢迎的《我的世界》启动器"
+  "descriptionZh": "一款多功能、跨平台、流行的Minecraft桌面"
 }

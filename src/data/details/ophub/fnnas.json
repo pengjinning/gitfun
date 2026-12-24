@@ -1,6 +1,6 @@
 {
   "fullName": "ophub/fnnas",
-  "fetchedAt": "2026-12-23T12:18:33.951Z",
+  "fetchedAt": "2026-12-24T18:14:39.779Z",
   "topics": [
     "a311d",
     "allwinner",
@@ -28,5 +28,5 @@
   "pushedAt": "2026-12-22T07:57:44Z",
   "readmeExcerpt": "FnNAS is a deeply customized operating system built on the latest Linux kernel (Debian distribution). It offers excellent hardware compatibility with comprehensive support for mainstream x86 and Arm64 devices, enabling users to build their own NAS and flexibly expand external storage. Now, you can easily replace the Android TV system on your TV box with FnNAS, transforming it into a powerful private data storage server.\n\nThis project benefits from the sustained contributions of numerous contributors. Under the guidance of FnNAS official technical experts, we have built an FnNAS system adapted for Arm64 architecture, covering TV boxes powered by Amlogic, Rockchip, and Allwinner SoCs. The build…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/68696949?v=4",
-  "descriptionZh": "支持在 Amlogic、全志和瑞芯微设备上运行 FnNAS。支持 a311d、s922x、s905x3、s905x2、s912、s905d、s905x、s905w、s905、s905l、rk3588、rk3568、rk3399、rk3328、h6 等。"
+  "descriptionZh": "支持在 Amlogic、Allwinner 和 Rockchip 设备上运行 FnNAS。支持a311d、s922x、s905x3、s905x2、s912、s905d、s905x、s905w、s905、s905l、rk3588、rk3568、rk3399、rk3328、h6等"
 }

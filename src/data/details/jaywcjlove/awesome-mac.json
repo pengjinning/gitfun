@@ -1,6 +1,6 @@
 {
   "fullName": "jaywcjlove/awesome-mac",
-  "fetchedAt": "2026-12-23T12:17:36.554Z",
+  "fetchedAt": "2026-12-24T18:14:15.003Z",
   "topics": [
     "app",
     "apple",
@@ -23,12 +23,12 @@
     "swift",
     "swiftui"
   ],
-  "openIssues": 3420,
+  "openIssues": 3511,
   "homepage": "https://git.io/macx",
   "license": "CC0-1.0",
   "createdAt": "2016-07-17T15:33:47Z",
-  "pushedAt": "2026-12-23T09:17:14Z",
+  "pushedAt": "2026-12-24T15:03:10Z",
   "readmeExcerpt": "This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. As it continues to grow, the project has far exceeded our initial expectations and has become more comprehensive and refined.\n\nFeel free to star ⭐ and fork 🍴 to support the project!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1680273?v=4",
-  "descriptionZh": "本项目的宗旨是收集高品质的 macOS 软件，并按不同类别对其进行系统性整理，以便于搜索和使用。"
+  "descriptionZh": " 本项目致力于收集优质 macOS 软件，并按不同类别进行系统整理，方便查找和使用。"
 }

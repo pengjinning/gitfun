@@ -1,6 +1,6 @@
 {
   "fullName": "google/skills",
-  "fetchedAt": "2026-12-23T12:16:24.982Z",
+  "fetchedAt": "2026-12-24T18:13:52.447Z",
   "topics": [
     "google",
     "googlecloud",
@@ -10,7 +10,7 @@
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2026-03-31T19:02:20Z",
-  "pushedAt": "2026-12-23T02:03:06Z",
+  "pushedAt": "2026-12-24T13:30:15Z",
   "readmeExcerpt": "This repository contains Agent Skills for Google products and technologies, including Google Cloud.\n\nWhen prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
   "descriptionZh": "Google 产品和技术的代理技能"

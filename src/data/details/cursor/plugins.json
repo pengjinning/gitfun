@@ -1,12 +1,12 @@
 {
   "fullName": "cursor/plugins",
-  "fetchedAt": "2026-12-23T12:18:51.337Z",
+  "fetchedAt": "2026-12-24T18:14:52.606Z",
   "topics": [],
-  "openIssues": 817,
+  "openIssues": 818,
   "homepage": null,
   "license": null,
   "createdAt": "2026-01-23T01:57:42Z",
-  "pushedAt": "2026-12-23T06:11:35Z",
+  "pushedAt": "2026-12-24T08:11:34Z",
   "readmeExcerpt": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest.\n\nteaching Teaching Cursor Utilities Skill mapping, practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit Cursor Team Kit Eric Zakariasson Developer Tools Internal team workflows for CI, code review, shipping, local automation, and verification. thermos Thermos Cursor Developer Tools Thermo-nuclear branch review: deep…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/126759922?v=4",
   "descriptionZh": "光标插件规范和官方插件"

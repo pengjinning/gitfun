@@ -1,6 +1,6 @@
 {
   "fullName": "tailscale/tailscale",
-  "fetchedAt": "2026-12-23T12:19:21.723Z",
+  "fetchedAt": "2026-12-24T18:15:12.724Z",
   "topics": [
     "2fa",
     "oauth",
@@ -9,7 +9,7 @@
     "vpn",
     "wireguard"
   ],
-  "openIssues": 4865,
+  "openIssues": 4871,
   "homepage": "https://tailscale.com",
   "license": "BSD-3-Clause",
   "createdAt": "2020-01-31T22:00:03Z",

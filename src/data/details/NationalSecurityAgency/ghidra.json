@@ -1,16 +1,16 @@
 {
   "fullName": "NationalSecurityAgency/ghidra",
-  "fetchedAt": "2026-12-23T12:17:04.949Z",
+  "fetchedAt": "2026-12-24T18:14:04.950Z",
   "topics": [
     "disassembler",
     "reverse-engineering",
     "software-analysis"
   ],
-  "openIssues": 2334,
+  "openIssues": 2326,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2019-03-01T03:27:48Z",
-  "pushedAt": "2026-12-23T11:22:20Z",
+  "pushedAt": "2026-12-23T18:29:48Z",
   "readmeExcerpt": "In support of NSA's Cybersecurity mission, Ghidra was built to solve scaling and teaming problems on complex SRE efforts, and to provide a customizable and extensible SRE research platform. NSA has applied Ghidra SRE capabilities to a variety of problems that involve analyzing malicious code and generating deep insights for SRE analysts who seek a better understanding of potential vulnerabilities in networks and systems.\n\nIf you are a U.S. citizen interested in projects like this, to develop Ghidra and other cybersecurity tools for NSA to help protect our nation and its allies, consider applying for a [career with us][career].",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11298292?v=4",
   "descriptionZh": "Ghidra 是一个软件逆向工程 (SRE) 框架"

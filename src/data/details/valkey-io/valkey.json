@@ -1,6 +1,6 @@
 {
   "fullName": "valkey-io/valkey",
-  "fetchedAt": "2026-12-23T12:19:49.998Z",
+  "fetchedAt": "2026-12-24T18:14:39.223Z",
   "topics": [
     "cache",
     "database",
@@ -11,11 +11,11 @@
     "valkey",
     "valkey-client"
   ],
-  "openIssues": 1293,
+  "openIssues": 1305,
   "homepage": "https://valkey.io",
   "license": "BSD-3-Clause",
   "createdAt": "2024-03-22T00:42:17Z",
-  "pushedAt": "2026-12-23T10:31:22Z",
+  "pushedAt": "2026-12-24T17:07:33Z",
   "readmeExcerpt": "This project was forked from the open source Redis project right before the transition to their new source available licenses.\n\nThis README is just a fast quick start document. More details can be found under valkey.io",
   "avatarUrl": "https://avatars.githubusercontent.com/u/164458127?v=4",
   "descriptionZh": "灵活的分布式键值数据库，针对缓存和其他实时工作负载进行了优化。"

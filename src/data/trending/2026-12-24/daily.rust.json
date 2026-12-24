@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 13913,
-      "forks": 1042,
+      "totalStars": 14040,
+      "forks": 1046,
       "starsToday": 378,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 9739,
-      "forks": 576,
+      "totalStars": 9811,
+      "forks": 581,
       "starsToday": 124,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1830,
-      "forks": 188,
+      "totalStars": 1861,
+      "forks": 193,
       "starsToday": 167,
       "rank": 3
     },
@@ -51,9 +51,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 130400,
-      "forks": 7974,
-      "starsToday": 476,
+      "totalStars": 130524,
+      "forks": 7982,
+      "starsToday": 456,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 32741,
-      "forks": 4559,
+      "totalStars": 32754,
+      "forks": 4560,
       "starsToday": 142,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3608,
-      "forks": 562,
+      "totalStars": 3628,
+      "forks": 564,
       "starsToday": 81,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Extremely fast Query Engine for DataFrames, written in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 40875,
+      "totalStars": 40887,
       "forks": 3345,
       "starsToday": 13,
       "rank": 7
@@ -103,9 +103,9 @@
       "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10144,
+      "totalStars": 10153,
       "forks": 4905,
-      "starsToday": 53,
+      "starsToday": 29,
       "rank": 8
     },
     {
@@ -116,7 +116,7 @@
       "description": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 447,
+      "totalStars": 465,
       "forks": 40,
       "starsToday": 28,
       "rank": 9
@@ -129,9 +129,9 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7981,
-      "forks": 688,
-      "starsToday": 52,
+      "totalStars": 7997,
+      "forks": 689,
+      "starsToday": 91,
       "rank": 10
     },
     {
@@ -142,9 +142,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 110317,
-      "forks": 14202,
-      "starsToday": 649,
+      "totalStars": 110348,
+      "forks": 14207,
+      "starsToday": 381,
       "rank": 11
     },
     {
@@ -155,8 +155,8 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 163721,
-      "forks": 10608,
+      "totalStars": 163773,
+      "forks": 10610,
       "starsToday": 296,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8172,
-      "forks": 870,
+      "totalStars": 8181,
+      "forks": 872,
       "starsToday": 10,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7668,
-      "forks": 306,
+      "totalStars": 7711,
+      "forks": 307,
       "starsToday": 152,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 284,
-      "forks": 84,
+      "totalStars": 288,
+      "forks": 83,
       "starsToday": 7,
       "rank": 15
     }

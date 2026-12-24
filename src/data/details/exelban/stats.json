@@ -1,6 +1,6 @@
 {
   "fullName": "exelban/stats",
-  "fetchedAt": "2026-12-23T12:19:55.216Z",
+  "fetchedAt": "2026-12-24T18:15:33.769Z",
   "topics": [
     "battery",
     "bluetooth",
@@ -17,11 +17,11 @@
     "stats",
     "temperature"
   ],
-  "openIssues": 24,
+  "openIssues": 25,
   "homepage": "https://mac-stats.com",
   "license": "MIT",
   "createdAt": "2019-05-29T19:24:56Z",
-  "pushedAt": "2026-12-22T17:39:30Z",
+  "pushedAt": "2026-12-24T15:07:08Z",
   "readmeExcerpt": "macOS system monitor in your menu bar\n\nYou can download the latest version here. This will download a file called Stats.dmg. Open it and move the app to the application folder.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13332412?v=4",
   "descriptionZh": "菜单栏中的 macOS 系统监视器"

@@ -1,6 +1,6 @@
 {
   "fullName": "FortoGraphy/prism-download-manager",
-  "fetchedAt": "2026-12-23T12:19:14.267Z",
+  "fetchedAt": "2026-12-24T18:15:09.463Z",
   "topics": [
     "bittorrent",
     "browser-extension",
@@ -23,11 +23,11 @@
     "youtube-downloader",
     "yt-dlp"
   ],
-  "openIssues": 67,
+  "openIssues": 60,
   "homepage": "https://prismdl.site",
   "license": "MIT",
   "createdAt": "2026-10-15T10:11:39Z",
-  "pushedAt": "2026-12-22T16:44:27Z",
+  "pushedAt": "2026-12-24T11:37:08Z",
   "readmeExcerpt": "Prism splits every download into up to 32 parallel connections, keeps them all busy until the last byte, and survives crashes, sleep and pulled cables. Click a link in your browser and Prism takes over; hover a video and grab it as MP4 in the quality you want — or just the MP3. All of it in a calm, liquid-glass interface with dark and light themes.\n\nFree, open source, no ads, no accounts, no telemetry.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/102880056?v=4",
   "descriptionZh": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代方案 — 最多 32 个连接、浏览器集成、视频和 MP3 下载、种子、崩溃安全恢复。"

@@ -1,12 +1,12 @@
 {
   "fullName": "earendil-works/pi",
-  "fetchedAt": "2026-12-23T12:16:29.881Z",
+  "fetchedAt": "2026-12-24T18:13:52.990Z",
   "topics": [],
-  "openIssues": 340,
+  "openIssues": 342,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2025-08-09T14:03:50Z",
-  "pushedAt": "2026-12-23T11:31:43Z",
+  "pushedAt": "2026-12-24T14:39:25Z",
   "readmeExcerpt": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md.\n\nPi is a minimal, extensible agent harness that you can make your own.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/207902832?v=4",
   "descriptionZh": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 60635,
-      "forks": 4691,
+      "totalStars": 60751,
+      "forks": 4699,
       "starsToday": 440,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10360,
-      "forks": 1527,
-      "starsToday": 91,
+      "totalStars": 10375,
+      "forks": 1529,
+      "starsToday": 88,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61621,
-      "forks": 8097,
+      "totalStars": 61654,
+      "forks": 8101,
       "starsToday": 152,
       "rank": 3
     },
@@ -51,9 +51,9 @@
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 54145,
-      "forks": 13262,
-      "starsToday": 96,
+      "totalStars": 54157,
+      "forks": 13264,
+      "starsToday": 76,
       "rank": 4
     },
     {
@@ -64,7 +64,7 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 9297,
+      "totalStars": 9309,
       "forks": 1073,
       "starsToday": 57,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4139,
-      "forks": 443,
+      "totalStars": 4151,
+      "forks": 446,
       "starsToday": 32,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Go implementation of the Ethereum protocol",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51510,
+      "totalStars": 51513,
       "forks": 22091,
       "starsToday": 8,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "gRPC to JSON proxy generator following the gRPC HTTP spec",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 20023,
+      "totalStars": 20025,
       "forks": 2440,
       "starsToday": 3,
       "rank": 8
@@ -116,9 +116,9 @@
       "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 14626,
+      "totalStars": 14628,
       "forks": 1374,
-      "starsToday": 6,
+      "starsToday": 16,
       "rank": 9
     },
     {
@@ -129,8 +129,8 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29826,
-      "forks": 2009,
+      "totalStars": 29831,
+      "forks": 2010,
       "starsToday": 25,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "AI-native device management for every OS",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7429,
-      "forks": 1262,
+      "totalStars": 7430,
+      "forks": 1263,
       "starsToday": 8,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36299,
-      "forks": 1830,
+      "totalStars": 36304,
+      "forks": 1831,
       "starsToday": 22,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191258,
-      "forks": 19851,
+      "totalStars": 191283,
+      "forks": 19859,
       "starsToday": 145,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 43676,
-      "forks": 6308,
+      "totalStars": 43677,
+      "forks": 6309,
       "starsToday": 28,
       "rank": 14
     },
@@ -194,9 +194,9 @@
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32090,
-      "forks": 2507,
-      "starsToday": 39,
+      "totalStars": 32098,
+      "forks": 2506,
+      "starsToday": 42,
       "rank": 15
     },
     {
@@ -207,8 +207,8 @@
       "description": "Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11769,
-      "forks": 1000,
+      "totalStars": 11772,
+      "forks": 1001,
       "starsToday": 9,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4311,
-      "forks": 2471,
+      "totalStars": 4319,
+      "forks": 2481,
       "starsToday": 40,
       "rank": 17
     }

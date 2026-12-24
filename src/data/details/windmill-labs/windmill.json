@@ -1,6 +1,6 @@
 {
   "fullName": "windmill-labs/windmill",
-  "fetchedAt": "2026-12-23T12:19:17.690Z",
+  "fetchedAt": "2026-12-24T18:15:11.682Z",
   "topics": [
     "ai-agents",
     "airflow-alternative",
@@ -16,11 +16,11 @@
     "vibe-coding",
     "workflow-engine"
   ],
-  "openIssues": 899,
+  "openIssues": 892,
   "homepage": "https://windmill.dev",
   "license": null,
   "createdAt": "2022-05-05T02:21:17Z",
-  "pushedAt": "2026-12-23T12:14:13Z",
+  "pushedAt": "2026-12-24T16:02:19Z",
   "readmeExcerpt": "Windmill is fully open-sourced (AGPLv3) and Windmill Labs offers dedicated instances and commercial support and licenses.\n\nhttps://github.com/user-attachments/assets/d80de1d9-64de-4d89-aacd-6df23fa81fc4",
   "avatarUrl": "https://avatars.githubusercontent.com/u/98025271?v=4",
   "descriptionZh": "适用于工作流程、应用程序和 AI 代理的代码优先平台，位于最快的自托管编排器上（以 Airflow、Prefect 和 Temporal 为基准）。业务团队使用人工智能进行构建，工程师控制运输内容。 Lovable、Retool 和 n8n 的开源替代品。"

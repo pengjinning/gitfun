@@ -1,13 +1,13 @@
 {
   "fullName": "cloudflare/skills",
-  "fetchedAt": "2026-12-23T12:19:50.550Z",
+  "fetchedAt": "2026-12-24T18:14:40.856Z",
   "topics": [
     "agents",
     "cloudflare",
     "skills",
     "workers"
   ],
-  "openIssues": 67,
+  "openIssues": 68,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2025-12-10T16:45:17Z",

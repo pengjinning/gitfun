@@ -1,17 +1,17 @@
 {
   "fullName": "open-meteo/open-meteo",
-  "fetchedAt": "2026-12-23T12:18:39.250Z",
+  "fetchedAt": "2026-12-24T18:14:43.731Z",
   "topics": [
     "weather",
     "weather-api",
     "weather-forecast"
   ],
-  "openIssues": 164,
+  "openIssues": 165,
   "homepage": "https://open-meteo.com",
   "license": "AGPL-3.0",
   "createdAt": "2021-06-24T09:48:38Z",
-  "pushedAt": "2026-12-23T11:57:05Z",
+  "pushedAt": "2026-12-24T14:38:45Z",
   "readmeExcerpt": "# 🌤 Open-Meteo Weather API\n\nOpen-Meteo is an open-source weather API that offers free access for non-commercial use. No API key is required, so you can start using it immediately.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/86407831?v=4",
-  "descriptionZh": "供非商业用途的免费天气预报API"
+  "descriptionZh": "供非商业用途的免费天气预报 API"
 }

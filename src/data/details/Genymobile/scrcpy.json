@@ -1,6 +1,6 @@
 {
   "fullName": "Genymobile/scrcpy",
-  "fetchedAt": "2026-12-23T12:18:30.421Z",
+  "fetchedAt": "2026-12-24T18:15:29.458Z",
   "topics": [
     "android",
     "c",
@@ -13,7 +13,7 @@
     "sdl3",
     "virtualdisplay"
   ],
-  "openIssues": 2981,
+  "openIssues": 2990,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2017-11-21T18:00:27Z",

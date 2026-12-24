@@ -1,12 +1,12 @@
 {
   "fullName": "TelegramMessenger/Telegram-iOS",
-  "fetchedAt": "2026-12-23T12:19:55.736Z",
+  "fetchedAt": "2026-12-24T18:15:36.072Z",
   "topics": [],
-  "openIssues": 843,
+  "openIssues": 849,
   "homepage": null,
   "license": null,
   "createdAt": "2018-11-14T18:06:49Z",
-  "pushedAt": "2026-12-21T21:57:10Z",
+  "pushedAt": "2026-12-24T01:01:11Z",
   "readmeExcerpt": "We welcome all developers to use our API and source code to create applications on our platform. There are several things we require from all developers for the moment.\n\nCreating your Telegram Application",
   "avatarUrl": "https://avatars.githubusercontent.com/u/22377696?v=4",
   "descriptionZh": null

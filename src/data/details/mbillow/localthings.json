@@ -1,6 +1,6 @@
 {
   "fullName": "mbillow/localthings",
-  "fetchedAt": "2026-12-23T12:17:58.524Z",
+  "fetchedAt": "2026-12-24T18:14:24.201Z",
   "topics": [
     "coap-protocol",
     "coap-server",
@@ -13,12 +13,12 @@
     "samsung",
     "smartthings"
   ],
-  "openIssues": 103,
+  "openIssues": 113,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-06-30T21:30:14Z",
-  "pushedAt": "2026-12-23T03:40:36Z",
+  "pushedAt": "2026-12-24T03:02:32Z",
   "readmeExcerpt": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.\n\nLocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens and other appliances that work with the SmartThings app. It talks to each appliance on your local network.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8651166?v=4",
-  "descriptionZh": "通过家庭网络使用 Home Assistant 控制您的三星电器，无需云账户。"
+  "descriptionZh": "通过家庭网络从家庭助理控制您的三星设备，无需云帐户。"
 }

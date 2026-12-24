@@ -1,13 +1,13 @@
 {
   "fullName": "RikkaApps/Shizuku",
-  "fetchedAt": "2026-12-23T12:18:42.656Z",
+  "fetchedAt": "2026-12-24T18:14:49.083Z",
   "topics": [],
-  "openIssues": 617,
+  "openIssues": 620,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2017-05-24T13:53:49Z",
   "pushedAt": "2025-06-18T04:21:02Z",
   "readmeExcerpt": "When developing apps that requires root, the most common method is to run some commands in the su shell. For example, there is an app that uses the pm enable/disable command to enable/disable components.\n\nThis method has very big disadvantages:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4",
-  "descriptionZh": "通过使用app_process启动的Java进程，从普通应用直接使用具有adb/root权限的系统API。"
+  "descriptionZh": "通过以 app_process 启动的 Java 进程，直接使用普通应用程序中具有 adb/root 权限的系统 API。"
 }

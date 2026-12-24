@@ -1,6 +1,6 @@
 {
   "fullName": "niedev/RTranslator",
-  "fetchedAt": "2026-12-23T12:17:09.111Z",
+  "fetchedAt": "2026-12-24T18:14:06.617Z",
   "topics": [
     "android",
     "android-app",
@@ -17,11 +17,11 @@
     "translator",
     "whisper"
   ],
-  "openIssues": 31,
+  "openIssues": 32,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2020-03-30T18:40:55Z",
-  "pushedAt": "2026-12-17T10:28:37Z",
+  "pushedAt": "2026-12-23T21:31:40Z",
   "readmeExcerpt": "RTranslator is an ( almost ) open-source, free, and offline real-time translation app for Android.\n\nConnect to someone who has the app, connect Bluetooth headphones, put the phone in your pocket and you can have a conversation as if the other person spoke your language.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/32955129?v=4",
   "descriptionZh": "适用于本地运行的 Android 开源实时翻译应用程序"

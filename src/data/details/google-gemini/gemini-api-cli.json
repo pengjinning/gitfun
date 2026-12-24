@@ -1,6 +1,6 @@
 {
   "fullName": "google-gemini/gemini-api-cli",
-  "fetchedAt": "2026-12-23T12:19:19.478Z",
+  "fetchedAt": "2026-12-24T18:15:13.281Z",
   "topics": [
     "gemini",
     "gemini-api"
@@ -9,8 +9,8 @@
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "license": "Apache-2.0",
   "createdAt": "2026-04-29T14:54:25Z",
-  "pushedAt": "2026-12-21T20:37:55Z",
-  "readmeExcerpt": "Gemini models and managed agents for the agent you already use.\n\nGive Codex, Claude Code, Antigravity, OpenClaw, Hermes, or any other agent with shell access the ability to use the Gemini API. Configure an API key, put gemini-api on PATH, and let your agent choose a model, generate an asset, analyze a file, or launch a managed agent to handle a task.",
+  "pushedAt": "2026-12-23T20:38:21Z",
+  "readmeExcerpt": "Gemini models and managed agents for the agent you already use.\n\nA single, stateless binary that brings the Gemini API to coding agents, shell scripts, and CI pipelines. Give Antigravity, Claude Code, Codex, Cursor, or any agent with shell access a way to generate media, analyze files, and run background agents without adding SDK code to your project.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?v=4",
   "descriptionZh": "Gemini API 的（实验性）CLI"
 }

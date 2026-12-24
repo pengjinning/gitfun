@@ -1,15 +1,15 @@
 {
   "fullName": "k3s-io/k3s",
-  "fetchedAt": "2026-12-23T12:19:27.030Z",
+  "fetchedAt": "2026-12-24T18:15:14.360Z",
   "topics": [
     "k8s",
     "kubernetes"
   ],
-  "openIssues": 115,
+  "openIssues": 113,
   "homepage": "https://k3s.io",
   "license": "Apache-2.0",
   "createdAt": "2018-05-31T01:37:46Z",
-  "pushedAt": "2026-12-22T23:18:08Z",
+  "pushedAt": "2026-12-23T20:17:00Z",
   "readmeExcerpt": "Lightweight Kubernetes. Production ready, easy to install, half the memory, all in a binary less than 100 MB.\n\nK3s is a fully conformant production-ready Kubernetes distribution with the following changes:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/49319725?v=4",
   "descriptionZh": "轻量级 Kubernetes"

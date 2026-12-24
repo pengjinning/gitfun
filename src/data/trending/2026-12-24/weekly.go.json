@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "weekly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41348,
-      "forks": 1125,
+      "totalStars": 41352,
+      "forks": 1126,
       "starsToday": 1025,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191258,
-      "forks": 19851,
+      "totalStars": 191283,
+      "forks": 19859,
       "starsToday": 950,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 127803,
-      "forks": 44597,
+      "totalStars": 127809,
+      "forks": 44602,
       "starsToday": 247,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 59822,
+      "totalStars": 59824,
       "forks": 7572,
       "starsToday": 170,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3285,
-      "forks": 492,
+      "totalStars": 3295,
+      "forks": 494,
       "starsToday": 272,
       "rank": 5
     },
@@ -90,8 +90,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2056,
-      "forks": 242,
+      "totalStars": 2118,
+      "forks": 243,
       "starsToday": 815,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 33603,
-      "forks": 3538,
+      "totalStars": 33604,
+      "forks": 3540,
       "starsToday": 89,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 78559,
-      "forks": 15118,
+      "totalStars": 78560,
+      "forks": 15119,
       "starsToday": 186,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3818,
+      "totalStars": 3821,
       "forks": 760,
       "starsToday": 249,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41187,
-      "forks": 2200,
+      "totalStars": 41189,
+      "forks": 2201,
       "starsToday": 551,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32745,
+      "totalStars": 32747,
       "forks": 4204,
       "starsToday": 82,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 50601,
+      "totalStars": 50603,
       "forks": 10601,
       "starsToday": 149,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61920,
-      "forks": 5930,
+      "totalStars": 61924,
+      "forks": 5932,
       "starsToday": 199,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5479,
-      "forks": 514,
+      "totalStars": 5499,
+      "forks": 516,
       "starsToday": 972,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66162,
-      "forks": 6416,
+      "totalStars": 66166,
+      "forks": 6418,
       "starsToday": 184,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 138493,
+      "totalStars": 138506,
       "forks": 19597,
       "starsToday": 407,
       "rank": 17
@@ -246,8 +246,8 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52845,
-      "forks": 10706,
+      "totalStars": 52851,
+      "forks": 10707,
       "starsToday": 115,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3684,
-      "forks": 286,
+      "totalStars": 3687,
+      "forks": 285,
       "starsToday": 324,
       "rank": 20
     },
@@ -273,7 +273,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 26059,
-      "forks": 1555,
+      "forks": 1556,
       "starsToday": 58,
       "rank": 21
     },
@@ -285,8 +285,8 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51116,
-      "forks": 4735,
+      "totalStars": 51121,
+      "forks": 4736,
       "starsToday": 230,
       "rank": 22
     },
@@ -298,7 +298,7 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5345,
+      "totalStars": 5346,
       "forks": 1308,
       "starsToday": 116,
       "rank": 23
@@ -312,7 +312,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 23583,
-      "forks": 3403,
+      "forks": 3405,
       "starsToday": 67,
       "rank": 24
     }

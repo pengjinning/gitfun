@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:15:10.299Z",
+  "fetchedAt": "2026-12-24T18:12:39.126Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70746,
+      "totalStars": 70751,
       "forks": 10971,
       "starsToday": 262,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121634,
-      "forks": 11747,
+      "totalStars": 121655,
+      "forks": 11756,
       "starsToday": 2638,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15324,
-      "forks": 799,
+      "totalStars": 15333,
+      "forks": 800,
       "starsToday": 1087,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 276,
-      "forks": 347,
+      "totalStars": 279,
+      "forks": 353,
       "starsToday": 152,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3167,
+      "totalStars": 3168,
       "forks": 251,
       "starsToday": 1616,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44212,
-      "forks": 1721,
+      "totalStars": 44217,
+      "forks": 1722,
       "starsToday": 695,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52785,
-      "forks": 1819,
+      "totalStars": 52787,
+      "forks": 1820,
       "starsToday": 848,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8337,
+      "totalStars": 8339,
       "forks": 511,
       "starsToday": 167,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4909,
+      "totalStars": 4916,
       "forks": 632,
       "starsToday": 1033,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3457,
+      "totalStars": 3458,
       "forks": 582,
       "starsToday": 132,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30558,
+      "totalStars": 30560,
       "forks": 1080,
       "starsToday": 277,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15861,
-      "forks": 1502,
+      "totalStars": 15872,
+      "forks": 1504,
       "starsToday": 1353,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9715,
-      "forks": 3616,
+      "totalStars": 9740,
+      "forks": 3625,
       "starsToday": 238,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8782,
-      "forks": 503,
+      "totalStars": 8812,
+      "forks": 504,
       "starsToday": 869,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3986,
+      "totalStars": 3987,
       "forks": 721,
       "starsToday": 306,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 47669,
+      "totalStars": 47673,
       "forks": 3049,
       "starsToday": 491,
       "rank": 16

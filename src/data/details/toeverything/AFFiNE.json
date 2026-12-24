@@ -1,6 +1,6 @@
 {
   "fullName": "toeverything/AFFiNE",
-  "fetchedAt": "2026-12-23T12:18:54.072Z",
+  "fetchedAt": "2026-12-24T18:14:54.791Z",
   "topics": [
     "app",
     "crdt",
@@ -21,11 +21,11 @@
     "wiki",
     "workspace"
   ],
-  "openIssues": 676,
+  "openIssues": 678,
   "homepage": "https://affine.pro",
   "license": null,
   "createdAt": "2022-07-31T18:45:21Z",
-  "pushedAt": "2026-12-23T10:09:01Z",
+  "pushedAt": "2026-12-24T18:13:32Z",
   "readmeExcerpt": "[![All Contributors][all-contributors-badge]](#contributors) [![TypeScript-version-icon]](https://www.typescriptlang.org/)\n\nGetting started & staying tuned with us.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78728988?v=4",
   "descriptionZh": "不仅仅是 Notion 和 Miro。 AFFiNE（发音为 [ə‘fain]）是一个集规划、分类和创建于一体的下一代知识库。隐私第一、开源、可定制且随时可用。"
