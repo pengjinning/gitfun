@@ -1,6 +1,6 @@
 {
   "fullName": "MrNeRF/LichtFeld-Studio",
-  "fetchedAt": "2026-12-24T00:28:58.726Z",
+  "fetchedAt": "2026-12-25T12:16:41.499Z",
   "topics": [
     "3d-gaussian-splatting",
     "3dgs",
@@ -13,12 +13,12 @@
     "ply",
     "splat-editor"
   ],
-  "openIssues": 245,
+  "openIssues": 241,
   "homepage": "https://lichtfeld.io",
   "license": "GPL-3.0",
   "createdAt": "2023-07-30T19:55:48Z",
-  "pushedAt": "2026-12-23T19:48:11Z",
+  "pushedAt": "2026-12-25T09:22:47Z",
   "readmeExcerpt": "Edit Gaussian Splats\n\nLichtFeld Studio edits splats from any tool, not only scenes it trained. File > Import, or dropping a file onto the window, opens PLY, SOG, SSOG, SPZ, GLB, RAD, and USD.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/33876434?v=4",
-  "descriptionZh": "从单个本机应用程序训练、检查、编辑、自动化和导出 3D 高斯泼溅场景。"
+  "descriptionZh": "从单个原生应用程序中训练、检查、编辑、自动化和导出 3D 高斯溅射场景。"
 }

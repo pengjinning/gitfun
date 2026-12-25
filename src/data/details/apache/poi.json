@@ -1,0 +1,30 @@
+{
+  "fullName": "apache/poi",
+  "fetchedAt": "2026-12-25T12:16:13.288Z",
+  "topics": [
+    "apache",
+    "content",
+    "docx",
+    "excel",
+    "java",
+    "library",
+    "office",
+    "ole2",
+    "ooxml",
+    "poi",
+    "powerpoint",
+    "pptx",
+    "visio",
+    "word",
+    "xls",
+    "xlsx"
+  ],
+  "openIssues": 42,
+  "homepage": "https://poi.apache.org/",
+  "license": null,
+  "createdAt": "2009-05-21T01:15:15Z",
+  "pushedAt": "2026-12-25T09:51:39Z",
+  "readmeExcerpt": "A Java library for reading and writing Microsoft Office binary and OOXML file formats.\n\nThe Apache POI Project's mission is to create and maintain Java APIs for manipulating various file formats based upon the Office Open XML standards (OOXML) and Microsoft's OLE 2 Compound Document format (OLE2). In short, you can read and write MS Excel files using Java. In addition, you can read and write MS Word and MS PowerPoint files using Java. Apache POI is your Java Excel solution (for Excel 97-2008). We have a complete API for porting other OOXML and OLE2 formats and welcome others to participate.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache POI gitbox 的镜像。 Microsoft 文档的 Java API。"
+}

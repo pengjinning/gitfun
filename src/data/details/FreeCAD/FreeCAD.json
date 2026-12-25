@@ -1,0 +1,30 @@
+{
+  "fullName": "FreeCAD/FreeCAD",
+  "fetchedAt": "2026-12-25T12:16:16.274Z",
+  "topics": [
+    "3d",
+    "3d-printing",
+    "architecture",
+    "bim",
+    "cad",
+    "cam",
+    "civil-engineering",
+    "coin",
+    "engineering",
+    "fem",
+    "freecad",
+    "linux",
+    "macos",
+    "mechanical-engineering",
+    "opencascade",
+    "windows"
+  ],
+  "openIssues": 4103,
+  "homepage": "https://www.freecad.org",
+  "license": "LGPL-2.1",
+  "createdAt": "2012-09-09T08:25:02Z",
+  "pushedAt": "2026-12-24T21:58:03Z",
+  "readmeExcerpt": "Your own 3D Parametric Modeler\n\nFreedom to build what you want FreeCAD is an open-source parametric 3D modeler for designing real-life objects of any size. Parametric modeling lets you modify a design by changing parameters in its model history.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2306237?v=4",
+  "descriptionZh": "FreeCAD 的官方源代码，一个免费的开源多平台 3D 参数化建模器。"
+}

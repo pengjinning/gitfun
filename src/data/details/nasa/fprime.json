@@ -1,0 +1,27 @@
+{
+  "fullName": "nasa/fprime",
+  "fetchedAt": "2026-12-25T12:16:14.552Z",
+  "topics": [
+    "components",
+    "cpp",
+    "embedded",
+    "embedded-systems",
+    "flight",
+    "flight-software",
+    "fprime",
+    "framework",
+    "nasa",
+    "object-oriented-programming",
+    "raspberry-pi",
+    "real-time",
+    "spaceflight"
+  ],
+  "openIssues": 614,
+  "homepage": "https://fprime.jpl.nasa.gov",
+  "license": "Apache-2.0",
+  "createdAt": "2017-06-22T12:45:27Z",
+  "pushedAt": "2026-12-25T09:31:35Z",
+  "readmeExcerpt": "A Flight-Proven, Multi-Platform, Open-Source Flight Software Framework\n\nF´ (F Prime) is a component-driven framework that enables rapid development and deployment of spaceflight and other embedded software applications. Originally developed at the Jet Propulsion Laboratory, F´ has been successfully deployed on several space applications. It is tailored but not limited to small-scale spaceflight systems such as CubeSats, SmallSats, and instruments.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/848102?v=4",
+  "descriptionZh": "F´ - 飞行软件和嵌入式系统框架"
+}

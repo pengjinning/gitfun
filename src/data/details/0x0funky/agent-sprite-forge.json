@@ -1,0 +1,23 @@
+{
+  "fullName": "0x0funky/agent-sprite-forge",
+  "fetchedAt": "2026-12-25T12:15:49.167Z",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+  ],
+  "openIssues": 15,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-04-23T20:52:52Z",
+  "pushedAt": "2026-12-24T06:23:49Z",
+  "readmeExcerpt": "Languages: English 繁體中文 简体中文 日本語 한국어\n\nOne still → a whole game-ready sprite set",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?v=4",
+  "descriptionZh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
+}

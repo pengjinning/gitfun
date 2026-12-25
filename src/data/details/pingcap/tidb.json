@@ -1,6 +1,6 @@
 {
   "fullName": "pingcap/tidb",
-  "fetchedAt": "2026-12-24T00:28:20.204Z",
+  "fetchedAt": "2026-12-25T12:16:40.084Z",
   "topics": [
     "agent",
     "agent-context",
@@ -22,12 +22,12 @@
     "sql",
     "tidb"
   ],
-  "openIssues": 8606,
+  "openIssues": 8661,
   "homepage": "https://www.tidb.io/",
   "license": "Apache-2.0",
   "createdAt": "2015-09-06T04:01:52Z",
-  "pushedAt": "2026-12-24T00:00:36Z",
+  "pushedAt": "2026-12-25T12:10:23Z",
   "readmeExcerpt": "TiDB (/’taɪdiːbi:/, \"Ti\" stands for Titanium) is an open-source, cloud-native, distributed SQL database designed for high availability, horizontal and vertical scalability, strong consistency, and high performance.\n\nDistributed Transactions: TiDB uses a two-phase commit protocol to ensure ACID compliance, providing strong consistency. Transactions span multiple nodes, and TiDB's distributed nature ensures data correctness even in the presence of network partitions or node failures.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11855343?v=4",
-  "descriptionZh": "TiDB 专为不可预测增长的代理工作负载而构建，具有 ACID 保证以及对事务、分析和向量搜索的本机支持。没有数据孤岛。没有吵闹的邻居。没有基础设施上限。"
+  "descriptionZh": "TiDB专为不可预测增长的代理工作负载而打造，提供ACID保证，并原生支持事务、分析和向量搜索。没有数据孤岛。没有“吵闹的邻居”。没有基础设施上限。"
 }

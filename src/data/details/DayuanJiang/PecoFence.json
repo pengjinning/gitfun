@@ -1,6 +1,6 @@
 {
   "fullName": "DayuanJiang/PecoFence",
-  "fetchedAt": "2026-12-22T18:14:40.355Z",
+  "fetchedAt": "2026-12-25T12:16:38.716Z",
   "topics": [
     "desktop",
     "desktop-organizer",
@@ -11,12 +11,12 @@
     "windows",
     "windows-11"
   ],
-  "openIssues": 54,
+  "openIssues": 49,
   "homepage": "https://pecofence.jiang.jp",
   "license": "Apache-2.0",
   "createdAt": "2026-09-13T07:50:55Z",
-  "pushedAt": "2026-12-09T12:47:53Z",
+  "pushedAt": "2026-12-25T11:34:05Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/c827f059-cfd7-4f6a-bed3-8b00411a7220\n\nYour desktop. Configured by your AI",
   "avatarUrl": "https://avatars.githubusercontent.com/u/34411969?v=4",
-  "descriptionZh": "适用于 Windows 11 和 10 的免费开源 Stardock Fences 替代品。玻璃围栏、实时文件夹、选项卡、Peek。 Rust，几 MB 的静态 RAM，11 种语言，可移植。"
+  "descriptionZh": "适用于 Windows 11 和 10 的免费开源 Stardock Fences 替代品。玻璃围栏、实时文件夹、选项卡、Peek。Rust 编写，闲置时仅占用几 MB 的 RAM，支持 11 种语言，可随身携带。"
 }

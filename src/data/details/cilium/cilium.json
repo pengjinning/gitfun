@@ -1,0 +1,30 @@
+{
+  "fullName": "cilium/cilium",
+  "fetchedAt": "2026-12-25T12:16:06.333Z",
+  "topics": [
+    "bpf",
+    "cncf",
+    "cni",
+    "containers",
+    "ebpf",
+    "k8s",
+    "kernel",
+    "kubernetes",
+    "kubernetes-networking",
+    "loadbalancing",
+    "monitoring",
+    "networking",
+    "observability",
+    "security",
+    "troubleshooting",
+    "xdp"
+  ],
+  "openIssues": 1108,
+  "homepage": "https://cilium.io",
+  "license": "Apache-2.0",
+  "createdAt": "2015-12-16T12:33:31Z",
+  "pushedAt": "2026-12-25T10:00:03Z",
+  "readmeExcerpt": "cii go-report clomonitor artifacthub slack go-doc rtd apache bsd gpl fossa gateway-api codespaces\n\nCilium is a networking, observability, and security solution with an eBPF-based dataplane. It provides a simple flat Layer 3 network with the ability to span multiple clusters in either a native routing or overlay mode. It is L7-protocol aware and can enforce network policies on L3-L7 using an identity-based security model that is decoupled from network addressing.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/21054566?v=4",
+  "descriptionZh": "基于 eBPF 的网络、安全性和可观察性"
+}

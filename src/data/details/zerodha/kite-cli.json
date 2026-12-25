@@ -1,0 +1,22 @@
+{
+  "fullName": "zerodha/kite-cli",
+  "fetchedAt": "2026-12-25T12:16:00.045Z",
+  "topics": [
+    "cli",
+    "kite-connect",
+    "ratatui",
+    "rust",
+    "terminal",
+    "tui",
+    "zerodha",
+    "zerodha-kite"
+  ],
+  "openIssues": 24,
+  "homepage": "https://kite.zerodha.com",
+  "license": "MIT",
+  "createdAt": "2026-10-14T09:57:15Z",
+  "pushedAt": "2026-12-25T11:40:45Z",
+  "readmeExcerpt": "The official command-line interface and full-screen terminal workspace for Zerodha Kite. Monitor live market data, analyse charts and option chains, manage your portfolio, and place orders directly from your terminal or shell scripts.\n\nReleases · Installation · User Guide · CLI Reference · Screenshots",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34680622?v=4",
+  "descriptionZh": "Zerodha Kite 的官方命令行界面和终端 UI (TUI)。"
+}

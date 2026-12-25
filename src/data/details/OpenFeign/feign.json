@@ -1,0 +1,20 @@
+{
+  "fullName": "OpenFeign/feign",
+  "fetchedAt": "2026-12-25T12:16:12.819Z",
+  "topics": [
+    "http-client",
+    "interface",
+    "java",
+    "jax-rs",
+    "okhttp3",
+    "slf4j"
+  ],
+  "openIssues": 180,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2013-06-26T23:28:16Z",
+  "pushedAt": "2026-12-25T05:14:28Z",
+  "readmeExcerpt": "Feign is a Java to HTTP client binder inspired by Retrofit, JAXRS-2.0, and WebSocket. Feign's first goal was reducing the complexity of binding Denominator uniformly to HTTP APIs regardless of ReSTfulness.\n\nWhy Feign and not X?",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20077752?v=4",
+  "descriptionZh": "Feign 使编写 java http 客户端变得更容易"
+}

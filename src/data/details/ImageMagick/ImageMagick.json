@@ -1,0 +1,22 @@
+{
+  "fullName": "ImageMagick/ImageMagick",
+  "fetchedAt": "2026-12-25T12:16:17.781Z",
+  "topics": [
+    "command-line-image-tool",
+    "digital-image-editing",
+    "image-conversion",
+    "image-manipulation",
+    "image-processing",
+    "imagemagick",
+    "mastering-digital-image-alchemy",
+    "open-source-software"
+  ],
+  "openIssues": 157,
+  "homepage": "https://imagemagick.org",
+  "license": null,
+  "createdAt": "2015-05-17T20:07:50Z",
+  "pushedAt": "2026-12-25T12:09:10Z",
+  "readmeExcerpt": "ImageMagick® is a free and open-source software suite, used for editing and manipulating digital images. It can be used to create, edit, compose, or convert bitmap images, and supports a wide range of file formats, including JPEG, PNG, GIF, TIFF, and PDF.\n\nWhat is ImageMagick?",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12486768?v=4",
+  "descriptionZh": "ImageMagick 是一个免费的开源软件套件，用于创建、编辑、转换和显示图像。它支持 200 多种格式，并提供强大的命令行工具和 API，用于跨平台的自动化、脚本编写和集成。"
+}

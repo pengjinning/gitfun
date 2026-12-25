@@ -1,0 +1,13 @@
+{
+  "fullName": "dashdogy/MFG-Unlocker",
+  "fetchedAt": "2026-12-25T12:16:13.687Z",
+  "topics": [],
+  "openIssues": 49,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-08-29T17:00:46Z",
+  "pushedAt": "2026-12-24T05:51:12Z",
+  "readmeExcerpt": "README · Install · Using the menu · Game compatibility · Games without DLSS · OptiScaler · XeMFG · Troubleshooting\n\nMulti Frame Generation for Windows x64 games, in one DLL. It brings DLSS Multi Frame Generation controls to RTX 50, RTX 40, RTX 30 and RTX 20 series GPUs, with fixed multipliers up to 6x and Dynamic MFG where supported, on their own or through OptiScaler. RTX 50 cards run DLSS MFG natively, so MFG Unlocker changes nothing in NVIDIA's code there and only adds its menu controls.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/40410952?v=4",
+  "descriptionZh": "DLSS 多帧生成 解锁和控制 RTX 系列 GPU 上任何受支持的 MFG 标题"
+}

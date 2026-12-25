@@ -1,6 +1,6 @@
 {
   "fullName": "qbittorrent/qBittorrent",
-  "fetchedAt": "2026-12-21T06:26:51.975Z",
+  "fetchedAt": "2026-12-25T12:16:45.482Z",
   "topics": [
     "bittorrent",
     "bittorrent-client",
@@ -9,11 +9,11 @@
     "torrent",
     "torrent-client"
   ],
-  "openIssues": 2831,
+  "openIssues": 2830,
   "homepage": "https://www.qbittorrent.org",
   "license": null,
   "createdAt": "2012-02-04T09:37:46Z",
-  "pushedAt": "2026-12-19T10:56:29Z",
+  "pushedAt": "2026-12-24T19:46:22Z",
   "readmeExcerpt": "qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.\n\nIt aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many features.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2131270?v=4",
   "descriptionZh": "qBittorrent BitTorrent 客户端"

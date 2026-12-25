@@ -1,0 +1,20 @@
+{
+  "fullName": "realm/SwiftLint",
+  "fetchedAt": "2026-12-25T12:16:25.604Z",
+  "topics": [
+    "code-quality",
+    "hacktoberfest",
+    "linter",
+    "linting",
+    "static-analysis",
+    "swift"
+  ],
+  "openIssues": 558,
+  "homepage": "https://realm.github.io/SwiftLint",
+  "license": "MIT",
+  "createdAt": "2015-05-16T16:59:31Z",
+  "pushedAt": "2026-12-24T21:55:53Z",
+  "readmeExcerpt": "A tool to enforce Swift style and conventions, loosely based on the now archived GitHub Swift Style Guide. SwiftLint enforces the style guide rules that are generally accepted by the Swift community. These rules are well described in popular style guides like Kodeco's Swift Style Guide.\n\nSwiftLint rules are predominantly based on SwiftSyntax. Some rules still hook into Clang and SourceKit to access type information.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7575099?v=4",
+  "descriptionZh": "用于强制执行 Swift 风格和规范的工具。"
+}

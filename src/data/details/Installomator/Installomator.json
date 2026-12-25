@@ -1,0 +1,31 @@
+{
+  "fullName": "Installomator/Installomator",
+  "fetchedAt": "2026-12-25T12:16:20.966Z",
+  "topics": [
+    "addigy",
+    "deployment",
+    "dmg",
+    "filewave",
+    "hacktoberfest",
+    "install",
+    "installer",
+    "jamf-pro",
+    "kandji",
+    "macadmin",
+    "macos",
+    "mosyle",
+    "pkg",
+    "script",
+    "self-service",
+    "shell",
+    "zsh"
+  ],
+  "openIssues": 191,
+  "homepage": "https://installomator.org",
+  "license": "Apache-2.0",
+  "createdAt": "2020-03-11T10:05:38Z",
+  "pushedAt": "2026-12-24T22:50:39Z",
+  "readmeExcerpt": "The one installer script to rule them all.\n\n&nbsp; &nbsp; &nbsp;",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/85959801?v=4",
+  "descriptionZh": "在 Mac 上部署标准软件的安装脚本"
+}

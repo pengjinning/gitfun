@@ -1,0 +1,33 @@
+{
+  "fullName": "TanStack/table",
+  "fetchedAt": "2026-12-25T12:15:49.674Z",
+  "topics": [
+    "datagrid",
+    "datagrids",
+    "datatable",
+    "filtering",
+    "grid",
+    "grouping",
+    "hooks",
+    "javascript",
+    "pagination",
+    "react",
+    "reactjs",
+    "solid",
+    "solidjs",
+    "sorting",
+    "svelte",
+    "sveltejs",
+    "table",
+    "typescript",
+    "vue"
+  ],
+  "openIssues": 116,
+  "homepage": "https://tanstack.com/table",
+  "license": "MIT",
+  "createdAt": "2016-10-20T17:25:08Z",
+  "pushedAt": "2026-12-25T03:52:43Z",
+  "readmeExcerpt": "A headless table library for building powerful datagrids with full control over markup, styles, and behavior.\n\nFramework-agnostic core with bindings for React, Preact, Octane, Vue, Solid, Svelte, Angular, Ember, Lit, and Alpine 100% customizable — bring your own UI, components, and styles Sorting, filtering, grouping, aggregation & row selection Lightweight, virtualizable & server‑side friendly",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72518640?v=4",
+  "descriptionZh": "🤖 Headless UI，用于为 TS/JS 构建强大的表格和数据网格 - React-Table、Vue-Table、Solid-Table、Svelte-Table"
+}

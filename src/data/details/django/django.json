@@ -1,0 +1,23 @@
+{
+  "fullName": "django/django",
+  "fetchedAt": "2026-12-25T12:16:37.360Z",
+  "topics": [
+    "apps",
+    "django",
+    "framework",
+    "models",
+    "orm",
+    "python",
+    "templates",
+    "views",
+    "web"
+  ],
+  "openIssues": 586,
+  "homepage": "https://www.djangoproject.com/",
+  "license": "BSD-3-Clause",
+  "createdAt": "2012-04-28T02:47:18Z",
+  "pushedAt": "2026-12-22T17:43:38Z",
+  "readmeExcerpt": "Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. Thanks for checking it out.\n\nAll documentation is in the \"docs\" directory and online at https://docs.djangoproject.com/en/stable/. If you're just getting started, here's how we recommend you read the docs:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/27804?v=4",
+  "descriptionZh": "Django：为有期限的完美主义者设计的Web框架。"
+}

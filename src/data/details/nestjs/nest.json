@@ -1,0 +1,27 @@
+{
+  "fullName": "nestjs/nest",
+  "fetchedAt": "2026-12-25T12:16:34.067Z",
+  "topics": [
+    "framework",
+    "hacktoberfest",
+    "javascript",
+    "javascript-framework",
+    "microservices",
+    "nest",
+    "nestjs",
+    "node",
+    "nodejs",
+    "nodejs-framework",
+    "typescript",
+    "typescript-framework",
+    "websockets"
+  ],
+  "openIssues": 74,
+  "homepage": "https://nestjs.com",
+  "license": "MIT",
+  "createdAt": "2017-02-04T20:12:52Z",
+  "pushedAt": "2026-12-25T08:49:26Z",
+  "readmeExcerpt": "[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456 [circleci-url]: https://circleci.com/gh/nestjs/nest\n\nNest is a TypeScript framework for building backends on Node.js, from a small API in one file to an enterprise-grade system with many teams. It gives an application modules, dependency injection, and one place each for validation, authentication and error handling, so a project keeps its shape as it grows.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/28507035?v=4",
+  "descriptionZh": "适用于 Node.js 后端的渐进式 TypeScript 框架：从一个文件中的小型 API 到高效、可扩展的企业级系统 🚀"
+}

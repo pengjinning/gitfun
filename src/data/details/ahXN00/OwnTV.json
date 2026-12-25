@@ -1,0 +1,33 @@
+{
+  "fullName": "ahXN00/OwnTV",
+  "fetchedAt": "2026-12-25T12:16:28.925Z",
+  "topics": [
+    "android",
+    "android-tv",
+    "catchup-tv",
+    "compose-for-tv",
+    "epg",
+    "exoplayer",
+    "iptv",
+    "iptv-player",
+    "jetpack-compose",
+    "kotlin",
+    "leanback",
+    "m3u",
+    "media3",
+    "mpv",
+    "open-source",
+    "stalker-portal",
+    "xmltv",
+    "xtream",
+    "xtream-codes"
+  ],
+  "openIssues": 12,
+  "homepage": "https://t.me/owntvplayer",
+  "license": "GPL-3.0",
+  "createdAt": "2026-06-11T03:13:01Z",
+  "pushedAt": "2026-12-24T15:17:09Z",
+  "readmeExcerpt": "OwnTV is a native Android TV IPTV player, built with Kotlin and Jetpack Compose for TV. It runs two playback engines — libmpv (FFmpeg) for the widest compatibility, ExoPlayer (Media3) for near-instant Live TV — and it is a player only: you bring your own Xtream login, M3U playlist (URL or a local file) or Stalker/Ministra portal.\n\n⚠️ OwnTV ships no channels, playlists, subscriptions or streams. You are responsible for the sources you add.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53382135?v=4",
+  "descriptionZh": "原生 Android TV IPTV 播放器 — Kotlin、Compose for TV、ExoPlayer + mpv。Xtream、M3U 和 Stalker 门户、EPG、回看电视、个人资料和下载。"
+}

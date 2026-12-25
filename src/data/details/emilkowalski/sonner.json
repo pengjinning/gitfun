@@ -1,0 +1,17 @@
+{
+  "fullName": "emilkowalski/sonner",
+  "fetchedAt": "2026-12-25T12:15:53.585Z",
+  "topics": [
+    "notifications",
+    "react",
+    "toast"
+  ],
+  "openIssues": 105,
+  "homepage": "https://sonner.emilkowal.ski",
+  "license": "MIT",
+  "createdAt": "2023-02-23T11:01:18Z",
+  "pushedAt": "2026-12-21T14:51:35Z",
+  "readmeExcerpt": "https://github.com/vallezw/sonner/assets/50796600/59b95cb7-9068-4f3e-8469-0b35d9de5cf0\n\nSonner is an opinionated toast component for React. You can read more about why and how it was built here.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/36730035?v=4",
+  "descriptionZh": "React 的固执己见的 Toast 组件。"
+}

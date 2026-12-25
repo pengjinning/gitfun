@@ -1,0 +1,21 @@
+{
+  "fullName": "home-assistant/iOS",
+  "fetchedAt": "2026-12-25T12:16:26.092Z",
+  "topics": [
+    "hacktoberfest",
+    "home-assistant",
+    "home-automation",
+    "ios",
+    "macos",
+    "open-source-app",
+    "swift"
+  ],
+  "openIssues": 354,
+  "homepage": "https://companion.home-assistant.io",
+  "license": "Apache-2.0",
+  "createdAt": "2016-04-03T08:28:34Z",
+  "pushedAt": "2026-12-25T12:15:13Z",
+  "readmeExcerpt": "Home Assistant for Apple Platforms\n\nHome Assistant uses Bundler, Homebrew, and SPM to manage build dependencies. You'll need Xcode 27.0 (or later), currently a beta, which you can download from Apple Developer Downloads. You can get the app running using the following commands:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13844975?v=4",
+  "descriptionZh": "📱适用于Apple平台的Home Assistant"
+}

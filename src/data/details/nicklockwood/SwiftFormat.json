@@ -1,0 +1,13 @@
+{
+  "fullName": "nicklockwood/SwiftFormat",
+  "fetchedAt": "2026-12-25T12:16:27.948Z",
+  "topics": [],
+  "openIssues": 313,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2016-08-22T19:39:05Z",
+  "pushedAt": "2026-12-25T03:08:57Z",
+  "readmeExcerpt": "SwiftFormat is a code library and command-line tool for reformatting Swift code on macOS, Linux or Windows.\n\nSwiftFormat goes above and beyond what you might expect from a code formatter. In addition to adjusting white space it can insert or remove implicit self, remove redundant parentheses, and correct many other deviations from the standard Swift idioms.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/546885?v=4",
+  "descriptionZh": "用于格式化 Swift 代码的命令行工具和 Xcode 扩展"
+}

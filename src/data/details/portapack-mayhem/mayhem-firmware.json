@@ -1,0 +1,22 @@
+{
+  "fullName": "portapack-mayhem/mayhem-firmware",
+  "fetchedAt": "2026-12-25T12:16:19.148Z",
+  "topics": [
+    "hackrf",
+    "hackrf-components",
+    "portapack",
+    "radio",
+    "radio-frequency",
+    "sdr",
+    "sdr-receiver",
+    "sdrsharp"
+  ],
+  "openIssues": 142,
+  "homepage": "https://hackrf.app",
+  "license": "GPL-3.0",
+  "createdAt": "2020-03-29T13:51:34Z",
+  "pushedAt": "2026-12-25T00:23:24Z",
+  "readmeExcerpt": "This is a fork of the Havoc firmware, which itself was a fork of the PortaPack firmware, an add-on for the HackRF. A fork is a derivate, in this case one that has extra features and fixes when compared to the older versions.\n\nIf you are new to HackRF+PortaPack+Mayhem, check these:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/136080346?v=4",
+  "descriptionZh": "HackRF+PortaPack H1/H2/H4/H4M 的固件"
+}

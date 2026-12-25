@@ -1,6 +1,6 @@
 {
   "fullName": "mlflow/mlflow",
-  "fetchedAt": "2026-12-24T00:27:45.407Z",
+  "fetchedAt": "2026-12-25T12:15:47.787Z",
   "topics": [
     "agentops",
     "agents",
@@ -23,11 +23,11 @@
     "self-hosted",
     "tracing"
   ],
-  "openIssues": 1286,
+  "openIssues": 1312,
   "homepage": "https://mlflow.org",
   "license": "Apache-2.0",
   "createdAt": "2018-06-05T16:05:58Z",
-  "pushedAt": "2026-12-23T23:01:13Z",
+  "pushedAt": "2026-12-25T11:47:13Z",
   "readmeExcerpt": "MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over 60 million monthly downloads, thousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nBecause MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/39938107?v=4",
   "descriptionZh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。"

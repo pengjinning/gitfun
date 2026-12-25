@@ -1,0 +1,13 @@
+{
+  "fullName": "apple-aiml-research/ml-sharp",
+  "fetchedAt": "2026-12-25T12:15:57.221Z",
+  "topics": [],
+  "openIssues": 75,
+  "homepage": "https://apple-aiml-research.github.io/ml-sharp/",
+  "license": null,
+  "createdAt": "2025-12-12T03:46:09Z",
+  "pushedAt": "2026-09-11T16:04:32Z",
+  "readmeExcerpt": "This software project accompanies the research paper: Sharp Monocular View Synthesis in Less Than a Second by Lars Mescheder, Wei Dong, Shiwei Li, Xuyang Bai, Marcel Santos, Peiyun Hu, Bruno Lecouat, Mingmin Zhen, Amaël Delaunoy, Tian Fang, Yanghai Tsin, Stephan Richter and Vladlen Koltun.\n\nWe present SHARP, an approach to photorealistic view synthesis from a single image. Given a single photograph, SHARP regresses the parameters of a 3D Gaussian representation of the depicted scene. This is done in less than a second on a standard GPU via a single feedforward pass through a neural network. The 3D Gaussian representation produced by SHARP can then be rendered in real time, yielding…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/321491504?v=4",
+  "descriptionZh": "不到一秒即可实现清晰的单目视图合成"
+}

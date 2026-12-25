@@ -1,0 +1,23 @@
+{
+  "fullName": "confluentinc/librdkafka",
+  "fetchedAt": "2026-12-25T12:16:20.068Z",
+  "topics": [
+    "apache-kafka",
+    "c",
+    "c-plus-plus",
+    "consumer",
+    "high-performance",
+    "kafka",
+    "kafka-consumer",
+    "kafka-producer",
+    "librdkafka"
+  ],
+  "openIssues": 667,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2012-09-19T10:14:00Z",
+  "pushedAt": "2026-12-25T04:20:45Z",
+  "readmeExcerpt": "librdkafka - the Apache Kafka® C/C++ client library\n\nCopyright (c) 2012-2022, Magnus Edenhill. 2023 Confluent Inc..",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9439498?v=4",
+  "descriptionZh": "Apache Kafka C/C++ 库"
+}

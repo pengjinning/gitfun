@@ -1,6 +1,6 @@
 {
   "fullName": "bol-van/zapret2",
-  "fetchedAt": "2026-12-24T06:19:45.149Z",
+  "fetchedAt": "2026-12-25T12:16:45.989Z",
   "topics": [
     "anti-dpi",
     "censorship-circumvention",
@@ -15,8 +15,8 @@
   "homepage": null,
   "license": null,
   "createdAt": "2025-11-17T20:19:26Z",
-  "pushedAt": "2026-12-23T18:19:34Z",
+  "pushedAt": "2026-12-25T10:54:16Z",
   "readmeExcerpt": "Проект нацелен прежде всего на маломощные embedded устройства - роутеры, работающие под OpenWrt. Поддерживаются традиционные Linux-системы, FreeBSD, OpenBSD, Windows. MacOS не поддерживается и вряд ли будет по техническим причинам.\n\nIf you find this project useful and wish to donate here are crypto wallets :",
   "avatarUrl": "https://avatars.githubusercontent.com/u/9076680?v=4",
-  "descriptionZh": "抗dpi软件"
+  "descriptionZh": "反 DPI 软件"
 }

@@ -1,0 +1,21 @@
+{
+  "fullName": "iNavFlight/inav",
+  "fetchedAt": "2026-12-25T12:16:16.784Z",
+  "topics": [
+    "airplane",
+    "autopilot",
+    "fpv",
+    "hacktoberfest",
+    "inav",
+    "quadcopter",
+    "rc"
+  ],
+  "openIssues": 536,
+  "homepage": "https://inavflight.github.io",
+  "license": "GPL-3.0",
+  "createdAt": "2015-03-13T09:58:19Z",
+  "pushedAt": "2026-12-23T22:24:40Z",
+  "readmeExcerpt": "INAV Documentation For documentation on using INAV, see our new docs site at inavflight.github.io\n\nINAV no longer accepts targets based on STM32 F411 MCU.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/15979895?v=4",
+  "descriptionZh": "INAV：支持导航的飞行控制软件"
+}

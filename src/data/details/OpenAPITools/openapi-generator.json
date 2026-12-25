@@ -1,6 +1,6 @@
 {
   "fullName": "OpenAPITools/openapi-generator",
-  "fetchedAt": "2026-12-22T18:14:57.267Z",
+  "fetchedAt": "2026-12-25T12:16:08.303Z",
   "topics": [
     "api",
     "api-client",
@@ -16,11 +16,11 @@
     "restful-api",
     "sdk"
   ],
-  "openIssues": 5846,
+  "openIssues": 5143,
   "homepage": "https://openapi-generator.tech",
   "license": "Apache-2.0",
   "createdAt": "2018-05-12T09:57:56Z",
-  "pushedAt": "2026-12-22T08:23:37Z",
+  "pushedAt": "2026-12-24T16:14:59Z",
   "readmeExcerpt": "If you find OpenAPI Generator useful for work, please consider asking your company to support this Open Source project by becoming a sponsor. You can also individually sponsor the project by becoming a backer.\n\nThank you to our bronze sponsors!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/37325267?v=4",
   "descriptionZh": "OpenAPI 生成器允许在给定 OpenAPI 规范（v2、v3）的情况下自动生成 API 客户端库（SDK 生成）、服务器存根、文档和配置"

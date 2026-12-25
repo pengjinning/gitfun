@@ -1,0 +1,13 @@
+{
+  "fullName": "netty/netty",
+  "fetchedAt": "2026-12-25T12:16:10.055Z",
+  "topics": [],
+  "openIssues": 830,
+  "homepage": "http://netty.io",
+  "license": "Apache-2.0",
+  "createdAt": "2010-11-09T09:22:21Z",
+  "pushedAt": "2026-12-25T03:36:57Z",
+  "readmeExcerpt": "Netty is an asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.\n\nNetty 4.2 requires Java 8 or newer. The optional iouring native transport requires Java 9 or newer.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/473791?v=4",
+  "descriptionZh": "Netty项目——事件驱动的异步网络应用框架"
+}

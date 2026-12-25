@@ -1,0 +1,13 @@
+{
+  "fullName": "signalapp/Signal-Desktop",
+  "fetchedAt": "2026-12-25T12:16:34.569Z",
+  "topics": [],
+  "openIssues": 945,
+  "homepage": "https://signal.org/download",
+  "license": "AGPL-3.0",
+  "createdAt": "2014-02-24T19:53:36Z",
+  "pushedAt": "2026-12-22T02:15:15Z",
+  "readmeExcerpt": "Signal Desktop links with Signal on Android or iOS and lets you message from your Windows, macOS, and Linux computers.\n\nInstall the production version or help us out by installing the beta version.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/702459?v=4",
+  "descriptionZh": "适用于 Windows、macOS 和 Linux 的私人消息应用。"
+}

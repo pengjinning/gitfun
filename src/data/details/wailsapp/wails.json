@@ -1,0 +1,25 @@
+{
+  "fullName": "wailsapp/wails",
+  "fetchedAt": "2026-12-25T12:16:01.914Z",
+  "topics": [
+    "angular",
+    "desktop-application",
+    "go",
+    "golang",
+    "javascript",
+    "linux",
+    "macos",
+    "react",
+    "svelte",
+    "vuejs",
+    "windows"
+  ],
+  "openIssues": 472,
+  "homepage": "https://wails.io",
+  "license": "MIT",
+  "createdAt": "2018-12-15T23:14:06Z",
+  "pushedAt": "2026-12-25T10:44:17Z",
+  "readmeExcerpt": "The traditional method of providing web interfaces to Go programs is via a built-in web server. Wails offers a different approach: it provides the ability to wrap both Go code and a web frontend into a single binary. Tools are provided to make this easy for you by handling project creation, compilation and bundling. All you have to do is get creative!\n\nUse standard Go for the backend Use any frontend technology you are already familiar with to build your UI Quickly create rich frontends for your Go programs using pre-built templates Easily call Go methods from Javascript Auto-generated Typescript definitions for your Go structs and methods Native Dialogs & Menus Native Dark / Light mode…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39746503?v=4",
+  "descriptionZh": "使用 Go 创建漂亮的应用程序"
+}

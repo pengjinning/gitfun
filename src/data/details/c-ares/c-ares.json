@@ -1,0 +1,20 @@
+{
+  "fullName": "c-ares/c-ares",
+  "fetchedAt": "2026-12-25T12:16:17.316Z",
+  "topics": [
+    "async",
+    "c",
+    "dns",
+    "dns-queries",
+    "library",
+    "resolver"
+  ],
+  "openIssues": 75,
+  "homepage": "https://c-ares.org/",
+  "license": "MIT",
+  "createdAt": "2010-03-20T19:30:23Z",
+  "pushedAt": "2026-12-25T04:43:15Z",
+  "readmeExcerpt": "c-ares is a modern DNS (stub) resolver library, written in C. It provides interfaces for asynchronous queries while trying to abstract the intricacies of the underlying DNS protocol. It was originally intended for applications which need to perform DNS queries without blocking, or need to perform multiple DNS queries in parallel.\n\nOne of the goals of c-ares is to be a better DNS resolver than is provided by your system, regardless of which system you use. We recommend using the c-ares library in all network applications even if the initial goal of asynchronous resolution is not necessary to your application.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16745161?v=4",
+  "descriptionZh": "用于异步 DNS 请求的 C 库"
+}

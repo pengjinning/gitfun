@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T06:18:33.899Z",
+  "fetchedAt": "2026-12-25T12:14:35.711Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70756,
-      "forks": 10972,
+      "totalStars": 70758,
+      "forks": 10971,
       "starsToday": 262,
       "rank": 1
     },
@@ -25,23 +25,10 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121686,
-      "forks": 11771,
+      "totalStars": 121700,
+      "forks": 11791,
       "starsToday": 2651,
       "rank": 2
-    },
-    {
-      "fullName": "seemoo-lab/openhaystack",
-      "owner": "seemoo-lab",
-      "name": "openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 15337,
-      "forks": 800,
-      "starsToday": 1100,
-      "rank": 3
     },
     {
       "fullName": "TelegramMessenger/telegram-macos",
@@ -51,10 +38,10 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 280,
-      "forks": 362,
+      "totalStars": 283,
+      "forks": 365,
       "starsToday": 158,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "FrizzleM/SideInstaller",
@@ -64,22 +51,35 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3176,
+      "totalStars": 3180,
       "forks": 251,
       "starsToday": 1613,
+      "rank": 4
+    },
+    {
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15338,
+      "forks": 801,
+      "starsToday": 1100,
       "rank": 5
     },
     {
-      "fullName": "exelban/stats",
-      "owner": "exelban",
-      "name": "stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
+      "fullName": "TelegramMessenger/Telegram-iOS",
+      "owner": "TelegramMessenger",
+      "name": "Telegram-iOS",
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
+      "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44230,
-      "forks": 1722,
-      "starsToday": 694,
+      "totalStars": 9752,
+      "forks": 3637,
+      "starsToday": 294,
       "rank": 6
     },
     {
@@ -90,10 +90,23 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52795,
+      "totalStars": 52806,
       "forks": 1821,
       "starsToday": 852,
       "rank": 7
+    },
+    {
+      "fullName": "exelban/stats",
+      "owner": "exelban",
+      "name": "stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 44231,
+      "forks": 1722,
+      "starsToday": 694,
+      "rank": 8
     },
     {
       "fullName": "osaurus-ai/osaurus",
@@ -103,23 +116,23 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8340,
+      "totalStars": 8342,
       "forks": 512,
       "starsToday": 169,
-      "rank": 8
+      "rank": 9
     },
     {
-      "fullName": "driceroland/Search",
-      "owner": "driceroland",
-      "name": "Search",
-      "url": "https://github.com/driceroland/Search",
-      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
+      "fullName": "LiveContainer/LiveContainer",
+      "owner": "LiveContainer",
+      "name": "LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4919,
-      "forks": 634,
-      "starsToday": 959,
-      "rank": 9
+      "totalStars": 15896,
+      "forks": 1504,
+      "starsToday": 1356,
+      "rank": 10
     },
     {
       "fullName": "FluidInference/FluidAudio",
@@ -129,10 +142,10 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3461,
-      "forks": 584,
+      "totalStars": 3462,
+      "forks": 586,
       "starsToday": 136,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "rxhanson/Rectangle",
@@ -145,32 +158,19 @@
       "totalStars": 30565,
       "forks": 1081,
       "starsToday": 278,
-      "rank": 11
-    },
-    {
-      "fullName": "LiveContainer/LiveContainer",
-      "owner": "LiveContainer",
-      "name": "LiveContainer",
-      "url": "https://github.com/LiveContainer/LiveContainer",
-      "description": "Run iOS apps without actually installing them!",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 15883,
-      "forks": 1506,
-      "starsToday": 1356,
       "rank": 12
     },
     {
-      "fullName": "TelegramMessenger/Telegram-iOS",
-      "owner": "TelegramMessenger",
-      "name": "Telegram-iOS",
-      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
-      "description": "Telegram-iOS",
+      "fullName": "yonaskolb/XcodeGen",
+      "owner": "yonaskolb",
+      "name": "XcodeGen",
+      "url": "https://github.com/yonaskolb/XcodeGen",
+      "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9750,
-      "forks": 3638,
-      "starsToday": 294,
+      "totalStars": 9062,
+      "forks": 928,
+      "starsToday": 96,
       "rank": 13
     },
     {
@@ -181,36 +181,10 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8868,
-      "forks": 506,
+      "totalStars": 8898,
+      "forks": 507,
       "starsToday": 923,
       "rank": 14
-    },
-    {
-      "fullName": "ob-f/OpenBot",
-      "owner": "ob-f",
-      "name": "OpenBot",
-      "url": "https://github.com/ob-f/OpenBot",
-      "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 3988,
-      "forks": 722,
-      "starsToday": 307,
-      "rank": 15
-    },
-    {
-      "fullName": "iina/iina",
-      "owner": "iina",
-      "name": "iina",
-      "url": "https://github.com/iina/iina",
-      "description": "The modern video player for macOS.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 47678,
-      "forks": 3048,
-      "starsToday": 483,
-      "rank": 16
     },
     {
       "fullName": "kaishi00/hermes-conduit",
@@ -221,9 +195,22 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 934,
-      "forks": 145,
+      "forks": 146,
       "starsToday": 248,
-      "rank": 17
+      "rank": 15
+    },
+    {
+      "fullName": "ob-f/OpenBot",
+      "owner": "ob-f",
+      "name": "OpenBot",
+      "url": "https://github.com/ob-f/OpenBot",
+      "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3991,
+      "forks": 722,
+      "starsToday": 307,
+      "rank": 16
     }
   ]
 }

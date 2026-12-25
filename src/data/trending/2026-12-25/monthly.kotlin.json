@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T06:18:33.899Z",
+  "fetchedAt": "2026-12-25T12:14:35.711Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10752,
-      "forks": 377,
+      "totalStars": 10802,
+      "forks": 381,
       "starsToday": 8310,
       "rank": 1
-    },
-    {
-      "fullName": "ravindu644/Droidspaces-OSS",
-      "owner": "ravindu644",
-      "name": "Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 3815,
-      "forks": 369,
-      "starsToday": 1229,
-      "rank": 2
     },
     {
       "fullName": "justshivv/Opentune",
@@ -38,10 +25,10 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1640,
-      "forks": 147,
+      "totalStars": 1647,
+      "forks": 148,
       "starsToday": 1237,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -51,10 +38,10 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37750,
-      "forks": 4157,
+      "totalStars": 37782,
+      "forks": 4160,
       "starsToday": 3346,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "Mahmud0808/TeleDrive",
@@ -64,10 +51,10 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1362,
-      "forks": 151,
+      "totalStars": 1374,
+      "forks": 152,
       "starsToday": 785,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "RookieEnough/Orion-Store",
@@ -77,23 +64,10 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5039,
+      "totalStars": 5044,
       "forks": 190,
       "starsToday": 665,
-      "rank": 6
-    },
-    {
-      "fullName": "pppscn/SmsForwarder",
-      "owner": "pppscn",
-      "name": "SmsForwarder",
-      "url": "https://github.com/pppscn/SmsForwarder",
-      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 29797,
-      "forks": 3637,
-      "starsToday": 848,
-      "rank": 7
+      "rank": 5
     },
     {
       "fullName": "breezy-weather/breezy-weather",
@@ -106,7 +80,7 @@
       "totalStars": 12543,
       "forks": 474,
       "starsToday": 473,
-      "rank": 8
+      "rank": 6
     },
     {
       "fullName": "maxrave-dev/SimpMusic",
@@ -116,10 +90,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15147,
+      "totalStars": 15154,
       "forks": 924,
       "starsToday": 1406,
-      "rank": 9
+      "rank": 7
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -129,23 +103,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2282,
+      "totalStars": 2286,
       "forks": 128,
       "starsToday": 418,
-      "rank": 10
-    },
-    {
-      "fullName": "wxxsfxyzm/InstallerX-Revived",
-      "owner": "wxxsfxyzm",
-      "name": "InstallerX-Revived",
-      "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
-      "description": "More Expressive InstallerX !",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 8209,
-      "forks": 312,
-      "starsToday": 578,
-      "rank": 11
+      "rank": 8
     },
     {
       "fullName": "Kyant0/AndroidLiquidGlass",
@@ -155,23 +116,23 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5281,
+      "totalStars": 5284,
       "forks": 438,
       "starsToday": 525,
-      "rank": 12
+      "rank": 9
     },
     {
-      "fullName": "N3urda/hongguoTV",
-      "owner": "N3urda",
-      "name": "hongguoTV",
-      "url": "https://github.com/N3urda/hongguoTV",
-      "description": "安卓 TV 红果短剧客户端",
+      "fullName": "wxxsfxyzm/InstallerX-Revived",
+      "owner": "wxxsfxyzm",
+      "name": "InstallerX-Revived",
+      "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+      "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2963,
-      "forks": 420,
-      "starsToday": 1291,
-      "rank": 13
+      "totalStars": 8212,
+      "forks": 312,
+      "starsToday": 578,
+      "rank": 10
     },
     {
       "fullName": "rushiranpise/Shizuku-Next",
@@ -181,10 +142,10 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4253,
+      "totalStars": 4260,
       "forks": 163,
       "starsToday": 2007,
-      "rank": 14
+      "rank": 11
     },
     {
       "fullName": "MorpheApp/morphe-manager",
@@ -194,10 +155,36 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11987,
+      "totalStars": 11995,
       "forks": 351,
       "starsToday": 1236,
-      "rank": 15
+      "rank": 12
+    },
+    {
+      "fullName": "deniscerri/ytdlnis",
+      "owner": "deniscerri",
+      "name": "ytdlnis",
+      "url": "https://github.com/deniscerri/ytdlnis",
+      "description": "Full-featured audio/video downloader for Android using yt-dlp",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 11815,
+      "forks": 589,
+      "starsToday": 579,
+      "rank": 13
+    },
+    {
+      "fullName": "N3urda/hongguoTV",
+      "owner": "N3urda",
+      "name": "hongguoTV",
+      "url": "https://github.com/N3urda/hongguoTV",
+      "description": "安卓 TV 红果短剧客户端",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 2968,
+      "forks": 421,
+      "starsToday": 1291,
+      "rank": 14
     },
     {
       "fullName": "throneproj/ThroneForAndroid",
@@ -207,9 +194,22 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1477,
-      "forks": 122,
+      "totalStars": 1480,
+      "forks": 123,
       "starsToday": 590,
+      "rank": 15
+    },
+    {
+      "fullName": "recloudstream/cloudstream",
+      "owner": "recloudstream",
+      "name": "cloudstream",
+      "url": "https://github.com/recloudstream/cloudstream",
+      "description": "Android app for streaming and downloading media.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 11737,
+      "forks": 1318,
+      "starsToday": 364,
       "rank": 16
     }
   ]

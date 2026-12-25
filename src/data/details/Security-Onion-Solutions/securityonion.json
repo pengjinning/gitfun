@@ -1,0 +1,24 @@
+{
+  "fullName": "Security-Onion-Solutions/securityonion",
+  "fetchedAt": "2026-12-25T12:16:23.804Z",
+  "topics": [
+    "case-management",
+    "cyber-security",
+    "endpoint-security",
+    "information-security",
+    "intrusion-detection-system",
+    "monitoring",
+    "network-security",
+    "security",
+    "security-tools",
+    "threat-hunting"
+  ],
+  "openIssues": 51,
+  "homepage": "https://securityonion.net",
+  "license": null,
+  "createdAt": "2018-02-05T17:30:31Z",
+  "pushedAt": "2026-12-24T15:31:59Z",
+  "readmeExcerpt": "Security Onion is a free and open Linux distribution for threat hunting, enterprise security monitoring, and log management. It includes a comprehensive suite of tools designed to work together to provide visibility into your network and host activity.\n\nSecurity Onion includes everything you need to monitor your network and host systems:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8959843?v=4",
+  "descriptionZh": "Security Onion 是一个免费开放的平台，用于威胁追踪、企业安全监控和日志管理。它包括我们自己的警报、仪表板、搜索、PCAP、检测和案例管理界面。它还包括其他工具，例如 osquery、Cyber​​Chef、Elasticsearch、Logstash、Kibana、Suricata 和 Zeek。"
+}

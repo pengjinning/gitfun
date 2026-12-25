@@ -1,0 +1,30 @@
+{
+  "fullName": "TanStack/query",
+  "fetchedAt": "2026-12-25T12:16:43.246Z",
+  "topics": [
+    "async",
+    "cache",
+    "data",
+    "fetch",
+    "graphql",
+    "hooks",
+    "query",
+    "react",
+    "rest",
+    "solid",
+    "stale",
+    "stale-while-revalidate",
+    "svelte",
+    "typescript",
+    "update",
+    "vue"
+  ],
+  "openIssues": 202,
+  "homepage": "https://tanstack.com/query",
+  "license": "MIT",
+  "createdAt": "2019-09-10T19:23:58Z",
+  "pushedAt": "2026-12-25T11:34:05Z",
+  "readmeExcerpt": "An async state management library built to simplify fetching, caching, synchronizing, and updating server state.\n\nCaching, refetching, pagination & infinite scroll Mutations, dependent queries & background updates Prefetching, cancellation & React Suspense support",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72518640?v=4",
+  "descriptionZh": "🤖 强大的异步状态管理、服务器状态实用工具和 Web 数据获取。TS/JS、React Query、Solid Query、Svelte Query 和 Vue Query。"
+}

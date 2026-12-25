@@ -1,6 +1,6 @@
 {
   "fullName": "super-linter/super-linter",
-  "fetchedAt": "2026-12-24T00:29:01.007Z",
+  "fetchedAt": "2026-12-25T12:16:22.296Z",
   "topics": [
     "actions",
     "ci",
@@ -10,11 +10,11 @@
     "quality-check",
     "super-linter"
   ],
-  "openIssues": 48,
+  "openIssues": 50,
   "homepage": "https://github.com/super-linter/super-linter",
   "license": "MIT",
   "createdAt": "2019-10-21T13:56:50Z",
-  "pushedAt": "2026-12-23T16:09:52Z",
+  "pushedAt": "2026-12-24T17:01:41Z",
   "readmeExcerpt": "Super-linter is a ready-to-run collection of linters and code analyzers, to help validate and fix your source code.\n\nThe goal of super-linter is to help you establish best practices and consistent formatting across multiple programming languages, and ensure developers are adhering to those conventions.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74564708?v=4",
   "descriptionZh": "组合多个 linter 作为 GitHub Action 或独立运行"

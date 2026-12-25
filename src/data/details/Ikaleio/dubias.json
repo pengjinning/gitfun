@@ -1,0 +1,13 @@
+{
+  "fullName": "Ikaleio/dubias",
+  "fetchedAt": "2026-12-25T12:16:33.614Z",
+  "topics": [],
+  "openIssues": 13,
+  "homepage": "https://lm.ikale.io",
+  "license": "MIT",
+  "createdAt": "2026-09-13T14:43:11Z",
+  "pushedAt": "2026-12-24T18:26:01Z",
+  "readmeExcerpt": "An API provider may advertise one model and route your requests to another. Dubias asks the model to list about 300 integers from 1 to 355, picking whatever comes to mind. Even when asked to choose at random, each model tends to favor certain numbers, ranges, and final digits. Dubias compares that pattern with the fingerprints in its reference library and ranks the closest matches.\n\nWeb, CLI, and SDKs — Paste replies into the web detector or let it query an API. The fpd CLI supports live progress, multiple rounds, and JSON output. The SDKs let you score replies or query an API from TypeScript, Rust, Go, or Python using the same scoring method as the CLI. API support — Dubias supports OpenAI…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/48874489?v=4",
+  "descriptionZh": "使用共享的 Web 和 Bun CLI 参考库进行模型指纹检测"
+}

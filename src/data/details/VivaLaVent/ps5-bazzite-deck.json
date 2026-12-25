@@ -1,12 +1,12 @@
 {
   "fullName": "VivaLaVent/ps5-bazzite-deck",
-  "fetchedAt": "2026-12-21T12:17:46.588Z",
+  "fetchedAt": "2026-12-25T12:16:22.761Z",
   "topics": [],
-  "openIssues": 30,
+  "openIssues": 6,
   "homepage": null,
   "license": null,
   "createdAt": "2026-10-20T12:07:41Z",
-  "pushedAt": "2026-12-20T09:44:06Z",
+  "pushedAt": "2026-12-25T09:51:22Z",
   "readmeExcerpt": "Bazzite in Steam Deck mode for the PlayStation 5: Bazzite Deck as it ships, plus what the PS5's hardware and its controller need and the optimizations that make games run well on it. It runs from a USB drive or the M.2 slot and starts in Game Mode, with the KDE desktop one click away. The PS5's own system stays untouched.\n\nNot affiliated with Bazzite, Universal Blue or Sony. Ask here or on Discord, not in Bazzite's channels.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/62951130?v=4",
   "descriptionZh": "将您的 PS5 变成 Steam 主机：Bazzite 具有 Steam 游戏模式和一键更新，专为 PlayStation 5 打造"

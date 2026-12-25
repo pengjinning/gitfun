@@ -1,6 +1,6 @@
 {
   "fullName": "vllm-project/vllm",
-  "fetchedAt": "2026-12-24T00:27:47.726Z",
+  "fetchedAt": "2026-12-25T12:15:55.901Z",
   "topics": [
     "amd",
     "blackwell",
@@ -23,11 +23,11 @@
     "tpu",
     "transformer"
   ],
-  "openIssues": 13947,
+  "openIssues": 14206,
   "homepage": "https://vllm.ai",
   "license": "Apache-2.0",
   "createdAt": "2023-02-09T11:23:20Z",
-  "pushedAt": "2026-12-24T00:27:10Z",
+  "pushedAt": "2026-12-25T11:59:09Z",
   "readmeExcerpt": "🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please visit vllm.ai/events to join us.\n\nvLLM is a fast and easy-to-use library for LLM inference and serving.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
   "descriptionZh": "适用于法学硕士的高吞吐量和内存高效推理和服务引擎"

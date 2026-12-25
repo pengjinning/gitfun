@@ -1,0 +1,21 @@
+{
+  "fullName": "Fate-Grand-Automata/FGA",
+  "fetchedAt": "2026-12-25T12:16:29.409Z",
+  "topics": [
+    "accessibility",
+    "android",
+    "fate",
+    "fgo",
+    "kotlin",
+    "mediaprojection",
+    "opencv"
+  ],
+  "openIssues": 203,
+  "homepage": "https://fate-grand-automata.github.io",
+  "license": "MIT",
+  "createdAt": "2020-03-06T10:28:35Z",
+  "pushedAt": "2026-12-23T21:13:16Z",
+  "readmeExcerpt": "Auto-battle app for FGO (Android 7 or later, no need for root on phones).\n\nThis is a Kotlin port of [FGO-Lua][FGOLua] as an Android app with UI for configuration and without a time-limit on use. It doesn't tamper with the game in anyway and works by looking at the screen and tapping things just like a normal user would do. It's not made to do the story for you, but to automate the mundane farming.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76494846?v=4",
+  "descriptionZh": "适用于 F/GO Android 的自动战斗应用程序"
+}

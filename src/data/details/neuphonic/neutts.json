@@ -1,0 +1,13 @@
+{
+  "fullName": "neuphonic/neutts",
+  "fetchedAt": "2026-12-25T12:16:15.889Z",
+  "topics": [],
+  "openIssues": 40,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2025-10-02T12:48:55Z",
+  "pushedAt": "2026-12-25T00:33:15Z",
+  "readmeExcerpt": "Text to speech that runs on your own device: phones, laptops and servers. NeuTTS is a family of small speech models from Neuphonic, with the code to run them in Python, Swift, Android and C.\n\nhttps://github.com/user-attachments/assets/4b2a3c81-0ff2-48af-8876-05110f379c64",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/165819141?v=4",
+  "descriptionZh": "Neuphonic 的设备上 TTS 模型"
+}

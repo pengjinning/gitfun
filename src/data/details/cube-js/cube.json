@@ -1,6 +1,6 @@
 {
   "fullName": "cube-js/cube",
-  "fetchedAt": "2026-12-23T12:18:02.632Z",
+  "fetchedAt": "2026-12-25T12:16:39.627Z",
   "topics": [
     "agentic-analytics",
     "agents",
@@ -22,11 +22,11 @@
     "snowflake",
     "sql"
   ],
-  "openIssues": 1537,
+  "openIssues": 1584,
   "homepage": "https://cube.dev",
   "license": null,
   "createdAt": "2018-09-16T18:58:46Z",
-  "pushedAt": "2026-12-23T12:02:20Z",
+  "pushedAt": "2026-12-25T10:26:27Z",
   "readmeExcerpt": "Website • Docs • Examples • Blog • Slack • X\n\nCube Core is the open-source semantic layer. Define metrics, dimensions, joins, and access rules once in code, then expose them through SQL, REST, and GraphQL APIs to anything downstream — BI tools, custom applications, or AI agents. Cube Core is headless: it doesn't ship a UI, so you can build the analytics experience that fits your product.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/52467369?v=4",
   "descriptionZh": "📊 Cube Core 是面向 AI、BI 和嵌入式分析的开源语义层"

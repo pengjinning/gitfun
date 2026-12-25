@@ -1,6 +1,6 @@
 {
   "fullName": "jenkinsci/jenkins",
-  "fetchedAt": "2026-12-20T18:13:51.450Z",
+  "fetchedAt": "2026-12-25T12:16:09.166Z",
   "topics": [
     "cicd",
     "continuous-delivery",
@@ -13,11 +13,11 @@
     "jenkins",
     "pipelines-as-code"
   ],
-  "openIssues": 3659,
+  "openIssues": 3688,
   "homepage": "https://www.jenkins.io",
   "license": "MIT",
   "createdAt": "2010-11-22T21:21:23Z",
-  "pushedAt": "2026-12-20T11:22:45Z",
+  "pushedAt": "2026-12-25T05:00:53Z",
   "readmeExcerpt": "In a nutshell, Jenkins is the leading open-source automation server. Built with Java, it provides over 2,000 plugins to support automating virtually anything, so that humans can spend their time doing things machines cannot.\n\nWhat to Use Jenkins for and When to Use It",
   "avatarUrl": "https://avatars.githubusercontent.com/u/107424?v=4",
   "descriptionZh": "Jenkins 自动化服务器"

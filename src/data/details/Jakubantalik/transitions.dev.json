@@ -1,6 +1,6 @@
 {
   "fullName": "Jakubantalik/transitions.dev",
-  "fetchedAt": "2026-12-23T12:16:30.462Z",
+  "fetchedAt": "2026-12-25T12:16:33.081Z",
   "topics": [
     "design",
     "motion",
@@ -11,12 +11,12 @@
     "ux",
     "ux-design"
   ],
-  "openIssues": 20,
+  "openIssues": 21,
   "homepage": "https://transitions.dev/",
   "license": null,
   "createdAt": "2026-04-21T21:01:08Z",
-  "pushedAt": "2026-12-23T09:04:57Z",
-  "readmeExcerpt": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\nLive site: https://transitions.dev/",
+  "pushedAt": "2026-12-24T17:08:15Z",
+  "readmeExcerpt": "Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\nLive library · Reference for coding agents · Agent skill · Motion Agent · Report an issue",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14873517?v=4",
-  "descriptionZh": "UI 动作代理，一个包含 43 多个精心设计的过渡的库，是一项适合您的工作流程的技能。"
+  "descriptionZh": "UI Motion Agent 是一个包含 66 多种精心设计的转场效果的库，这些效果适合您的工作流程。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "bazelbuild/bazel",
-  "fetchedAt": "2026-12-20T06:17:50.925Z",
+  "fetchedAt": "2026-12-25T12:16:12.317Z",
   "topics": [
     "bazel",
     "build",
@@ -11,11 +11,11 @@
     "scalable",
     "test"
   ],
-  "openIssues": 2268,
+  "openIssues": 2510,
   "homepage": "https://bazel.build",
   "license": "Apache-2.0",
   "createdAt": "2014-06-12T16:00:38Z",
-  "pushedAt": "2026-12-19T05:15:52Z",
+  "pushedAt": "2026-12-24T19:47:40Z",
   "readmeExcerpt": "{Fast, Correct} - Choose two\n\nBuild and test software of any size, quickly and reliably.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11684617?v=4",
   "descriptionZh": "快速、可扩展、多语言且可扩展的构建系统"

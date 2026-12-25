@@ -1,0 +1,20 @@
+{
+  "fullName": "clauderic/dnd-kit",
+  "fetchedAt": "2026-12-25T12:15:53.064Z",
+  "topics": [
+    "drag",
+    "drag-and-drop",
+    "draggable",
+    "droppable",
+    "react",
+    "sortable"
+  ],
+  "openIssues": 181,
+  "homepage": "http://dndkit.com",
+  "license": "MIT",
+  "createdAt": "2020-11-26T00:46:52Z",
+  "pushedAt": "2026-12-21T21:25:20Z",
+  "readmeExcerpt": "Framework agnostic core: The architecture is built in layers — a framework-agnostic core (@dnd-kit/abstract), a DOM implementation (@dnd-kit/dom), and thin adapters for your framework of choice. Supports a wide range of use cases: lists, grids, multiple containers, nested contexts, variable sized items, virtualized lists, 2D games, and more. Built-in support for multiple input methods: Pointer, mouse, touch and keyboard sensors. Fully customizable & extensible: Customize every detail — animations, transitions, behaviours, styles. Build your own sensors, collision detection algorithms, customize key bindings and more. Accessibility: Keyboard support, sensible default ARIA attributes,…\n\nVisit…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1416436?v=4",
+  "descriptionZh": "用于构建拖放界面的现代工具包"
+}

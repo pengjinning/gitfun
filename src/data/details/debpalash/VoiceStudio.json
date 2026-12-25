@@ -1,6 +1,6 @@
 {
   "fullName": "debpalash/VoiceStudio",
-  "fetchedAt": "2026-12-24T00:28:51.539Z",
+  "fetchedAt": "2026-12-25T12:16:36.962Z",
   "topics": [
     "ai",
     "audiobook",
@@ -22,12 +22,12 @@
     "voicestudio",
     "workflow"
   ],
-  "openIssues": 8,
+  "openIssues": 5,
   "homepage": "https://voicestudio.sh",
   "license": "AGPL-3.0",
   "createdAt": "2026-04-09T21:40:26Z",
-  "pushedAt": "2026-12-24T00:07:24Z",
+  "pushedAt": "2026-12-25T12:15:16Z",
   "readmeExcerpt": "in Music → Make Music. See the setup and model terms.\n\nDictate & transcribe — A floating dictation widget and local transcription Narrate & batch — Stories, audiobooks and queued jobs Connect & automate — Local API, MCP, reusable recipes and watch folders. In Settings → Sharing & Remote Access, choose MCP access separately for the PIN-protected LAN share (on by default) and private Tailscale Serve (off by default).",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
-  "descriptionZh": "VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创建。"
+  "descriptionZh": "VoiceStudio 是一款开源的完全本地化 ElevenLabs 替代产品，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创作。"
 }

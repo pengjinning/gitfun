@@ -1,0 +1,25 @@
+{
+  "fullName": "ccch1mneyyy/dsh-Go",
+  "fetchedAt": "2026-12-25T12:15:47.190Z",
+  "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-tui",
+    "flutter",
+    "llm"
+  ],
+  "openIssues": 2092,
+  "homepage": "go.chimneys.ai",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-10-25T08:09:52Z",
+  "pushedAt": "2026-12-24T19:10:15Z",
+  "readmeExcerpt": "DSH and your other agents, in one app\n\nCompanion Room, Porch, and Whale Island",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
+  "descriptionZh": null
+}

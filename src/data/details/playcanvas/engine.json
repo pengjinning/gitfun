@@ -1,0 +1,31 @@
+{
+  "fullName": "playcanvas/engine",
+  "fetchedAt": "2026-12-25T12:16:36.473Z",
+  "topics": [
+    "3d-gaussian-splatting",
+    "3dgs",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "gaussian-splatting",
+    "gltf",
+    "hacktoberfest",
+    "javascript",
+    "nodejs",
+    "playcanvas",
+    "typescript",
+    "virtual-reality",
+    "webgl",
+    "webgl2",
+    "webgpu",
+    "webxr"
+  ],
+  "openIssues": 548,
+  "homepage": "https://playcanvas.com",
+  "license": "MIT",
+  "createdAt": "2014-05-12T11:24:30Z",
+  "pushedAt": "2026-12-25T02:13:27Z",
+  "readmeExcerpt": "User Manual · API Reference · Examples · Blog · Forum\n\nPlayCanvas is an open-source web graphics engine built on WebGPU and WebGL2. Use it to create interactive 2D and 3D apps, games and visualizations that run in any browser on any device.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1030579?v=4",
+  "descriptionZh": "基于 WebGPU 和 WebGL2 的开源 Web 图形引擎"
+}

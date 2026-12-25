@@ -1,0 +1,13 @@
+{
+  "fullName": "storytold/craft-libs",
+  "fetchedAt": "2026-12-25T12:15:59.099Z",
+  "topics": [],
+  "openIssues": 3294,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-09T15:59:16Z",
+  "pushedAt": "2026-12-25T12:13:20Z",
+  "readmeExcerpt": "This repo contains libraries used by the various Craft Apps. It's a Rust monorepo workspace, and the libraries can be included by any Craft Apps that need them.\n\nIn the future this may grow to include non-Rust library code.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "Craft 应用程序的 Rust 库"
+}

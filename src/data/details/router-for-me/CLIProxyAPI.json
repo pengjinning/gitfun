@@ -1,6 +1,6 @@
 {
   "fullName": "router-for-me/CLIProxyAPI",
-  "fetchedAt": "2026-12-23T12:16:59.066Z",
+  "fetchedAt": "2026-12-25T12:16:05.413Z",
   "topics": [
     "antigravity",
     "claude",
@@ -11,11 +11,11 @@
     "muse",
     "openai"
   ],
-  "openIssues": 256,
+  "openIssues": 277,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2025-07-01T19:43:27Z",
-  "pushedAt": "2026-12-23T09:24:37Z",
+  "pushedAt": "2026-12-25T11:34:12Z",
   "readmeExcerpt": "CLIProxyAPI plans to retire the built-in Management API endpoints under /v0/management on January 1, 2027 at 00:00 UTC. Please migrate calls to these endpoints to /v8/management before then. Plugin-defined management endpoints and plugin resource paths are unaffected.\n\nIf you want to use CLIProxyAPI on your desktop, we recommend our EasyCLIProxyAPI desktop client. It provides a graphical configuration UI, automatic updates, system tray integration, and one-click start/stop for the CLIProxyAPI service.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/233033915?v=4",
   "descriptionZh": "将 Antigravity、ChatGPT Codex、Claude Code、Grok Build、M​​use Code、Devin 包装为 OpenAI/Gemini/Claude/Codex 兼容的 API 服务，让您通过 API 享受免费的 Gemini Series、GPT Series、Grok Series、Claude 模型"

@@ -1,0 +1,29 @@
+{
+  "fullName": "kota-zo/Orpheon",
+  "fetchedAt": "2026-12-25T12:16:31.221Z",
+  "topics": [
+    "ad-free",
+    "adblock",
+    "android",
+    "apple-music",
+    "jetpack-compose",
+    "kotlin",
+    "lyrics",
+    "music-player",
+    "music-video",
+    "myspoti",
+    "spotify",
+    "spotify-adblocker",
+    "spotify-client",
+    "spotify-connect",
+    "spotui"
+  ],
+  "openIssues": 234,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-14T13:01:34Z",
+  "pushedAt": "2026-11-17T09:17:34Z",
+  "readmeExcerpt": "Formerly Myspoti. The community chose the new name; version 1.0.0 is the first under it. The icon is a placeholder until the real one is made.\n\nComing from Myspoti? Update it to 2.4.1: it offers to install Orpheon, a new app next to it. Betas are on the releases page.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/193484410?v=4",
+  "descriptionZh": null
+}

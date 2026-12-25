@@ -1,0 +1,17 @@
+{
+  "fullName": "tasks/tasks",
+  "fetchedAt": "2026-12-25T12:16:32.655Z",
+  "topics": [
+    "android",
+    "compose-multiplatform",
+    "productivity"
+  ],
+  "openIssues": 1296,
+  "homepage": "http://tasks.org",
+  "license": "GPL-3.0",
+  "createdAt": "2013-07-18T19:44:38Z",
+  "pushedAt": "2026-12-24T23:20:28Z",
+  "readmeExcerpt": "Astrid was a popular cross-platform productivity service that was acquired and discontinued in 2013. The source code from Astrid's open source Android app serves as the basis of Tasks.\n\n[<img src=\"https://play.google.com/intl/enus/badges/images/generic/enbadgewebgeneric.png\" alt=\"Get it on Google Play\" [<img src=\"https://fdroid.gitlab.io/artwork/badge/get-it-on.png\" alt=\"Get it on F-Droid\"",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9398829?v=4",
+  "descriptionZh": "让 Astrid Tasks 起死回生"
+}

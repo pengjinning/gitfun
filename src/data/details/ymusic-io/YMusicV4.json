@@ -1,0 +1,18 @@
+{
+  "fullName": "ymusic-io/YMusicV4",
+  "fetchedAt": "2026-12-25T12:16:30.758Z",
+  "topics": [
+    "android",
+    "music",
+    "music-player",
+    "youtube"
+  ],
+  "openIssues": 174,
+  "homepage": "https://ymusic.io",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-13T02:31:05Z",
+  "pushedAt": "2026-12-23T14:30:03Z",
+  "readmeExcerpt": "Only install YMusic from ymusic.io or GitHub Releases. Anyone can build a modified copy, and a fake app can steal your Google account when you sign in. The authors are not responsible for any misuse of the application.\n\nJust another YouTube client, try it out yourself. Missing something? Open a new issue.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/317754690?v=4",
+  "descriptionZh": "多平台音乐播放器。"
+}

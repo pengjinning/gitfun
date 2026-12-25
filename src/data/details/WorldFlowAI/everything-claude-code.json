@@ -1,0 +1,13 @@
+{
+  "fullName": "WorldFlowAI/everything-claude-code",
+  "fetchedAt": "2026-12-25T12:15:54.000Z",
+  "topics": [],
+  "openIssues": 24,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-01-23T12:41:36Z",
+  "pushedAt": "2026-01-23T12:42:00Z",
+  "readmeExcerpt": "The complete collection of Claude Code configs from an Anthropic hackathon winner.\n\nProduction-ready agents, skills, hooks, commands, rules, and MCP configurations evolved over 10+ months of intensive daily use building real products.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/253326648?v=4",
+  "descriptionZh": "Claude Code 工具包 - 用于高效 AI 辅助开发的代理、命令、技能、规则和挂钩"
+}

@@ -1,0 +1,15 @@
+{
+  "fullName": "android/skills",
+  "fetchedAt": "2026-12-25T12:16:30.258Z",
+  "topics": [
+    "skills"
+  ],
+  "openIssues": 29,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-16T12:41:46Z",
+  "pushedAt": "2026-12-24T14:35:37Z",
+  "readmeExcerpt": "Android skills are a dedicated repository of AI-optimized, modular instructions and resources, to help agents better understand and execute specific patterns that follow the best practices and guidance on Android development from developer.android.com.\n\nAndroid skills follow the open-standard agent skills - markdown files (SKILL.md) that provide a technical specification of a task, and ground LLMs with information on specialized domains and workflows.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/32689599?v=4",
+  "descriptionZh": null
+}

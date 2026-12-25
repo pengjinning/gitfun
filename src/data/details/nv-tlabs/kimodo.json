@@ -1,0 +1,13 @@
+{
+  "fullName": "nv-tlabs/kimodo",
+  "fetchedAt": "2026-12-25T12:15:55.400Z",
+  "topics": [],
+  "openIssues": 23,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-16T20:19:30Z",
+  "pushedAt": "2026-10-15T20:42:34Z",
+  "readmeExcerpt": "Kimodo is a kinematic motion diffusion model trained on a large-scale (700 hours) commercially-friendly optical motion capture dataset. The model generates high-quality 3D human and robot motions, and is controlled through text prompts and an extensive set of constraints such as full-body pose keyframes, end-effector positions/rotations, 2D paths, and 2D waypoints. Full details of the model architecture and training are available in the technical report.\n\nThis repository provides: Inference: code and CLI to generate motions on both human and robot skeletons Interactive Demo: easily author motions with a timeline interface of text prompts and kinematic controls Benchmark: test cases and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/49653101?v=4",
+  "descriptionZh": "Kimodo 的正式实施，这是一种用于生成高质量人体运动的运动扩散模型。"
+}

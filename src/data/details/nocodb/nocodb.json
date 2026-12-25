@@ -1,6 +1,6 @@
 {
   "fullName": "nocodb/nocodb",
-  "fetchedAt": "2026-12-24T00:27:53.824Z",
+  "fetchedAt": "2026-12-25T12:16:35.489Z",
   "topics": [
     "airtable",
     "airtable-alternative",
@@ -17,12 +17,12 @@
     "sqlite",
     "swagger"
   ],
-  "openIssues": 264,
+  "openIssues": 269,
   "homepage": "https://nocodb.com",
   "license": null,
   "createdAt": "2017-10-29T18:51:48Z",
   "pushedAt": "2026-12-23T20:06:14Z",
   "readmeExcerpt": "Most internal tools start as a spreadsheet somebody outgrew. NocoDB is where teams build the replacement, one layer at a time:\n\nA database. Start with a table, link it to others, and look at the same records as a grid, kanban board, calendar, gallery or form. Change the view, not the data. Internal apps. Put pages and dashboards on top of the tables for the people who use them, with charts that read live from the records. Automations. Decide what happens to each record: webhooks, workflows and scripts take care of the busywork. AI. Describe what you need in plain words and NocoAI builds the tables, workflows and dashboards, asking before anything destructive. Your own agents reach the same…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/50206778?v=4",
-  "descriptionZh": "🔥 🔥 🔥 免费且可自行托管的 Airtable 替代方案"
+  "descriptionZh": "🔥 🔥 🔥 免费且可自托管的 Airtable 替代方案"
 }

@@ -1,0 +1,25 @@
+{
+  "fullName": "EchoMusicApp/Echo-Music",
+  "fetchedAt": "2026-12-25T12:16:31.698Z",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "music-player",
+    "open-source",
+    "youtube-music",
+    "youtube-music-client",
+    "youtubemusic",
+    "youtubemusicalternative",
+    "ytmusic"
+  ],
+  "openIssues": 101,
+  "homepage": "https://echomusic.fun",
+  "license": "GPL-3.0",
+  "createdAt": "2026-08-15T08:00:26Z",
+  "pushedAt": "2026-12-25T07:03:18Z",
+  "readmeExcerpt": "Echo Music delivers a seamless, premium listening experience by leveraging YouTube Music's vast library — without the ads. It adds powerful extras including offline downloads, real-time synchronized lyrics, and environment-aware music recognition.\n\nIn-app OTA updates have been permanently removed. Please update manually via the website. Echo Music is completely free and ad-free; the few ads shown during a manual download help support the ongoing development of this project. Please do not open issues requesting to bring this back. Thank you for your support!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/258176326?v=4",
+  "descriptionZh": "一款适用于 Android 的免费开源 YouTube Music 客户端。"
+}

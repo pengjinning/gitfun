@@ -1,0 +1,25 @@
+{
+  "fullName": "apache/gravitino",
+  "fetchedAt": "2026-12-25T12:16:07.791Z",
+  "topics": [
+    "ai-catalog",
+    "data-catalog",
+    "datalake",
+    "federated-query",
+    "lakehouse",
+    "metadata",
+    "metalake",
+    "model-catalog",
+    "opendatacatalog",
+    "skycomputing",
+    "stratosphere"
+  ],
+  "openIssues": 1037,
+  "homepage": "https://gravitino.apache.org",
+  "license": "Apache-2.0",
+  "createdAt": "2023-04-23T02:09:00Z",
+  "pushedAt": "2026-12-25T11:51:16Z",
+  "readmeExcerpt": "Apache Gravitino is a high-performance, geo-distributed, and federated metadata lake. It manages metadata directly in different sources, types, and regions, providing users with unified metadata access for data and AI assets.\n\nUnified Metadata Management: Manage diverse metadata sources through a single model and API (e.g., Hive, MySQL, MariaDB, HDFS, S3). End-to-End Data Governance: Features like access control, auditing, and discovery across all metadata assets. Direct Metadata Integration: Changes in underlying systems are immediately reflected via Gravitino’s connectors. Geo-Distribution Support: Share metadata across regions and clouds to support global architectures. Multi-Engine…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "世界上最强大的开放数据目录，用于构建高性能、地理分布式和联合元数据湖。"
+}

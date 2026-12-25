@@ -1,0 +1,19 @@
+{
+  "fullName": "google/or-tools",
+  "fetchedAt": "2026-12-25T12:16:15.426Z",
+  "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+  ],
+  "openIssues": 136,
+  "homepage": "https://developers.google.com/optimization/",
+  "license": "Apache-2.0",
+  "createdAt": "2015-02-21T01:25:35Z",
+  "pushedAt": "2026-12-24T13:55:36Z",
+  "readmeExcerpt": "Google's software suite for combinatorial optimization.\n\nGoogle Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "谷歌的运筹学工具："
+}
