@@ -171,6 +171,22 @@ export function datesFor(period: Period): string[] {
   return [...seen].sort((a, b) => (a < b ? 1 : -1));
 }
 
+/**
+ * Date links for the sidebar of a given period, newest first.
+ * The newest date is marked `isLatest` and points at the live page (it *is*
+ * the live page); older ones point at that day's archive page.
+ */
+export function dateLinksFor(
+  period: Period,
+  hrefs: { latest: string; archive: (date: string) => string },
+): Array<{ key: string; href: string; isLatest?: boolean }> {
+  return datesFor(period).map((date, i) =>
+    i === 0
+      ? { key: date, href: hrefs.latest, isLatest: true }
+      : { key: date, href: hrefs.archive(date) },
+  );
+}
+
 /** Slug for a language as used in URLs. */
 export function langSlug(language: string | null): string | null {
   return languageSlug(language);

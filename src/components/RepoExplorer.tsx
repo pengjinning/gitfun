@@ -28,6 +28,10 @@ interface Props {
   languageLinks?: Array<{ key: string; label: string; href: string }>;
   /** Which entry of `languageLinks` is the current page. */
   currentLanguageKey?: string;
+  /** Snapshot dates for the current period (sidebar "日期" group). */
+  dates?: Array<{ key: string; href: string; isLatest?: boolean }>;
+  /** Date currently shown; null on live pages. */
+  currentDate?: string | null;
 }
 
 /**
@@ -40,7 +44,7 @@ interface Props {
  * Everything is client-side: the page is static, and similarity is computed
  * on the fly with the same `findSimilar` used at build time.
  */
-export default function RepoExplorer({ repos, periodLabel, period, periods, languageLinks, currentLanguageKey }: Props) {
+export default function RepoExplorer({ repos, periodLabel, period, periods, languageLinks, currentLanguageKey, dates, currentDate }: Props) {
   const [locale] = useLocale();
   const [query, setQuery] = useState("");
   const [language, setLanguage] = useState<string | null>(null);
@@ -306,6 +310,8 @@ export default function RepoExplorer({ repos, periodLabel, period, periods, lang
             languages={languages}
             languageLinks={languageLinks}
             currentLanguageKey={currentLanguageKey}
+            dates={dates}
+            currentDate={currentDate}
             topics={topics.slice(0, 40)}
             hasFilters={hasFilters}
             onClear={clearAll}

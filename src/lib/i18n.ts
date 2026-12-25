@@ -21,6 +21,9 @@ const dict = {
   "nav.history": { zh: "浏览记录", en: "History" },
 
   "sidebar.period": { zh: "时间窗", en: "Period" },
+  "sidebar.dates": { zh: "日期", en: "Dates" },
+  "sidebar.latest": { zh: "最新", en: "Latest" },
+  "sidebar.today": { zh: "今天", en: "Today" },
   "sidebar.language": { zh: "语言", en: "Language" },
   "sidebar.languageHint": { zh: "当前榜单内", en: "in this list" },
   "sidebar.languageArchiveHint": { zh: "同日快照 · 点击切换", en: "same day · click to switch" },

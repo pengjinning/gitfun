@@ -4,7 +4,7 @@
  */
 import RepoExplorer from "../../../components/RepoExplorer.tsx";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { allSnapshots, PERIOD_LABEL, toRepoItems, withBase } from "../../../lib/load";
+import { allSnapshots, dateLinksFor, PERIOD_LABEL, toRepoItems, withBase } from "../../../lib/load";
 import type { Period } from "../../../lib/types";
 
 export function getStaticPaths() {
@@ -41,6 +41,12 @@ const siblings = allSnapshots()
   }))
   .sort((a, b) => (a.key === "all" ? -1 : b.key === "all" ? 1 : a.label.localeCompare(b.label)));
 const currentKey = langSlugPart ?? "all";
+
+// Same period's archived days, for the sidebar; this page's date is highlighted.
+const dateLinks = dateLinksFor(periodTyped, {
+  latest: withBase(langSlugPart ? `${periodTyped}/lang/${langSlugPart}/` : periodTyped === "daily" ? "" : `${periodTyped}/`),
+  archive: (d) => withBase(`archive/${d}/${slug}/`),
+});
 ---
 
 <BaseLayout
@@ -58,7 +64,20 @@ const currentKey = langSlugPart ?? "all";
 
   {
     repos.length > 0 ? (
-      <RepoExplorer client:visible repos={repos} period={periodTyped} languageLinks={siblings} currentLanguageKey={currentKey} />
+      <RepoExplorer
+        client:visible
+        repos={repos}
+        period={periodTyped}
+        periods={[
+          { key: "daily", href: withBase("") },
+          { key: "weekly", href: withBase("weekly/") },
+          { key: "monthly", href: withBase("monthly/") },
+        ]}
+        dates={dateLinks}
+        currentDate={date}
+        languageLinks={siblings}
+        currentLanguageKey={currentKey}
+      />
     ) : (
       <p class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700" data-i18n="archive.snapshotMissing">
         该快照不存在。

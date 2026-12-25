@@ -1,7 +1,7 @@
 ---
 import RepoExplorer from "./RepoExplorer.tsx";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { latestSnapshot, languagesFor, langSlug, PERIOD_LABEL, toRepoItems, withBase } from "../lib/load";
+import { dateLinksFor, latestSnapshot, languagesFor, langSlug, PERIOD_LABEL, toRepoItems, withBase } from "../lib/load";
 import type { Period } from "../lib/types";
 
 interface Props {
@@ -35,6 +35,13 @@ const periodLinks = [
   { key: "weekly", href: withBase("weekly/") },
   { key: "monthly", href: withBase("monthly/") },
 ];
+
+// Every archived day for this period; "最新" is this page itself.
+const dateLinks = dateLinksFor(period, {
+  latest: displayName ? withBase(`${period}/lang/${langSlug(displayName)}/`) : period === "daily" ? base : withBase(`${period}/`),
+  archive: (date) =>
+    withBase(`archive/${date}/${displayName ? `${period}-${langSlug(displayName)}` : period}/`),
+});
 ---
 
 <BaseLayout title={`gitfun · ${pageTitle}`} updatedAt={updatedAt} source={snapshot?.source ?? null}>
@@ -46,7 +53,7 @@ const periodLinks = [
 
   {
     repos.length > 0 ? (
-      <RepoExplorer client:visible repos={repos} period={period} periods={periodLinks} />
+      <RepoExplorer client:visible repos={repos} period={period} periods={periodLinks} dates={dateLinks} />
     ) : (
       <p
         class="rounded-lg border border-dashed border-zinc-300 p-8 text-center text-sm text-zinc-500 dark:border-zinc-700"

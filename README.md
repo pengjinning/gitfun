@@ -11,7 +11,7 @@
 - **搜索 GitHub**：搜索框左侧切换「本榜 / GitHub」，GitHub 模式下回车搜全站仓库（按 stars 排序，新窗口打开）
 - **最近搜索**：右栏空闲时显示最近的 GitHub 搜索 / topic，点击重放、可单条删除或清空（存 localStorage）
 - **按 topic 探索**：详情页点任意 topic，右栏实时切换为 GitHub 上带该 topic 的仓库（Search API `topic:xxx`，按 stars 排序）
-- **历史归档**：每次同步都保留，按日期浏览
+- **历史归档**：每次同步都保留。首页左栏「日期」组直接点任意一天跳到该日榜单（不用先进归档页），归档页同样能切日期和语言
 - **RSS 订阅**：[`/rss.xml`](https://pengjinning.github.io/gitfun/rss.xml)
 - 站内搜索 + 按 stars / 涨幅排序，全在客户端完成，页面依然是纯静态
 - **登录 + 收藏 + 浏览记录**：手机号短信登录（复用良师宝 / bytedesk 账号体系），收藏跨设备同步，浏览记录本地保存
