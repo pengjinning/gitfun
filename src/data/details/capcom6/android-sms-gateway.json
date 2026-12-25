@@ -1,6 +1,6 @@
 {
   "fullName": "capcom6/android-sms-gateway",
-  "fetchedAt": "2026-12-24T00:28:42.598Z",
+  "fetchedAt": "2026-12-25T06:19:54.187Z",
   "topics": [
     "android",
     "api",
@@ -15,11 +15,11 @@
     "textbee",
     "ttl"
   ],
-  "openIssues": 31,
+  "openIssues": 33,
   "homepage": "https://docs.sms-gate.app",
   "license": "Apache-2.0",
   "createdAt": "2022-06-15T15:41:39Z",
-  "pushedAt": "2026-12-23T04:45:23Z",
+  "pushedAt": "2026-12-25T04:22:54Z",
   "readmeExcerpt": "[![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![Apache 2.0 License][license-shield]][license-url]\n\nSMS Gateway turns your Android smartphone into an SMS gateway. It's a lightweight application that allows you to send SMS messages programmatically via an API or CLI tool and receive webhooks on incoming SMS. This makes it ideal for integrating SMS functionality into your own applications or services.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/26476232?v=4",
   "descriptionZh": "SMS Gateway for Android™ 应用程序可以通过 API 发送和接收 SMS 消息，该 API 可以直接在设备上访问，或者在无法直接访问设备时通过云服务器访问。"

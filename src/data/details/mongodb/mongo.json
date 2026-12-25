@@ -1,17 +1,17 @@
 {
   "fullName": "mongodb/mongo",
-  "fetchedAt": "2026-12-24T00:27:49.955Z",
+  "fetchedAt": "2026-12-25T06:20:17.086Z",
   "topics": [
     "c-plus-plus",
     "database",
     "mongodb",
     "nosql"
   ],
-  "openIssues": 57,
+  "openIssues": 59,
   "homepage": "https://www.mongodb.com/",
   "license": null,
   "createdAt": "2009-01-15T16:15:18Z",
-  "pushedAt": "2026-12-23T23:58:24Z",
+  "pushedAt": "2026-12-24T18:21:33Z",
   "readmeExcerpt": "mongod - The database server. mongos - Sharding router.\n\nhttps://www.mongodb.com/try/download/community Using homebrew brew tap mongodb/brew Using docker image docker pull mongodb/mongodb-community-server",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45120?v=4",
   "descriptionZh": "MongoDB 数据库"

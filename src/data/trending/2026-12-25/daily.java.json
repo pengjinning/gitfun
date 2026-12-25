@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14304,
-      "forks": 1966,
+      "totalStars": 14311,
+      "forks": 1968,
       "starsToday": 45,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 103925,
-      "forks": 11976,
+      "totalStars": 103943,
+      "forks": 11977,
       "starsToday": 83,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6456,
+      "totalStars": 6457,
       "forks": 5226,
       "starsToday": 3,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16347,
-      "forks": 4075,
+      "totalStars": 16351,
+      "forks": 4076,
       "starsToday": 7,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Apache Druid: a high performance real-time analytics database.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14109,
-      "forks": 3854,
+      "totalStars": 14108,
+      "forks": 3855,
       "starsToday": 0,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Apache IoTDB",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6454,
+      "totalStars": 6455,
       "forks": 1196,
       "starsToday": 2,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38730,
+      "totalStars": 38731,
       "forks": 9429,
       "starsToday": 178,
       "rank": 7
@@ -104,7 +104,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 34534,
-      "forks": 15800,
+      "forks": 15802,
       "starsToday": 121,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Agentic AI Framework for Java Developers",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11284,
+      "totalStars": 11285,
       "forks": 2523,
       "starsToday": 4,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Open source real-time translation app for Android that runs locally",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10850,
+      "totalStars": 10854,
       "forks": 988,
       "starsToday": 7,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7584,
+      "totalStars": 7585,
       "forks": 1394,
       "starsToday": 7,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 699,
+      "totalStars": 703,
       "forks": 40,
       "starsToday": 4,
       "rank": 12
@@ -181,7 +181,7 @@
       "description": "The ZAP by Checkmarx Core project",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16564,
+      "totalStars": 16565,
       "forks": 2789,
       "starsToday": 16,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9695,
-      "forks": 4490,
+      "totalStars": 9696,
+      "forks": 4492,
       "starsToday": 1,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "IntelliJ IDEA plugin Fast Request",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 667,
-      "forks": 289,
+      "totalStars": 675,
+      "forks": 297,
       "starsToday": 26,
       "rank": 16
     }

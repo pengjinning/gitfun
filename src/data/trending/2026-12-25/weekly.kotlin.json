@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10700,
-      "forks": 376,
+      "totalStars": 10752,
+      "forks": 377,
       "starsToday": 2204,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1355,
-      "forks": 150,
+      "totalStars": 1362,
+      "forks": 151,
       "starsToday": 468,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 532,
-      "forks": 81,
+      "totalStars": 539,
+      "forks": 83,
       "starsToday": 163,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4909,
-      "forks": 461,
+      "totalStars": 4930,
+      "forks": 469,
       "starsToday": 959,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 53701,
-      "forks": 6537,
+      "forks": 6535,
       "starsToday": 56,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3967,
+      "totalStars": 3973,
       "forks": 414,
       "starsToday": 142,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14624,
-      "forks": 1359,
+      "totalStars": 14625,
+      "forks": 1357,
       "starsToday": 31,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 349,
+      "totalStars": 351,
       "forks": 32,
       "starsToday": 117,
       "rank": 8
@@ -129,8 +129,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37725,
-      "forks": 4154,
+      "totalStars": 37750,
+      "forks": 4157,
       "starsToday": 791,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2500,
-      "forks": 808,
+      "totalStars": 2503,
+      "forks": 811,
       "starsToday": 48,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 26503,
-      "forks": 2043,
+      "totalStars": 26507,
+      "forks": 2042,
       "starsToday": 244,
       "rank": 12
     },
@@ -181,7 +181,7 @@
       "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1087,
+      "totalStars": 1090,
       "forks": 86,
       "starsToday": 99,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6261,
-      "forks": 1129,
+      "totalStars": 6264,
+      "forks": 1130,
       "starsToday": 127,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 607,
+      "totalStars": 609,
       "forks": 37,
       "starsToday": 51,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 31964,
-      "forks": 1679,
+      "totalStars": 31965,
+      "forks": 1680,
       "starsToday": 277,
       "rank": 17
     },

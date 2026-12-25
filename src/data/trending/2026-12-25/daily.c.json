@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3429,
-      "forks": 319,
+      "totalStars": 3463,
+      "forks": 321,
       "starsToday": 308,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10082,
-      "forks": 442,
+      "totalStars": 10085,
+      "forks": 443,
       "starsToday": 21,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "unlocks the 60 fps cap",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3758,
+      "totalStars": 3759,
       "forks": 271,
       "starsToday": 42,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24111,
+      "totalStars": 24113,
       "forks": 1446,
       "starsToday": 8,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 22376,
+      "totalStars": 22378,
       "forks": 9140,
       "starsToday": 3,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Offline FairPlay App Store IPA decryption with independent key derivation",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2609,
+      "totalStars": 2610,
       "forks": 422,
       "starsToday": 6,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28562,
-      "forks": 2790,
+      "totalStars": 28564,
+      "forks": 2789,
       "starsToday": 11,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2041,
-      "forks": 301,
+      "totalStars": 2047,
+      "forks": 302,
       "starsToday": 50,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13657,
+      "totalStars": 13659,
       "forks": 1246,
       "starsToday": 2,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13816,
+      "totalStars": 13824,
       "forks": 1565,
       "starsToday": 25,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13595,
-      "forks": 2116,
+      "totalStars": 13605,
+      "forks": 2117,
       "starsToday": 121,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142908,
+      "totalStars": 142920,
       "forks": 8794,
       "starsToday": 94,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50354,
+      "totalStars": 50363,
       "forks": 4185,
       "starsToday": 53,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 18488,
+      "totalStars": 18489,
       "forks": 1263,
       "starsToday": 37,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "FreeRTOS kernel files only, submoduled into https://github.com/FreeRTOS/FreeRTOS and various other repos.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4745,
+      "totalStars": 4747,
       "forks": 1679,
       "starsToday": 1,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11960,
+      "totalStars": 11962,
       "forks": 4246,
       "starsToday": 20,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 21234,
-      "forks": 1224,
+      "totalStars": 21236,
+      "forks": 1225,
       "starsToday": 4,
       "rank": 17
     }

@@ -1,6 +1,6 @@
 {
   "fullName": "apache/camel",
-  "fetchedAt": "2026-12-24T00:28:24.227Z",
+  "fetchedAt": "2026-12-25T06:19:48.628Z",
   "topics": [
     "camel",
     "cloud-native",
@@ -19,11 +19,11 @@
     "spring-boot",
     "yaml"
   ],
-  "openIssues": 62,
+  "openIssues": 136,
   "homepage": "https://camel.apache.org",
   "license": "Apache-2.0",
   "createdAt": "2009-05-21T00:25:36Z",
-  "pushedAt": "2026-12-23T23:35:02Z",
+  "pushedAt": "2026-12-24T17:32:12Z",
   "readmeExcerpt": "Apache Camel is an open source integration framework with 350+ connectors for databases, APIs, message brokers, and cloud services. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone with the Camel CLI. In production since 2007 — used by thousands of companies worldwide. Apache License 2.0.\n\nGet started in seconds",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "Apache Camel 是一个开源集成框架，拥有 350 多个连接器。使用 Java、YAML 或 XML 编写路由。在 Spring Boot、Quarkus 或独立运行。阿帕奇许可证 2.0。"

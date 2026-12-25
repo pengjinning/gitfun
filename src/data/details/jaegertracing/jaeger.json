@@ -1,6 +1,6 @@
 {
   "fullName": "jaegertracing/jaeger",
-  "fetchedAt": "2026-12-24T00:28:14.941Z",
+  "fetchedAt": "2026-12-25T06:20:09.814Z",
   "topics": [
     "cncf",
     "distributed-tracing",
@@ -10,11 +10,11 @@
     "opentelemetry",
     "tracing"
   ],
-  "openIssues": 633,
+  "openIssues": 640,
   "homepage": "https://www.jaegertracing.io/",
   "license": "Apache-2.0",
   "createdAt": "2016-04-15T18:49:02Z",
-  "pushedAt": "2026-12-24T00:25:06Z",
+  "pushedAt": "2026-12-25T00:04:19Z",
   "readmeExcerpt": "[![Slack chat][slack-img]](#get-in-touch) [![Unit Tests][ci-img]][ci] [![Coverage Status][cov-img]][cov] [![Project+Community stats][community-badge]][community-stats] [![FOSSA Status][fossa-img]][fossa] [![OpenSSF Scorecard][openssf-img]][openssf] [![OpenSSF Best Practices][openssf-bp-img]][openssf-bp] [![CLOMonitor][clomonitor-img]][clomonitor] [![Artifact Hub][artifacthub-img]][artifacthub]\n\n💥💥💥 Jaeger v2 is out! Read the blog post and try it out.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28545596?v=4",
   "descriptionZh": "CNCF Jaeger，分布式追踪平台"

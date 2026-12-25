@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 60840,
-      "forks": 4706,
+      "totalStars": 60948,
+      "forks": 4712,
       "starsToday": 444,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10385,
-      "forks": 1529,
+      "totalStars": 10401,
+      "forks": 1530,
       "starsToday": 80,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61663,
-      "forks": 8103,
+      "totalStars": 61717,
+      "forks": 8112,
       "starsToday": 151,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 54163,
-      "forks": 13266,
+      "totalStars": 54181,
+      "forks": 13267,
       "starsToday": 76,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 9313,
-      "forks": 1074,
+      "totalStars": 9318,
+      "forks": 1075,
       "starsToday": 57,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4154,
+      "totalStars": 4158,
       "forks": 446,
       "starsToday": 42,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Go implementation of the Ethereum protocol",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51516,
-      "forks": 22091,
+      "totalStars": 51518,
+      "forks": 22090,
       "starsToday": 8,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "gRPC to JSON proxy generator following the gRPC HTTP spec",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 20029,
+      "totalStars": 20031,
       "forks": 2440,
       "starsToday": 4,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 14632,
+      "totalStars": 14637,
       "forks": 1374,
       "starsToday": 13,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29838,
+      "totalStars": 29845,
       "forks": 2011,
       "starsToday": 24,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "AI-native device management for every OS",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7433,
+      "totalStars": 7435,
       "forks": 1264,
       "starsToday": 9,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36309,
-      "forks": 1833,
+      "totalStars": 36317,
+      "forks": 1834,
       "starsToday": 25,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191296,
-      "forks": 19867,
+      "totalStars": 191325,
+      "forks": 19874,
       "starsToday": 140,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 43678,
+      "totalStars": 43681,
       "forks": 6310,
       "starsToday": 23,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32106,
-      "forks": 2509,
+      "totalStars": 32111,
+      "forks": 2510,
       "starsToday": 42,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11775,
+      "totalStars": 11779,
       "forks": 1001,
       "starsToday": 9,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4323,
-      "forks": 2482,
+      "totalStars": 4336,
+      "forks": 2490,
       "starsToday": 34,
       "rank": 17
     }

@@ -1,17 +1,17 @@
 {
   "fullName": "golang/go",
-  "fetchedAt": "2026-12-24T00:27:46.881Z",
+  "fetchedAt": "2026-12-25T06:20:07.643Z",
   "topics": [
     "go",
     "golang",
     "language",
     "programming-language"
   ],
-  "openIssues": 10274,
+  "openIssues": 10310,
   "homepage": "https://go.dev",
   "license": "BSD-3-Clause",
   "createdAt": "2014-08-19T04:33:40Z",
-  "pushedAt": "2026-12-23T21:30:53Z",
+  "pushedAt": "2026-12-25T03:22:53Z",
   "readmeExcerpt": "Go is an open source programming language that makes it easy to build simple, reliable, and efficient software.\n\nGopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4-by].",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4314092?v=4",
   "descriptionZh": "Go 编程语言"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -9,11 +9,11 @@
       "owner": "wondelai",
       "name": "skills",
       "url": "https://github.com/wondelai/skills",
-      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 3852,
-      "forks": 381,
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3885,
+      "forks": 382,
       "starsToday": 1041,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343325,
-      "forks": 30395,
+      "totalStars": 343413,
+      "forks": 30409,
       "starsToday": 20161,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4826,
+      "totalStars": 4830,
       "forks": 787,
       "starsToday": 795,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177871,
-      "forks": 29090,
+      "totalStars": 177916,
+      "forks": 29100,
       "starsToday": 8265,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 391,
-      "forks": 90,
+      "totalStars": 393,
+      "forks": 91,
       "starsToday": 170,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3775,
+      "totalStars": 3778,
       "forks": 401,
       "starsToday": 346,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 356926,
-      "forks": 30219,
+      "totalStars": 357072,
+      "forks": 30233,
       "starsToday": 25931,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3362,
+      "totalStars": 3365,
       "forks": 285,
       "starsToday": 241,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28781,
-      "forks": 2373,
+      "totalStars": 28787,
+      "forks": 2374,
       "starsToday": 647,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22170,
+      "totalStars": 22171,
       "forks": 1167,
       "starsToday": 454,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13907,
+      "totalStars": 13908,
       "forks": 3239,
       "starsToday": 111,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3537,
+      "totalStars": 3538,
       "forks": 233,
       "starsToday": 296,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27499,
+      "totalStars": 27504,
       "forks": 3158,
       "starsToday": 806,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6251,
+      "totalStars": 6253,
       "forks": 402,
       "starsToday": 236,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27072,
+      "totalStars": 27075,
       "forks": 2777,
       "starsToday": 438,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2964,
+      "totalStars": 2967,
       "forks": 380,
       "starsToday": 1269,
       "rank": 16

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 42056,
+      "totalStars": 42057,
       "forks": 8581,
       "starsToday": 147,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25279,
+      "totalStars": 25283,
       "forks": 2481,
       "starsToday": 666,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2041,
-      "forks": 301,
+      "totalStars": 2047,
+      "forks": 302,
       "starsToday": 544,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13816,
+      "totalStars": 13824,
       "forks": 1565,
       "starsToday": 178,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3566,
-      "forks": 306,
+      "totalStars": 3571,
+      "forks": 307,
       "starsToday": 259,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3429,
-      "forks": 319,
+      "totalStars": 3463,
+      "forks": 321,
       "starsToday": 916,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11887,
-      "forks": 670,
+      "totalStars": 11892,
+      "forks": 671,
       "starsToday": 186,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1757,
-      "forks": 423,
+      "totalStars": 1758,
+      "forks": 427,
       "starsToday": 126,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29866,
-      "forks": 13773,
+      "totalStars": 29874,
+      "forks": 13779,
       "starsToday": 186,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5323,
+      "totalStars": 5325,
       "forks": 1394,
       "starsToday": 99,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3438,
-      "forks": 846,
+      "totalStars": 3449,
+      "forks": 847,
       "starsToday": 149,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 28158,
-      "forks": 1611,
+      "forks": 1612,
       "starsToday": 89,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50975,
+      "totalStars": 50978,
       "forks": 3128,
       "starsToday": 183,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11751,
-      "forks": 654,
+      "totalStars": 11756,
+      "forks": 655,
       "starsToday": 230,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25539,
+      "totalStars": 25542,
       "forks": 1806,
       "starsToday": 135,
       "rank": 15

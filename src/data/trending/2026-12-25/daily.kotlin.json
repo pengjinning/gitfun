@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6261,
-      "forks": 1129,
+      "totalStars": 6264,
+      "forks": 1130,
       "starsToday": 32,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14960,
-      "forks": 1928,
+      "totalStars": 14971,
+      "forks": 1929,
       "starsToday": 36,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "IntelliJ IDEA & IntelliJ Platform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 20824,
-      "forks": 6197,
+      "totalStars": 20825,
+      "forks": 6198,
       "starsToday": 3,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 925,
+      "totalStars": 933,
       "forks": 105,
       "starsToday": 46,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 68425,
+      "totalStars": 68440,
       "forks": 8971,
       "starsToday": 84,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1668,
+      "totalStars": 1673,
       "forks": 82,
       "starsToday": 24,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A Download Manager that speeds up your downloads",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 20050,
-      "forks": 1066,
+      "totalStars": 20058,
+      "forks": 1067,
       "starsToday": 26,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5967,
+      "totalStars": 5981,
       "forks": 485,
       "starsToday": 47,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1068,
-      "forks": 183,
+      "totalStars": 1070,
+      "forks": 184,
       "starsToday": 12,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12521,
+      "totalStars": 12522,
       "forks": 568,
       "starsToday": 13,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2335,
-      "forks": 528,
+      "totalStars": 2341,
+      "forks": 529,
       "starsToday": 15,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A de-metaified Meta Glasses client.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 342,
-      "forks": 83,
+      "totalStars": 353,
+      "forks": 82,
       "starsToday": 4,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15379,
-      "forks": 1325,
+      "totalStars": 15403,
+      "forks": 1326,
       "starsToday": 71,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8208,
+      "totalStars": 8209,
       "forks": 312,
       "starsToday": 20,
       "rank": 14

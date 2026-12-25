@@ -1,12 +1,12 @@
 {
   "fullName": "unkwsr/open-aim",
-  "fetchedAt": "2026-12-24T00:29:06.871Z",
+  "fetchedAt": "2026-12-25T06:20:26.828Z",
   "topics": [],
   "openIssues": 58,
   "homepage": null,
   "license": null,
   "createdAt": "2026-10-23T19:34:09Z",
-  "pushedAt": "2026-12-23T13:24:40Z",
+  "pushedAt": "2026-12-24T22:53:12Z",
   "readmeExcerpt": "Grab openVaim-Setup.exe, install, import your VALORANT settings and you're in. Same sens, same crosshair, same binds.\n\nWindows 10/11, any GPU with WebGL 2. Updates only pull what changed, your stuff stays.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/124208396?v=4",
   "descriptionZh": "《VALORANT》瞄准训练器具有真实地图、真枪后坐力和运动精度。练习实际游戏。"

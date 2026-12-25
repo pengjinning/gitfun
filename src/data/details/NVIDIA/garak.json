@@ -1,6 +1,6 @@
 {
   "fullName": "NVIDIA/garak",
-  "fetchedAt": "2026-12-24T00:28:50.703Z",
+  "fetchedAt": "2026-12-25T06:19:55.694Z",
   "topics": [
     "ai",
     "llm-evaluation",
@@ -8,7 +8,7 @@
     "security-scanners",
     "vulnerability-assessment"
   ],
-  "openIssues": 737,
+  "openIssues": 751,
   "homepage": "https://discord.gg/uVch4puUCs",
   "license": "Apache-2.0",
   "createdAt": "2023-05-10T18:52:16Z",

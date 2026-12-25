@@ -1,16 +1,16 @@
 {
   "fullName": "spring-projects/spring-framework",
-  "fetchedAt": "2026-12-24T00:28:22.009Z",
+  "fetchedAt": "2026-12-25T06:20:12.982Z",
   "topics": [
     "spring",
     "spring-framework",
     "spring-mvc"
   ],
-  "openIssues": 517,
+  "openIssues": 512,
   "homepage": "https://spring.io/projects/spring-framework",
   "license": "Apache-2.0",
   "createdAt": "2010-12-08T04:04:45Z",
-  "pushedAt": "2026-12-23T10:34:12Z",
+  "pushedAt": "2026-12-24T16:14:53Z",
   "readmeExcerpt": "This is the home of the Spring Framework: the foundation for all Spring projects. Collectively the Spring Framework and the family of Spring projects are often referred to simply as \"Spring\".\n\nSpring provides everything required beyond the Java programming language for creating enterprise applications for a wide range of scenarios and architectures. Please read the Overview section of the reference documentation for a more complete introduction.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/317776?v=4",
   "descriptionZh": "Spring框架"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2245,
+      "totalStars": 2247,
       "forks": 257,
       "starsToday": 10,
       "rank": 1
@@ -25,10 +25,23 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 49005,
-      "forks": 6822,
+      "totalStars": 49015,
+      "forks": 6824,
       "starsToday": 51,
       "rank": 2
+    },
+    {
+      "fullName": "tw93/Mole",
+      "owner": "tw93",
+      "name": "Mole",
+      "url": "https://github.com/tw93/Mole",
+      "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 79012,
+      "forks": 2909,
+      "starsToday": 81,
+      "rank": 3
     },
     {
       "fullName": "Donchitos/Claude-Code-Game-Studios",
@@ -38,10 +51,10 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44332,
-      "forks": 5885,
+      "totalStars": 44351,
+      "forks": 5890,
       "starsToday": 125,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "pyenv/pyenv",
@@ -51,10 +64,10 @@
       "description": "Simple Python version management",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45198,
+      "totalStars": 45199,
       "forks": 3304,
       "starsToday": 3,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "termux/termux-packages",
@@ -64,10 +77,10 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17666,
-      "forks": 4666,
+      "totalStars": 17667,
+      "forks": 4665,
       "starsToday": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "obra/superpowers",
@@ -77,10 +90,10 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343325,
-      "forks": 30395,
+      "totalStars": 343413,
+      "forks": 30409,
       "starsToday": 454,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "nvm-sh/nvm",
@@ -90,10 +103,10 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96640,
-      "forks": 10705,
+      "totalStars": 96662,
+      "forks": 10706,
       "starsToday": 66,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "czlonkowski/n8n-skills",
@@ -103,10 +116,10 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6848,
+      "totalStars": 6851,
       "forks": 1120,
       "starsToday": 7,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "OthmanAdi/planning-with-files",
@@ -116,10 +129,10 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28781,
-      "forks": 2373,
+      "totalStars": 28787,
+      "forks": 2374,
       "starsToday": 23,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "themactep/thingino-firmware",
@@ -129,10 +142,10 @@
       "description": "Open-source firmware for Ingenic SoC IP cameras",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2465,
+      "totalStars": 2466,
       "forks": 430,
       "starsToday": 2,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "yetone/magpie-releases",
@@ -142,10 +155,10 @@
       "description": "Signed builds of magpie",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 498,
+      "totalStars": 499,
       "forks": 39,
       "starsToday": 9,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "ophub/amlogic-s9xxx-armbian",
@@ -155,10 +168,10 @@
       "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 10489,
-      "forks": 3323,
+      "totalStars": 10492,
+      "forks": 3325,
       "starsToday": 6,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "pi-hole/pi-hole",
@@ -168,10 +181,10 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63022,
+      "totalStars": 63026,
       "forks": 3437,
       "starsToday": 27,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "mattpocock/skills",
@@ -181,10 +194,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 356926,
-      "forks": 30219,
+      "totalStars": 357071,
+      "forks": 30233,
       "starsToday": 770,
-      "rank": 14
+      "rank": 15
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "fastify/fastify",
-  "fetchedAt": "2026-12-24T00:28:00.184Z",
+  "fetchedAt": "2026-12-25T06:20:01.402Z",
   "topics": [
     "fastify",
     "fastify-core",
@@ -10,7 +10,7 @@
     "speed",
     "webframework"
   ],
-  "openIssues": 279,
+  "openIssues": 281,
   "homepage": "https://www.fastify.dev",
   "license": "MIT",
   "createdAt": "2016-09-28T19:10:14Z",

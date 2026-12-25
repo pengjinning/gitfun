@@ -1,6 +1,6 @@
 {
   "fullName": "yashoncode/meetube",
-  "fetchedAt": "2026-12-24T00:28:26.082Z",
+  "fetchedAt": "2026-12-25T06:20:28.874Z",
   "topics": [
     "ad-free",
     "android",
@@ -23,11 +23,11 @@
     "youtube-player",
     "youtube-shorts"
   ],
-  "openIssues": 56,
+  "openIssues": 68,
   "homepage": "https://meetubeapps.vercel.app/",
   "license": "GPL-3.0",
   "createdAt": "2026-10-07T11:50:27Z",
-  "pushedAt": "2026-12-23T20:40:26Z",
+  "pushedAt": "2026-12-25T03:17:19Z",
   "readmeExcerpt": null,
   "avatarUrl": "https://avatars.githubusercontent.com/u/174107281?v=4",
   "descriptionZh": "MeeTube：一个应用程序中的现代 YouTube 和 YouTube Music 客户端，具有美观的液体玻璃 UI。在 Android 手机、电视、Windows、Linux、Mac 和 Android Auto 上无广告、后台播放、同步歌词和 4K 下载。"

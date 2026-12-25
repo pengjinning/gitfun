@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159068,
+      "totalStars": 159088,
       "forks": 14536,
       "starsToday": 3756,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142908,
+      "totalStars": 142920,
       "forks": 8794,
       "starsToday": 1906,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29866,
-      "forks": 13773,
+      "totalStars": 29874,
+      "forks": 13779,
       "starsToday": 586,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17283,
-      "forks": 3262,
+      "totalStars": 17285,
+      "forks": 3263,
       "starsToday": 268,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 28158,
-      "forks": 1611,
+      "forks": 1612,
       "starsToday": 434,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1757,
-      "forks": 423,
+      "totalStars": 1758,
+      "forks": 427,
       "starsToday": 258,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3429,
-      "forks": 319,
+      "totalStars": 3464,
+      "forks": 321,
       "starsToday": 1820,
       "rank": 7
     },
@@ -104,7 +104,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 7459,
-      "forks": 2968,
+      "forks": 2967,
       "starsToday": 219,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 773,
-      "forks": 110,
+      "totalStars": 775,
+      "forks": 111,
       "starsToday": 247,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 64919,
+      "totalStars": 64920,
       "forks": 28774,
       "starsToday": 617,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11751,
-      "forks": 654,
+      "totalStars": 11756,
+      "forks": 655,
       "starsToday": 645,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25539,
+      "totalStars": 25542,
       "forks": 1806,
       "starsToday": 485,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28562,
-      "forks": 2790,
+      "totalStars": 28564,
+      "forks": 2789,
       "starsToday": 377,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 24111,
+      "totalStars": 24113,
       "forks": 1446,
       "starsToday": 340,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 22376,
+      "totalStars": 22378,
       "forks": 9140,
       "starsToday": 183,
       "rank": 15

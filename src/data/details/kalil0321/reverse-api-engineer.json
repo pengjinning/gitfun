@@ -1,13 +1,13 @@
 {
   "fullName": "kalil0321/reverse-api-engineer",
-  "fetchedAt": "2026-12-24T00:27:50.403Z",
+  "fetchedAt": "2026-12-25T06:19:45.649Z",
   "topics": [],
-  "openIssues": 7,
+  "openIssues": 6,
   "homepage": "https://reverseapi.dev",
   "license": "MIT",
   "createdAt": "2025-12-23T14:04:45Z",
-  "pushedAt": "2026-12-23T04:26:08Z",
+  "pushedAt": "2026-12-24T21:03:44Z",
   "readmeExcerpt": "Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\n\nYou give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?v=4",
-  "descriptionZh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+  "descriptionZh": "将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
 }

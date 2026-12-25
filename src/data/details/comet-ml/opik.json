@@ -1,6 +1,6 @@
 {
   "fullName": "comet-ml/opik",
-  "fetchedAt": "2026-12-24T00:28:25.167Z",
+  "fetchedAt": "2026-12-25T06:20:14.007Z",
   "topics": [
     "evaluation",
     "langchain",
@@ -14,11 +14,11 @@
     "playground",
     "prompt-engineering"
   ],
-  "openIssues": 179,
+  "openIssues": 184,
   "homepage": "https://www.comet.com/docs/opik/",
   "license": "Apache-2.0",
   "createdAt": "2023-05-10T12:57:13Z",
-  "pushedAt": "2026-12-24T00:13:47Z",
+  "pushedAt": "2026-12-25T05:16:02Z",
   "readmeExcerpt": "Opik covers the full LLM application lifecycle, from the first trace in development to production monitoring, for teams building LLM apps and AI agents. Key offerings include:\n\nAI Agent Tracing & Observability: Deep tracing of LLM calls, conversation logging, and agent activity, with full trace trees for multi-step agents and tool calls. LLM Evaluation: Datasets, experiments, and LLM-as-a-judge metrics for hallucination detection, moderation, and RAG assessment. Prompt & Agent Optimization: The Opik Agent Optimizer SDK to improve prompts and agents. Production-Ready Monitoring: Scalable dashboards and online evaluation rules. Opik Guardrails: Features to help you implement safe and…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31487821?v=4",
   "descriptionZh": "通过全面的跟踪、自动评估和生产就绪的仪表板来调试、评估和监控您的 LLM 应用程序、RAG 系统和代理工作流程。"

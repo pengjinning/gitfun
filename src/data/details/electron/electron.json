@@ -1,6 +1,6 @@
 {
   "fullName": "electron/electron",
-  "fetchedAt": "2026-12-24T00:27:48.575Z",
+  "fetchedAt": "2026-12-25T06:20:15.503Z",
   "topics": [
     "c-plus-plus",
     "chrome",
@@ -12,11 +12,11 @@
     "v8",
     "works-with-codespaces"
   ],
-  "openIssues": 840,
+  "openIssues": 846,
   "homepage": "https://electronjs.org",
   "license": "MIT",
   "createdAt": "2013-04-12T01:47:36Z",
-  "pushedAt": "2026-12-23T13:51:11Z",
+  "pushedAt": "2026-12-25T04:46:26Z",
   "readmeExcerpt": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project.\n\nThe Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and CSS. It is based on Node.js and Chromium and is used by the Visual Studio Code and many other apps.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13409222?v=4",
   "descriptionZh": "使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用程序"

@@ -1,6 +1,6 @@
 {
   "fullName": "vectordotdev/vector",
-  "fetchedAt": "2026-12-24T00:28:10.873Z",
+  "fetchedAt": "2026-12-25T06:20:27.854Z",
   "topics": [
     "agent",
     "cloud-native",
@@ -21,7 +21,7 @@
     "telemetry",
     "traces"
   ],
-  "openIssues": 2643,
+  "openIssues": 2638,
   "homepage": "https://vector.dev",
   "license": "MPL-2.0",
   "createdAt": "2018-08-27T16:57:34Z",

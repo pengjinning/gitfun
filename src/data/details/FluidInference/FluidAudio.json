@@ -1,6 +1,6 @@
 {
   "fullName": "FluidInference/FluidAudio",
-  "fetchedAt": "2026-12-24T00:28:41.689Z",
+  "fetchedAt": "2026-12-25T06:20:32.653Z",
   "topics": [
     "ane",
     "asr",
@@ -22,7 +22,7 @@
     "vad",
     "voice-activity-detection"
   ],
-  "openIssues": 13,
+  "openIssues": 15,
   "homepage": "https://docs.fluidinference.com/introduction",
   "license": "Apache-2.0",
   "createdAt": "2025-06-21T21:09:30Z",

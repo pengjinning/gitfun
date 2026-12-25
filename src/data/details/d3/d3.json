@@ -1,6 +1,6 @@
 {
   "fullName": "d3/d3",
-  "fetchedAt": "2026-12-24T00:28:34.388Z",
+  "fetchedAt": "2026-12-25T06:20:19.263Z",
   "topics": [
     "chart",
     "charts",
@@ -9,7 +9,7 @@
     "svg",
     "visualization"
   ],
-  "openIssues": 35,
+  "openIssues": 36,
   "homepage": "https://d3js.org",
   "license": "ISC",
   "createdAt": "2010-09-27T17:22:42Z",

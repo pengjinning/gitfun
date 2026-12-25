@@ -1,6 +1,6 @@
 {
   "fullName": "go-gitea/gitea",
-  "fetchedAt": "2026-12-24T00:28:18.895Z",
+  "fetchedAt": "2026-12-25T06:20:06.083Z",
   "topics": [
     "bitbucket",
     "cicd",
@@ -23,11 +23,11 @@
     "typescript",
     "vue"
   ],
-  "openIssues": 2147,
+  "openIssues": 2115,
   "homepage": "https://gitea.com",
   "license": "MIT",
   "createdAt": "2016-11-01T02:13:26Z",
-  "pushedAt": "2026-12-23T23:54:59Z",
+  "pushedAt": "2026-12-25T00:31:00Z",
   "readmeExcerpt": "The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git hosting, code management, code review, issue tracking, project kanban, wiki, team collaboration, package registry and CI/CD which can reuse GitHub Actions.\n\nAs Gitea is written in Go, it works across all the platforms and architectures that are supported by Go, including Linux, macOS, FreeBSD/OpenBSD and Windows on x86, amd64, ARM, RISC-V 64 and PowerPC architectures.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/12724356?v=4",
   "descriptionZh": "喝杯茶吧！无痛自托管一体化软件开发服务，包括 Git 托管、代码审查、团队协作、包注册和 CI/CD"

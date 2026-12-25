@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "weekly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9978,
-      "forks": 939,
+      "totalStars": 10425,
+      "forks": 969,
       "starsToday": 3416,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8054,
-      "forks": 795,
+      "totalStars": 8091,
+      "forks": 799,
       "starsToday": 2406,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 43419,
-      "forks": 6833,
+      "totalStars": 43535,
+      "forks": 6850,
       "starsToday": 3183,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 54915,
-      "forks": 7851,
+      "totalStars": 54956,
+      "forks": 7862,
       "starsToday": 3231,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 16718,
-      "forks": 3394,
+      "totalStars": 16762,
+      "forks": 3398,
       "starsToday": 2115,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 66751,
-      "forks": 11705,
+      "totalStars": 66770,
+      "forks": 11713,
       "starsToday": 1845,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 13017,
-      "forks": 1924,
+      "totalStars": 13057,
+      "forks": 1930,
       "starsToday": 2487,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 23618,
-      "forks": 4022,
+      "totalStars": 23679,
+      "forks": 4034,
       "starsToday": 4863,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 33219,
-      "forks": 3263,
+      "totalStars": 33251,
+      "forks": 3270,
       "starsToday": 4010,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 801,
+      "totalStars": 803,
       "forks": 157,
       "starsToday": 102,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "The agent skills I use every day. Works with Claude Code and Codex.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5429,
+      "totalStars": 5436,
       "forks": 439,
       "starsToday": 663,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 101890,
-      "forks": 14836,
+      "totalStars": 102104,
+      "forks": 14861,
       "starsToday": 2093,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 2119,
+      "totalStars": 2125,
       "forks": 229,
       "starsToday": 232,
       "rank": 13
@@ -181,23 +181,10 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 20734,
-      "forks": 2975,
+      "totalStars": 20754,
+      "forks": 2981,
       "starsToday": 582,
       "rank": 14
-    },
-    {
-      "fullName": "debpalash/VoiceStudio",
-      "owner": "debpalash",
-      "name": "VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 135221,
-      "forks": 15160,
-      "starsToday": 5925,
-      "rank": 15
     },
     {
       "fullName": "google/skills",
@@ -207,10 +194,10 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 27439,
-      "forks": 2272,
+      "totalStars": 27546,
+      "forks": 2276,
       "starsToday": 1076,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "openai/openai-python",
@@ -220,10 +207,10 @@
       "description": "The official Python library for the OpenAI API",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 32447,
+      "totalStars": 32445,
       "forks": 5237,
       "starsToday": 106,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "lcy362/agnes-video-generator",
@@ -233,10 +220,10 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 1391,
-      "forks": 460,
+      "totalStars": 1395,
+      "forks": 461,
       "starsToday": 455,
-      "rank": 18
+      "rank": 17
     }
   ]
 }

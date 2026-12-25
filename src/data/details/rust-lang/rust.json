@@ -1,16 +1,16 @@
 {
   "fullName": "rust-lang/rust",
-  "fetchedAt": "2026-12-24T00:28:09.023Z",
+  "fetchedAt": "2026-12-25T06:20:03.979Z",
   "topics": [
     "compiler",
     "language",
     "rust"
   ],
-  "openIssues": 12825,
+  "openIssues": 12831,
   "homepage": "https://www.rust-lang.org",
   "license": "Apache-2.0",
   "createdAt": "2010-06-16T20:39:03Z",
-  "pushedAt": "2026-12-23T21:50:01Z",
+  "pushedAt": "2026-12-25T05:09:08Z",
   "readmeExcerpt": "This is the main source code repository for [Rust]. It contains the compiler, standard library, and documentation.\n\n[Rust]: https://www.rust-lang.org/ [Getting Started]: https://www.rust-lang.org/learn/get-started [Learn]: https://www.rust-lang.org/learn [Documentation]: https://www.rust-lang.org/learn#learn-use [Contributing]: CONTRIBUTING.md",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5430905?v=4",
   "descriptionZh": "使每个人都能构建可靠、高效的软件。"

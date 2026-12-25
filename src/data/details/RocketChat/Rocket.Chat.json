@@ -1,6 +1,6 @@
 {
   "fullName": "RocketChat/Rocket.Chat",
-  "fetchedAt": "2026-12-24T00:27:54.656Z",
+  "fetchedAt": "2026-12-25T06:19:56.734Z",
   "topics": [
     "chat",
     "collaboration",
@@ -14,11 +14,11 @@
     "slack",
     "webrtc"
   ],
-  "openIssues": 4731,
+  "openIssues": 4748,
   "homepage": "https://rocketchat.com",
   "license": null,
   "createdAt": "2015-05-19T07:36:09Z",
-  "pushedAt": "2026-12-23T23:50:16Z",
+  "pushedAt": "2026-12-24T20:04:58Z",
   "readmeExcerpt": "Rocket.Chat is an open-source, secure, fully customizable communications platform developed in TypeScript for organizations with high standards of data protection.\n\nWe are the ultimate solution for team communications, enabling real-time conversations between colleagues, with other companies, and with your customers or citizens, regardless of how they connect with you. The result is an increase in productivity and user satisfaction rates.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/12508788?v=4",
   "descriptionZh": "国防和政府的开源、安全协作。"

@@ -1,6 +1,6 @@
 {
   "fullName": "kingcharleslzy-ai/dsh-purge",
-  "fetchedAt": "2026-12-24T00:28:48.963Z",
+  "fetchedAt": "2026-12-25T06:20:27.336Z",
   "topics": [
     "agent-tools",
     "backup",
@@ -14,11 +14,11 @@
     "purge-community",
     "rollback"
   ],
-  "openIssues": 51,
+  "openIssues": 56,
   "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
   "license": "MIT",
   "createdAt": "2026-10-16T07:44:27Z",
-  "pushedAt": "2026-12-23T15:51:06Z",
+  "pushedAt": "2026-12-24T13:13:59Z",
   "readmeExcerpt": "Deepfall — 基于 DSH 的 Mac 与 Windows 双端桌面 AI 助手，专为 DeepSeek 打造\n\n按 ⌥ 空格（Windows 是 Alt + 空格）说句话或打几个字，它看着屏幕跨应用替你干活。自带独立的 DSH 后台，和 Purge 互不干扰。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/260348840?v=4",
   "descriptionZh": null

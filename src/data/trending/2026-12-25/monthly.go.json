@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "monthly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 51670,
-      "forks": 18637,
+      "totalStars": 51863,
+      "forks": 18708,
       "starsToday": 33170,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 78567,
-      "forks": 15120,
+      "totalStars": 78571,
+      "forks": 15121,
       "starsToday": 976,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47777,
-      "forks": 9490,
+      "totalStars": 47784,
+      "forks": 9491,
       "starsToday": 933,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61663,
-      "forks": 8103,
+      "totalStars": 61718,
+      "forks": 8112,
       "starsToday": 4160,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41590,
-      "forks": 3744,
+      "totalStars": 41609,
+      "forks": 3745,
       "starsToday": 2338,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66167,
-      "forks": 6419,
+      "totalStars": 66169,
+      "forks": 6422,
       "starsToday": 787,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5706,
-      "forks": 416,
+      "totalStars": 5726,
+      "forks": 418,
       "starsToday": 3631,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 92096,
+      "totalStars": 92101,
       "forks": 5722,
       "starsToday": 1684,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41192,
-      "forks": 2204,
+      "totalStars": 41193,
+      "forks": 2205,
       "starsToday": 1064,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41357,
+      "totalStars": 41361,
       "forks": 1129,
       "starsToday": 1749,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 34801,
-      "forks": 2839,
+      "totalStars": 34803,
+      "forks": 2838,
       "starsToday": 436,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 201616,
-      "forks": 13906,
+      "totalStars": 201654,
+      "forks": 13908,
       "starsToday": 6371,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Go configuration with fangs",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30629,
+      "totalStars": 30630,
       "forks": 2176,
       "starsToday": 237,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5508,
-      "forks": 517,
+      "totalStars": 5555,
+      "forks": 523,
       "starsToday": 3728,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 91046,
-      "forks": 8497,
+      "totalStars": 91050,
+      "forks": 8498,
       "starsToday": 608,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26492,
+      "totalStars": 26493,
       "forks": 3273,
       "starsToday": 470,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8868,
-      "forks": 859,
+      "totalStars": 8867,
+      "forks": 858,
       "starsToday": 367,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47315,
-      "forks": 2695,
+      "totalStars": 47320,
+      "forks": 2694,
       "starsToday": 1376,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61930,
-      "forks": 5936,
+      "totalStars": 61937,
+      "forks": 5938,
       "starsToday": 869,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29676,
-      "forks": 4263,
+      "totalStars": 29678,
+      "forks": 4265,
       "starsToday": 576,
       "rank": 20
     },
@@ -272,8 +272,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191296,
-      "forks": 19867,
+      "totalStars": 191326,
+      "forks": 19874,
       "starsToday": 4134,
       "rank": 21
     },
@@ -285,7 +285,7 @@
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 23584,
+      "totalStars": 23585,
       "forks": 3406,
       "starsToday": 199,
       "rank": 22
@@ -298,7 +298,7 @@
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30275,
+      "totalStars": 30278,
       "forks": 5527,
       "starsToday": 543,
       "rank": 23
@@ -311,8 +311,8 @@
       "description": "Connect, secure, control, and observe services.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 38636,
-      "forks": 8523,
+      "totalStars": 38637,
+      "forks": 8520,
       "starsToday": 151,
       "rank": 24
     }

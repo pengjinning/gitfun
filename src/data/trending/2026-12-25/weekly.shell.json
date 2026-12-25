@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 356926,
-      "forks": 30219,
+      "totalStars": 357072,
+      "forks": 30233,
       "starsToday": 6422,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96640,
-      "forks": 10705,
+      "totalStars": 96662,
+      "forks": 10706,
       "starsToday": 264,
       "rank": 2
     },
@@ -35,11 +35,11 @@
       "owner": "wondelai",
       "name": "skills",
       "url": "https://github.com/wondelai/skills",
-      "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 3852,
-      "forks": 381,
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3885,
+      "forks": 382,
       "starsToday": 296,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 114256,
-      "forks": 22645,
+      "totalStars": 114255,
+      "forks": 22644,
       "starsToday": 128,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 191577,
-      "forks": 26467,
+      "totalStars": 191591,
+      "forks": 26468,
       "starsToday": 348,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3549,
-      "forks": 675,
+      "totalStars": 3548,
+      "forks": 674,
       "starsToday": 53,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44332,
-      "forks": 5885,
+      "totalStars": 44351,
+      "forks": 5890,
       "starsToday": 856,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30423,
-      "forks": 3005,
+      "totalStars": 30425,
+      "forks": 3006,
       "starsToday": 86,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6251,
+      "totalStars": 6253,
       "forks": 402,
       "starsToday": 101,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63022,
+      "totalStars": 63026,
       "forks": 3437,
       "starsToday": 254,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3775,
+      "totalStars": 3778,
       "forks": 401,
       "starsToday": 54,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2245,
+      "totalStars": 2247,
       "forks": 257,
       "starsToday": 65,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2964,
+      "totalStars": 2967,
       "forks": 380,
       "starsToday": 326,
       "rank": 13
@@ -181,10 +181,23 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7552,
+      "totalStars": 7555,
       "forks": 292,
       "starsToday": 87,
       "rank": 14
+    },
+    {
+      "fullName": "tw93/Mole",
+      "owner": "tw93",
+      "name": "Mole",
+      "url": "https://github.com/tw93/Mole",
+      "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 79012,
+      "forks": 2909,
+      "starsToday": 680,
+      "rank": 15
     }
   ]
 }

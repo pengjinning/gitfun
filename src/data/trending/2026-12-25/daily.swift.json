@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T00:26:38.153Z",
+  "fetchedAt": "2026-12-25T06:18:33.899Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 280,
-      "forks": 356,
+      "forks": 362,
       "starsToday": 9,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1790,
-      "forks": 477,
+      "totalStars": 1860,
+      "forks": 486,
       "starsToday": 71,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121665,
-      "forks": 11766,
+      "totalStars": 121686,
+      "forks": 11771,
       "starsToday": 87,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37597,
+      "totalStars": 37601,
       "forks": 1961,
       "starsToday": 56,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8830,
-      "forks": 504,
+      "totalStars": 8868,
+      "forks": 506,
       "starsToday": 36,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 23890,
-      "forks": 2361,
+      "totalStars": 23894,
+      "forks": 2362,
       "starsToday": 15,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "A toolkit for SQLite databases, with a focus on application development",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8793,
+      "totalStars": 8794,
       "forks": 1149,
       "starsToday": 2,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "RSS reader for macOS and iOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 10639,
-      "forks": 804,
+      "totalStars": 10642,
+      "forks": 803,
       "starsToday": 6,
       "rank": 8
     },
@@ -117,7 +117,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 988,
-      "forks": 434,
+      "forks": 435,
       "starsToday": 1,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15733,
+      "totalStars": 15738,
       "forks": 858,
       "starsToday": 14,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Firebase SDK for Apple App Development",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7018,
+      "totalStars": 7019,
       "forks": 1837,
       "starsToday": 1,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "iOS 27 MobileGestalt editor",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1516,
+      "totalStars": 1518,
       "forks": 113,
       "starsToday": 19,
       "rank": 12

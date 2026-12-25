@@ -1,6 +1,6 @@
 {
   "fullName": "podman-container-tools/podman",
-  "fetchedAt": "2026-12-24T00:28:19.310Z",
+  "fetchedAt": "2026-12-25T06:20:07.126Z",
   "topics": [
     "containers",
     "docker",
@@ -8,7 +8,7 @@
     "linux",
     "oci"
   ],
-  "openIssues": 1013,
+  "openIssues": 1018,
   "homepage": "https://podman.io",
   "license": "Apache-2.0",
   "createdAt": "2017-11-01T15:01:27Z",

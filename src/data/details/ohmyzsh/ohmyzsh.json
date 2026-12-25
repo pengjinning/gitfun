@@ -1,6 +1,6 @@
 {
   "fullName": "ohmyzsh/ohmyzsh",
-  "fetchedAt": "2026-12-24T00:28:35.702Z",
+  "fetchedAt": "2026-12-25T06:20:19.773Z",
   "topics": [
     "cli",
     "cli-app",
@@ -18,7 +18,7 @@
     "zsh",
     "zsh-configuration"
   ],
-  "openIssues": 92,
+  "openIssues": 96,
   "homepage": "https://ohmyz.sh",
   "license": "MIT",
   "createdAt": "2009-08-28T18:15:37Z",
