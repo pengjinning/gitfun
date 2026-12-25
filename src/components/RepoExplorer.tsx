@@ -4,6 +4,7 @@ import type { RepoItem, SimilarItem } from "../lib/repoItem";
 import { findSimilar } from "../lib/similar";
 import { addRecentSearch } from "../lib/recentSearches";
 import { RateLimitedError, searchByTopic, searchGitHub, type TopicResult } from "../lib/githubTopic";
+import type { PeriodDateGrid } from "../lib/load";
 import { useLocale } from "../lib/useLocale";
 import type { SortKey } from "./explorer-types";
 import { RepoDetailPanel } from "./RepoDetailPanel";
@@ -17,8 +18,8 @@ interface Props {
   periodLabel?: string;
   /** Current period key (`daily` | `weekly` | `monthly`). Also drives the "stars today/this week" label. */
   period?: string;
-  /** Time-window navigation; each is its own static page. Omit to hide the group (e.g. archive pages). */
-  periods?: Array<{ key: string; href: string }>;
+  /** Period × date navigation grid for the sidebar. Omit to hide it. */
+  grid?: PeriodDateGrid;
   /**
    * Language navigation for archive pages: every snapshot of the same date +
    * period, as links. When provided, the sidebar's language group becomes a
@@ -28,8 +29,6 @@ interface Props {
   languageLinks?: Array<{ key: string; label: string; href: string }>;
   /** Which entry of `languageLinks` is the current page. */
   currentLanguageKey?: string;
-  /** Snapshot dates for the current period (sidebar "日期" group). */
-  dates?: Array<{ key: string; href: string; isLatest?: boolean }>;
   /** Date currently shown; null on live pages. */
   currentDate?: string | null;
 }
@@ -44,7 +43,7 @@ interface Props {
  * Everything is client-side: the page is static, and similarity is computed
  * on the fly with the same `findSimilar` used at build time.
  */
-export default function RepoExplorer({ repos, periodLabel, period, periods, languageLinks, currentLanguageKey, dates, currentDate }: Props) {
+export default function RepoExplorer({ repos, periodLabel, period, grid, languageLinks, currentLanguageKey, currentDate }: Props) {
   const [locale] = useLocale();
   const [query, setQuery] = useState("");
   const [language, setLanguage] = useState<string | null>(null);
@@ -299,10 +298,7 @@ export default function RepoExplorer({ repos, periodLabel, period, periods, lang
           <FilterSidebar
             locale={locale}
             period={period}
-            periods={periods?.map((p) => ({
-              ...p,
-              label: t(`period.${p.key}` as "period.daily", locale),
-            }))}
+            grid={grid}
             language={language}
             onLanguage={setLanguage}
             topic={topic}
@@ -310,7 +306,6 @@ export default function RepoExplorer({ repos, periodLabel, period, periods, lang
             languages={languages}
             languageLinks={languageLinks}
             currentLanguageKey={currentLanguageKey}
-            dates={dates}
             currentDate={currentDate}
             topics={topics.slice(0, 40)}
             hasFilters={hasFilters}

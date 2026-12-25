@@ -172,19 +172,61 @@ export function datesFor(period: Period): string[] {
 }
 
 /**
- * Date links for the sidebar of a given period, newest first.
- * The newest date is marked `isLatest` and points at the live page (it *is*
- * the live page); older ones point at that day's archive page.
+ * One cell of the period × date grid shown in the sidebar.
+ * `href` is null when that combination has no snapshot (e.g. a day when
+ * only the daily crawl ran); the cell renders as a disabled dot.
  */
-export function dateLinksFor(
-  period: Period,
-  hrefs: { latest: string; archive: (date: string) => string },
-): Array<{ key: string; href: string; isLatest?: boolean }> {
-  return datesFor(period).map((date, i) =>
-    i === 0
-      ? { key: date, href: hrefs.latest, isLatest: true }
-      : { key: date, href: hrefs.archive(date) },
-  );
+export interface GridCell {
+  period: Period;
+  date: string;
+  href: string | null;
+  /** The live page for this period (newest date). */
+  isLatest: boolean;
+}
+
+export interface PeriodDateGrid {
+  /** Column headers: every date that has any snapshot, newest first. */
+  dates: string[];
+  /** Rows in display order. */
+  rows: Array<{ period: Period; cells: GridCell[] }>;
+}
+
+/**
+ * Build the period × date navigation grid. `latest(period)` and
+ * `archive(period, date)` resolve the URLs for the live and archived pages.
+ */
+export function buildPeriodDateGrid(hrefs: {
+  latest: (period: Period) => string;
+  archive: (period: Period, date: string) => string;
+}): PeriodDateGrid {
+  const dates = new Set<string>();
+  const byPeriod = new Map<Period, Set<string>>();
+  for (const s of allSnapshots()) {
+    dates.add(s.date);
+    if (!byPeriod.has(s.period)) byPeriod.set(s.period, new Set());
+    byPeriod.get(s.period)!.add(s.date);
+  }
+  const dateList = [...dates].sort((a, b) => (a < b ? 1 : -1));
+  return {
+    dates: dateList,
+    rows: PERIODS.map((period) => {
+      const have = byPeriod.get(period) ?? new Set<string>();
+      const latest = latestDateFor(have);
+      return {
+        period,
+        cells: dateList.map((date) => ({
+          period,
+          date,
+          isLatest: date === latest,
+          href: !have.has(date) ? null : date === latest ? hrefs.latest(period) : hrefs.archive(period, date),
+        })),
+      };
+    }),
+  };
+}
+
+function latestDateFor(set: Set<string>): string | null {
+  return set.size ? [...set].sort((a, b) => (a < b ? 1 : -1))[0]! : null;
 }
 
 /** Slug for a language as used in URLs. */

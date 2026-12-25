@@ -23,6 +23,7 @@ const dict = {
   "sidebar.period": { zh: "时间窗", en: "Period" },
   "sidebar.dates": { zh: "日期", en: "Dates" },
   "sidebar.latest": { zh: "最新", en: "Latest" },
+  "sidebar.yesterday": { zh: "昨天", en: "Yesterday" },
   "sidebar.today": { zh: "今天", en: "Today" },
   "sidebar.language": { zh: "语言", en: "Language" },
   "sidebar.languageHint": { zh: "当前榜单内", en: "in this list" },

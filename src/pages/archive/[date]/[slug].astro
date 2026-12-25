@@ -4,7 +4,7 @@
  */
 import RepoExplorer from "../../../components/RepoExplorer.tsx";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { allSnapshots, dateLinksFor, PERIOD_LABEL, toRepoItems, withBase } from "../../../lib/load";
+import { allSnapshots, buildPeriodDateGrid, PERIOD_LABEL, toRepoItems, withBase } from "../../../lib/load";
 import type { Period } from "../../../lib/types";
 
 export function getStaticPaths() {
@@ -42,10 +42,10 @@ const siblings = allSnapshots()
   .sort((a, b) => (a.key === "all" ? -1 : b.key === "all" ? 1 : a.label.localeCompare(b.label)));
 const currentKey = langSlugPart ?? "all";
 
-// Same period's archived days, for the sidebar; this page's date is highlighted.
-const dateLinks = dateLinksFor(periodTyped, {
-  latest: withBase(langSlugPart ? `${periodTyped}/lang/${langSlugPart}/` : periodTyped === "daily" ? "" : `${periodTyped}/`),
-  archive: (d) => withBase(`archive/${d}/${slug}/`),
+// Period × date grid. "Latest" keeps this page's language; archives keep it too.
+const grid = buildPeriodDateGrid({
+  latest: (p) => withBase(langSlugPart ? `${p}/lang/${langSlugPart}/` : p === "daily" ? "" : `${p}/`),
+  archive: (p, d) => withBase(`archive/${d}/${p}${langSlugPart ? `-${langSlugPart}` : ""}/`),
 });
 ---
 
@@ -68,12 +68,7 @@ const dateLinks = dateLinksFor(periodTyped, {
         client:visible
         repos={repos}
         period={periodTyped}
-        periods={[
-          { key: "daily", href: withBase("") },
-          { key: "weekly", href: withBase("weekly/") },
-          { key: "monthly", href: withBase("monthly/") },
-        ]}
-        dates={dateLinks}
+        grid={grid}
         currentDate={date}
         languageLinks={siblings}
         currentLanguageKey={currentKey}

@@ -1,27 +1,12 @@
-interface PeriodLink {
-  key: string;
-  label: string;
-  href: string;
-}
-
 import { t, type Locale } from "../lib/i18n";
-
-interface DateLink {
-  /** `YYYY-MM-DD` */
-  key: string;
-  href: string;
-  /** Shown instead of the date for the newest entry ("最新"). */
-  isLatest?: boolean;
-}
+import type { PeriodDateGrid } from "../lib/load";
 
 interface Props {
   locale: Locale;
-  /** Currently active period key. Omit to hide the time-window group. */
+  /** Currently active period key. */
   period?: string;
-  /** The three time windows as navigation links (each is its own static page). */
-  periods?: PeriodLink[];
-  /** Snapshot dates for the current period, newest first. Each links to that day's archive page (the newest one links to the live page). */
-  dates?: DateLink[];
+  /** Period × date navigation. Omit to hide the group. */
+  grid?: PeriodDateGrid;
   /** Which date is currently shown; null on the live (latest) pages. */
   currentDate?: string | null;
   language: string | null;
@@ -39,9 +24,11 @@ interface Props {
 
 /**
  * Left column, top to bottom:
- *   1. 时间窗 — navigation between the daily / weekly / monthly static pages
- *   2. 日期   — links to each day's archived snapshot for the current period
- *   3. 语言   — client-side filter within the current snapshot (or links on archive pages)
+ *   1. 时间窗 — one flat row of chips: 今天 · 昨天 · <older dates> · 本周 · 本月.
+ *      A single highlighted chip, so period and date can never disagree.
+ *      本周/本月 always point at the live page (archived weekly/monthly
+ *      snapshots are reachable from the archive index).
+ *   2. 语言   — client-side filter within the current snapshot (or links on archive pages)
  *   3. Topics — client-side filter, open by default
  *
  * Search and sort live in the centre column so they sit right above the list.
@@ -49,8 +36,7 @@ interface Props {
 export function FilterSidebar({
   locale,
   period,
-  periods,
-  dates,
+  grid,
   currentDate = null,
   language,
   onLanguage,
@@ -65,55 +51,49 @@ export function FilterSidebar({
 }: Props) {
   return (
     <div className="space-y-5">
-      {periods && period && (
+      {grid && period && (
         <div>
           <p className="mb-2 text-xs font-semibold tracking-wide text-zinc-500 dark:text-zinc-400">{t("sidebar.period", locale)}</p>
-          <div className="flex flex-wrap gap-1.5">
-            {periods.map((p) => (
+          {(() => {
+            const activeDate = currentDate ?? grid.dates[0];
+            const daily = grid.rows.find((r) => r.period === "daily")!;
+            const weekly = grid.rows.find((r) => r.period === "weekly")!;
+            const monthly = grid.rows.find((r) => r.period === "monthly")!;
+            const chip = (href: string, label: string, active: boolean, title: string, mono = false) => (
               <a
-                key={p.key}
-                href={p.href}
-                aria-current={p.key === period ? "page" : undefined}
+                href={href}
+                aria-current={active ? "page" : undefined}
+                title={title}
                 className={
-                  p.key === period
-                    ? "rounded-full border border-zinc-900 bg-zinc-900 px-2.5 py-0.5 text-xs text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
-                    : "rounded-full border border-zinc-300 px-2.5 py-0.5 text-xs text-zinc-700 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500"
+                  (active
+                    ? "rounded-full border border-zinc-900 bg-zinc-900 px-2.5 py-0.5 text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
+                    : "rounded-full border border-zinc-300 px-2.5 py-0.5 text-zinc-700 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500") +
+                  (mono ? " font-mono text-[11px]" : " text-xs")
                 }
               >
-                {p.label}
+                {label}
               </a>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {dates && dates.length > 1 && (
-        <div>
-          <p className="mb-2 text-xs font-semibold tracking-wide text-zinc-500 dark:text-zinc-400">
-            {t("sidebar.dates", locale)} <span className="font-normal text-zinc-400">({dates.length})</span>
-          </p>
-          <div className="flex max-h-56 flex-wrap gap-1.5 overflow-y-auto pr-1">
-            {dates.map((d) => {
-              const active = d.isLatest ? currentDate === null : currentDate === d.key;
-              const today = new Date().toISOString().slice(0, 10) === d.key;
-              return (
-                <a
-                  key={d.key}
-                  href={d.href}
-                  aria-current={active ? "page" : undefined}
-                  title={d.key}
-                  className={
-                    active
-                      ? "rounded-full border border-zinc-900 bg-zinc-900 px-2.5 py-0.5 font-mono text-[11px] text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
-                      : "rounded-full border border-zinc-300 px-2.5 py-0.5 font-mono text-[11px] text-zinc-700 hover:border-zinc-500 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-500"
-                  }
-                >
-                  {d.isLatest ? t("sidebar.latest", locale) : d.key.slice(5)}
-                  {today && !d.isLatest && <span className="ml-1 font-sans text-[10px] text-zinc-400">·{t("sidebar.today", locale)}</span>}
-                </a>
-              );
-            })}
-          </div>
+            );
+            // One flat list: 今天 · 昨天 · <older daily dates> … 本周 · 本月.
+            // "今天" is the newest daily snapshot; a specific past date is its
+            // daily archive. 本周/本月 resolve to the *current date's* weekly/
+            // monthly archive when one exists (so they work on archive pages
+            // too), otherwise to the live page.
+            const today = daily.cells.find((c) => c.isLatest);
+            const yesterday = daily.cells.filter((c) => !c.isLatest && c.href)[0];
+            const older = daily.cells.filter((c) => !c.isLatest && c.href).slice(1);
+            const pick = (row: typeof daily) =>
+              row.cells.find((c) => c.date === activeDate && c.href) ?? row.cells.find((c) => c.isLatest && c.href);
+            return (
+              <div className="flex max-h-72 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                {today?.href && chip(today.href, t("period.daily", locale), period === "daily" && activeDate === today.date, t("period.daily", locale))}
+                {yesterday?.href && chip(yesterday.href, t("sidebar.yesterday", locale), period === "daily" && activeDate === yesterday.date, yesterday.date)}
+                {older.map((c) => c.href && chip(c.href, c.date.slice(5), period === "daily" && activeDate === c.date, c.date, true))}
+                {pick(weekly) && chip(pick(weekly)!.href!, t("period.weekly", locale), period === "weekly", t("period.weekly", locale))}
+                {pick(monthly) && chip(pick(monthly)!.href!, t("period.monthly", locale), period === "monthly", t("period.monthly", locale))}
+              </div>
+            );
+          })()}
         </div>
       )}
 
