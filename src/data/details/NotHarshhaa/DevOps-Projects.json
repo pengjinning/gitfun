@@ -1,6 +1,6 @@
 {
   "fullName": "NotHarshhaa/DevOps-Projects",
-  "fetchedAt": "2026-12-24T12:17:30.735Z",
+  "fetchedAt": "2026-12-25T18:14:28.144Z",
   "topics": [
     "aws",
     "beginner-friendly",
@@ -29,5 +29,5 @@
   "pushedAt": "2026-09-04T12:06:24Z",
   "readmeExcerpt": "[![Forks][forks-shield]][forks-url] [![Stars][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![Last Commit][commit-shield]][commit-url] [![Code of Conduct][coc-shield]][coc-url] [![Contributing][contrib-shield]][contrib-url] [![Security][security-shield]][security-url]\n\n[forks-shield]: https://img.shields.io/github/forks/NotHarshhaa/DevOps-Projects?style=for-the-badge&logo=github&logoColor=white&color=orange [forks-url]: https://github.com/NotHarshhaa/DevOps-Projects/network/members",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112948305?v=4",
-  "descriptionZh": "🚀 面向有抱负的工程师的真实 DevOps 项目 - 初学者到高级。涵盖 AWS、Kubernetes、Docker、CI/CD、Terraform、Jenkins 等。通过分步指南进行实践学习。"
+  "descriptionZh": "🚀 适合有志成为工程师的真实 DevOps 项目——从入门到进阶。涵盖 AWS、Kubernetes、Docker、CI/CD、Terraform、Jenkins 等。通过分步指南进行实践学习。"
 }

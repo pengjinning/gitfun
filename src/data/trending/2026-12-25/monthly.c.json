@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159110,
-      "forks": 14537,
+      "totalStars": 159143,
+      "forks": 14536,
       "starsToday": 3756,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 142942,
-      "forks": 8793,
+      "totalStars": 142969,
+      "forks": 8796,
       "starsToday": 1906,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29881,
+      "totalStars": 29884,
       "forks": 13780,
       "starsToday": 586,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3526,
-      "forks": 326,
+      "totalStars": 3646,
+      "forks": 334,
       "starsToday": 1820,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17284,
-      "forks": 3263,
+      "totalStars": 17285,
+      "forks": 3264,
       "starsToday": 268,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1761,
-      "forks": 427,
+      "totalStars": 1763,
+      "forks": 429,
       "starsToday": 258,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28161,
-      "forks": 1613,
+      "totalStars": 28162,
+      "forks": 1616,
       "starsToday": 434,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 776,
+      "totalStars": 779,
       "forks": 111,
       "starsToday": 247,
       "rank": 8
@@ -129,8 +129,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 64925,
-      "forks": 28776,
+      "totalStars": 64930,
+      "forks": 28777,
       "starsToday": 617,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11760,
-      "forks": 655,
+      "totalStars": 11774,
+      "forks": 653,
       "starsToday": 645,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7074,
-      "forks": 346,
+      "totalStars": 7078,
+      "forks": 347,
       "starsToday": 656,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11897,
+      "totalStars": 11903,
       "forks": 671,
       "starsToday": 573,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25547,
+      "totalStars": 25553,
       "forks": 1806,
       "starsToday": 485,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28566,
-      "forks": 2790,
+      "totalStars": 28568,
+      "forks": 2791,
       "starsToday": 377,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "NVIDIA Linux open GPU kernel module source",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17774,
-      "forks": 2080,
+      "totalStars": 17778,
+      "forks": 2082,
       "starsToday": 159,
       "rank": 16
     }

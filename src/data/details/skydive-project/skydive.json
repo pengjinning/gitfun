@@ -1,6 +1,6 @@
 {
   "fullName": "skydive-project/skydive",
-  "fetchedAt": "2026-12-24T12:17:28.104Z",
+  "fetchedAt": "2026-12-25T18:14:13.825Z",
   "topics": [
     "ebpf",
     "flow",
@@ -21,5 +21,5 @@
   "pushedAt": "2025-09-19T17:15:39Z",
   "readmeExcerpt": "Skydive is an open source real-time network topology and protocols analyzer. It aims to provide a comprehensive way of understanding what is happening in the network infrastructure.\n\nSkydive agents collect topology information and flows and forward them to a central agent for further analysis. All the information is stored in an Elasticsearch database.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19912486?v=4",
-  "descriptionZh": "开源实时网络拓扑和协议分析器"
+  "descriptionZh": "一款开源的实时网络拓扑和协议分析器"
 }

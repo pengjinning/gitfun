@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10802,
+      "totalStars": 10872,
       "forks": 381,
       "starsToday": 8310,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1647,
+      "totalStars": 1651,
       "forks": 148,
       "starsToday": 1237,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37782,
+      "totalStars": 37810,
       "forks": 4160,
       "starsToday": 3346,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1374,
-      "forks": 152,
+      "totalStars": 1377,
+      "forks": 153,
       "starsToday": 785,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5044,
-      "forks": 190,
+      "totalStars": 5052,
+      "forks": 191,
       "starsToday": 665,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12543,
+      "totalStars": 12549,
       "forks": 474,
       "starsToday": 473,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15154,
-      "forks": 924,
+      "totalStars": 15164,
+      "forks": 927,
       "starsToday": 1406,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2286,
+      "totalStars": 2288,
       "forks": 128,
       "starsToday": 418,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5284,
-      "forks": 438,
+      "totalStars": 5291,
+      "forks": 440,
       "starsToday": 525,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8212,
+      "totalStars": 8220,
       "forks": 312,
       "starsToday": 578,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4260,
+      "totalStars": 4271,
       "forks": 163,
       "starsToday": 2007,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11995,
+      "totalStars": 12014,
       "forks": 351,
       "starsToday": 1236,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11815,
-      "forks": 589,
+      "totalStars": 11824,
+      "forks": 592,
       "starsToday": 579,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2968,
+      "totalStars": 2972,
       "forks": 421,
       "starsToday": 1291,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1480,
+      "totalStars": 1486,
       "forks": 123,
       "starsToday": 590,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11737,
-      "forks": 1318,
+      "totalStars": 11740,
+      "forks": 1320,
       "starsToday": 364,
       "rank": 16
     }

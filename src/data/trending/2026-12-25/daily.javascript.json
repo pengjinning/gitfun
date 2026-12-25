@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 9801,
-      "forks": 618,
+      "totalStars": 10028,
+      "forks": 629,
       "starsToday": 882,
       "rank": 1
+    },
+    {
+      "fullName": "elvisc06/antigravity-context-viewer",
+      "owner": "elvisc06",
+      "name": "antigravity-context-viewer",
+      "url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 3986,
+      "forks": 218,
+      "starsToday": 209,
+      "rank": 2
     },
     {
       "fullName": "RxinnotRstar/Rxinns-video-museum",
@@ -25,10 +38,10 @@
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 5097,
-      "forks": 319,
-      "starsToday": 1935,
-      "rank": 2
+      "totalStars": 5428,
+      "forks": 347,
+      "starsToday": 1541,
+      "rank": 3
     },
     {
       "fullName": "conorbronsdon/avoid-ai-writing",
@@ -38,10 +51,10 @@
       "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7041,
-      "forks": 601,
-      "starsToday": 137,
-      "rank": 3
+      "totalStars": 7046,
+      "forks": 602,
+      "starsToday": 42,
+      "rank": 4
     },
     {
       "fullName": "affaan-m/ECC",
@@ -51,10 +64,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 328461,
-      "forks": 47892,
-      "starsToday": 530,
-      "rank": 4
+      "totalStars": 328679,
+      "forks": 47912,
+      "starsToday": 943,
+      "rank": 5
     },
     {
       "fullName": "sveltejs/svelte",
@@ -64,10 +77,10 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 90379,
-      "forks": 5451,
+      "totalStars": 90386,
+      "forks": 5452,
       "starsToday": 143,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "mrdoob/three.js",
@@ -77,10 +90,10 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122614,
-      "forks": 37493,
+      "totalStars": 122656,
+      "forks": 37500,
       "starsToday": 143,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "open-gsd/gsd-core",
@@ -90,10 +103,10 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12587,
-      "forks": 930,
-      "starsToday": 32,
-      "rank": 7
+      "totalStars": 12596,
+      "forks": 929,
+      "starsToday": 44,
+      "rank": 8
     },
     {
       "fullName": "WorldFlowAI/everything-claude-code",
@@ -103,10 +116,10 @@
       "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7796,
-      "forks": 1136,
+      "totalStars": 7809,
+      "forks": 1138,
       "starsToday": 46,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "lemomo-ai/lemo-opuscar",
@@ -116,10 +129,10 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33195,
-      "forks": 4390,
+      "totalStars": 33271,
+      "forks": 4394,
       "starsToday": 436,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "chartjs/Chart.js",
@@ -129,10 +142,10 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67909,
-      "forks": 12040,
+      "totalStars": 67911,
+      "forks": 12042,
       "starsToday": 5,
-      "rank": 10
+      "rank": 11
     }
   ]
 }

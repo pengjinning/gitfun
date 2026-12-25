@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 12753,
-      "forks": 1338,
+      "totalStars": 12786,
+      "forks": 1341,
       "starsToday": 2094,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 124629,
-      "forks": 18015,
+      "totalStars": 124635,
+      "forks": 18014,
       "starsToday": 270,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51768,
-      "forks": 9531,
+      "totalStars": 51769,
+      "forks": 9534,
       "starsToday": 207,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 29240,
-      "forks": 9048,
+      "forks": 9049,
       "starsToday": 149,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 122778,
-      "forks": 28104,
+      "totalStars": 122803,
+      "forks": 28107,
       "starsToday": 608,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9897,
-      "forks": 1713,
+      "totalStars": 9962,
+      "forks": 1731,
       "starsToday": 1863,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13564,
-      "forks": 1184,
+      "totalStars": 13576,
+      "forks": 1185,
       "starsToday": 301,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 8854,
+      "totalStars": 8857,
       "forks": 2318,
       "starsToday": 71,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4970,
-      "forks": 545,
+      "totalStars": 4990,
+      "forks": 548,
       "starsToday": 560,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5138,
-      "forks": 680,
+      "totalStars": 5145,
+      "forks": 681,
       "starsToday": 250,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "The MongoDB Database",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 28844,
+      "totalStars": 28853,
       "forks": 5873,
       "starsToday": 125,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 301,
-      "forks": 178,
+      "totalStars": 303,
+      "forks": 184,
       "starsToday": 83,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 78088,
-      "forks": 10972,
+      "totalStars": 78096,
+      "forks": 10973,
       "starsToday": 146,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 45551,
-      "forks": 11343,
+      "totalStars": 45553,
+      "forks": 11342,
       "starsToday": 58,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 832,
+      "totalStars": 865,
       "forks": 33,
       "starsToday": 401,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17970,
-      "forks": 3300,
+      "totalStars": 17982,
+      "forks": 3302,
       "starsToday": 151,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4248,
-      "forks": 568,
+      "totalStars": 4254,
+      "forks": 569,
       "starsToday": 86,
       "rank": 17
     }

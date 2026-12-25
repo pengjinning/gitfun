@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "totalStars": 76501,
-      "forks": 3162,
+      "totalStars": 77316,
+      "forks": 3210,
       "starsToday": 2386,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 9801,
-      "forks": 618,
+      "totalStars": 10028,
+      "forks": 629,
       "starsToday": 882,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61082,
-      "forks": 4721,
+      "totalStars": 61184,
+      "forks": 4735,
       "starsToday": 455,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30111,
-      "forks": 6830,
+      "totalStars": 30234,
+      "forks": 6840,
       "starsToday": 95,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 171083,
-      "forks": 17804,
+      "totalStars": 171452,
+      "forks": 17843,
       "starsToday": 1963,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 10794,
-      "forks": 1004,
+      "totalStars": 11202,
+      "forks": 1044,
       "starsToday": 1522,
       "rank": 6
     },
@@ -90,9 +90,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3526,
-      "forks": 326,
-      "starsToday": 308,
+      "totalStars": 3646,
+      "forks": 334,
+      "starsToday": 293,
       "rank": 7
     },
     {
@@ -103,8 +103,8 @@
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 9498,
-      "forks": 457,
+      "totalStars": 9599,
+      "forks": 465,
       "starsToday": 55,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10027,
-      "forks": 591,
+      "totalStars": 10130,
+      "forks": 600,
       "starsToday": 281,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2173,
-      "forks": 147,
+      "totalStars": 2359,
+      "forks": 151,
       "starsToday": 396,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 25505,
-      "forks": 1677,
+      "totalStars": 25778,
+      "forks": 1696,
       "starsToday": 301,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 65926,
-      "forks": 14401,
+      "totalStars": 65999,
+      "forks": 14415,
       "starsToday": 267,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 7185,
-      "forks": 720,
+      "totalStars": 7312,
+      "forks": 727,
       "starsToday": 127,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 111604,
-      "forks": 18433,
+      "totalStars": 111948,
+      "forks": 18459,
       "starsToday": 1283,
       "rank": 14
     }

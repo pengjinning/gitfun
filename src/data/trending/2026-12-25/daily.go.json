@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61082,
-      "forks": 4721,
+      "totalStars": 61184,
+      "forks": 4735,
       "starsToday": 455,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2173,
-      "forks": 147,
+      "totalStars": 2359,
+      "forks": 151,
       "starsToday": 396,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61765,
-      "forks": 8121,
-      "starsToday": 151,
+      "totalStars": 61789,
+      "forks": 8123,
+      "starsToday": 140,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "An extremely fast bundler for the web",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40391,
-      "forks": 1450,
+      "totalStars": 40395,
+      "forks": 1449,
       "starsToday": 11,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Create beautiful applications using Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 37435,
-      "forks": 1989,
+      "totalStars": 37436,
+      "forks": 1990,
       "starsToday": 22,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 91049,
+      "totalStars": 91052,
       "forks": 8499,
       "starsToday": 20,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "指纹浏览器",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2508,
+      "totalStars": 2509,
       "forks": 415,
       "starsToday": 106,
       "rank": 7
@@ -103,9 +103,9 @@
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4167,
-      "forks": 447,
-      "starsToday": 42,
+      "totalStars": 4175,
+      "forks": 450,
+      "starsToday": 22,
       "rank": 8
     },
     {
@@ -116,7 +116,7 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7123,
+      "totalStars": 7129,
       "forks": 1027,
       "starsToday": 44,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40024,
-      "forks": 5760,
+      "totalStars": 40032,
+      "forks": 5763,
       "starsToday": 57,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2308,
+      "totalStars": 2334,
       "forks": 218,
       "starsToday": 127,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Minimalist and opinionated feed reader",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10070,
+      "totalStars": 10074,
       "forks": 1013,
       "starsToday": 9,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52168,
-      "forks": 4982,
+      "totalStars": 52256,
+      "forks": 4993,
       "starsToday": 350,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61287,
-      "forks": 9387,
+      "totalStars": 61300,
+      "forks": 9383,
       "starsToday": 65,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 45021,
+      "totalStars": 45025,
       "forks": 4444,
       "starsToday": 10,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "eBPF-based Networking, Security, and Observability",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26065,
+      "totalStars": 26066,
       "forks": 4334,
       "starsToday": 6,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Heterogeneous GPU Sharing on Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5583,
-      "forks": 959,
+      "totalStars": 5582,
+      "forks": 960,
       "starsToday": 63,
       "rank": 17
     }

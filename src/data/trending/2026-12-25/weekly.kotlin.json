@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1374,
-      "forks": 152,
+      "totalStars": 1377,
+      "forks": 153,
       "starsToday": 468,
       "rank": 1
     },
@@ -25,10 +25,23 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10802,
+      "totalStars": 10872,
       "forks": 381,
       "starsToday": 2204,
       "rank": 2
+    },
+    {
+      "fullName": "fw867/hypercar",
+      "owner": "fw867",
+      "name": "hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 547,
+      "forks": 85,
+      "starsToday": 163,
+      "rank": 3
     },
     {
       "fullName": "ktorio/ktor",
@@ -41,7 +54,7 @@
       "totalStars": 14626,
       "forks": 1358,
       "starsToday": 31,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "JetBrains/kotlin",
@@ -51,10 +64,10 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53700,
+      "totalStars": 53699,
       "forks": 6536,
       "starsToday": 56,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "prototux/AARE",
@@ -64,10 +77,10 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 940,
-      "forks": 105,
+      "totalStars": 950,
+      "forks": 106,
       "starsToday": 133,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "deniscerri/ytdlnis",
@@ -77,10 +90,10 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11815,
-      "forks": 589,
+      "totalStars": 11824,
+      "forks": 592,
       "starsToday": 173,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "sudiptacmd/homedroid",
@@ -90,10 +103,10 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4947,
-      "forks": 472,
+      "totalStars": 4982,
+      "forks": 476,
       "starsToday": 959,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "impin2rex/Laya",
@@ -103,10 +116,10 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 354,
-      "forks": 32,
+      "totalStars": 356,
+      "forks": 31,
       "starsToday": 117,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "capcom6/android-sms-gateway",
@@ -116,10 +129,10 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6266,
-      "forks": 1131,
+      "totalStars": 6276,
+      "forks": 1132,
       "starsToday": 127,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "Fate-Grand-Automata/FGA",
@@ -129,10 +142,10 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2532,
+      "totalStars": 2534,
       "forks": 401,
       "starsToday": 29,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "JunkFood02/Seal",
@@ -142,10 +155,10 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 31970,
+      "totalStars": 31976,
       "forks": 1680,
       "starsToday": 277,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "andreknieriem/open-headunit",
@@ -155,10 +168,10 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3978,
+      "totalStars": 3988,
       "forks": 416,
       "starsToday": 142,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "open-telemetry/opentelemetry-kotlin",
@@ -169,9 +182,9 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 170,
-      "forks": 145,
+      "forks": 144,
       "starsToday": 9,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -181,10 +194,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2286,
+      "totalStars": 2288,
       "forks": 128,
       "starsToday": 128,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "subhra74/xdm",
@@ -194,10 +207,10 @@
       "description": "Fast, reliable download accelerator and video downloader since 2013",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9434,
-      "forks": 1261,
+      "totalStars": 9439,
+      "forks": 1262,
       "starsToday": 205,
-      "rank": 15
+      "rank": 16
     }
   ]
 }

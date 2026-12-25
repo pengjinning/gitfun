@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3526,
-      "forks": 326,
+      "totalStars": 3646,
+      "forks": 334,
       "starsToday": 916,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25285,
+      "totalStars": 25290,
       "forks": 2482,
       "starsToday": 666,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2051,
-      "forks": 303,
+      "totalStars": 2056,
+      "forks": 304,
       "starsToday": 544,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13826,
-      "forks": 1566,
+      "totalStars": 13829,
+      "forks": 1569,
       "starsToday": 178,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 42058,
+      "totalStars": 42059,
       "forks": 8580,
       "starsToday": 147,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3574,
-      "forks": 308,
+      "totalStars": 3578,
+      "forks": 309,
       "starsToday": 259,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29881,
+      "totalStars": 29884,
       "forks": 13780,
       "starsToday": 186,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11897,
+      "totalStars": 11903,
       "forks": 671,
       "starsToday": 186,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28161,
-      "forks": 1613,
+      "totalStars": 28162,
+      "forks": 1616,
       "starsToday": 89,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50982,
+      "totalStars": 50989,
       "forks": 3127,
       "starsToday": 183,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1761,
-      "forks": 427,
+      "totalStars": 1763,
+      "forks": 429,
       "starsToday": 126,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3454,
-      "forks": 849,
+      "totalStars": 3461,
+      "forks": 851,
       "starsToday": 149,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25547,
+      "totalStars": 25553,
       "forks": 1806,
       "starsToday": 135,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10088,
-      "forks": 443,
+      "totalStars": 10093,
+      "forks": 444,
       "starsToday": 160,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 81667,
-      "forks": 11723,
+      "totalStars": 81681,
+      "forks": 11725,
       "starsToday": 567,
       "rank": 15
     }

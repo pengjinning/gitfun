@@ -1,6 +1,6 @@
 {
   "fullName": "jazzenchen/agent-hud-open",
-  "fetchedAt": "2026-12-24T12:16:39.946Z",
+  "fetchedAt": "2026-12-25T18:13:58.153Z",
   "topics": [
     "ai-agents",
     "antigravity",
@@ -23,11 +23,11 @@
     "vibe-coding",
     "windows"
   ],
-  "openIssues": 30,
+  "openIssues": 26,
   "homepage": "https://agenthud.app",
   "license": "Apache-2.0",
   "createdAt": "2026-10-22T09:27:58Z",
-  "pushedAt": "2026-12-24T10:03:08Z",
+  "pushedAt": "2026-12-25T18:02:30Z",
   "readmeExcerpt": "Your agents work on your computer. Agent HUD puts them in one place: see who is working and who is waiting, pick up a conversation, make the next decision. At your desk, and after you leave it.\n\nbrew install --cask jazzenchen/tap/agent-hud # Mac, with Homebrew npx @agenthud/install # Mac, Windows or Linux, with Node.js",
   "avatarUrl": "https://avatars.githubusercontent.com/u/138549279?v=4",
   "descriptionZh": "适用于 Claude Code、Codex 和其他 25 种编码代理的 HUD。一目了然地了解您的配额、令牌和会话，回答请求并一键跳转回来。在 Mac、Windows 和 Linux、您的手机和手表上。"

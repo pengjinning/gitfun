@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96675,
-      "forks": 10706,
+      "totalStars": 96682,
+      "forks": 10707,
       "starsToday": 264,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 114258,
-      "forks": 22644,
+      "totalStars": 114260,
+      "forks": 22642,
       "starsToday": 128,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 357239,
-      "forks": 30244,
+      "totalStars": 357393,
+      "forks": 30257,
       "starsToday": 6422,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 191602,
-      "forks": 26468,
+      "totalStars": 191610,
+      "forks": 26467,
       "starsToday": 348,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44380,
-      "forks": 5895,
+      "totalStars": 44422,
+      "forks": 5899,
       "starsToday": 856,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2966,
-      "forks": 381,
+      "totalStars": 2968,
+      "forks": 382,
       "starsToday": 326,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30427,
-      "forks": 3005,
+      "totalStars": 30431,
+      "forks": 3007,
       "starsToday": 86,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2247,
+      "totalStars": 2252,
       "forks": 256,
       "starsToday": 65,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63028,
-      "forks": 3437,
+      "totalStars": 63038,
+      "forks": 3438,
       "starsToday": 254,
       "rank": 9
     },
@@ -155,7 +155,7 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27076,
+      "totalStars": 27078,
       "forks": 2778,
       "starsToday": 93,
       "rank": 12
@@ -181,8 +181,8 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7558,
-      "forks": 293,
+      "totalStars": 7561,
+      "forks": 294,
       "starsToday": 87,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 7077,
-      "forks": 2557,
+      "forks": 2556,
       "starsToday": 6,
       "rank": 15
     }

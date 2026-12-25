@@ -1,12 +1,12 @@
 {
   "fullName": "TelegramMessenger/telegram-macos",
-  "fetchedAt": "2026-12-24T18:14:14.390Z",
+  "fetchedAt": "2026-12-25T18:14:20.616Z",
   "topics": [],
-  "openIssues": 152,
+  "openIssues": 207,
   "homepage": null,
   "license": "GPL-2.0",
   "createdAt": "2026-10-09T09:48:23Z",
-  "pushedAt": "2026-12-24T18:11:54Z",
+  "pushedAt": "2026-12-25T18:13:25Z",
   "readmeExcerpt": "Telegram is a messaging app with a focus on speed and security. It’s superfast, simple, and free! This repo contains the official source code for Telegram for macOS.\n\nIf you would like, you can download the non-MAS version.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/22377696?v=4",
   "descriptionZh": null

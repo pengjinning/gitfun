@@ -1,6 +1,6 @@
 {
   "fullName": "incoai/splash",
-  "fetchedAt": "2026-12-24T18:14:07.249Z",
+  "fetchedAt": "2026-12-25T18:14:17.629Z",
   "topics": [
     "apple-silicon",
     "coding-agents",
@@ -9,12 +9,12 @@
     "metal",
     "speculative-decoding"
   ],
-  "openIssues": 410,
+  "openIssues": 383,
   "homepage": "https://inco.ai/blog/splash/",
   "license": "Apache-2.0",
   "createdAt": "2026-09-18T20:01:48Z",
-  "pushedAt": "2026-12-23T00:49:00Z",
+  "pushedAt": "2026-12-25T14:26:02Z",
   "readmeExcerpt": "A local inference engine for Apple silicon, built around the model.\n\nSplash runs coding agents and OpenAI- or Anthropic-compatible applications speculative decoding with specialized Metal kernels, continuous batching, and automatic memory management.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/282140180?v=4",
-  "descriptionZh": "围绕该模型构建的 Apple 芯片本地推理引擎。"
+  "descriptionZh": "基于模型构建的适用于 Apple 芯片的本地推理引擎。"
 }

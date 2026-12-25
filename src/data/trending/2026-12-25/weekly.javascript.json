@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122615,
-      "forks": 37493,
+      "totalStars": 122656,
+      "forks": 37500,
       "starsToday": 1090,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 90379,
-      "forks": 5451,
+      "totalStars": 90386,
+      "forks": 5452,
       "starsToday": 351,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 99574,
-      "forks": 32456,
+      "totalStars": 99575,
+      "forks": 32454,
       "starsToday": 92,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13126,
-      "forks": 1524,
+      "totalStars": 13153,
+      "forks": 1529,
       "starsToday": 2416,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1413,
-      "forks": 412,
+      "totalStars": 1414,
+      "forks": 416,
       "starsToday": 1198,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 122621,
+      "totalStars": 122631,
       "forks": 37559,
       "starsToday": 287,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67909,
-      "forks": 12040,
+      "totalStars": 67911,
+      "forks": 12042,
       "starsToday": 59,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 66022,
+      "totalStars": 66024,
       "forks": 9499,
       "starsToday": 48,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33009,
+      "totalStars": 33027,
       "forks": 2682,
       "starsToday": 540,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 175665,
+      "totalStars": 175670,
       "forks": 78578,
       "starsToday": 529,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7806,
-      "forks": 672,
+      "totalStars": 7825,
+      "forks": 674,
       "starsToday": 1095,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 42368,
-      "forks": 2302,
+      "totalStars": 42405,
+      "forks": 2303,
       "starsToday": 1076,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Open-source web graphics engine built on WebGPU and WebGL2",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17585,
+      "totalStars": 17592,
       "forks": 2112,
       "starsToday": 74,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 26896,
-      "forks": 610,
+      "totalStars": 26936,
+      "forks": 611,
       "starsToday": 1171,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4953,
+      "totalStars": 4961,
       "forks": 479,
       "starsToday": 412,
       "rank": 15

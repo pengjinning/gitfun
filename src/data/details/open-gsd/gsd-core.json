@@ -1,17 +1,17 @@
 {
   "fullName": "open-gsd/gsd-core",
-  "fetchedAt": "2026-12-24T12:16:33.757Z",
+  "fetchedAt": "2026-12-25T18:13:56.449Z",
   "topics": [
     "claude-code",
     "context-engineering",
     "meta-prompting",
     "spec-driven-development"
   ],
-  "openIssues": 446,
+  "openIssues": 416,
   "homepage": "https://opengsd.net",
   "license": "MIT",
   "createdAt": "2026-05-22T11:36:21Z",
-  "pushedAt": "2026-12-24T12:14:25Z",
+  "pushedAt": "2026-12-25T17:41:49Z",
   "readmeExcerpt": "GSD Core is a context-engineering and spec-driven development framework that drives AI coding agents (Claude Code, Codex, Antigravity CLI, Kimi CLI, Copilot, Cursor, and more) through a disciplined phase loop. It solves context rot — the quality degradation that accumulates as an AI fills its context window — by running all heavy research, planning, and execution work in fresh-context subagents while keeping your main session lean.\n\nEach milestone repeats the same five-step loop, one phase at a time:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/286935422?v=4",
   "descriptionZh": "规范驱动的工作流程，将人工智能编码代理从计划转变为经过验证的船舶。克劳德代码和其他运行时。"

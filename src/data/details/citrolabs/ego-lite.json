@@ -1,6 +1,6 @@
 {
   "fullName": "citrolabs/ego-lite",
-  "fetchedAt": "2026-12-24T12:17:39.135Z",
+  "fetchedAt": "2026-12-25T18:14:25.168Z",
   "topics": [
     "agent-skills",
     "ai-agent",
@@ -13,12 +13,12 @@
     "skills",
     "skills-sh"
   ],
-  "openIssues": 432,
+  "openIssues": 454,
   "homepage": "https://lite.ego.app",
   "license": "MIT",
   "createdAt": "2026-04-16T12:51:09Z",
-  "pushedAt": "2026-12-24T12:13:18Z",
+  "pushedAt": "2026-12-25T07:18:45Z",
   "readmeExcerpt": "ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside the same browser, while you keep browsing in yours, so no agent ever takes the browser away from you. And the automation itself finishes faster, on fewer tokens.\n\nExisting tools like browser-use and agent-browser are a bridge to the browser, not a browser of their own: they need a separate one to drive, your browser data rarely carries over intact, the connection is unstable, and you and the agent end up fighting over control of the browser. ego lite is one browser designed from the start for the two of you to share. No extra setup, and the…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/234319236?v=4",
-  "descriptionZh": "AI 代理运行浏览器自动化速度最快的浏览器，专为与您的 AI 代理（如 Codex 或 Claude Code）共享您登录的浏览器状态而构建，而不会打扰您。零成本，零配置。"
+  "descriptionZh": "这是最快的浏览器，专为 AI 代理运行浏览器自动化而设计，旨在与您的 AI 代理（如 Codex 或 Claude Code）共享您的已登录浏览器状态，而不会打扰您。零成本，零配置。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "hacksider/Deep-Live-Cam",
-  "fetchedAt": "2026-12-24T18:13:54.112Z",
+  "fetchedAt": "2026-12-25T18:14:11.198Z",
   "topics": [
     "ai",
     "ai-deep-fake",
@@ -21,12 +21,12 @@
     "webcam",
     "webcamera"
   ],
-  "openIssues": 54,
+  "openIssues": 57,
   "homepage": "https://deeplivecam.net/",
   "license": "AGPL-3.0",
   "createdAt": "2023-09-24T13:19:31Z",
   "pushedAt": "2026-12-20T02:03:05Z",
   "readmeExcerpt": "This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1267200?v=4",
-  "descriptionZh": "仅使用单个图像进行实时换脸和一键视频深度换脸"
+  "descriptionZh": "实时换脸，只需一张照片即可一键生成视频换脸"
 }

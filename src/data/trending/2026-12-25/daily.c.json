@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3526,
-      "forks": 326,
-      "starsToday": 308,
+      "totalStars": 3646,
+      "forks": 334,
+      "starsToday": 293,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 18495,
-      "forks": 1263,
-      "starsToday": 37,
+      "totalStars": 18498,
+      "forks": 1265,
+      "starsToday": 26,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13641,
-      "forks": 2120,
-      "starsToday": 121,
+      "totalStars": 13675,
+      "forks": 2124,
+      "starsToday": 85,
       "rank": 3
     },
     {
@@ -51,10 +51,23 @@
       "description": "INAV: Navigation-enabled flight control software",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4374,
+      "totalStars": 4377,
       "forks": 1997,
       "starsToday": 15,
       "rank": 4
+    },
+    {
+      "fullName": "mruby/mruby",
+      "owner": "mruby",
+      "name": "mruby",
+      "url": "https://github.com/mruby/mruby",
+      "description": "Lightweight Ruby",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 5630,
+      "forks": 877,
+      "starsToday": 0,
+      "rank": 5
     },
     {
       "fullName": "betaflight/betaflight",
@@ -66,8 +79,8 @@
       "languageColor": "#555555",
       "totalStars": 11963,
       "forks": 4246,
-      "starsToday": 20,
-      "rank": 5
+      "starsToday": 6,
+      "rank": 6
     },
     {
       "fullName": "c-ares/c-ares",
@@ -77,10 +90,10 @@
       "description": "A C library for asynchronous DNS requests",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2227,
-      "forks": 802,
+      "totalStars": 2228,
+      "forks": 801,
       "starsToday": 0,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "ImageMagick/ImageMagick",
@@ -90,10 +103,10 @@
       "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 18154,
+      "totalStars": 18155,
       "forks": 1756,
       "starsToday": 5,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "systemd/systemd",
@@ -106,7 +119,7 @@
       "totalStars": 17173,
       "forks": 4968,
       "starsToday": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "DeusData/codebase-memory-mcp",
@@ -116,10 +129,10 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 50371,
-      "forks": 4187,
-      "starsToday": 53,
-      "rank": 9
+      "totalStars": 50375,
+      "forks": 4189,
+      "starsToday": 31,
+      "rank": 10
     },
     {
       "fullName": "coredevices/PebbleOS",
@@ -129,10 +142,10 @@
       "description": null,
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1592,
-      "forks": 376,
+      "totalStars": 1594,
+      "forks": 377,
       "starsToday": 2,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "portapack-mayhem/mayhem-firmware",
@@ -142,10 +155,10 @@
       "description": "The firmware for the HackRF+PortaPack H1/H2/H4/H4M",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5617,
+      "totalStars": 5618,
       "forks": 982,
       "starsToday": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "OSGeo/grass",
@@ -155,10 +168,10 @@
       "description": "GRASS - free and open-source geospatial processing engine",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1213,
+      "totalStars": 1214,
       "forks": 504,
       "starsToday": 0,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "confluentinc/librdkafka",
@@ -171,7 +184,7 @@
       "totalStars": 1099,
       "forks": 3292,
       "starsToday": 0,
-      "rank": 13
+      "rank": 14
     }
   ]
 }

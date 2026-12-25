@@ -1,6 +1,6 @@
 {
   "fullName": "trpc/trpc",
-  "fetchedAt": "2026-12-24T12:17:19.980Z",
+  "fetchedAt": "2026-12-25T18:14:09.716Z",
   "topics": [
     "api",
     "next",
@@ -9,12 +9,12 @@
     "react",
     "typescript"
   ],
-  "openIssues": 161,
+  "openIssues": 167,
   "homepage": "https://tRPC.io",
   "license": "MIT",
   "createdAt": "2020-07-18T01:17:11Z",
-  "pushedAt": "2026-12-24T09:47:01Z",
+  "pushedAt": "2026-12-25T16:02:53Z",
   "readmeExcerpt": "tRPC lets you build and consume fully typesafe APIs without schemas or code generation.\n\n🧙‍♂️&nbsp; Full static typesafety and autocompletion on the client, for inputs, outputs, and errors. 🐎&nbsp; No code generation, runtime bloat, or build pipeline. 🍃&nbsp; Zero dependencies and a tiny client-side footprint. 🐻&nbsp; Easy to add to an existing project. 🔋&nbsp; Adapters for Next.js, Express, Fastify, AWS Lambda, Fetch and more, plus TanStack Query integration. Not tied to React; see the community add-ons. 🥃&nbsp; Subscriptions over SSE and WebSockets. ⚡️&nbsp; Request batching: queries made at the same time can be combined into one request, and so can mutations. ✅&nbsp; Well-tested and…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78011399?v=4",
-  "descriptionZh": "🧙‍​​♀️ 快速行动，不破坏任何东西。端到端类型安全 API 变得简单。"
+  "descriptionZh": "🧙‍♀️ 快速行动，绝不出错。轻松实现端到端类型安全 API。"
 }

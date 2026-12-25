@@ -1,6 +1,6 @@
 {
   "fullName": "strelov1/freehire",
-  "fetchedAt": "2026-12-24T12:16:44.577Z",
+  "fetchedAt": "2026-12-25T18:13:58.595Z",
   "topics": [
     "ats",
     "career",
@@ -23,11 +23,11 @@
     "svelte",
     "sveltekit"
   ],
-  "openIssues": 45,
+  "openIssues": 25,
   "homepage": "https://freehire.me",
   "license": "MIT",
   "createdAt": "2026-06-07T03:20:31Z",
-  "pushedAt": "2026-12-24T12:04:13Z",
+  "pushedAt": "2026-12-25T18:00:29Z",
   "readmeExcerpt": "Straight from the source. Every listing is crawled directly from a company's own ATS — Workday, Greenhouse, Lever, Ashby, iCIMS and a long tail of others — and links to the original posting. No recruiter reposts, no aggregator middlemen, no dead links. One schema, deduplicated. The same role posted to three boards collapses into one entry: every posting is normalized into a single shape and deduplicated on a stable key. Search that understands jobs. Faceted full-text search over region, work mode, seniority, skills and salary — derived from curated dictionaries, never guessed. Actually open. MIT-licensed and self-hostable, pipeline and data both in the open. Adding a company is one row in…\n\nAg…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10761735?v=4",
   "descriptionZh": "免费的开源搜索引擎，用于搜索公司职业委员会的技术职位。爬虫、API、MCP 服务器、Web 应用程序和浏览器扩展。"

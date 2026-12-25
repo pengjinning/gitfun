@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70758,
-      "forks": 10971,
+      "totalStars": 70759,
+      "forks": 10972,
       "starsToday": 262,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121700,
-      "forks": 11791,
+      "totalStars": 121721,
+      "forks": 11811,
       "starsToday": 2651,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 283,
-      "forks": 365,
+      "totalStars": 284,
+      "forks": 376,
       "starsToday": 158,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3180,
-      "forks": 251,
+      "totalStars": 3190,
+      "forks": 253,
       "starsToday": 1613,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15338,
-      "forks": 801,
+      "totalStars": 15339,
+      "forks": 802,
       "starsToday": 1100,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9752,
-      "forks": 3637,
+      "totalStars": 9755,
+      "forks": 3642,
       "starsToday": 294,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52806,
-      "forks": 1821,
+      "totalStars": 52809,
+      "forks": 1820,
       "starsToday": 852,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44231,
+      "totalStars": 44235,
       "forks": 1722,
       "starsToday": 694,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8342,
-      "forks": 512,
+      "totalStars": 8343,
+      "forks": 513,
       "starsToday": 169,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15896,
-      "forks": 1504,
+      "totalStars": 15904,
+      "forks": 1506,
       "starsToday": 1356,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3462,
+      "totalStars": 3465,
       "forks": 586,
       "starsToday": 136,
       "rank": 11
@@ -181,8 +181,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8898,
-      "forks": 507,
+      "totalStars": 8908,
+      "forks": 509,
       "starsToday": 923,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 934,
+      "totalStars": 935,
       "forks": 146,
       "starsToday": 248,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3991,
-      "forks": 722,
+      "totalStars": 3992,
+      "forks": 723,
       "starsToday": 307,
       "rank": 16
     }

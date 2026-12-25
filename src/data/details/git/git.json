@@ -1,6 +1,6 @@
 {
   "fullName": "git/git",
-  "fetchedAt": "2026-12-24T12:17:42.138Z",
+  "fetchedAt": "2026-12-25T18:14:30.365Z",
   "topics": [
     "c",
     "hacktoberfest",
@@ -10,8 +10,8 @@
   "homepage": null,
   "license": null,
   "createdAt": "2008-07-23T14:21:26Z",
-  "pushedAt": "2026-12-23T22:39:10Z",
+  "pushedAt": "2026-12-25T14:48:25Z",
   "readmeExcerpt": "Git - fast, scalable, distributed revision control system\n\nGit is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level operations and full access to internals.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/18133?v=4",
-  "descriptionZh": "Git 源代码镜像 - 这是一个仅发布的存储库，但拉取请求可以通过 GitGitGadget (https://gitgitgadget.github.io/) 转换为邮件列表的补丁。请遵循文档/提交补丁程序来进行任何改进。"
+  "descriptionZh": "Git 源代码镜像 - 这是一个仅用于发布的仓库，但可以通过 GitGitGadget（https://gitgitgadget.github.io/）将拉取请求转换为邮件列表的补丁。对于您的任何改进，请遵循 Documentation/SubmittingPatches 程序。"
 }

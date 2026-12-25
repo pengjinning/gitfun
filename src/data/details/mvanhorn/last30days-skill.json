@@ -1,17 +1,17 @@
 {
   "fullName": "mvanhorn/last30days-skill",
-  "fetchedAt": "2026-12-24T12:17:36.466Z",
+  "fetchedAt": "2026-12-25T18:14:22.917Z",
   "topics": [
     "agent-skills",
-    "ai-agents",
+    "ai-agent",
     "artificial-intelligence",
     "automation",
-    "claude-code",
     "claude-code-plugin",
     "claude-code-skills",
     "claude-skills",
     "codex",
     "cursor",
+    "dsh-plugin",
     "instagram",
     "llms",
     "mcp-server",
@@ -23,12 +23,12 @@
     "twitter",
     "youtube"
   ],
-  "openIssues": 42,
+  "openIssues": 49,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-01-23T20:37:37Z",
-  "pushedAt": "2026-12-24T06:27:57Z",
+  "pushedAt": "2026-12-25T06:28:21Z",
   "readmeExcerpt": "English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية فارسی Türkçe Tiếng Việt Русский Українська Bahasa Indonesia 한국어\n\nThe #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4",
-  "descriptionZh": "排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。"
+  "descriptionZh": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。"
 }

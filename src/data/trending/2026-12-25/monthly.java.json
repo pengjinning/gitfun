@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38737,
-      "forks": 9430,
+      "totalStars": 38744,
+      "forks": 9435,
       "starsToday": 765,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34534,
+      "totalStars": 34540,
       "forks": 15803,
       "starsToday": 580,
       "rank": 2
@@ -51,7 +51,7 @@
       "description": "Telegram client based on Android sources with new features",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2095,
+      "totalStars": 2097,
       "forks": 666,
       "starsToday": 646,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30795,
-      "forks": 11189,
+      "totalStars": 30798,
+      "forks": 11192,
       "starsToday": 456,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5828,
+      "totalStars": 5842,
       "forks": 553,
       "starsToday": 733,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1185,
-      "forks": 157,
+      "totalStars": 1191,
+      "forks": 160,
       "starsToday": 505,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67845,
-      "forks": 8853,
+      "totalStars": 67868,
+      "forks": 8856,
       "starsToday": 2379,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15944,
-      "forks": 3502,
+      "totalStars": 15958,
+      "forks": 3504,
       "starsToday": 568,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2553,
-      "forks": 383,
+      "totalStars": 2558,
+      "forks": 386,
       "starsToday": 417,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16061,
-      "forks": 3465,
+      "totalStars": 16062,
+      "forks": 3466,
       "starsToday": 99,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5888,
+      "totalStars": 5890,
       "forks": 5218,
       "starsToday": 262,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25674,
+      "totalStars": 25675,
       "forks": 6549,
       "starsToday": 172,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60389,
-      "forks": 39833,
+      "totalStars": 60391,
+      "forks": 39834,
       "starsToday": 161,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3001,
-      "forks": 1441,
+      "totalStars": 3009,
+      "forks": 1442,
       "starsToday": 185,
       "rank": 15
     },
@@ -220,7 +220,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4928,
+      "totalStars": 4930,
       "forks": 1091,
       "starsToday": 231,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8415,
-      "forks": 3576,
+      "totalStars": 8424,
+      "forks": 3578,
       "starsToday": 239,
       "rank": 18
     },
@@ -246,7 +246,7 @@
       "description": "红果短剧 Android 客户端（手机 / TV / DLNA 投屏 + IPTV 电视直播）：支持红果短剧后台连播/无损合并/云同步；内置 IPTV 直播（默认源/智能测速/M3U/TXT/4K 原画投屏与切线）及 21 个影视来源（爱看机器人/韩小圈/苹果CMS/黄果等，支持多清晰度与线路切换及投屏）。",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 522,
+      "totalStars": 524,
       "forks": 64,
       "starsToday": 347,
       "rank": 19
@@ -260,7 +260,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 926,
-      "forks": 54,
+      "forks": 56,
       "starsToday": 494,
       "rank": 20
     },
@@ -273,7 +273,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 848,
-      "forks": 267,
+      "forks": 268,
       "starsToday": 114,
       "rank": 21
     }

@@ -1,0 +1,13 @@
+{
+  "fullName": "mruby/mruby",
+  "fetchedAt": "2026-12-25T18:14:01.796Z",
+  "topics": [],
+  "openIssues": 5,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2012-04-19T09:11:15Z",
+  "pushedAt": "2026-12-25T11:46:50Z",
+  "readmeExcerpt": "mruby is the lightweight implementation of the Ruby language complying to (part of) the [ISO standard][ISO-standard] with more recent features provided by Ruby 4.x. Also, its syntax is Ruby 4.x compatible.\n\nYou can link and embed mruby within your application. The \"mruby\" interpreter program and the interactive \"mirb\" shell are provided as examples. You can also compile Ruby programs into compiled byte code using the \"mrbc\" compiler. All these tools are located in the \"bin\" directory. \"mrbc\" can also generate compiled byte code in a C source file. See the \"mrbtest\" program under the \"test\" directory for an example.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1796512?v=4",
+  "descriptionZh": "轻量级红宝石"
+}

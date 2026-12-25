@@ -1,6 +1,6 @@
 {
   "fullName": "PX4/PX4-Autopilot",
-  "fetchedAt": "2026-12-24T12:16:58.513Z",
+  "fetchedAt": "2026-12-25T18:13:59.430Z",
   "topics": [
     "autonomous",
     "autopilot",
@@ -22,11 +22,11 @@
     "uav",
     "ugv"
   ],
-  "openIssues": 630,
+  "openIssues": 645,
   "homepage": "https://px4.io",
   "license": "BSD-3-Clause",
   "createdAt": "2012-08-04T21:19:36Z",
-  "pushedAt": "2026-12-24T11:56:13Z",
+  "pushedAt": "2026-12-25T14:46:40Z",
   "readmeExcerpt": "PX4 is an open-source autopilot stack for drones and unmanned vehicles. It supports multirotors, fixed-wing, VTOL, rovers, and many more experimental platforms from racing quads to industrial survey aircraft. It runs on NuttX, Linux, and macOS. Licensed under BSD 3-Clause.\n\nModular architecture. PX4 is built around uORB, a DDS-compatible publish/subscribe middleware. Modules are fully parallelized and thread safe. You can build custom configurations and trim what you don't need.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2096014?v=4",
   "descriptionZh": "PX4自动驾驶仪软件"

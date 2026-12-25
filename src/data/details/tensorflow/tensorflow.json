@@ -1,6 +1,6 @@
 {
   "fullName": "tensorflow/tensorflow",
-  "fetchedAt": "2026-12-24T12:16:56.534Z",
+  "fetchedAt": "2026-12-25T18:13:59.921Z",
   "topics": [
     "deep-learning",
     "deep-neural-networks",
@@ -11,11 +11,11 @@
     "python",
     "tensorflow"
   ],
-  "openIssues": 3531,
+  "openIssues": 3577,
   "homepage": "https://tensorflow.org",
   "license": "Apache-2.0",
   "createdAt": "2015-11-07T01:19:20Z",
-  "pushedAt": "2026-12-24T11:39:10Z",
+  "pushedAt": "2026-12-25T12:12:59Z",
   "readmeExcerpt": "TensorFlow is an end-to-end open source platform for machine learning. It has a comprehensive, flexible ecosystem of libraries, and community resources that lets researchers push the state-of-the-art in ML and developers easily build and deploy ML-powered applications.\n\nTensorFlow was originally developed by researchers and engineers working within the Machine Intelligence team at Google Brain to conduct research in machine learning and neural networks. However, the framework is versatile enough to be used in other areas as well.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/15658638?v=4",
   "descriptionZh": "适合所有人的开源机器学习框架"

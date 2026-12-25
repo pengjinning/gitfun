@@ -1,6 +1,6 @@
 {
   "fullName": "Ranchero-Software/NetNewsWire",
-  "fetchedAt": "2026-12-24T12:17:09.135Z",
+  "fetchedAt": "2026-12-25T18:14:03.990Z",
   "topics": [
     "feed-reader",
     "ios",
@@ -10,11 +10,11 @@
     "rss-feed-reader",
     "rss-reader"
   ],
-  "openIssues": 616,
+  "openIssues": 615,
   "homepage": "https://netnewswire.com/",
   "license": "MIT",
   "createdAt": "2017-05-21T17:59:23Z",
-  "pushedAt": "2026-12-23T19:05:14Z",
+  "pushedAt": "2026-12-24T18:58:01Z",
   "readmeExcerpt": "NetNewsWire is a free and open-source feed reader for macOS and iOS.\n\nIt supports RSS, Atom, JSON Feed, and RSS-in-JSON formats.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/59430456?v=4",
   "descriptionZh": "适用于 macOS 和 iOS 的 RSS 阅读器。"

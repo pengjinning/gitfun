@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34534,
+      "totalStars": 34540,
       "forks": 15803,
-      "starsToday": 121,
+      "starsToday": 10,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14316,
-      "forks": 1966,
-      "starsToday": 45,
+      "totalStars": 14319,
+      "forks": 1968,
+      "starsToday": 24,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8415,
-      "forks": 3576,
+      "totalStars": 8424,
+      "forks": 3578,
       "starsToday": 14,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3522,
+      "totalStars": 3523,
       "forks": 1042,
       "starsToday": 1,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26929,
-      "forks": 7833,
+      "totalStars": 26931,
+      "forks": 7834,
       "starsToday": 3,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9900,
-      "forks": 2518,
+      "totalStars": 9904,
+      "forks": 2522,
       "starsToday": 2,
       "rank": 6
     },
@@ -90,9 +90,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38737,
-      "forks": 9430,
-      "starsToday": 178,
+      "totalStars": 38744,
+      "forks": 9435,
+      "starsToday": 20,
       "rank": 7
     },
     {
@@ -103,7 +103,7 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26863,
+      "totalStars": 26865,
       "forks": 9874,
       "starsToday": 3,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13561,
-      "forks": 2781,
+      "totalStars": 13563,
+      "forks": 2782,
       "starsToday": 3,
       "rank": 9
     },
@@ -131,7 +131,7 @@
       "languageColor": "#b07219",
       "totalStars": 16354,
       "forks": 4076,
-      "starsToday": 7,
+      "starsToday": 9,
       "rank": 10
     },
     {
@@ -142,7 +142,7 @@
       "description": "Netty project - an event-driven asynchronous network application framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 35078,
+      "totalStars": 35080,
       "forks": 16836,
       "starsToday": 0,
       "rank": 11
@@ -168,7 +168,7 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2754,
+      "totalStars": 2756,
       "forks": 3164,
       "starsToday": 3,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12376,
+      "totalStars": 12377,
       "forks": 2744,
       "starsToday": 4,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 33605,
-      "forks": 13275,
+      "totalStars": 33607,
+      "forks": 13274,
       "starsToday": 4,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "a fast, scalable, multi-language and extensible build system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26243,
-      "forks": 4747,
+      "totalStars": 26245,
+      "forks": 4748,
       "starsToday": 6,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Feign makes writing java http clients easier",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9795,
-      "forks": 1962,
+      "totalStars": 9796,
+      "forks": 1964,
       "starsToday": 0,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "Mirror of Apache POI gitbox. The Java API for Microsoft Documents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2298,
+      "totalStars": 2299,
       "forks": 883,
       "starsToday": 0,
       "rank": 18

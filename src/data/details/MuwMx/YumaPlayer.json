@@ -1,6 +1,6 @@
 {
   "fullName": "MuwMx/YumaPlayer",
-  "fetchedAt": "2026-12-24T12:17:13.306Z",
+  "fetchedAt": "2026-12-25T18:14:04.828Z",
   "topics": [
     "android",
     "android-ui",
@@ -16,12 +16,12 @@
     "spotify",
     "youtube-music"
   ],
-  "openIssues": 42,
+  "openIssues": 38,
   "homepage": "https://muwmx.github.io/yuma-web/",
   "license": "GPL-3.0",
   "createdAt": "2026-07-24T15:53:08Z",
-  "pushedAt": "2026-12-24T11:28:34Z",
+  "pushedAt": "2026-12-24T18:33:48Z",
   "readmeExcerpt": "YumaPlayer started as a heavy rework of ArchiveTune, picking up ideas along the way from Metrolist, SimpMusic, PixelPlayer, Meld, and Stash. It puts your YouTube Music library, Spotify recommendations, lossless FLAC streams, and local files in one Android app.\n\nThere are no ads, no subscriptions, and no analytics SDKs. Credentials stay on your device. Discord Rich Presence is enabled by default, and optional features like Together, Last.fm, and ListenBrainz only talk to external servers when you turn them on. Details are in PRIVACY.md.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/138480557?v=4",
-  "descriptionZh": "🎵 适用于 Android 的混合音乐客户端：Spotify 发现和 UI + YouTube 音乐库 + 具有流畅 Glassmorphism 的高分辨率无损 (FLAC) 流媒体💫"
+  "descriptionZh": "🎵适用于Android的混合音乐客户端：Spotify发现和UI + YouTube音乐库 + 高分辨率无损（FLAC）流媒体，具有流畅的玻璃质感💫"
 }

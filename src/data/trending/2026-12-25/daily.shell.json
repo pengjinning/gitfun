@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 177959,
-      "forks": 29104,
+      "totalStars": 178018,
+      "forks": 29125,
       "starsToday": 271,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 49024,
-      "forks": 6823,
+      "totalStars": 49038,
+      "forks": 6826,
       "starsToday": 51,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2247,
+      "totalStars": 2252,
       "forks": 256,
       "starsToday": 10,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343520,
-      "forks": 30422,
+      "totalStars": 343640,
+      "forks": 30427,
       "starsToday": 454,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 15541,
+      "totalStars": 15540,
       "forks": 1601,
       "starsToday": 8,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44380,
-      "forks": 5895,
+      "totalStars": 44421,
+      "forks": 5899,
       "starsToday": 125,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 357239,
-      "forks": 30244,
+      "totalStars": 357393,
+      "forks": 30257,
       "starsToday": 770,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96675,
-      "forks": 10706,
+      "totalStars": 96682,
+      "forks": 10707,
       "starsToday": 66,
       "rank": 8
     },
@@ -130,7 +130,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 183,
-      "forks": 760,
+      "forks": 763,
       "starsToday": 0,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that block WireGuard. No Docker, QR-code import, 2.0 on request for routers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1718,
+      "totalStars": 1719,
       "forks": 130,
       "starsToday": 5,
       "rank": 11
@@ -168,7 +168,7 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 712,
+      "totalStars": 713,
       "forks": 27,
       "starsToday": 5,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Archlinux Kernel based on different schedulers and some other performance improvements.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5105,
+      "totalStars": 5106,
       "forks": 197,
       "starsToday": 5,
       "rank": 14
@@ -207,8 +207,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17669,
-      "forks": 4666,
+      "totalStars": 17670,
+      "forks": 4665,
       "starsToday": 5,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 48087,
-      "forks": 5732,
+      "totalStars": 48088,
+      "forks": 5733,
       "starsToday": 6,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2524,
-      "forks": 115,
+      "totalStars": 2528,
+      "forks": 116,
       "starsToday": 10,
       "rank": 18
     },
@@ -246,7 +246,7 @@
       "description": "Signed builds of magpie",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 500,
+      "totalStars": 503,
       "forks": 39,
       "starsToday": 9,
       "rank": 19

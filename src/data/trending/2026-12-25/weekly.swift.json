@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15338,
-      "forks": 801,
+      "totalStars": 15339,
+      "forks": 802,
       "starsToday": 876,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 283,
-      "forks": 365,
+      "totalStars": 284,
+      "forks": 376,
       "starsToday": 47,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52806,
-      "forks": 1821,
+      "totalStars": 52809,
+      "forks": 1820,
       "starsToday": 401,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37609,
-      "forks": 1960,
+      "totalStars": 37612,
+      "forks": 1961,
       "starsToday": 231,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19666,
-      "forks": 1407,
+      "totalStars": 19685,
+      "forks": 1408,
       "starsToday": 903,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13334,
+      "totalStars": 13339,
       "forks": 1565,
       "starsToday": 100,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121700,
-      "forks": 11791,
+      "totalStars": 121721,
+      "forks": 11811,
       "starsToday": 547,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1924,
-      "forks": 497,
+      "totalStars": 1963,
+      "forks": 504,
       "starsToday": 286,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6957,
+      "totalStars": 6966,
       "forks": 200,
       "starsToday": 313,
       "rank": 9

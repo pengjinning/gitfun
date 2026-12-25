@@ -1,6 +1,6 @@
 {
   "fullName": "conorbronsdon/avoid-ai-writing",
-  "fetchedAt": "2026-12-24T12:16:34.202Z",
+  "fetchedAt": "2026-12-25T18:13:55.110Z",
   "topics": [
     "ai-writing",
     "claude",
@@ -10,11 +10,11 @@
     "skill",
     "writing"
   ],
-  "openIssues": 14,
+  "openIssues": 16,
   "homepage": "https://chainofthought.show/go/avoid-ai-writing/",
   "license": "MIT",
   "createdAt": "2026-03-06T07:47:40Z",
-  "pushedAt": "2026-12-24T00:18:41Z",
+  "pushedAt": "2026-12-25T04:03:26Z",
   "readmeExcerpt": "A portable writing skill for Claude Code, Codex, OpenClaw, Hermes, and any other agentskills.io-compatible agent. Audits and rewrites content to remove AI writing patterns (\"AI-isms\").\n\nThe rules and bundled detector are calibrated for English. See community language adaptations for independently maintained versions in other languages.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/120674402?v=4",
   "descriptionZh": "审核和重写内容以消除人工智能写作模式的技能。与您最喜欢的代理一起使用，包括 Claude Code、OpenClaw、Codex 和 Hermes。"

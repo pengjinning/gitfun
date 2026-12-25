@@ -1,6 +1,6 @@
 {
   "fullName": "cockroachdb/cockroach",
-  "fetchedAt": "2026-12-24T12:17:29.208Z",
+  "fetchedAt": "2026-12-25T18:14:15.309Z",
   "topics": [
     "cockroachdb",
     "database",
@@ -9,12 +9,12 @@
     "hacktoberfest",
     "sql"
   ],
-  "openIssues": 7696,
+  "openIssues": 7700,
   "homepage": "https://www.cockroachlabs.com",
   "license": null,
   "createdAt": "2014-02-06T00:18:47Z",
   "pushedAt": "2026-12-17T19:10:53Z",
   "readmeExcerpt": "CockroachDB is a cloud-native distributed SQL database designed to build, scale, and manage modern, data-intensive applications.\n\nWhat is CockroachDB?",
   "avatarUrl": "https://avatars.githubusercontent.com/u/6748139?v=4",
-  "descriptionZh": "CockroachDB — 云原生分布式 SQL 数据库，旨在实现高可用性、轻松扩展和对数据放置的控制。"
+  "descriptionZh": "CockroachDB — 云原生分布式SQL数据库，专为高可用性、轻松扩展和对数据放置的控制而设计。"
 }

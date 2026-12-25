@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:14:35.711Z",
+  "fetchedAt": "2026-12-25T18:12:39.470Z",
   "period": "monthly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52060,
-      "forks": 18791,
+      "totalStars": 52503,
+      "forks": 18926,
       "starsToday": 33170,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 78576,
-      "forks": 15122,
+      "totalStars": 78578,
+      "forks": 15123,
       "starsToday": 976,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47792,
+      "totalStars": 47793,
       "forks": 9492,
       "starsToday": 933,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66176,
-      "forks": 6424,
+      "totalStars": 66179,
+      "forks": 6425,
       "starsToday": 787,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61765,
-      "forks": 8121,
+      "totalStars": 61789,
+      "forks": 8123,
       "starsToday": 4160,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 91049,
+      "totalStars": 91052,
       "forks": 8499,
       "starsToday": 608,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41195,
-      "forks": 2209,
+      "totalStars": 41198,
+      "forks": 2211,
       "starsToday": 1064,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41632,
+      "totalStars": 41658,
       "forks": 3748,
       "starsToday": 2338,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 92117,
-      "forks": 5721,
+      "totalStars": 92124,
+      "forks": 5724,
       "starsToday": 1684,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 34804,
+      "totalStars": 34806,
       "forks": 2839,
       "starsToday": 436,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 201704,
-      "forks": 13908,
+      "totalStars": 201782,
+      "forks": 13911,
       "starsToday": 6371,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Go configuration with fangs",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30628,
+      "totalStars": 30629,
       "forks": 2176,
       "starsToday": 237,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41362,
-      "forks": 1130,
+      "totalStars": 41370,
+      "forks": 1131,
       "starsToday": 1749,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5580,
-      "forks": 526,
+      "totalStars": 5594,
+      "forks": 527,
       "starsToday": 3728,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30476,
-      "forks": 1999,
+      "totalStars": 30490,
+      "forks": 2001,
       "starsToday": 2618,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26493,
+      "totalStars": 26495,
       "forks": 3272,
       "starsToday": 470,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8867,
-      "forks": 858,
+      "totalStars": 8868,
+      "forks": 857,
       "starsToday": 367,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "Connect, secure, control, and observe services.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 38638,
+      "totalStars": 38637,
       "forks": 8521,
       "starsToday": 151,
       "rank": 18
@@ -246,8 +246,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61944,
-      "forks": 5939,
+      "totalStars": 61952,
+      "forks": 5940,
       "starsToday": 869,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 18271,
-      "forks": 1171,
+      "totalStars": 18273,
+      "forks": 1172,
       "starsToday": 357,
       "rank": 20
     },
@@ -272,8 +272,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2191,
-      "forks": 247,
+      "totalStars": 2213,
+      "forks": 249,
       "starsToday": 1333,
       "rank": 21
     },
@@ -285,8 +285,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191353,
-      "forks": 19880,
+      "totalStars": 191376,
+      "forks": 19886,
       "starsToday": 4134,
       "rank": 22
     },
@@ -298,8 +298,8 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29679,
-      "forks": 4265,
+      "totalStars": 29682,
+      "forks": 4266,
       "starsToday": 576,
       "rank": 23
     },
@@ -311,8 +311,8 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 47337,
-      "forks": 2694,
+      "totalStars": 47355,
+      "forks": 2698,
       "starsToday": 1376,
       "rank": 24
     }

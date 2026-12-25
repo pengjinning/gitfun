@@ -1,6 +1,6 @@
 {
   "fullName": "mitmproxy/mitmproxy",
-  "fetchedAt": "2026-12-24T12:16:38.965Z",
+  "fetchedAt": "2026-12-25T18:13:56.858Z",
   "topics": [
     "debugging",
     "http",
@@ -14,7 +14,7 @@
     "tls",
     "websocket"
   ],
-  "openIssues": 622,
+  "openIssues": 627,
   "homepage": "https://mitmproxy.org",
   "license": "MIT",
   "createdAt": "2010-02-16T04:10:13Z",
