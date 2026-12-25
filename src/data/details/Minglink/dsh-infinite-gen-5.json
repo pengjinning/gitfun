@@ -1,0 +1,30 @@
+{
+  "fullName": "Minglink/dsh-infinite-gen-5",
+  "fetchedAt": "2026-12-25T00:27:45.687Z",
+  "topics": [
+    "ai-agent",
+    "antigravity",
+    "binary-analysis",
+    "claude-code",
+    "codex",
+    "decompiler",
+    "deepseek",
+    "deepseek-harness",
+    "deobfuscation",
+    "ghidra",
+    "mcp",
+    "mcp-server",
+    "reverse-engineering",
+    "security-tools",
+    "unicorn",
+    "x64dbg"
+  ],
+  "openIssues": 5,
+  "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
+  "license": null,
+  "createdAt": "2026-08-15T15:47:15Z",
+  "pushedAt": "2026-12-22T08:12:46Z",
+  "readmeExcerpt": "无限五代（Infinite Gen 5 / IG5，仓库 dsh-infinite-gen-5） 是一套面向 DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端的全栈开源逆向工程插件与专业可视化工作台：44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台，把 Ghidra（静态）+ 内置 xdec（ARM64/Mach-O）+ x64dbg（无头全自动调试）+ Unicorn（仿真与 W→X 自动脱壳）与 PyInstaller/ASAR 容器解包、.NET BSJB 元数据反汇编、HTTP/HTTPS 流量采集、解密恢复、协议还原与多智能体协作全部整合进同一套全自动工作流。Windows x64 自包含安装包解压即用，多宿主共享同一套 413 MB 运行时，不需要商业 IDA。项目 2026-08-15 创建，已收获 4,800+ Stars、690+ Forks，配套 85+ 篇技术文档。\n\nEnglish TL;DR — Infinite Gen 5 (IG5, v1.7.0) is a full-auto, multi-host open-source reverse-engineering workbench & MCP platform supporting DeepSeek Harness (DSH), Claude Code, Google Antigravity, OpenAI Codex CLI, and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/108618469?v=4",
+  "descriptionZh": null
+}
