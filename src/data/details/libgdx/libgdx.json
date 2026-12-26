@@ -1,6 +1,6 @@
 {
   "fullName": "libgdx/libgdx",
-  "fetchedAt": "2026-12-25T06:20:13.506Z",
+  "fetchedAt": "2026-12-26T12:15:47.725Z",
   "topics": [
     "2d",
     "3d",
@@ -23,7 +23,7 @@
   "homepage": "http://www.libgdx.com/",
   "license": "Apache-2.0",
   "createdAt": "2012-08-10T19:34:38Z",
-  "pushedAt": "2026-12-20T22:39:33Z",
+  "pushedAt": "2026-12-25T21:35:33Z",
   "readmeExcerpt": "Cross-platform Game Development Framework libGDX is a cross-platform Java game development framework based on OpenGL (ES), designed for Windows, Linux, macOS, Android, web browsers, and iOS. It provides a robust and well-established environment for rapid prototyping and iterative development. Unlike other frameworks, libGDX does not impose a specific design or coding style, allowing you the freedom to create games according to your preferences.\n\nOpen Source, Feature Packed, and Fostering a Large Third-Party Ecosystem libGDX is released under the Apache 2.0 License, offering unrestricted usage in both commercial and non-commercial projects. While not mandatory, we appreciate any credit given…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/509841?v=4",
   "descriptionZh": "桌面/Android/HTML5/iOS Java游戏开发框架"

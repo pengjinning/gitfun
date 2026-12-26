@@ -1,0 +1,19 @@
+{
+  "fullName": "wled/WLED",
+  "fetchedAt": "2026-12-26T12:15:11.302Z",
+  "topics": [
+    "esp32",
+    "esp8266",
+    "hacktoberfest",
+    "led",
+    "light"
+  ],
+  "openIssues": 528,
+  "homepage": "https://kno.wled.ge",
+  "license": "EUPL-1.2",
+  "createdAt": "2016-12-20T20:42:27Z",
+  "pushedAt": "2026-12-26T02:24:13Z",
+  "readmeExcerpt": "A fast and feature-rich firmware for ESP32 microcontrollers to control addressable LEDs — from simple strips to large 2D matrices and HUB75 panels.\n\nOriginally created by Aircoookie, now maintained by a community of contributors under the stewardship of the Open Home Foundation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/197231400?v=4",
+  "descriptionZh": "通过 WiFi 使用 ESP32 控制 WS2812B 和更多类型的数字 RGB LED！"
+}

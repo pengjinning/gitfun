@@ -1,0 +1,17 @@
+{
+  "fullName": "lz4/lz4",
+  "fetchedAt": "2026-12-26T12:15:14.481Z",
+  "topics": [
+    "c",
+    "compression",
+    "lz4"
+  ],
+  "openIssues": 8,
+  "homepage": "http://www.lz4.org",
+  "license": null,
+  "createdAt": "2014-03-25T15:52:21Z",
+  "pushedAt": "2026-12-26T06:00:28Z",
+  "readmeExcerpt": "LZ4 - Extremely fast compression\n\nLZ4 is a lossless compression algorithm, providing compression speed > 500 MB/s per core, scalable with multi-core CPUs. It features an extremely fast decoder, with speed in multiple GB/s per core, typically reaching RAM speed limits on multi-core systems.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11667224?v=4",
+  "descriptionZh": "极快的压缩算法"
+}

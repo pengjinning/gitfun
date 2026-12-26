@@ -1,0 +1,33 @@
+{
+  "fullName": "armbian/build",
+  "fetchedAt": "2026-12-26T12:15:19.306Z",
+  "topics": [
+    "aarch64",
+    "arm",
+    "debian",
+    "firmware",
+    "framework",
+    "image",
+    "iso",
+    "kernel",
+    "kernel-compilation",
+    "kernel-hacking",
+    "lightweight",
+    "linux",
+    "linux-distribution",
+    "operating-system",
+    "u-boot",
+    "ubuntu",
+    "uefi",
+    "wsl2",
+    "x86"
+  ],
+  "openIssues": 69,
+  "homepage": "https://armbian.com",
+  "license": "GPL-2.0",
+  "createdAt": "2014-10-07T18:45:03Z",
+  "pushedAt": "2026-12-26T12:11:52Z",
+  "readmeExcerpt": "Purpose of This Repository\n\nThe Armbian Linux build framework builds customizable OS images based on Debian or Ubuntu for single-board computers (SBCs) and other embedded devices. It assembles the kernel, bootloader, firmware, device trees and root filesystem into a reproducible image, with per-board and per-family configuration.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/15922037?v=4",
+  "descriptionZh": "Armbian Linux 发行版的官方构建框架。该存储库包含从源代码编译自定义操作系统映像所需的完整工具链和脚本，包括内核配置、U-Boot 处理以及针对各种 ARM 和 ARM64 单板计算机的特定于板的调整。"
+}

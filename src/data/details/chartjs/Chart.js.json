@@ -1,6 +1,6 @@
 {
   "fullName": "chartjs/Chart.js",
-  "fetchedAt": "2026-12-25T06:20:00.888Z",
+  "fetchedAt": "2026-12-26T12:15:32.210Z",
   "topics": [
     "canvas",
     "chart",
@@ -9,12 +9,12 @@
     "html5-charts",
     "javascript"
   ],
-  "openIssues": 555,
+  "openIssues": 582,
   "homepage": "https://www.chartjs.org/",
   "license": "MIT",
   "createdAt": "2013-03-17T23:56:36Z",
-  "pushedAt": "2026-12-24T11:41:45Z",
+  "pushedAt": "2026-12-26T02:21:48Z",
   "readmeExcerpt": "All the links point to the new version 4 of the lib.\n\nIn case you are looking for an older version of the docs, you will have to specify the specific version in the url like this: https://www.chartjs.org/docs/2.9.4/",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10342521?v=4",
-  "descriptionZh": "使用 <canvas> 标签的简单 HTML5 图表"
+  "descriptionZh": "使用  <canvas> 标签的简单 HTML5 图表"
 }

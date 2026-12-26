@@ -1,18 +1,18 @@
 {
   "fullName": "exteraSquad/exteraGram",
-  "fetchedAt": "2026-12-25T06:20:29.408Z",
+  "fetchedAt": "2026-12-26T12:16:10.072Z",
   "topics": [
     "java",
     "kotlin-android",
     "modification",
     "telegram"
   ],
-  "openIssues": 79,
+  "openIssues": 78,
   "homepage": "https://exteragram.app",
   "license": "GPL-3.0",
   "createdAt": "2021-11-23T18:16:11Z",
   "pushedAt": "2026-11-24T18:03:26Z",
   "readmeExcerpt": "Plugins written in Python that can hook into the app, with their own settings and an SDK (plugins-pysdk). Material You themes, icon packs and alternative app icons. A long list of interface and chat options that the official client does not have.\n\nReleases are published in @exteraReleases.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/94817755?v=4",
-  "descriptionZh": "基于Android源码的Telegram客户端具有新功能"
+  "descriptionZh": "基于Android源代码的Telegram客户端，具备新功能"
 }

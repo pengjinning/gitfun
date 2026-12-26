@@ -1,0 +1,22 @@
+{
+  "fullName": "yushui2022/Moltskin-Browser",
+  "fetchedAt": "2026-12-26T12:14:53.519Z",
+  "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp",
+    "mcp-server",
+    "multi-profile"
+  ],
+  "openIssues": 9,
+  "homepage": "https://github.com/yushui2022/Moltskin-Browser/releases",
+  "license": "MIT",
+  "createdAt": "2026-10-25T15:39:06Z",
+  "pushedAt": "2026-12-26T12:04:52Z",
+  "readmeExcerpt": "Moltskin is a local-first, MIT open-source anti-detect fingerprint browser built on patched Chromium 159. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright.\n\n🤖 Using with Antigravity (agy), Claude Code, or Codex (Zero-GUI)? Paste this prompt to your AI agent: \"Clone https://github.com/yushui2022/Moltskin-Browser, read docs/AIQUICKSTART.md to install the prebuilt kernel & background daemon, and set up isolated browser profiles for my tasks.\" — AI Jump Links: AI Zero-GUI Quickstart &…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/117440161?v=4",
+  "descriptionZh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 代理的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。"
+}

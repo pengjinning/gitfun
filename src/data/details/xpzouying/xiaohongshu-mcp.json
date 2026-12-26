@@ -1,0 +1,17 @@
+{
+  "fullName": "xpzouying/xiaohongshu-mcp",
+  "fetchedAt": "2026-12-26T12:14:59.587Z",
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "xiaohongshu-mcp"
+  ],
+  "openIssues": 106,
+  "homepage": "https://www.haha.ai/xiaohongshu-mcp",
+  "license": "Apache-2.0",
+  "createdAt": "2025-08-03T09:08:45Z",
+  "pushedAt": "2026-12-21T04:36:44Z",
+  "readmeExcerpt": "MCP for 小红书 / xiaohongshu.com。让你的 AI 助手直接访问小红书数据。\n\nOpenclaw 太火啦 🔥🔥🔥 ，新增 Openclaw 支持，分为两种，请各位按需使用： xiaohongshu-mcp-skills（适用于已部署完本项目的用户） xiaohongshu-skills（开箱即用版）",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3946563?v=4",
+  "descriptionZh": "小红书MCP"
+}

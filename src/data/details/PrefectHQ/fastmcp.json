@@ -1,0 +1,23 @@
+{
+  "fullName": "PrefectHQ/fastmcp",
+  "fetchedAt": "2026-12-26T12:14:51.954Z",
+  "topics": [
+    "agents",
+    "fastmcp",
+    "llms",
+    "mcp",
+    "mcp-clients",
+    "mcp-servers",
+    "mcp-tools",
+    "model-context-protocol",
+    "python"
+  ],
+  "openIssues": 101,
+  "homepage": "https://gofastmcp.com",
+  "license": "Apache-2.0",
+  "createdAt": "2024-11-30T01:47:40Z",
+  "pushedAt": "2026-12-26T11:42:32Z",
+  "readmeExcerpt": "The Model Context Protocol (MCP) connects LLMs to tools and data. FastMCP is a full MCP application framework for servers, clients, and interactive apps. A server starts with ordinary Python:\n\nfrom fastmcp import FastMCP",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39270919?v=4",
+  "descriptionZh": "🚀 构建 MCP 服务器和客户端的快速、Python 方式。"
+}

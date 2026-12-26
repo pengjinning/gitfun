@@ -1,0 +1,13 @@
+{
+  "fullName": "UKGovernmentBEIS/inspect_ai",
+  "fetchedAt": "2026-12-26T12:14:50.828Z",
+  "topics": [],
+  "openIssues": 597,
+  "homepage": "https://inspect.aisi.org.uk/",
+  "license": "MIT",
+  "createdAt": "2023-11-14T14:53:11Z",
+  "pushedAt": "2026-12-25T13:39:52Z",
+  "readmeExcerpt": "Welcome to Inspect, a framework for large language model evaluations created by the UK AI Security Institute.\n\nInspect provides many built-in components, including facilities for prompt engineering, tool usage, multi-turn dialog, and model graded evaluations. Extensions to Inspect (e.g. to support new elicitation and scoring techniques) can be provided by other Python packages.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19221939?v=4",
+  "descriptionZh": "Inspect：大型语言模型评估框架"
+}

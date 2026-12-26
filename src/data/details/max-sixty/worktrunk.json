@@ -1,0 +1,20 @@
+{
+  "fullName": "max-sixty/worktrunk",
+  "fetchedAt": "2026-12-26T12:14:57.053Z",
+  "topics": [
+    "agents",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "git",
+    "worktrees"
+  ],
+  "openIssues": 31,
+  "homepage": "https://worktrunk.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2025-10-17T22:13:14Z",
+  "pushedAt": "2026-12-26T08:47:30Z",
+  "readmeExcerpt": "&nbsp;&nbsp;Worktrunk\n\nDecember 2026: Worktrunk was released at the start of the year, and has quickly become the most popular git worktree manager. It's built with love (there's no slop!). Please let me know any frictions at all; I'm intensely focused on continuing to make Worktrunk excellent, and the biggest help is folks posting problems they perceive.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5635139?v=4",
+  "descriptionZh": "Worktrunk 是一个用于 Git 工作树管理的 CLI，专为并行 AI 代理工作流程而设计"
+}

@@ -1,0 +1,20 @@
+{
+  "fullName": "react/react",
+  "fetchedAt": "2026-12-26T12:15:33.730Z",
+  "topics": [
+    "declarative",
+    "frontend",
+    "javascript",
+    "library",
+    "react",
+    "ui"
+  ],
+  "openIssues": 1783,
+  "homepage": "https://react.dev",
+  "license": "MIT",
+  "createdAt": "2013-05-24T16:15:54Z",
+  "pushedAt": "2026-12-25T19:30:18Z",
+  "readmeExcerpt": "React is a JavaScript library for building user interfaces.\n\nDeclarative: React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable, simpler to understand, and easier to debug. Component-Based: Build encapsulated components that manage their own state, then compose them to make complex UIs. Since component logic is written in JavaScript instead of templates, you can easily pass rich data through your app and keep the state out of the DOM. Learn Once, Write Anywhere: We don't make assumptions about the…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/102812?v=4",
+  "descriptionZh": "用于 Web 和原生用户界面的库。"
+}

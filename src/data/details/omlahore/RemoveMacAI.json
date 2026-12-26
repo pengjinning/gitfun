@@ -1,6 +1,6 @@
 {
   "fullName": "omlahore/RemoveMacAI",
-  "fetchedAt": "2026-12-25T06:20:21.746Z",
+  "fetchedAt": "2026-12-26T12:16:00.337Z",
   "topics": [
     "ai-blocker",
     "anti-ai",
@@ -18,8 +18,8 @@
   "homepage": "https://omlahore.github.io/RemoveMacAI/",
   "license": "MIT",
   "createdAt": "2026-09-29T11:02:39Z",
-  "pushedAt": "2026-12-25T03:05:02Z",
+  "pushedAt": "2026-12-26T03:05:14Z",
   "readmeExcerpt": "Turn off Apple Intelligence and delete its models. The app starts with just that. If you want to debloat further, it can also stop the analytics and ads, quiet the pop-ups, switch off other apps' background updaters and get disk space back. You see every change before it happens. Settings can be restored. Storage cleanup deletes snapshots and unavailable simulators right away.\n\nBuilt on pared by 4evy, who did the hard work first: mapping Apple's asset service, the model sets and the settings keys the Apple Intelligence part relies on.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/119071446?v=4",
-  "descriptionZh": "关闭 Apple Intelligence 并删除 Mac 上的模型。分析、广告和弹出窗口的可选调整。本机应用程序和 CLI，并且每个更改都可以撤消。"
+  "descriptionZh": "在您的 Mac 上关闭 Apple Intelligence 并删除其模型。针对分析、广告和弹出窗口的可选调整。原生应用和命令行界面，每项更改都可以撤销。"
 }

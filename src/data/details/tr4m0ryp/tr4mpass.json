@@ -1,0 +1,24 @@
+{
+  "fullName": "tr4m0ryp/tr4mpass",
+  "fetchedAt": "2026-12-26T12:15:12.976Z",
+  "topics": [
+    "activation-lock",
+    "apple",
+    "bypass-tool",
+    "checkm8",
+    "dfu",
+    "icloud-bypass",
+    "ios",
+    "iphone",
+    "jailbreak",
+    "security-research"
+  ],
+  "openIssues": 6,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-04-04T22:44:07Z",
+  "pushedAt": "2026-12-26T03:36:31Z",
+  "readmeExcerpt": "Free, open-source iCloud Activation Lock bypass. Runs on your computer, no servers or payments. Plug in your device and run.\n\niOS 26.2 and later are not yet supported. Support is being worked on. Current version works with iOS 12 through 26.1.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/175369445?v=4",
+  "descriptionZh": "免费、开源的 iCloud 激活锁绕过工具。从 iPhone 5s 到 iPhone 15 Pro (iOS 12-26.1) 删除 iCloud 锁。完全离线——没有服务器，没有付款。支持 checkm8 (A5-A11) 和会话激活 (A12+)。"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "itsPLK/ps5-payload-manager",
+  "fetchedAt": "2026-12-26T12:15:15.050Z",
+  "topics": [],
+  "openIssues": 49,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-04-19T12:45:11Z",
+  "pushedAt": "2026-12-05T00:31:07Z",
+  "readmeExcerpt": "Web-Based Interface: A modern dashboard to manage payloads from your PC, phone, or the PS5 itself. Import Payloads: Easily add new payloads from a USB drive or download them from the cloud repository. Automated Startup: Set up a list of payloads to load automatically whenever you start the manager. Home Screen Shortcut: Installs a dedicated \"Payload Manager\" app icon to your PS5 home screen for quick access. Favorites and Process Management: Keep favorite payloads at hand, inspect active processes, and terminate eligible processes.\n\nIt is highly recommended to use Payload Manager together with an Autoloader:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/209955039?v=4",
+  "descriptionZh": "基于网络的现代仪表板，可轻松管理、导入和自动加载 PS5 上的有效负载。"
+}

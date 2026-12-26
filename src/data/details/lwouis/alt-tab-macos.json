@@ -1,0 +1,22 @@
+{
+  "fullName": "lwouis/alt-tab-macos",
+  "fetchedAt": "2026-12-26T12:15:24.113Z",
+  "topics": [
+    "alt-tab",
+    "alttab",
+    "expose",
+    "macos",
+    "mission-control",
+    "task-switcher",
+    "utility",
+    "window-manager"
+  ],
+  "openIssues": 52,
+  "homepage": "https://alt-tab.app",
+  "license": "GPL-3.0",
+  "createdAt": "2019-08-14T13:11:57Z",
+  "pushedAt": "2026-12-15T08:37:15Z",
+  "readmeExcerpt": null,
+  "avatarUrl": "https://avatars.githubusercontent.com/u/106195?v=4",
+  "descriptionZh": "macOS 上的 Windows Alt-Tab"
+}

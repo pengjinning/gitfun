@@ -1,6 +1,6 @@
 {
   "fullName": "FrizzleM/SideInstaller",
-  "fetchedAt": "2026-12-25T06:20:32.049Z",
+  "fetchedAt": "2026-12-26T12:16:14.172Z",
   "topics": [
     "exploit",
     "ios",
@@ -8,12 +8,12 @@
     "sideloading",
     "sidestore"
   ],
-  "openIssues": 9,
+  "openIssues": 14,
   "homepage": "https://SideInstaller.net",
   "license": null,
   "createdAt": "2026-06-21T19:54:59Z",
-  "pushedAt": "2026-12-24T21:44:58Z",
+  "pushedAt": "2026-12-25T23:51:22Z",
   "readmeExcerpt": "Only install SideInstaller from the official source. This project is open source, which means anyone can fork the code, insert a credential stealer that uploads your Apple ID and password to their own server, rebuild it, and redistribute it under the same name and icon. A malicious fork looks identical to the real app from the outside. The only builds I publish are: Repository: https://github.com/FrizzleM/SideInstaller Do not install SideInstaller from any other site, AltStore source, Telegram channel, Discord server, app repo, or mirror, no matter how official it looks. Redistributing my builds without explicit consent is also prohibited by the license. There is a fake site called…\n\nSideStore…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/182496942?v=4",
-  "descriptionZh": "一款在 iOS 27 上完全在设备上安装 Sidestore 的应用"
+  "descriptionZh": "一款在iOS 27上安装Sidestore的应用程序，完全在设备上运行"
 }

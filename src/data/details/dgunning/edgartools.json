@@ -1,0 +1,32 @@
+{
+  "fullName": "dgunning/edgartools",
+  "fetchedAt": "2026-12-26T12:14:52.514Z",
+  "topics": [
+    "10-k",
+    "10-q",
+    "13-f",
+    "8-k",
+    "balance-sheet",
+    "bdc",
+    "cashflow-statement",
+    "company",
+    "cusip",
+    "edgar",
+    "filings",
+    "financials",
+    "form-4",
+    "income-statement",
+    "insider-trading",
+    "sec",
+    "tickers",
+    "xbrl"
+  ],
+  "openIssues": 37,
+  "homepage": "https://edgartools.readthedocs.io/",
+  "license": "MIT",
+  "createdAt": "2022-12-24T17:07:26Z",
+  "pushedAt": "2026-12-25T23:09:01Z",
+  "readmeExcerpt": "EdgarTools turns any SEC filing into financial statements, clean text and tidy DataFrames in a few lines of Python. No API key, no vendor, no bill: it reads straight from the SEC and covers every filing since 1993, from 10-Ks and insider trades to 13F holdings and fund reports. Spend your time on the analysis, not the parsing: your first income statement in three lines of code.\n\nDocs · Cheat sheet · Agents: Skill · MCP server · Hosted: edgar.tools",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1523271?v=4",
+  "descriptionZh": "使用 Python 阅读和分析 SEC EDGAR 文件。 10-K、8-K、XBRL 财务、表格 3/4/5、13F、ADV — 干净的 API、类型正确、获得 MIT 许可。"
+}

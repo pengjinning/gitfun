@@ -1,0 +1,24 @@
+{
+  "fullName": "reactive-resume/reactive-resume",
+  "fetchedAt": "2026-12-26T12:14:47.673Z",
+  "topics": [
+    "agent-skills",
+    "ai",
+    "dsh-plugin",
+    "hacktoberfest",
+    "javascript",
+    "mcp-server",
+    "react",
+    "resume-builder",
+    "self-hosted",
+    "typescript"
+  ],
+  "openIssues": 8,
+  "homepage": "https://rxresu.me",
+  "license": "MIT",
+  "createdAt": "2020-03-25T14:08:22Z",
+  "pushedAt": "2026-12-26T11:36:01Z",
+  "readmeExcerpt": "Create a free account, import an existing resume or start fresh, and see the finished page as you write. Download a PDF, Word, Markdown, or JSON file, or share your resume with a public link. You can also run the whole application on your own infrastructure.\n\nYou own your data. The codebase is open source under the MIT license, with no tracking, no ads, and no paid tier. Optional AI features use a provider you connect; hosting and provider usage may have their own costs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/245328954?v=4",
+  "descriptionZh": "一款独一无二的简历创建工具，可保护您的隐私。完全安全、可定制、可移植、开源且永久免费。今天就尝试一下吧！"
+}

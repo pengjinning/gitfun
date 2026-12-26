@@ -1,6 +1,6 @@
 {
   "fullName": "istio/istio",
-  "fetchedAt": "2026-12-25T06:20:08.151Z",
+  "fetchedAt": "2026-12-26T12:15:40.383Z",
   "topics": [
     "api-management",
     "circuit-breaker",
@@ -19,11 +19,11 @@
     "resiliency",
     "service-mesh"
   ],
-  "openIssues": 486,
+  "openIssues": 499,
   "homepage": "https://istio.io",
   "license": "Apache-2.0",
   "createdAt": "2016-11-18T23:57:21Z",
-  "pushedAt": "2026-12-25T03:17:04Z",
+  "pushedAt": "2026-12-25T14:54:19Z",
   "readmeExcerpt": "Istio is an open source service mesh that layers transparently onto existing distributed applications. Istio’s powerful features provide a uniform and more efficient way to secure, connect, and monitor services. Istio is the path to load balancing, service-to-service authentication, and monitoring – with few or no service code changes.\n\nTo ask questions and get assistance from our community, visit GitHub Discussions To learn how to participate in our overall community, visit our community page",
   "avatarUrl": "https://avatars.githubusercontent.com/u/23534644?v=4",
   "descriptionZh": "连接、保护、控制和观察服务。"

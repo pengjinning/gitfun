@@ -1,0 +1,21 @@
+{
+  "fullName": "gin-gonic/gin",
+  "fetchedAt": "2026-12-26T12:15:43.016Z",
+  "topics": [
+    "framework",
+    "gin",
+    "go",
+    "middleware",
+    "performance",
+    "router",
+    "server"
+  ],
+  "openIssues": 785,
+  "homepage": "https://gin-gonic.com/",
+  "license": "MIT",
+  "createdAt": "2014-06-16T23:57:25Z",
+  "pushedAt": "2026-12-26T08:31:38Z",
+  "readmeExcerpt": "📰 Gin 1.13.0 is now available!\n\nWe're excited to announce the release of Gin 1.13.0! This release brings new features, performance improvements, and important bug fixes. Check out the release announcement on our official blog for the full details.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7894478?v=4",
+  "descriptionZh": "Gin 是用 Go 编写的高性能 HTTP Web 框架。它提供类似 Martini 的 API，但得益于 httprouter，性能显著提升，速度最高可达 40 倍。Gin 专为构建 REST API、Web 应用程序和微服务而设计。"
+}

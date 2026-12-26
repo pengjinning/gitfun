@@ -1,6 +1,6 @@
 {
   "fullName": "Dammyjay93/interface-design",
-  "fetchedAt": "2026-12-25T06:20:20.286Z",
+  "fetchedAt": "2026-12-26T12:15:58.644Z",
   "topics": [],
   "openIssues": 8,
   "homepage": "https://interface-design.dev",
@@ -9,5 +9,5 @@
   "pushedAt": "2026-06-20T11:32:45Z",
   "readmeExcerpt": "When you build UI with a coding agent, design decisions get made: spacing values, colors, depth strategy, surface elevation. Without structure, those decisions drift across sessions.\n\nInterface Design helps you:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/86404480?v=4",
-  "descriptionZh": "克劳德代码的设计工程。一致的 UI 的工艺、记忆和执行。"
+  "descriptionZh": "Claude Code 的设计工程。用于实现一致 UI 的设计、记忆和执行。"
 }

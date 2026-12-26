@@ -1,0 +1,32 @@
+{
+  "fullName": "Dokploy/dokploy",
+  "fetchedAt": "2026-12-26T12:14:45.642Z",
+  "topics": [
+    "agents",
+    "ai",
+    "backend",
+    "backups",
+    "databases",
+    "deployment",
+    "deployments",
+    "devops",
+    "docker",
+    "frontend",
+    "mariadb",
+    "mongodb",
+    "mysql",
+    "nextjs",
+    "postgresql",
+    "railway",
+    "self-hosted",
+    "vps"
+  ],
+  "openIssues": 693,
+  "homepage": "https://dokploy.com/",
+  "license": null,
+  "createdAt": "2024-04-19T07:49:30Z",
+  "pushedAt": "2026-12-25T20:02:10Z",
+  "readmeExcerpt": "Dokploy is a free, self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications, databases, and servers, for your team and for your AI agents.\n\nDokploy includes multiple features to make your life easier.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/156882017?v=4",
+  "descriptionZh": "Vercel、Netlify 和 Heroku 的开源替代品。"
+}

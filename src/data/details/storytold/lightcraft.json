@@ -1,0 +1,20 @@
+{
+  "fullName": "storytold/lightcraft",
+  "fetchedAt": "2026-12-26T12:14:57.622Z",
+  "topics": [
+    "art",
+    "photography",
+    "raw",
+    "raw-editor",
+    "raw-processing",
+    "rust"
+  ],
+  "openIssues": 1709,
+  "homepage": "https://getartcraft.com/apps/lightcraft",
+  "license": "Apache-2.0",
+  "createdAt": "2026-09-30T14:09:27Z",
+  "pushedAt": "2026-12-26T12:07:03Z",
+  "readmeExcerpt": "Your photos. Your pixels. Your machine.\n\nArtCraft is a community of artists from all walks of life. Digital, generative, music, games &mdash; if you make things, you're one of us. Come say hi on Discord.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "LightCraft：一款用纯 Rust 从头开始​​编写的开源非破坏性照片编辑器"
+}

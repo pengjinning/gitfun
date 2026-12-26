@@ -1,0 +1,21 @@
+{
+  "fullName": "aquasecurity/trivy-action",
+  "fetchedAt": "2026-12-26T12:15:20.348Z",
+  "topics": [
+    "devsecops",
+    "github-actions",
+    "scanner",
+    "scanning",
+    "security",
+    "tools",
+    "vulnerability"
+  ],
+  "openIssues": 181,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2020-06-02T15:06:38Z",
+  "pushedAt": "2026-12-01T12:26:16Z",
+  "readmeExcerpt": "GitHub Action for Trivy\n\n[![GitHub Release][release-img]][release] [![GitHub Marketplace][marketplace-img]][marketplace] [![License][license-img]][license]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12783832?v=4",
+  "descriptionZh": "将 Trivy 作为 GitHub 操作运行以扫描 Docker 容器映像是否存在漏洞"
+}

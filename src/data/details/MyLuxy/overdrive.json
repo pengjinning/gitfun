@@ -1,0 +1,22 @@
+{
+  "fullName": "MyLuxy/overdrive",
+  "fetchedAt": "2026-12-26T12:14:49.246Z",
+  "topics": [
+    "exfat",
+    "game-store",
+    "homebrew",
+    "jailbreak",
+    "ps5",
+    "ps5-homebrew",
+    "reverse-engineering",
+    "shadowmountplus"
+  ],
+  "openIssues": 31,
+  "homepage": "overdriveps5.dev",
+  "license": null,
+  "createdAt": "2026-10-14T00:07:08Z",
+  "pushedAt": "2026-12-25T15:54:36Z",
+  "readmeExcerpt": "Our only official website. Beware of unofficial sites and forks asking for donations; they are not affiliated with Overdrive.\n\nThis project is provided as-is. We host no copyrighted material and are not responsible for any third-party content.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/240354279?v=4",
+  "descriptionZh": "Overdrive，一家 PS5 自制游戏商店，拥有 3,000 多款游戏。"
+}

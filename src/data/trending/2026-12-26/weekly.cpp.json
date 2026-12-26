@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T06:16:38.422Z",
+  "fetchedAt": "2026-12-26T12:13:36.298Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 12826,
-      "forks": 1344,
+      "totalStars": 12845,
+      "forks": 1345,
       "starsToday": 2137,
       "rank": 1
     },
@@ -25,22 +25,22 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 124647,
-      "forks": 18014,
+      "totalStars": 124654,
+      "forks": 18015,
       "starsToday": 273,
       "rank": 2
     },
     {
-      "fullName": "ClickHouse/ClickHouse",
-      "owner": "ClickHouse",
-      "name": "ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
+      "fullName": "incoai/splash",
+      "owner": "incoai",
+      "name": "splash",
+      "url": "https://github.com/incoai/splash",
+      "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51772,
-      "forks": 9538,
-      "starsToday": 195,
+      "totalStars": 5019,
+      "forks": 560,
+      "starsToday": 563,
       "rank": 3
     },
     {
@@ -51,36 +51,23 @@
       "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 29241,
-      "forks": 9052,
+      "totalStars": 29242,
+      "forks": 9051,
       "starsToday": 152,
       "rank": 4
     },
     {
-      "fullName": "godotengine/godot",
-      "owner": "godotengine",
-      "name": "godot",
-      "url": "https://github.com/godotengine/godot",
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "fullName": "ClickHouse/ClickHouse",
+      "owner": "ClickHouse",
+      "name": "ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 122833,
-      "forks": 28115,
-      "starsToday": 600,
+      "totalStars": 51776,
+      "forks": 9540,
+      "starsToday": 195,
       "rank": 5
-    },
-    {
-      "fullName": "jesdga95/basalt",
-      "owner": "jesdga95",
-      "name": "basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 10070,
-      "forks": 1743,
-      "starsToday": 1750,
-      "rank": 6
     },
     {
       "fullName": "jrouwe/JoltPhysics",
@@ -90,36 +77,23 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13603,
-      "forks": 1192,
+      "totalStars": 13615,
+      "forks": 1194,
       "starsToday": 320,
+      "rank": 6
+    },
+    {
+      "fullName": "godotengine/godot",
+      "owner": "godotengine",
+      "name": "godot",
+      "url": "https://github.com/godotengine/godot",
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 122852,
+      "forks": 28121,
+      "starsToday": 600,
       "rank": 7
-    },
-    {
-      "fullName": "MariaDB/server",
-      "owner": "MariaDB",
-      "name": "server",
-      "url": "https://github.com/MariaDB/server",
-      "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 8857,
-      "forks": 2321,
-      "starsToday": 72,
-      "rank": 8
-    },
-    {
-      "fullName": "incoai/splash",
-      "owner": "incoai",
-      "name": "splash",
-      "url": "https://github.com/incoai/splash",
-      "description": "A local inference engine for Apple silicon, built around the model.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 5010,
-      "forks": 557,
-      "starsToday": 563,
-      "rank": 9
     },
     {
       "fullName": "0xShug0/audio.cpp",
@@ -129,10 +103,23 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5156,
+      "totalStars": 5158,
       "forks": 686,
       "starsToday": 252,
-      "rank": 10
+      "rank": 8
+    },
+    {
+      "fullName": "MariaDB/server",
+      "owner": "MariaDB",
+      "name": "server",
+      "url": "https://github.com/MariaDB/server",
+      "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 8856,
+      "forks": 2323,
+      "starsToday": 72,
+      "rank": 9
     },
     {
       "fullName": "mongodb/mongo",
@@ -143,9 +130,9 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 28856,
-      "forks": 5872,
+      "forks": 5873,
       "starsToday": 130,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "microsoft/onnxruntime",
@@ -155,10 +142,10 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 310,
-      "forks": 193,
+      "totalStars": 314,
+      "forks": 194,
       "starsToday": 86,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "tesseract-ocr/tesseract",
@@ -168,10 +155,10 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 78103,
-      "forks": 10972,
+      "totalStars": 78104,
+      "forks": 10973,
       "starsToday": 153,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "grpc/grpc",
@@ -184,20 +171,7 @@
       "totalStars": 45552,
       "forks": 11342,
       "starsToday": 61,
-      "rank": 14
-    },
-    {
-      "fullName": "mzzvxm/LARecomp",
-      "owner": "mzzvxm",
-      "name": "LARecomp",
-      "url": "https://github.com/mzzvxm/LARecomp",
-      "description": "A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 900,
-      "forks": 35,
-      "starsToday": 444,
-      "rank": 15
+      "rank": 13
     },
     {
       "fullName": "official-stockfish/Stockfish",
@@ -207,23 +181,10 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17990,
-      "forks": 3305,
+      "totalStars": 17992,
+      "forks": 3306,
       "starsToday": 163,
-      "rank": 16
-    },
-    {
-      "fullName": "MrNeRF/LichtFeld-Studio",
-      "owner": "MrNeRF",
-      "name": "LichtFeld-Studio",
-      "url": "https://github.com/MrNeRF/LichtFeld-Studio",
-      "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 4258,
-      "forks": 570,
-      "starsToday": 79,
-      "rank": 17
+      "rank": 14
     }
   ]
 }

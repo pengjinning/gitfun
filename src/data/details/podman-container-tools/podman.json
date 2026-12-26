@@ -1,6 +1,6 @@
 {
   "fullName": "podman-container-tools/podman",
-  "fetchedAt": "2026-12-25T06:20:07.126Z",
+  "fetchedAt": "2026-12-26T12:15:39.403Z",
   "topics": [
     "containers",
     "docker",
@@ -8,12 +8,12 @@
     "linux",
     "oci"
   ],
-  "openIssues": 1018,
+  "openIssues": 1021,
   "homepage": "https://podman.io",
   "license": "Apache-2.0",
   "createdAt": "2017-11-01T15:01:27Z",
-  "pushedAt": "2026-12-23T14:15:54Z",
+  "pushedAt": "2026-12-25T08:30:48Z",
   "readmeExcerpt": "Podman (the POD MANager) is a tool for managing containers and images, volumes mounted into those containers, and pods made from groups of containers. Podman runs containers on Linux, but can also be used on Mac and Windows systems using a Podman-managed virtual machine. Podman is based on libpod, a library for container lifecycle management that is also contained in this repository. The libpod library provides APIs for managing containers, pods, container images, and volumes.\n\nPodman releases a new major or minor release 4 times a year, during the second week of February, May, August, and November. Patch releases are more frequent and may occur at any time to get bugfixes out to users. All…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/277799342?v=4",
-  "descriptionZh": "Podman：用于管理 OCI 容器和 Pod 的工具。"
+  "descriptionZh": "Podman：用于管理OCI容器和Pod的工具。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "Bennettxai/FounderOS",
-  "fetchedAt": "2026-12-21T12:17:15.366Z",
+  "fetchedAt": "2026-12-26T12:14:46.152Z",
   "topics": [
     "ai-agents",
     "dashboard",
@@ -13,11 +13,11 @@
     "tailwindcss",
     "typescript"
   ],
-  "openIssues": 14,
+  "openIssues": 18,
   "homepage": "https://founderos.sh",
   "license": "Apache-2.0",
   "createdAt": "2026-07-07T11:58:37Z",
-  "pushedAt": "2026-12-20T20:18:56Z",
+  "pushedAt": "2026-12-21T18:47:37Z",
   "readmeExcerpt": "This repo is FounderOS 2.0: a desktop app (Electron) where a business owner runs the company with agents, computers and one shared brain. It's a local fork of BusinessOS (fork base upstream/main 7b55da3), with 12 modules on the BusinessOS Go backend, the bundled OptimalEngine, the Content Lab service (services/content-lab/) and MIOSA compute, drawn with the FounderOS Glass library. It has no hosted remote, and nothing here is pushed.\n\ndocs/founderos/SETUP.md: prerequisites, first run, every env var, fakes and live spend, services, tests and gates, the desktop app, the component library, upstream merges, troubleshooting. SPEC.md: the build spec (v1.2, 2026-11-22), with module specs in…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/203468938?v=4",
   "descriptionZh": "开源、单运营商业务指挥中心：通过一个实时仪表板作为人工智能辅助部门（通信、漏斗、社交、财务、代理和知识图）运营一家单人运营的公司。"

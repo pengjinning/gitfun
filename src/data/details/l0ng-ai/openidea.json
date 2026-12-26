@@ -1,6 +1,6 @@
 {
   "fullName": "l0ng-ai/openidea",
-  "fetchedAt": "2026-12-25T06:19:46.628Z",
+  "fetchedAt": "2026-12-26T12:16:04.335Z",
   "topics": [
     "code-editor",
     "cross-platform",
@@ -18,12 +18,12 @@
     "tauri",
     "terminal"
   ],
-  "openIssues": 607,
+  "openIssues": 652,
   "homepage": "https://openidea.sh",
   "license": "Apache-2.0",
   "createdAt": "2026-10-21T12:23:14Z",
-  "pushedAt": "2026-12-25T06:00:39Z",
+  "pushedAt": "2026-12-26T12:09:06Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/234dd54c-1255-4b3a-b35c-533d78d737c0\n\nOpenIDEA brings the IntelliJ IDEA way of working — its keymap, its tool windows, its search-everything habits — to a native app with a Rust core.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
-  "descriptionZh": "你知道的 IDE，是用 Rust 重建的。 IntelliJ IDEA 风格的键盘映射、工具窗口和搜索在快速本机应用程序中随处可见：编辑器、代码洞察、调试器、Git、终端、数据库和 HTTP 客户端，支持 60 多种语言。"
+  "descriptionZh": "开源 IDE，带有用于并行运行编码代理的工作区。适用于 60 多种语言的代码智能、调试器、Git、数据库和 HTTP 客户端。使用 Rust 构建，适用于 macOS、Windows 和 Linux。"
 }

@@ -1,0 +1,19 @@
+{
+  "fullName": "dexidp/dex",
+  "fetchedAt": "2026-12-26T12:15:00.040Z",
+  "topics": [
+    "hacktoberfest",
+    "identity-provider",
+    "idp",
+    "kubernetes",
+    "oidc"
+  ],
+  "openIssues": 236,
+  "homepage": "https://dexidp.io",
+  "license": "Apache-2.0",
+  "createdAt": "2015-08-17T17:57:06Z",
+  "pushedAt": "2026-12-26T06:57:51Z",
+  "readmeExcerpt": "Dex is an identity service that uses [OpenID Connect][openid-connect] to drive authentication for other apps.\n\nDex acts as a portal to other identity providers through \"connectors.\" This lets dex defer authentication to LDAP servers, SAML providers, or established identity providers like GitHub, Google, and Active Directory. Clients write their authentication logic once to talk to dex, then dex handles the protocols for a given backend.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42422344?v=4",
+  "descriptionZh": "具有可插拔连接器的 OpenID Connect (OIDC) 身份和 OAuth 2.0 提供商"
+}

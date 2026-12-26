@@ -1,0 +1,21 @@
+{
+  "fullName": "xinnan-tech/xiaozhi-esp32-server",
+  "fetchedAt": "2026-12-26T12:15:03.129Z",
+  "topics": [
+    "dify",
+    "esp32",
+    "mcp-server",
+    "xiaozhi",
+    "xiaozhi-ai",
+    "xiaozhi-esp32",
+    "xiaozhi-server"
+  ],
+  "openIssues": 772,
+  "homepage": "https://2662r3426b.vicp.fun",
+  "license": "MIT",
+  "createdAt": "2025-02-02T14:25:16Z",
+  "pushedAt": "2026-12-25T08:37:07Z",
+  "readmeExcerpt": "小智后端服务xiaozhi-esp32-server\n\n本项目需要配合 ESP32 硬件设备使用。如果您已经购买了 ESP32 相关硬件，且成功对接过虾哥部署的后端服务，并希望独立搭建自己的 xiaozhi-esp32 后端服务，那么本项目非常适合您。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/197497371?v=4",
+  "descriptionZh": null
+}

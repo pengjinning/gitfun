@@ -1,6 +1,6 @@
 {
   "fullName": "microsoft/onnxruntime",
-  "fetchedAt": "2026-12-25T06:20:15.000Z",
+  "fetchedAt": "2026-12-26T12:15:52.412Z",
   "topics": [
     "ai-framework",
     "deep-learning",
@@ -12,12 +12,12 @@
     "scikit-learn",
     "tensorflow"
   ],
-  "openIssues": 2074,
+  "openIssues": 2131,
   "homepage": "https://onnxruntime.ai",
   "license": "MIT",
   "createdAt": "2018-11-10T02:22:53Z",
-  "pushedAt": "2026-12-25T05:09:10Z",
+  "pushedAt": "2026-12-26T10:50:11Z",
   "readmeExcerpt": "ONNX Runtime is a cross-platform inference and training machine-learning accelerator.\n\nONNX Runtime inference can enable faster customer experiences and lower costs, supporting models from deep learning frameworks such as PyTorch and TensorFlow/Keras as well as classical machine learning libraries such as scikit-learn, LightGBM, XGBoost, etc. ONNX Runtime is compatible with different hardware, drivers, and operating systems, and provides optimal performance by leveraging hardware accelerators where applicable alongside graph optimizations and transforms. Learn more &rarr;",
   "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-  "descriptionZh": "ONNX Runtime：跨平台、高性能机器学习推理和训练加速器"
+  "descriptionZh": "ONNX Runtime：跨平台、高性能的机器学习推理和训练加速器"
 }

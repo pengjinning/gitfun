@@ -1,6 +1,6 @@
 {
   "fullName": "opendataloader-project/opendataloader-pdf",
-  "fetchedAt": "2026-12-25T06:20:10.340Z",
+  "fetchedAt": "2026-12-26T12:15:44.498Z",
   "topics": [
     "ai",
     "bounding-box",
@@ -20,12 +20,12 @@
     "python",
     "rag"
   ],
-  "openIssues": 32,
+  "openIssues": 31,
   "homepage": "https://opendataloader.org/dataloader",
   "license": "Apache-2.0",
   "createdAt": "2025-05-13T05:48:02Z",
   "pushedAt": "2026-12-23T05:29:36Z",
   "readmeExcerpt": "PDF Parser for AI-ready data. Open-source.\n\n🔍 PDF parser for AI data extraction — Extract Markdown, JSON (with bounding boxes), and HTML from any PDF. #1 in benchmarks (0.907 overall). Deterministic local mode + AI hybrid mode for complex pages.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211280852?v=4",
-  "descriptionZh": "用于 AI 就绪数据的 PDF 解析器。开源。"
+  "descriptionZh": "适用于 AI 就绪数据的 PDF 解析器。开源。"
 }

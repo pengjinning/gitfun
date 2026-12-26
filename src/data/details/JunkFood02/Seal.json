@@ -1,6 +1,6 @@
 {
   "fullName": "JunkFood02/Seal",
-  "fetchedAt": "2026-12-25T06:20:24.881Z",
+  "fetchedAt": "2026-12-26T12:16:01.926Z",
   "topics": [
     "android",
     "f-droid",
@@ -11,12 +11,12 @@
     "youtube-downloader",
     "yt-dlp"
   ],
-  "openIssues": 773,
+  "openIssues": 774,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2022-04-15T01:15:25Z",
-  "pushedAt": "2026-11-25T15:32:33Z",
+  "pushedAt": "2026-12-25T15:32:23Z",
   "readmeExcerpt": "Download videos and audio files from video platforms supported by yt-dlp (formerly youtube-dl).\n\nEmbed metadata and video thumbnail into extracted audio files supported by mutagen.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69683722?v=4",
-  "descriptionZh": "🦭 Android 视频/音频下载器，基于 yt-dlp"
+  "descriptionZh": "🦭 基于 yt-dlp 的安卓视频/音频下载器"
 }

@@ -1,0 +1,20 @@
+{
+  "fullName": "docker-mailserver/docker-mailserver",
+  "fetchedAt": "2026-12-26T12:15:18.192Z",
+  "topics": [
+    "container",
+    "dovecot",
+    "mail",
+    "mailserver",
+    "postfix",
+    "rspamd"
+  ],
+  "openIssues": 23,
+  "homepage": "https://docker-mailserver.github.io/docker-mailserver/latest/",
+  "license": "MIT",
+  "createdAt": "2015-03-28T14:56:28Z",
+  "pushedAt": "2026-12-26T12:08:09Z",
+  "readmeExcerpt": "[documentation::web]: https://docker-mailserver.github.io/docker-mailserver/latest/\n\n:pagewithcurl: About",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76868633?v=4",
+  "descriptionZh": "生产就绪的全栈但在容器内运行的简单邮件服务器。"
+}

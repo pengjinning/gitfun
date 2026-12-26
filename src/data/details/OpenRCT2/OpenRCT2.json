@@ -1,0 +1,32 @@
+{
+  "fullName": "OpenRCT2/OpenRCT2",
+  "fetchedAt": "2026-12-26T12:15:10.241Z",
+  "topics": [
+    "c-plus-plus",
+    "cmake",
+    "cpp",
+    "discord",
+    "game",
+    "hacktoberfest",
+    "linux",
+    "msbuild",
+    "multiplayer",
+    "opengl",
+    "openrct2",
+    "roller-coaster",
+    "roller-coaster-tycoon",
+    "sdl2",
+    "server",
+    "simulation",
+    "visual-studio",
+    "windows"
+  ],
+  "openIssues": 1459,
+  "homepage": "https://openrct2.io",
+  "license": "GPL-3.0",
+  "createdAt": "2014-04-01T23:32:25Z",
+  "pushedAt": "2026-12-26T12:03:52Z",
+  "readmeExcerpt": "An open-source re-implementation of RollerCoaster Tycoon 2, a construction and management simulation video game that simulates amusement park management.\n\nChat takes place on Discord. You will need to create a Discord account if you don't yet have one.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8473908?v=4",
+  "descriptionZh": "RollerCoaster Tycoon 2 的开源重新实现 🎢"
+}

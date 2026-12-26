@@ -1,6 +1,6 @@
 {
   "fullName": "MariaDB/server",
-  "fetchedAt": "2026-12-25T06:20:14.505Z",
+  "fetchedAt": "2026-12-26T12:15:51.269Z",
   "topics": [
     "amazon-web-services",
     "database",
@@ -18,12 +18,12 @@
     "storage-engine",
     "vector-database"
   ],
-  "openIssues": 814,
+  "openIssues": 831,
   "homepage": "https://mariadb.org",
   "license": "GPL-2.0",
   "createdAt": "2014-05-15T10:58:50Z",
-  "pushedAt": "2026-12-24T17:54:31Z",
+  "pushedAt": "2026-12-26T11:01:00Z",
   "readmeExcerpt": "MariaDB Server is one of the most widely deployed open source relational databases. It is built by a global community of contributors together with the MariaDB Foundation and MariaDB plc, and it powers workloads from small applications to large-scale production systems.\n\nMariaDB began as a fork of MySQL, led by the original MySQL developers, and it maintains a high degree of MySQL compatibility. It has since grown into a database with its own capabilities, including native vector search, multiple pluggable storage engines, synchronous clustering, and analytical features, while remaining a straightforward migration target for existing MySQL deployments.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4739304?v=4",
-  "descriptionZh": "MariaDB 服务器是社区开发的 MySQL 服务器分支。 MariaDB 由原始 MySQL 团队的核心成员发起，积极与外部开发人员合作，提供业界功能最丰富、最稳定且许可合理的开放 SQL 服务器。"
+  "descriptionZh": "MariaDB 服务器是 MySQL 服务器的一个社区开发分支。MariaDB 由原 MySQL 团队的核心成员发起，积极与外部开发人员合作，致力于提供业界功能最丰富、最稳定且许可最合理的开源 SQL 服务器。"
 }

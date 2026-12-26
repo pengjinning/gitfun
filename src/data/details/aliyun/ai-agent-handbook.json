@@ -1,0 +1,13 @@
+{
+  "fullName": "aliyun/ai-agent-handbook",
+  "fetchedAt": "2026-12-26T12:14:48.190Z",
+  "topics": [],
+  "openIssues": 5,
+  "homepage": "https://aliyun.github.io/ai-agent-handbook/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-09-11T07:02:17Z",
+  "pushedAt": "2026-12-26T03:35:12Z",
+  "readmeExcerpt": "Handbook 是面向开发者的开源工程指南，关注 Agent 的规模化生产，每周持续更新，欢迎收藏为您的 Agent 知识库。\n\n板块 状态 从这里开始 🎓 系统学习 已上线 阅读白皮书，从架构、构建、运行、治理、调优到企业实践，理解怎样构建可靠的 Agent 系统。 🚨 工程问题库 已上线 按症状、题号、项目或来源查找，现有 12 类、51 题。每题都有完整解答和验证方法；部分题目附有实验、可运行的回归测试或检查清单。 🧪 在线工程实验 已上线 在浏览器里修改 Agent 的处理逻辑，运行测试并查看结果。现有 4 个实验：退款超时、断点恢复、记忆边界和调用成本。 🧲 工程工具与技能 待上线 计划整理可复用的工具、模板与 Agent 技能，帮助开发者把工程方法用在自己的项目里。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/941070?v=4",
+  "descriptionZh": "在整个生命周期中构建企业人工智能代理的实用指南。"
+}

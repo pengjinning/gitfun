@@ -1,0 +1,33 @@
+{
+  "fullName": "LodyAI/Lody",
+  "fetchedAt": "2026-12-26T12:14:47.167Z",
+  "topics": [
+    "acp",
+    "agent",
+    "agent-client-protocol",
+    "agentic-workflow",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "collaboration",
+    "developer-tools",
+    "git-worktree",
+    "local-first",
+    "mcp",
+    "mobile-app",
+    "multi-agent",
+    "multiplayer",
+    "opencode",
+    "orchestration",
+    "parallel-agents",
+    "vibe-coding"
+  ],
+  "openIssues": 397,
+  "homepage": "https://lody.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2026-08-07T02:09:16Z",
+  "pushedAt": "2026-12-26T12:10:04Z",
+  "readmeExcerpt": "Multiplayer on your machines. Keep threads private, share with teammates, or open live sessions to your workspace. Every device, connected. One command adds a machine. Continue on native iOS or Android. Different agents, different machines. Switch mid-chat, or let one agent delegate to others with @Role. Test beside the chat. Operate a remote iOS or Android simulator, or annotate a live web page directly.\n\nInstall and sign in: Download from lody.ai/download (or brew install --cask lody on macOS) and sign in. Pair the native iOS or Android app to keep going from anywhere. Connect an agent: Open Settings → AI Providers to add Claude Code, Codex, or another supported provider. Open a project and…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/272439005?v=4",
+  "descriptionZh": "用于桌面和移动设备上的 Claude Code、Codex、Antigravity 和 ACP 编码代理的开源 (Apache-2.0) 工作区 — 并行 Git 工作树、本地优先同步和团队会话共享。"
+}

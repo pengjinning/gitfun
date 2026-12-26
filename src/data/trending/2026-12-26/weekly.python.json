@@ -1,9 +1,22 @@
 {
-  "fetchedAt": "2026-12-26T06:16:38.422Z",
+  "fetchedAt": "2026-12-26T12:13:36.298Z",
   "period": "weekly",
   "language": "Python",
   "source": "scrape",
   "repos": [
+    {
+      "fullName": "google/GNM",
+      "owner": "google",
+      "name": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 10004,
+      "forks": 916,
+      "starsToday": 7767,
+      "rank": 1
+    },
     {
       "fullName": "kalil0321/reverse-api-engineer",
       "owner": "kalil0321",
@@ -12,10 +25,10 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11837,
-      "forks": 1094,
+      "totalStars": 12155,
+      "forks": 1116,
       "starsToday": 4978,
-      "rank": 1
+      "rank": 2
     },
     {
       "fullName": "NVIDIA/garak",
@@ -25,10 +38,10 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 13276,
-      "forks": 1945,
+      "totalStars": 13301,
+      "forks": 1948,
       "starsToday": 2675,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -38,10 +51,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 43775,
-      "forks": 6872,
+      "totalStars": 43827,
+      "forks": 6884,
       "starsToday": 3482,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "sickn33/agentic-awesome-skills",
@@ -51,49 +64,23 @@
       "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 55088,
-      "forks": 7886,
+      "totalStars": 55137,
+      "forks": 7891,
       "starsToday": 3351,
-      "rank": 4
-    },
-    {
-      "fullName": "google-gemini/gemini-skills",
-      "owner": "google-gemini",
-      "name": "gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 8242,
-      "forks": 812,
-      "starsToday": 1810,
       "rank": 5
     },
     {
-      "fullName": "0x4m4/hexstrike-ai",
-      "owner": "0x4m4",
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 16893,
-      "forks": 3417,
-      "starsToday": 1690,
+      "totalStars": 18787,
+      "forks": 2638,
+      "starsToday": 2685,
       "rank": 6
-    },
-    {
-      "fullName": "google-research/harness2",
-      "owner": "google-research",
-      "name": "harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": null,
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 33382,
-      "forks": 3278,
-      "starsToday": 3811,
-      "rank": 7
     },
     {
       "fullName": "hacksider/Deep-Live-Cam",
@@ -103,36 +90,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 102320,
-      "forks": 14873,
+      "totalStars": 102348,
+      "forks": 14875,
       "starsToday": 2749,
-      "rank": 8
-    },
-    {
-      "fullName": "commaai/openpilot",
-      "owner": "commaai",
-      "name": "openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 66808,
-      "forks": 11723,
-      "starsToday": 1137,
-      "rank": 9
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 24038,
-      "forks": 4103,
-      "starsToday": 4118,
-      "rank": 10
+      "rank": 7
     },
     {
       "fullName": "mlflow/mlflow",
@@ -142,23 +103,10 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30393,
-      "forks": 6852,
+      "totalStars": 30469,
+      "forks": 6858,
       "starsToday": 934,
-      "rank": 11
-    },
-    {
-      "fullName": "google/skills",
-      "owner": "google",
-      "name": "skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 27678,
-      "forks": 2291,
-      "starsToday": 1436,
-      "rank": 12
+      "rank": 8
     },
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -168,10 +116,36 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 172021,
-      "forks": 17888,
+      "totalStars": 172335,
+      "forks": 17915,
       "starsToday": 6250,
-      "rank": 13
+      "rank": 9
+    },
+    {
+      "fullName": "google-research/harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": null,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 33435,
+      "forks": 3281,
+      "starsToday": 3811,
+      "rank": 10
+    },
+    {
+      "fullName": "Anil-matcha/open-skydive",
+      "owner": "Anil-matcha",
+      "name": "open-skydive",
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 4912,
+      "forks": 780,
+      "starsToday": 746,
+      "rank": 11
     },
     {
       "fullName": "debpalash/VoiceStudio",
@@ -181,9 +155,35 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 135742,
-      "forks": 15226,
+      "totalStars": 135851,
+      "forks": 15237,
       "starsToday": 6021,
+      "rank": 12
+    },
+    {
+      "fullName": "google/skills",
+      "owner": "google",
+      "name": "skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 27694,
+      "forks": 2292,
+      "starsToday": 1436,
+      "rank": 13
+    },
+    {
+      "fullName": "Wan-Video/Wan2.2",
+      "owner": "Wan-Video",
+      "name": "Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 20868,
+      "forks": 3007,
+      "starsToday": 597,
       "rank": 14
     },
     {
@@ -194,75 +194,10 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30464,
-      "forks": 3421,
+      "totalStars": 30469,
+      "forks": 3423,
       "starsToday": 515,
       "rank": 15
-    },
-    {
-      "fullName": "Wan-Video/Wan2.2",
-      "owner": "Wan-Video",
-      "name": "Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 20848,
-      "forks": 2997,
-      "starsToday": 597,
-      "rank": 16
-    },
-    {
-      "fullName": "ahujasid/mcp-for-blender",
-      "owner": "ahujasid",
-      "name": "mcp-for-blender",
-      "url": "https://github.com/ahujasid/mcp-for-blender",
-      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 41424,
-      "forks": 3930,
-      "starsToday": 1511,
-      "rank": 17
-    },
-    {
-      "fullName": "django/django",
-      "owner": "django",
-      "name": "django",
-      "url": "https://github.com/django/django",
-      "description": "The Web framework for perfectionists with deadlines.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 90293,
-      "forks": 34477,
-      "starsToday": 286,
-      "rank": 18
-    },
-    {
-      "fullName": "google/GNM",
-      "owner": "google",
-      "name": "GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 9897,
-      "forks": 900,
-      "starsToday": 7767,
-      "rank": 19
-    },
-    {
-      "fullName": "t3dotgg/tstack",
-      "owner": "t3dotgg",
-      "name": "tstack",
-      "url": "https://github.com/t3dotgg/tstack",
-      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 5467,
-      "forks": 440,
-      "starsToday": 356,
-      "rank": 20
     },
     {
       "fullName": "pytorch/pytorch",
@@ -272,10 +207,62 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 106378,
-      "forks": 30373,
+      "totalStars": 106393,
+      "forks": 30375,
       "starsToday": 317,
-      "rank": 21
+      "rank": 16
+    },
+    {
+      "fullName": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 8258,
+      "forks": 813,
+      "starsToday": 1810,
+      "rank": 17
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 24140,
+      "forks": 4127,
+      "starsToday": 4118,
+      "rank": 18
+    },
+    {
+      "fullName": "django/django",
+      "owner": "django",
+      "name": "django",
+      "url": "https://github.com/django/django",
+      "description": "The Web framework for perfectionists with deadlines.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 90312,
+      "forks": 34475,
+      "starsToday": 286,
+      "rank": 19
+    },
+    {
+      "fullName": "ahujasid/mcp-for-blender",
+      "owner": "ahujasid",
+      "name": "mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 41483,
+      "forks": 3935,
+      "starsToday": 1511,
+      "rank": 20
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "fullName": "vivizzz007/vivi-music",
+  "fetchedAt": "2026-12-26T12:15:25.018Z",
+  "topics": [
+    "android",
+    "android-app",
+    "download",
+    "material-3-expressive",
+    "music",
+    "music-client",
+    "ytmusic"
+  ],
+  "openIssues": 136,
+  "homepage": "https://vivimusicweb.vercel.app/",
+  "license": "GPL-3.0",
+  "createdAt": "2025-04-22T14:45:45Z",
+  "pushedAt": "2026-12-26T12:05:24Z",
+  "readmeExcerpt": "VIVI Music is a free, open-source YouTube Music client for Android built in Kotlin with Material 3 Expressive design. Powered by a responsive theming engine that adapts to your album art in real time, VIVI pairs ad-free streaming and word-by-word synced lyrics with fluid animations, rich integrations, and a 100% local, privacy-first architecture.\n\nYour music, your aesthetic — only with VIVI.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/208284282?v=4",
+  "descriptionZh": "Vivi-Music 是一款基于 Material 3 的 YouTube Music 客户端，适用于 Android。"
+}

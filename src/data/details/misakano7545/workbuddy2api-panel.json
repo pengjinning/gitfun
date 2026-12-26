@@ -1,12 +1,12 @@
 {
   "fullName": "misakano7545/workbuddy2api-panel",
-  "fetchedAt": "2026-12-23T12:18:09.207Z",
+  "fetchedAt": "2026-12-26T12:15:00.553Z",
   "topics": [],
-  "openIssues": 16,
+  "openIssues": 11,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-23T15:30:16Z",
-  "pushedAt": "2026-12-22T07:54:55Z",
+  "pushedAt": "2026-12-26T06:41:20Z",
   "readmeExcerpt": "本项目是 Sliverkiss/workbuddy2api 的增强分支（fork）。 在上游基础上重构了可视化运维层；对上游的同步止于其停更前的最后一次更新（ea8b1e5），此后由本分支独立演进。 差异概览见 与上游的差异；上游设计的精巧之处（账号池调度、错误分类、提示词体系）原样保留，详见下文与上游 README。 感谢 linguo2625469/workbuddy2api-panel，以及原仓库删库后的延续 HanawaBanana/workbuddy2api。\n\n本仓的源头 Sliverkiss/workbuddy2api 早已删库停更：原仓库连同代码、issue 与提交历史整体消失，不再可访问。本仓属于那次删库之后延续下来的分支，链路为 Sliverkiss/workbuddy2api → linguo2625469/workbuddy2api-panel → 本仓，中间每一环都没有官方支持与后续保障。 本仓的直接上游 linguo2625469/workbuddy2api-panel 已于 2026-10-21 宣布停止维护：不再更新代码、不跟进上游变化、不再处理新的 issue / PR。原话给出的原因是上游开始禁用反代、作者精力有限，以及批量小号 / 售卖额度的滥用。 本仓不是它的官方延续，是自用增强分支，仍在按自己的节奏维护——已合入的修复不回退，问题与 PR 在本仓处理。 维护方式披露：本仓的 issue / PR 处置、代码审查、测试与修复实现由 Ekko Studio + Hermes Agent（AI 编码…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/168344685?v=4",
   "descriptionZh": null

@@ -1,0 +1,17 @@
+{
+  "fullName": "openhab/openhab-addons",
+  "fetchedAt": "2026-12-26T12:15:05.802Z",
+  "topics": [
+    "add-ons",
+    "java",
+    "openhab"
+  ],
+  "openIssues": 760,
+  "homepage": "https://www.openhab.org/",
+  "license": "EPL-2.0",
+  "createdAt": "2014-05-13T19:41:58Z",
+  "pushedAt": "2026-12-26T09:56:49Z",
+  "readmeExcerpt": "This repository contains the official set of add-ons that are implemented on top of openHAB Core APIs. by the openHAB Add-on maintainers.\n\nTo get started with add-on development, follow our guidelines and tutorials over at .",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1007353?v=4",
+  "descriptionZh": "openHAB 的附加组件"
+}

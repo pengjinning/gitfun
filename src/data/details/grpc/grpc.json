@@ -1,8 +1,8 @@
 {
   "fullName": "grpc/grpc",
-  "fetchedAt": "2026-12-25T06:20:16.124Z",
+  "fetchedAt": "2026-12-26T12:15:52.982Z",
   "topics": [],
-  "openIssues": 1439,
+  "openIssues": 1440,
   "homepage": "https://grpc.io",
   "license": "Apache-2.0",
   "createdAt": "2014-12-08T18:58:53Z",

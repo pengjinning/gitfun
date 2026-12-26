@@ -1,6 +1,6 @@
 {
   "fullName": "jaegertracing/jaeger",
-  "fetchedAt": "2026-12-25T06:20:09.814Z",
+  "fetchedAt": "2026-12-26T12:15:40.879Z",
   "topics": [
     "cncf",
     "distributed-tracing",
@@ -10,7 +10,7 @@
     "opentelemetry",
     "tracing"
   ],
-  "openIssues": 640,
+  "openIssues": 641,
   "homepage": "https://www.jaegertracing.io/",
   "license": "Apache-2.0",
   "createdAt": "2016-04-15T18:49:02Z",

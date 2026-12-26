@@ -1,0 +1,22 @@
+{
+  "fullName": "mrkai77/Loop",
+  "fetchedAt": "2026-12-26T12:15:23.550Z",
+  "topics": [
+    "macos",
+    "macos-app",
+    "menu",
+    "productivity",
+    "radial-menu",
+    "swift",
+    "swiftui",
+    "window-management"
+  ],
+  "openIssues": 39,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2023-01-24T18:33:33Z",
+  "pushedAt": "2026-12-26T07:00:58Z",
+  "readmeExcerpt": "Loop is a macOS app that simplifies window management for you. You can effortlessly choose your window direction using a radial menu triggered by a simple key press, and customize it according to your preferences with personalized colors and settings. You can easily move, resize, and arrange your windows with just a few clicks, saving you valuable time and energy.\n\nThe Radial Menu allows you to manipulate windows using your mouse/trackpad. Hold down the trigger key and move your cursor in the desired direction to move and resize the window.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68963405?v=4",
+  "descriptionZh": "窗口管理变得优雅。"
+}

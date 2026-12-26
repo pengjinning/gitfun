@@ -1,6 +1,6 @@
 {
   "fullName": "NihilDigit/piko",
-  "fetchedAt": "2026-12-23T12:20:01.596Z",
+  "fetchedAt": "2026-12-26T12:16:15.745Z",
   "topics": [
     "android",
     "cloud-storage",
@@ -14,11 +14,11 @@
     "pikpak",
     "windows"
   ],
-  "openIssues": 31,
+  "openIssues": 32,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2026-09-18T17:14:07Z",
-  "pushedAt": "2026-12-23T12:10:45Z",
+  "pushedAt": "2026-12-23T21:30:21Z",
   "readmeExcerpt": "面向大目录浏览与多任务整理，在桌面端与移动端均保持一致的流畅体验，支持多标签、固定目录与本地文件夹挂载。\n\n利用瀑布流和信息流，在海量视频与图片中快速定位感兴趣的内容。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/49825792?v=4",
   "descriptionZh": null

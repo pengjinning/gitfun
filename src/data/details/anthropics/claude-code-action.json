@@ -1,0 +1,13 @@
+{
+  "fullName": "anthropics/claude-code-action",
+  "fetchedAt": "2026-12-26T12:14:44.620Z",
+  "topics": [],
+  "openIssues": 1031,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-05-19T15:26:50Z",
+  "pushedAt": "2026-12-24T04:04:43Z",
+  "readmeExcerpt": "A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow context—whether responding to @claude mentions, issue assignments, or executing automation tasks with explicit prompts. It supports multiple authentication methods including Anthropic direct API (API key or workload identity federation), Amazon Bedrock, Google Vertex AI, and Microsoft Foundry.\n\n🎯 Intelligent Mode Detection: Automatically selects the appropriate execution mode based on your workflow context—no configuration needed 🤖 Interactive Code Assistant: Claude can answer questions about code,…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+  "descriptionZh": null
+}

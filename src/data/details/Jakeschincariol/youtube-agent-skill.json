@@ -1,0 +1,13 @@
+{
+  "fullName": "Jakeschincariol/youtube-agent-skill",
+  "fetchedAt": "2026-12-26T12:14:54.002Z",
+  "topics": [],
+  "openIssues": 178,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-16T13:32:05Z",
+  "pushedAt": "2026-09-16T13:32:08Z",
+  "readmeExcerpt": "Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to\n\nOne of them writes your script off 21 hook formulas and scores the hook before you waste a take on it. One lints the title and the thumbnail as a single pairing, because writing them separately is why half of your click surface says the same thing twice. One reads your audience-retention export and tells you the exact second people left and what you were saying when they did. One turns a transcript into an edit decision list. One finds the Shorts already hiding inside a long video. One goes and finds what is working in your niche and ranks it by how far each video beat its own channel, not by how…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/196724947?v=4",
+  "descriptionZh": "克劳德经营 YouTube 频道的 11 项技能：根据 21 个挂钩公式编写脚本，其中包含得分挂钩、标题和缩略图作为一对配对、转录本中的编辑决策列表、找到观看者实际离开位置的保留阅读器、Shorts 剪辑器以及病毒式传播引擎。免费，麻省理工学院。"
+}

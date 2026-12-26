@@ -1,15 +1,15 @@
 {
   "fullName": "element-hq/element-x-ios",
-  "fetchedAt": "2026-12-24T12:17:09.625Z",
+  "fetchedAt": "2026-12-26T12:15:59.816Z",
   "topics": [
     "matrix"
   ],
-  "openIssues": 396,
+  "openIssues": 395,
   "homepage": "https://element.io/labs/element-x",
   "license": "AGPL-3.0",
   "createdAt": "2022-02-11T12:06:24Z",
-  "pushedAt": "2026-12-24T02:17:25Z",
+  "pushedAt": "2026-12-26T02:18:06Z",
   "readmeExcerpt": "Element X iOS is the next-generation Matrix client provided by Element.\n\nCompared to the previous-generation Element Classic, it is a total rewrite using the Matrix Rust SDK underneath and targeting devices running iOS 18+.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13446337?v=4",
-  "descriptionZh": "适用于 iOS 的下一代 Matrix 客户端使用 SwiftUI 在 Matrix-rust-sdk 之上构建。"
+  "descriptionZh": "基于matrix-rust-sdk使用SwiftUI构建的下一代iOS版Matrix客户端。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "termux/termux-x11",
-  "fetchedAt": "2026-12-21T12:17:33.952Z",
+  "fetchedAt": "2026-12-26T12:15:04.232Z",
   "topics": [
     "android",
     "graphics",
@@ -8,11 +8,11 @@
     "termux",
     "x11"
   ],
-  "openIssues": 28,
+  "openIssues": 22,
   "homepage": "https://termux.dev",
   "license": "GPL-3.0",
   "createdAt": "2019-08-25T23:51:04Z",
-  "pushedAt": "2026-12-15T00:57:45Z",
+  "pushedAt": "2026-12-26T00:12:07Z",
   "readmeExcerpt": "A Termux X11 server add-on app.\n\nTermux:X11 is a fully fledged X server. It is built with Android NDK and optimized to be used with Termux.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4",
   "descriptionZh": "Termux X 服务器插件。"

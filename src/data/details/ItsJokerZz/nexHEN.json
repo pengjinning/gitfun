@@ -1,0 +1,13 @@
+{
+  "fullName": "ItsJokerZz/nexHEN",
+  "fetchedAt": "2026-12-26T12:15:07.762Z",
+  "topics": [],
+  "openIssues": 39,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-04T09:58:02Z",
+  "pushedAt": "2026-12-25T23:21:22Z",
+  "readmeExcerpt": "One HEN for PS4 and PS5, with the same toolbox and settings on both. Plugins load before the game runs, so start-up and menu patches work too. Pick them per game from the toolbox, no ini editing. A native toolbox in Settings and the quick menu: payloads, plugins, cheats and patches, a package installer, a game overlay and more. Folders on the PS5 home screen. Drop-in for other HENs: their ports, plugins, cheats and folders keep working. No reboots to recover: reload ShellUI or restart nexHEN from the toolbox.\n\nEverything else is in features.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47442947?v=4",
+  "descriptionZh": "PS4 和 PS5 的自制软件使能器，凭借开源项目从头开始构建各种功能。"
+}

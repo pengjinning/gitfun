@@ -1,0 +1,33 @@
+{
+  "fullName": "open-ani/animeko",
+  "fetchedAt": "2026-12-26T12:15:26.046Z",
+  "topics": [
+    "android",
+    "ani",
+    "anime",
+    "bangumi",
+    "bittorrent",
+    "bt",
+    "compose",
+    "compose-multiplatform",
+    "danmaku",
+    "ios",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-multiplatform",
+    "linux",
+    "macos",
+    "player",
+    "torrent",
+    "video",
+    "windows"
+  ],
+  "openIssues": 635,
+  "homepage": "https://animeko.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2022-07-31T17:38:49Z",
+  "pushedAt": "2026-12-24T14:44:46Z",
+  "readmeExcerpt": "[dmhy]: http://www.dmhy.org/\n\n[Bangumi]: http://bangumi.tv",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/166622089?v=4",
+  "descriptionZh": null
+}

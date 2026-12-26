@@ -1,6 +1,6 @@
 {
   "fullName": "webpack/webpack",
-  "fetchedAt": "2026-12-25T06:20:00.386Z",
+  "fetchedAt": "2026-12-26T12:15:31.682Z",
   "topics": [
     "amd",
     "build-tool",
@@ -19,12 +19,12 @@
     "web-performance",
     "webpack"
   ],
-  "openIssues": 92,
+  "openIssues": 95,
   "homepage": "https://webpack.js.org",
   "license": "MIT",
   "createdAt": "2012-03-10T10:08:14Z",
-  "pushedAt": "2026-12-25T06:18:44Z",
+  "pushedAt": "2026-12-26T11:56:02Z",
   "readmeExcerpt": "Every module format: ES Modules, CommonJS and AMD, even mixed in one project. Batteries included: TypeScript, CSS, CSS Modules, HTML, JSON, WebAssembly, assets and .env files work without a loader. Production ready by default: tree shaking, scope hoisting, code splitting, content hashes and built-in minifiers for JavaScript, CSS, HTML and SVG. Runs everywhere: targets for browsers, web workers, Node.js, Electron, NW.js, Deno, Bun and a universal target for all of them. Fast rebuilds: persistent filesystem cache, lazy compilation, hot module replacement and worker threads for heavy work. Explains your build: hints for duplicate packages, circular dependencies, unused modules and size limits.…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2105791?v=4",
-  "descriptionZh": "javascript 和朋友的捆绑器。将许多模块打包到一些捆绑资产中。代码分割允许按需加载应用程序的某些部分。通过“加载器”，模块可以是 CommonJs、A​​MD、ES6 模块、CSS、图像、JSON、Coffeescript、LESS ……以及您的自定义内容。"
+  "descriptionZh": "JavaScript 和相关技术的打包工具。将许多模块打包成几个捆绑的资产。代码分割允许按需加载应用程序的某些部分。通过“加载器”，模块可以是CommonJs、AMD、ES6模块、CSS、图像、JSON、Coffeescript、LESS……以及您的自定义内容。"
 }

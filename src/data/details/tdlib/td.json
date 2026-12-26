@@ -1,0 +1,17 @@
+{
+  "fullName": "tdlib/td",
+  "fetchedAt": "2026-12-26T12:15:12.424Z",
+  "topics": [
+    "cross-platform",
+    "library",
+    "telegram"
+  ],
+  "openIssues": 99,
+  "homepage": "https://core.telegram.org/tdlib",
+  "license": "BSL-1.0",
+  "createdAt": "2017-12-31T20:23:47Z",
+  "pushedAt": "2026-12-25T11:57:48Z",
+  "readmeExcerpt": "TDLib (Telegram Database library) is a cross-platform library for building Telegram clients. It can be easily used from almost any programming language.\n\nTDLib has many advantages. Notably TDLib is:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34513022?v=4",
+  "descriptionZh": "用于构建 Telegram 客户端的跨平台库"
+}

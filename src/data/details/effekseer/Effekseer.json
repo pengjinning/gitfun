@@ -1,6 +1,6 @@
 {
   "fullName": "effekseer/Effekseer",
-  "fetchedAt": "2026-12-20T06:19:16.306Z",
+  "fetchedAt": "2026-12-26T12:16:13.234Z",
   "topics": [
     "directx",
     "effekseer",
@@ -14,5 +14,6 @@
   "createdAt": "2013-10-19T05:47:35Z",
   "pushedAt": "2026-10-30T14:06:47Z",
   "readmeExcerpt": "This software is a particle effect editing tool. By incorporating runtimes and plug-ins, effects created in Effekseer can be played back in your application. Effekseer is intended to be used primarily for games, allowing the designer, not the programmer, to be in charge of editing particle effects.\n\n本ソフトウェアはパーティクルエフェクト編集ツールです。 ランタイムやプラグインを組み込むことで、Effekseerで作成されたエフェクトをアプリケーション中で再生できるようになります。 Effekseerは主にゲーム向けに使用することを想定しており、パーティクルエフェクトの編集をプログラマではなくデザイナーが担当できるようにします。",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/5723431?v=4"
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5723431?v=4",
+  "descriptionZh": null
 }

@@ -1,0 +1,21 @@
+{
+  "fullName": "microsoft/graphrag",
+  "fetchedAt": "2026-12-26T12:14:50.272Z",
+  "topics": [
+    "gpt",
+    "gpt-4",
+    "gpt4",
+    "graphrag",
+    "llm",
+    "llms",
+    "rag"
+  ],
+  "openIssues": 81,
+  "homepage": "https://microsoft.github.io/graphrag/",
+  "license": "MIT",
+  "createdAt": "2024-03-27T17:57:52Z",
+  "pushedAt": "2026-12-21T00:48:42Z",
+  "readmeExcerpt": "GraphRAG is a research project that explores the functional use of graphs to form a targeted context for question answering. Since our first release in July 2024 the capabilities of frontier models have changed dramatically, and our portfolio of research projects has diversified to match. This project is largely in maintenance mode, and won't be accepting new PRs or implementing new features. We'll perform bug fixes and dependency updates as appropriate, particularly to address CVEs as they arise.\n\nThe GraphRAG project is a data pipeline and transformation suite that is designed to extract meaningful, structured data from unstructured text using the power of LLMs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "基于模块化图的检索增强生成（RAG）系统"
+}

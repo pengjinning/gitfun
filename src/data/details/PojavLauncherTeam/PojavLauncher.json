@@ -1,6 +1,6 @@
 {
   "fullName": "PojavLauncherTeam/PojavLauncher",
-  "fetchedAt": "2026-12-25T06:20:12.469Z",
+  "fetchedAt": "2026-12-26T12:15:48.691Z",
   "topics": [
     "minecraft",
     "minecraft-launcher"
@@ -12,5 +12,5 @@
   "pushedAt": "2025-09-23T20:12:28Z",
   "readmeExcerpt": "From Boardwalk's ashes here comes PojavLauncher!\n\nPojavLauncher is a launcher that allows you to play Minecraft: Java Edition on your Android and iOS devices.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69146964?v=4",
-  "descriptionZh": "基于 Boardwalk 的 Minecraft：适用于 Android 和 iOS 的 Java 版启动器。成功通过 https://github.com/AngelAuraMC/Amethyst-Android"
+  "descriptionZh": "基于 Boardwalk 的适用于 Android 和 iOS 的《我的世界：Java 版》启动器。由 https://github.com/AngelAuraMC/Amethyst-Android 接替"
 }

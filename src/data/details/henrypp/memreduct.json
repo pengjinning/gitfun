@@ -1,6 +1,6 @@
 {
   "fullName": "henrypp/memreduct",
-  "fetchedAt": "2026-12-25T06:20:17.559Z",
+  "fetchedAt": "2026-12-26T12:15:54.069Z",
   "topics": [
     "cleaner",
     "foss",
@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-25T05:06:35Z",
   "readmeExcerpt": "Lightweight real-time memory management application to monitor and clean system memory on your computer.\n\nThe program used undocumented internal system features (Native API) to clear system cache (system working set, working set, standby page lists, modified page lists) with variable result 10-50%. Application it is compatible with Windows XP SP3 Windows 7 SP1 and higher operating systems.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3902025?v=4",
-  "descriptionZh": "轻量级实时内存管理应用程序，用于监视和清理计算机上的系统内存。"
+  "descriptionZh": "轻量级实时内存管理应用程序，用于监控和清理计算机上的系统内存。"
 }

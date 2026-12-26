@@ -1,0 +1,22 @@
+{
+  "fullName": "libuv/libuv",
+  "fetchedAt": "2026-12-26T12:15:13.491Z",
+  "topics": [
+    "asynchronous",
+    "deep-io",
+    "io",
+    "networking",
+    "unicorns",
+    "unix",
+    "velociraptors",
+    "windows"
+  ],
+  "openIssues": 303,
+  "homepage": "https://libuv.org/",
+  "license": "MIT",
+  "createdAt": "2013-11-30T00:29:56Z",
+  "pushedAt": "2026-12-24T03:15:35Z",
+  "readmeExcerpt": "![libuv][libuvbanner]\n\nlibuv is a multi-platform support library with a focus on asynchronous I/O. It was primarily developed for use by [Node.js][], but it's also used by Luvit, Julia, uvloop, and others.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4030929?v=4",
+  "descriptionZh": "跨平台异步I/O"
+}

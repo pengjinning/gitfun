@@ -1,0 +1,26 @@
+{
+  "fullName": "frappe/lms",
+  "fetchedAt": "2026-12-26T12:14:55.014Z",
+  "topics": [
+    "courses-management-system",
+    "education",
+    "frappe",
+    "hacktoberfest",
+    "javascript",
+    "learning",
+    "learning-management-system",
+    "lms",
+    "online-course-platform",
+    "online-learning",
+    "open-source",
+    "python"
+  ],
+  "openIssues": 82,
+  "homepage": "https://frappe.io/learning",
+  "license": "AGPL-3.0",
+  "createdAt": "2021-02-15T06:14:17Z",
+  "pushedAt": "2026-12-24T23:23:50Z",
+  "readmeExcerpt": "Frappe Learning Frappe Learning is an easy-to-use learning system that helps you bring structure to your content.\n\nIn 2021, we were looking for a Learning Management System to launch Mon.School for FOSS United. We checked out Moodle, but it didn’t feel right. The forms were unnecessarily lengthy and the UI was confusing. It shouldn't be this hard to create a course right? So I started making a learning system for Mon.School which soon became a product in itself. The aim is to have a simple platform that anyone can use to launch a course of their own and make knowledge sharing easier.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/836974?v=4",
+  "descriptionZh": "易于使用、100% 开源的学习管理系统"
+}

@@ -1,9 +1,8 @@
 {
   "fullName": "yuan278501381/Tools3000",
-  "fetchedAt": "2026-12-21T06:26:50.354Z",
+  "fetchedAt": "2026-12-26T12:15:09.206Z",
   "topics": [
     "clipboard-manager",
-    "cpp",
     "file-search",
     "gpui",
     "image-viewer",
@@ -18,17 +17,18 @@
     "screen-recorder",
     "screenshot",
     "text-expander",
+    "todo",
     "translate",
     "window-manager",
     "windows",
     "windows-utilities"
   ],
-  "openIssues": 66,
+  "openIssues": 31,
   "homepage": "https://tools3000.org/",
   "license": "GPL-3.0",
   "createdAt": "2026-06-19T09:10:22Z",
-  "pushedAt": "2026-12-20T21:45:43Z",
-  "readmeExcerpt": "Tools3000 unifies instant NTFS file/app/command/bookmark/Web search (plus CLI & local AI MCP), full-text document search, native QuickLook preview, persistent clipboard history, native To Do, standalone multi-engine Translator, Super Panel workflows, Text Expander, opt-in Window Manager (SnapZones / Workspaces / Fluent Alt+Tab), Keyboard Remapper, File Dialog jump, zero-resident File Locksmith, panoramic scrolling capture, precision markup & 120Hz pins (with GIF playback), 50-language offline OCR & 1:1 in-place translation, auto-zoom screen Studio, global mouse & rocker gestures, and an optional <2 MB standalone Rust Picasa photo viewer into one cohesive native Windows suite. As of v1.7.0,…\n\nQ…",
+  "pushedAt": "2026-12-26T09:15:46Z",
+  "readmeExcerpt": "Tools3000 unifies instant NTFS & SMB/NAS/UNC file, app, command, bookmark, Web search & Quick Launch Hub (plus Directory Opus 13 Everything IPC, Explorer Type-to-Search, CLI & local AI MCP), full-text document search, native QuickLook preview (Explorer / DOpus 13 / 360 Desktop), persistent clipboard history with Recycle Bin, native To Do with AI planning, standalone multi-engine Translator, Action Workflows 2.0 & per-app Super Panel (with one-shot region release & Alt + Left-Drag triggers), Text Expander with wildcard/regex & script execution, opt-in Window Manager (SnapZones / Workspaces / Fluent Alt+Tab), Mouse & Keyboard Remapper (with multi-app groups & F13–F24), File Dialog jump…\n\nQuick…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16939037?v=4",
-  "descriptionZh": "原生 C++20/Rust 28 工具 Windows 套件（空闲时约 7.6 MB，0 Electron）：即时 NTFS 和内容搜索（+ 350 KB MCP）、SnapZones 和工作区、CapsLayer、持久性剪贴板、文本扩展、8 种语言离线 OCR 和 1:1 翻译、自动缩放 Studio 录制器、空格键预览、手势和 <2 MB 查看器。"
+  "descriptionZh": "纯原生 C++20/Rust 一体化 Windows 套件（GPUI/Slint、0 Electron/WebView2）：即时 NTFS 和全文搜索 (+ MCP)、剪贴板、50 语言离线 OCR 和翻译、捕获/引脚/Studio、QuickLook、待办事项、工作流程/Lua、SnapZones 和 <2 MB 查看器。"
 }

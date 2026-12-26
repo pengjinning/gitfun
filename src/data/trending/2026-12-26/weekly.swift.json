@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-26T06:16:38.422Z",
+  "fetchedAt": "2026-12-26T12:13:36.298Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
   "repos": [
     {
-      "fullName": "seemoo-lab/openhaystack",
-      "owner": "seemoo-lab",
-      "name": "openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "fullName": "apple/container",
+      "owner": "apple",
+      "name": "container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15339,
-      "forks": 802,
-      "starsToday": 671,
+      "totalStars": 52818,
+      "forks": 1819,
+      "starsToday": 409,
       "rank": 1
     },
     {
@@ -25,22 +25,22 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 289,
-      "forks": 382,
+      "totalStars": 290,
+      "forks": 387,
       "starsToday": 53,
       "rank": 2
     },
     {
-      "fullName": "apple/container",
-      "owner": "apple",
-      "name": "container",
-      "url": "https://github.com/apple/container",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52814,
-      "forks": 1821,
-      "starsToday": 409,
+      "totalStars": 15342,
+      "forks": 802,
+      "starsToday": 671,
       "rank": 3
     },
     {
@@ -51,23 +51,10 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37619,
-      "forks": 1961,
+      "totalStars": 37621,
+      "forks": 1960,
       "starsToday": 244,
       "rank": 4
-    },
-    {
-      "fullName": "xtool-org/xtool",
-      "owner": "xtool-org",
-      "name": "xtool",
-      "url": "https://github.com/xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 19738,
-      "forks": 1421,
-      "starsToday": 820,
-      "rank": 5
     },
     {
       "fullName": "simular-ai/Agent-S",
@@ -77,10 +64,49 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13342,
-      "forks": 1565,
+      "totalStars": 13345,
+      "forks": 1566,
       "starsToday": 113,
+      "rank": 5
+    },
+    {
+      "fullName": "momenbasel/PureMac",
+      "owner": "momenbasel",
+      "name": "PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 8923,
+      "forks": 510,
+      "starsToday": 319,
       "rank": 6
+    },
+    {
+      "fullName": "element-hq/element-x-ios",
+      "owner": "element-hq",
+      "name": "element-x-ios",
+      "url": "https://github.com/element-hq/element-x-ios",
+      "description": "Next generation Matrix client for iOS built with SwiftUI on top of matrix-rust-sdk.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 988,
+      "forks": 435,
+      "starsToday": 4,
+      "rank": 7
+    },
+    {
+      "fullName": "swiftlang/swift",
+      "owner": "swiftlang",
+      "name": "swift",
+      "url": "https://github.com/swiftlang/swift",
+      "description": "The Swift Programming Language",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 70758,
+      "forks": 10969,
+      "starsToday": 78,
+      "rank": 8
     },
     {
       "fullName": "jaywcjlove/awesome-mac",
@@ -90,10 +116,10 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121753,
-      "forks": 11837,
+      "totalStars": 121780,
+      "forks": 11852,
       "starsToday": 544,
-      "rank": 7
+      "rank": 9
     },
     {
       "fullName": "wuwangzhang1216/congcong-school",
@@ -103,10 +129,10 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1987,
-      "forks": 513,
+      "totalStars": 1992,
+      "forks": 516,
       "starsToday": 465,
-      "rank": 8
+      "rank": 10
     },
     {
       "fullName": "omlahore/RemoveMacAI",
@@ -116,10 +142,36 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6978,
+      "totalStars": 6984,
       "forks": 200,
       "starsToday": 321,
-      "rank": 9
+      "rank": 11
+    },
+    {
+      "fullName": "FluidInference/FluidAudio",
+      "owner": "FluidInference",
+      "name": "FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3468,
+      "forks": 587,
+      "starsToday": 38,
+      "rank": 12
+    },
+    {
+      "fullName": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 19767,
+      "forks": 1425,
+      "starsToday": 820,
+      "rank": 13
     }
   ]
 }

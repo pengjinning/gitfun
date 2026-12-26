@@ -1,0 +1,30 @@
+{
+  "fullName": "Saffsanity/sill",
+  "fetchedAt": "2026-12-26T12:15:21.873Z",
+  "topics": [
+    "apple-pencil",
+    "hevc",
+    "ios",
+    "ipad",
+    "ipados",
+    "iphone",
+    "iphone-duo",
+    "macos",
+    "menu-bar",
+    "remote-desktop",
+    "screen-sharing",
+    "screencapturekit",
+    "swift",
+    "swiftui",
+    "tailscale",
+    "videotoolbox"
+  ],
+  "openIssues": 258,
+  "homepage": "https://getsill.app",
+  "license": "Apache-2.0",
+  "createdAt": "2026-09-22T08:06:15Z",
+  "pushedAt": "2026-12-26T12:11:09Z",
+  "readmeExcerpt": "Any window from your Mac, on your iPhone and iPad.\n\nSill shows a window from your Mac, or the whole desktop, on your iPhone or iPad. You use it there with touch, a trackpad, a keyboard or Apple Pencil. Sill for Mac captures the window, encodes it as HEVC video and sends it to the Sill app on your device. Your taps, clicks, scrolls and keys go back to your Mac. Your Mac and your device connect on the same network, over a USB cable, with Direct Wireless Connection when they share no network, or through your own VPN, such as Tailscale, with Remote Access. There is no account and no server in between.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19507835?v=4",
+  "descriptionZh": "Mac 上的任何窗口都可以在 iPhone 或 iPad 上实时显示。 Touch、Apple Pencil、触控板和按键。免费、开源、无服务器。"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "google-labs-code/design.md",
+  "fetchedAt": "2026-12-26T12:16:04.834Z",
+  "topics": [],
+  "openIssues": 50,
+  "homepage": "https://stitch.withgoogle.com/docs/design-md/specification",
+  "license": "Apache-2.0",
+  "createdAt": "2026-04-10T17:54:59Z",
+  "pushedAt": "2026-12-10T15:10:39Z",
+  "readmeExcerpt": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.\n\nA DESIGN.md file combines machine-readable design tokens (YAML front matter or interleaved YAML code blocks) with human-readable design rationale (markdown prose). Tokens give agents exact values. Prose tells them why those values exist and how to apply them.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/161364575?v=4",
+  "descriptionZh": "用于向编码代理描述视觉标识的格式规范。DESIGN.md 为代理提供了对设计系统的持续、结构化理解。"
+}

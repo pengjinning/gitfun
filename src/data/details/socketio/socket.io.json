@@ -1,0 +1,18 @@
+{
+  "fullName": "socketio/socket.io",
+  "fetchedAt": "2026-12-26T12:15:30.064Z",
+  "topics": [
+    "javascript",
+    "nodejs",
+    "socket-io",
+    "websocket"
+  ],
+  "openIssues": 246,
+  "homepage": "https://socket.io",
+  "license": "MIT",
+  "createdAt": "2010-03-11T18:24:48Z",
+  "pushedAt": "2026-12-18T14:54:12Z",
+  "readmeExcerpt": "Please check our documentation here.\n\nOur issues list is exclusively reserved for bug reports and feature requests. For usage questions, please use the following resources:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10566080?v=4",
+  "descriptionZh": "适用于所有平台的双向低延迟通信"
+}

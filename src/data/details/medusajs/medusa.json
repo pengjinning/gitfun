@@ -1,6 +1,6 @@
 {
   "fullName": "medusajs/medusa",
-  "fetchedAt": "2026-12-24T12:17:21.404Z",
+  "fetchedAt": "2026-12-26T12:15:29.526Z",
   "topics": [
     "ai-coding",
     "ai-tools",
@@ -14,11 +14,11 @@
     "react",
     "typescript"
   ],
-  "openIssues": 114,
+  "openIssues": 127,
   "homepage": "https://medusajs.com",
   "license": null,
   "createdAt": "2020-01-18T13:39:04Z",
-  "pushedAt": "2026-12-24T12:15:56Z",
+  "pushedAt": "2026-12-26T10:17:22Z",
   "readmeExcerpt": "Medusa is an open-source commerce platform with a built-in framework for customization. Use it to build B2B or DTC stores, marketplaces, distributor platforms, PoS systems, and other applications that need commerce primitives such as products, carts, orders, and payments, without reinventing core commerce logic.\n\nThe fastest way to get started is with Medusa Cloud, a managed environment for Medusa applications with automated deployments, scaling, and maintenance. Get started on Medusa Cloud.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/62591822?v=4",
   "descriptionZh": "面向代理商和开发商的全球最灵活的商务平台"

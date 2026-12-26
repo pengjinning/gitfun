@@ -1,6 +1,6 @@
 {
   "fullName": "checkstyle/checkstyle",
-  "fetchedAt": "2026-12-24T12:16:53.378Z",
+  "fetchedAt": "2026-12-26T12:15:06.333Z",
   "topics": [
     "code-quality",
     "command-line-tool",
@@ -9,11 +9,11 @@
     "static-analysis",
     "static-code-analysis"
   ],
-  "openIssues": 1088,
+  "openIssues": 1127,
   "homepage": "https://checkstyle.org",
   "license": "LGPL-2.1",
   "createdAt": "2013-08-31T02:05:05Z",
-  "pushedAt": "2026-12-24T12:10:41Z",
+  "pushedAt": "2026-12-26T12:10:42Z",
   "readmeExcerpt": "Checkstyle is a tool that ensures adherence to a code standard or a set of best practices.\n\n[![][appveyor img]][appveyor] [![][circleci img]][circleci] [![][cirrusci img]][cirrusci] [![][coverage img]][coverage] [![][snyk img]][snyk] [![][semaphoreci img]][semaphoreci] [![][azure img]][azure] [![][error prone img]][error prone] [![][qodana img]][qodana] [![][pitest img]][pitest] [![][checker framework img]][checker framework] [![][dependabot img]][dependabot] [![][release notes/version img]][release notes/version] [![][closed issues img]][closed issues] [![][link check img]][link check] [![][milestone img]][milestone] [![][buildkite img]][buildkite]",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5179750?v=4",
   "descriptionZh": "Checkstyle 是一种开发工具，可帮助程序员编写符合编码标准的 Java 代码。默认情况下，它支持 Google Java 样式指南和 Sun 代码约定，但可高度配置。可以使用 ANT 任务和命令行程序来调用它。"

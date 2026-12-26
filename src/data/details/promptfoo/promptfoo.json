@@ -1,0 +1,32 @@
+{
+  "fullName": "promptfoo/promptfoo",
+  "fetchedAt": "2026-12-26T12:14:46.623Z",
+  "topics": [
+    "ci",
+    "ci-cd",
+    "cicd",
+    "evaluation",
+    "evaluation-framework",
+    "llm",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llmops",
+    "pentesting",
+    "prompt-engineering",
+    "prompt-testing",
+    "prompts",
+    "rag",
+    "red-teaming",
+    "testing",
+    "vulnerability-scanners"
+  ],
+  "openIssues": 1298,
+  "homepage": "https://promptfoo.dev",
+  "license": "MIT",
+  "createdAt": "2023-04-28T15:48:49Z",
+  "pushedAt": "2026-12-26T12:11:35Z",
+  "readmeExcerpt": "Promptfoo is now part of OpenAI. Promptfoo remains open source and MIT licensed. Read the company update.\n\nnpm install -g promptfoo promptfoo init --example getting-started",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/137907881?v=4",
+  "descriptionZh": "测试您的提示、代理和 RAG。 AI 红队/渗透测试/漏洞扫描。比较 GPT、Claude、Gemini、DeepSeek 等的性能。具有命令行和 CI/CD 集成的简单声明性配置。由 OpenAI 和 Anthropic 使用。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "aleixrodriala/newtube",
-  "fetchedAt": "2026-12-23T12:17:06.725Z",
+  "fetchedAt": "2026-12-26T12:16:09.557Z",
   "topics": [
     "android",
     "android-app",
@@ -23,12 +23,12 @@
     "youtube-frontend",
     "youtube-player"
   ],
-  "openIssues": 62,
+  "openIssues": 69,
   "homepage": "https://newtube.org/",
   "license": "MIT",
   "createdAt": "2026-07-09T16:19:20Z",
   "pushedAt": "2026-12-19T20:52:31Z",
   "readmeExcerpt": "NewTube is SmartTube's work underneath. The engine that talks to YouTube, the account sign-in and the SponsorBlock, DeArrow and Return YouTube Dislike integrations all come from SmartTube. NewTube adds a touch interface, its own player and offline saving. It is an independent project, not endorsed by SmartTube's developer. NewTube takes no donations: if you find it useful, support SmartTube.\n\nYour device File Almost every phone from the last 8 years NewTube arm64-v8a.apk Older 32-bit phones NewTube armeabi-v7a.apk Older x86 devices and emulators NewTube x86.apk",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11310358?v=4",
-  "descriptionZh": "适用于手机的 SmartTube，非官方：适用于 Android 的开源 YouTube 客户端。后台播放、画中画、SponsorBlock、DeArrow、离线保存、代码登录。"
+  "descriptionZh": "适用于手机的非官方 SmartTube：一款适用于 Android 的开源 YouTube 客户端。后台播放、画中画、SponsorBlock、DeArrow、离线保存、代码登录。"
 }

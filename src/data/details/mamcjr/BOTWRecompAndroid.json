@@ -1,0 +1,13 @@
+{
+  "fullName": "mamcjr/BOTWRecompAndroid",
+  "fetchedAt": "2026-12-26T12:15:15.613Z",
+  "topics": [],
+  "openIssues": 311,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-10-24T00:53:21Z",
+  "pushedAt": "2026-12-26T02:55:44Z",
+  "readmeExcerpt": "A port of The Legend of Zelda: Breath of the Wild (Nintendo Switch, versions 1.0.0, 1.6.0, 1.8.2 and 1.9.0) for Android. This is not Switch emulation: the game code can be recompiled into C for the phone or, in the experimental Native Mode, run directly on its ARM64 CPU. The game's graphics API (NVN) is translated to Vulkan.\n\nIt is built on the engine of LAS Recomp by peiikai (a recompilation of Link's Awakening) and its Android port, LASRecompAndroid.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26612066?v=4",
+  "descriptionZh": "Android 版《塞尔达传说：荒野之息》（Switch 1.0.0 / 1.6.0 / 1.8.2）的静态重新编译 - 不包含游戏文件"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "apache/doris",
-  "fetchedAt": "2026-12-25T06:19:49.184Z",
+  "fetchedAt": "2026-12-26T12:15:02.626Z",
   "topics": [
     "agent",
     "ai",
@@ -21,11 +21,11 @@
     "sql",
     "vector"
   ],
-  "openIssues": 1825,
+  "openIssues": 1850,
   "homepage": "https://doris.apache.org",
   "license": "Apache-2.0",
   "createdAt": "2017-08-10T12:13:30Z",
-  "pushedAt": "2026-12-25T06:18:11Z",
+  "pushedAt": "2026-12-26T11:17:04Z",
   "readmeExcerpt": "🌍 Read this in other language\n\nEnglish • العربية • বাংলা • Deutsch • Español • فارسی • Français • हिन्दी • Bahasa Indonesia • Italiano • 日本語 • 한국어 • Polski • Português • Română • Русский • Slovenščina • ไทย • Türkçe • Українська • Tiếng Việt • 简体中文 • 繁體中文",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "Apache Doris 是一个用于人工智能代理的实时分析和混合搜索数据库。"

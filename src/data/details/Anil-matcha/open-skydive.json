@@ -1,6 +1,6 @@
 {
   "fullName": "Anil-matcha/open-skydive",
-  "fetchedAt": "2026-12-21T06:26:01.269Z",
+  "fetchedAt": "2026-12-26T12:15:35.780Z",
   "topics": [
     "ai-agent",
     "anthropic",
@@ -23,12 +23,12 @@
     "voice-assistant",
     "voice-control"
   ],
-  "openIssues": 14,
+  "openIssues": 21,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2023-11-10T07:55:31Z",
-  "pushedAt": "2026-12-19T06:18:09Z",
+  "pushedAt": "2026-12-24T13:34:18Z",
   "readmeExcerpt": "Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you type), and drives the mouse and keyboard to get the job done. It works with the model you already have: an API key from OpenAI, Anthropic, Google, OpenRouter or DeepSeek, a model running on your own machine, or your existing ChatGPT or Claude subscription through the Codex and Claude Code command-line tools, with no API key at all.\n\nAlso from the same maker: Suparagent, a free, open-source Grok bot alternative. A workspace for AI coworkers: create named agents, give each a job and workspace, and keep conversations, memory, routines and approvals in one place. Any model, no…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4326215?v=4",
-  "descriptionZh": "开源语音和屏幕代理。说出来，您的 Mac 就能做到。"
+  "descriptionZh": "开源语音与屏幕代理。您说，您的 Mac 就做。"
 }

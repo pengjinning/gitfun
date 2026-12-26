@@ -1,0 +1,20 @@
+{
+  "fullName": "EasyTier/EasyTier",
+  "fetchedAt": "2026-12-26T12:14:55.562Z",
+  "topics": [
+    "nat-traversal",
+    "p2p",
+    "rust",
+    "tailscale",
+    "vpn",
+    "zerotier"
+  ],
+  "openIssues": 459,
+  "homepage": "https://easytier.cn",
+  "license": "LGPL-3.0",
+  "createdAt": "2023-09-29T17:03:53Z",
+  "pushedAt": "2026-12-26T00:46:50Z",
+  "readmeExcerpt": "✨ A simple, secure, decentralized virtual private network solution powered by Rust and Tokio\n\n📚 Full Documentation 🖥️ Web Console 📝 Download Releases Nightly 🧩 Third Party Tools ❤️ Sponsor",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/169161851?v=4",
+  "descriptionZh": "一个简单、分散的网状 VPN，支持 WireGuard。"
+}

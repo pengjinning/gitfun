@@ -1,6 +1,6 @@
 {
   "fullName": "MHSanaei/3x-ui",
-  "fetchedAt": "2026-12-21T06:26:03.512Z",
+  "fetchedAt": "2026-12-26T12:15:01.623Z",
   "topics": [
     "ech",
     "fail2ban",
@@ -23,11 +23,11 @@
     "x25519",
     "xhttp"
   ],
-  "openIssues": 228,
+  "openIssues": 216,
   "homepage": "https://docs.sanaei.dev/",
   "license": "GPL-3.0",
   "createdAt": "2023-02-09T19:16:57Z",
-  "pushedAt": "2026-12-20T22:58:38Z",
+  "pushedAt": "2026-12-25T21:30:20Z",
   "readmeExcerpt": "3X-UI is an advanced, open-source web control panel for managing Xray-core servers. It provides a clean, multi-language interface for deploying, configuring, and monitoring a wide range of proxy and VPN protocols — from a single VPS to multi-node deployments.\n\nBuilt as an enhanced fork of the original X-UI project, 3X-UI adds broader protocol support, improved stability, per-client traffic accounting, and many quality-of-life features.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/33454419?v=4",
   "descriptionZh": "支持多协议多用户（Vmess、Vless、Trojan、ShadowSocks、Wireguard、Hysteria、Tunnel、Mixed、HTTP、Tun、MTProto、AmneziaWG）"

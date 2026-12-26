@@ -1,0 +1,30 @@
+{
+  "fullName": "apache/shardingsphere",
+  "fetchedAt": "2026-12-26T12:15:06.872Z",
+  "topics": [
+    "bigdata",
+    "data-encryption",
+    "data-pipeline",
+    "database",
+    "database-cluster",
+    "database-gateway",
+    "database-middleware",
+    "distributed-database",
+    "distributed-sql-database",
+    "distributed-transaction",
+    "encrypt",
+    "mysql",
+    "postgresql",
+    "read-write-splitting",
+    "shard",
+    "sql"
+  ],
+  "openIssues": 294,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2016-01-18T12:49:26Z",
+  "pushedAt": "2026-12-21T19:57:02Z",
+  "readmeExcerpt": "Building the standards and ecosystem on top of heterogeneous databases, empowering enterprise data architecture transformation\n\nApache ShardingSphere is positioned as Database Plus, a standard and ecosystem built on top of heterogeneous databases. As an operating system layer above databases, ShardingSphere does not create new databases but focuses on maximizing the computing capabilities of existing databases, providing unified data access and enhanced computing capabilities.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "通过分布式 SQL 增强数据智能，以实现跨所有数据库的分片、可扩展性和安全性。"
+}

@@ -1,0 +1,17 @@
+{
+  "fullName": "78/xiaozhi-esp32",
+  "fetchedAt": "2026-12-26T12:15:08.226Z",
+  "topics": [
+    "chatbot",
+    "esp32",
+    "mcp"
+  ],
+  "openIssues": 726,
+  "homepage": "https://xiaozhi.me",
+  "license": "MIT",
+  "createdAt": "2024-08-31T10:08:16Z",
+  "pushedAt": "2026-12-26T09:19:57Z",
+  "readmeExcerpt": "👉 Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】\n\nAs a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control via the MCP protocol.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4488133?v=4",
+  "descriptionZh": null
+}

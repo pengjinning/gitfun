@@ -1,0 +1,27 @@
+{
+  "fullName": "DIGI-UW/OpenELIS-Global-2",
+  "fetchedAt": "2026-12-26T12:15:48.210Z",
+  "topics": [
+    "carbon-design-system",
+    "clinical-laboratory",
+    "digital-public-goods",
+    "fhir",
+    "global-health",
+    "health-informatics",
+    "hl7",
+    "java",
+    "laboratory-information-system",
+    "lims",
+    "lis",
+    "react",
+    "spring"
+  ],
+  "openIssues": 395,
+  "homepage": "https://openelis-global.org",
+  "license": "MPL-2.0",
+  "createdAt": "2019-01-15T22:29:06Z",
+  "pushedAt": "2026-12-26T00:23:09Z",
+  "readmeExcerpt": "OpenELIS Global is open enterprise-level laboratory information system software tailored for public health laboratories. OpenELIS is used at a national scale in a variety of settings, from small general hospital labs, all the way up to national reference labs, and all sizes in between.\n\nThousands of users use OpenELIS daily to make their laboratory jobs easier by automating work plans, importing results from clinical analyzers, and supporting complex workflows like pathology and cytology, reducing turnaround times, and increasing result accuracy for better patient care.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13139799?v=4",
+  "descriptionZh": "OpenELIS Global — 适用于 25 多个国家/地区的临床和公共卫生实验室的开源实验室信息系统 (LIS/LIMS)。Java/Spring + React (Carbon)，FHIR R4 原生，Docker。"
+}

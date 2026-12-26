@@ -1,0 +1,18 @@
+{
+  "fullName": "RROrg/rr",
+  "fetchedAt": "2026-12-26T12:15:18.662Z",
+  "topics": [
+    "bootloader",
+    "dsm",
+    "redpill",
+    "synology"
+  ],
+  "openIssues": 110,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2023-04-08T10:16:33Z",
+  "pushedAt": "2026-11-24T05:12:20Z",
+  "readmeExcerpt": "RR: redpill’s preinstallation and recovery environment\n\nThe ultimate solution to self-centralized Synology DSM OS on any local machine with any x86/x64 CPU architecture via a single flash of bootload pre-installation process in addition within recovery environment.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151816514?v=4",
+  "descriptionZh": "红丸恢复 (arpl-i18n)"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "signalapp/Signal-Android",
+  "fetchedAt": "2026-12-26T12:16:02.422Z",
+  "topics": [],
+  "openIssues": 488,
+  "homepage": "https://signal.org",
+  "license": "AGPL-3.0",
+  "createdAt": "2011-12-15T20:01:12Z",
+  "pushedAt": "2026-12-18T19:49:00Z",
+  "readmeExcerpt": "Signal is a simple, powerful, and secure messenger that uses your phone's data connection (WiFi/4G/5G) to communicate securely.\n\nMillions of people use Signal every day for free and instantaneous communication anywhere in the world. Send and receive high-fidelity messages, participate in HD voice/video calls, and explore a growing set of new features that help you stay connected.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/702459?v=4",
+  "descriptionZh": "一款适用于Android的私人消息应用。"
+}

@@ -1,0 +1,30 @@
+{
+  "fullName": "opendatalab/MinerU",
+  "fetchedAt": "2026-12-26T12:14:45.165Z",
+  "topics": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "layout-analysis",
+    "ocr",
+    "parser",
+    "pdf",
+    "pdf-converter",
+    "pdf-extractor-llm",
+    "pdf-extractor-pretrain",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "pptx",
+    "python",
+    "xlsx"
+  ],
+  "openIssues": 12,
+  "homepage": "https://opendatalab.github.io/MinerU/",
+  "license": null,
+  "createdAt": "2024-02-29T08:52:34Z",
+  "pushedAt": "2026-12-26T10:23:30Z",
+  "readmeExcerpt": "Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.\n\nBroader real-world coverage with stable accuracy: Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%) and 91.85 on Wild-OmniDocBench (-4.03%), surpassing recent SOTA model PaddleOCR-VL-1.8 on both real-world benchmarks (Real5 94.67, Wild 91.18). Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97503431?v=4",
+  "descriptionZh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "lodash/lodash",
+  "fetchedAt": "2026-12-26T12:15:34.777Z",
+  "topics": [
+    "javascript",
+    "lodash",
+    "modules",
+    "utilities"
+  ],
+  "openIssues": 142,
+  "homepage": "https://lodash.com/",
+  "license": null,
+  "createdAt": "2012-04-07T04:11:46Z",
+  "pushedAt": "2026-10-01T23:04:09Z",
+  "readmeExcerpt": "As announced on the OpenJS Foundation blog, Lodash has received support from the Sovereign Tech Agency and will transition to the Feature-Complete maturity stage so that it remains stable, secure, and sustainable long-term. As part of this effort, Lodash is rebooting its governance. A draft charter will be published shortly. The upcoming Technical Steering Committee (TSC) is already at work. For transparency, its members are listed in GOVERNANCE.md.\n\nThe Lodash library exported as a UMD module.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2565403?v=4",
+  "descriptionZh": "一个现代化的 JavaScript 实用工具库，提供模块化、高性能和额外功能。"
+}

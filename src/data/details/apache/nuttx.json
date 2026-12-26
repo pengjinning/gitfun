@@ -1,0 +1,20 @@
+{
+  "fullName": "apache/nuttx",
+  "fetchedAt": "2026-12-26T12:15:55.654Z",
+  "topics": [
+    "embedded",
+    "mcu",
+    "microcontroller",
+    "nuttx",
+    "real-time",
+    "rtos"
+  ],
+  "openIssues": 688,
+  "homepage": "https://nuttx.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2019-12-14T23:27:55Z",
+  "pushedAt": "2026-12-26T03:42:19Z",
+  "readmeExcerpt": "Apache NuttX is a real-time operating system (RTOS) with an emphasis on standards compliance and small footprint. Scalable from 8-bit to 64-bit microcontroller environments, the primary governing standards in NuttX are POSIX and ANSI standards. Additional standard APIs from Unix and other common RTOSs (such as VxWorks) are adopted for functionality not available under these standards, or for functionality that is not appropriate for deeply-embedded environments (such as fork()).\n\nFor brevity, many parts of the documentation will refer to Apache NuttX as simply NuttX.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache NuttX 是一个成熟的实时嵌入式操作系统 (RTOS)"
+}

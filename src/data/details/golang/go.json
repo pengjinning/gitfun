@@ -1,13 +1,13 @@
 {
   "fullName": "golang/go",
-  "fetchedAt": "2026-12-25T06:20:07.643Z",
+  "fetchedAt": "2026-12-26T12:15:43.503Z",
   "topics": [
     "go",
     "golang",
     "language",
     "programming-language"
   ],
-  "openIssues": 10310,
+  "openIssues": 10316,
   "homepage": "https://go.dev",
   "license": "BSD-3-Clause",
   "createdAt": "2014-08-19T04:33:40Z",
