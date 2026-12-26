@@ -1,12 +1,12 @@
 {
   "fullName": "keycloak/keycloak",
-  "fetchedAt": "2026-12-24T18:14:05.489Z",
+  "fetchedAt": "2026-12-26T00:27:47.077Z",
   "topics": [
     "keycloak",
     "oidc",
     "saml"
   ],
-  "openIssues": 3855,
+  "openIssues": 3866,
   "homepage": "https://www.keycloak.org",
   "license": "Apache-2.0",
   "createdAt": "2013-07-02T13:38:51Z",

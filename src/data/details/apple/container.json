@@ -1,6 +1,6 @@
 {
   "fullName": "apple/container",
-  "fetchedAt": "2026-12-24T18:14:42.587Z",
+  "fetchedAt": "2026-12-26T00:28:16.192Z",
   "topics": [],
   "openIssues": 627,
   "homepage": "https://apple.github.io/container/documentation/",
@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-23T19:16:15Z",
   "readmeExcerpt": "container is a tool that you can use to create and run Linux containers as lightweight virtual machines on your Mac. It's written in Swift, and optimized for Apple silicon.\n\nThe tool consumes and produces OCI-compatible container images, so you can pull and run images from any standard container registry. You can push images that you build to those registries as well, and run the images in any other OCI-compatible application.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10639145?v=4",
-  "descriptionZh": "一种在 Mac 上使用轻量级虚拟机创建和运行 Linux 容器的工具。它是用 Swift 编写的，并针对 Apple 芯片进行了优化。"
+  "descriptionZh": "一款工具，用于在 Mac 上使用轻量级虚拟机创建和运行 Linux 容器。它使用 Swift 编写，并针对 Apple 芯片进行了优化。"
 }

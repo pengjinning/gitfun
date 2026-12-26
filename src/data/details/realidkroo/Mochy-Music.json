@@ -1,6 +1,6 @@
 {
   "fullName": "realidkroo/Mochy-Music",
-  "fetchedAt": "2026-12-24T18:14:44.770Z",
+  "fetchedAt": "2026-12-26T00:28:18.344Z",
   "topics": [
     "music",
     "music-player",
@@ -8,12 +8,12 @@
     "player-video",
     "players"
   ],
-  "openIssues": 258,
+  "openIssues": 272,
   "homepage": "https://mochy.fun/",
   "license": "GPL-3.0",
   "createdAt": "2026-06-15T12:13:15Z",
   "pushedAt": "2026-12-24T15:58:33Z",
   "readmeExcerpt": "How do I install the app?\n\nIf you're having issues downloading try again in Firefox! NEVER download Mochy from sources other than the app itself, this GitHub, or the official website",
   "avatarUrl": "https://avatars.githubusercontent.com/u/123474119?v=4",
-  "descriptionZh": "一款现代、炫酷、时尚的音乐播放器。用 <3 制作"
+  "descriptionZh": "一款现代、酷炫、时尚的音乐播放器。用心打造 <3"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "kajisho5/ffmpeg-skill",
-  "fetchedAt": "2026-12-24T18:15:03.330Z",
+  "fetchedAt": "2026-12-26T00:28:34.466Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,12 +23,12 @@
     "video-editing",
     "whisper"
   ],
-  "openIssues": 29,
-  "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+  "openIssues": 17,
+  "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
   "license": "MIT",
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-12-24T14:30:37Z",
-  "readmeExcerpt": "After an edit, ask your agent for the review page (\"show me the review page\"), or run npx ffmpeg-skill review project.json --result run.json yourself (python3 scripts/review.py from a checkout). It writes one local HTML file. It shows the sources, every step with its checks, the result in a phone frame with the platform's safe area, and a timeline. Press the number of a clip or a caption, write what should change, and copy the instruction it builds back to your agent. Nothing is uploaded; the page speaks English, Japanese, Korean and Chinese.\n\nOne round can carry many marks: each number you press becomes its own row of the same instruction, so you can mark every spot before you copy anything.…",
+  "pushedAt": "2026-12-25T19:56:34Z",
+  "readmeExcerpt": "Video editing for your AI agent\n\nIt puts the skill where the agents on your machine look for it (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode, Muse Code), and gets FFmpeg when it is missing. Then ask your agent for what you want. Another agent that reads skills: npx ffmpeg-skill setup --dir ITSFOLDEROFSKILLS.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?v=4",
-  "descriptionZh": "用于编码代理的本地视频编辑器：41 个 FFmpeg 工具，带有机器可读合约和 MCP 服务器，用于 Claude Code、Cursor 和 Codex。剪切、字幕、重构、响度、平台导出。没有云，没有 API 密钥。"
+  "descriptionZh": "面向 AI 代理的视频编辑：说出需要更改的内容，一次调用即可在您的计算机上使用 FFmpeg 完成操作并检查文件。字幕、竖屏、去除停顿、音量。适用于 Claude Code、Cursor 和 Codex。无需云，无需 API 密钥。"
 }

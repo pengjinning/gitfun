@@ -1,6 +1,6 @@
 {
   "fullName": "t8y2/motty",
-  "fetchedAt": "2026-12-24T18:14:27.810Z",
+  "fetchedAt": "2026-12-26T00:28:44.154Z",
   "topics": [
     "ai-assistant",
     "docker",
@@ -19,12 +19,12 @@
     "vnc",
     "web-terminal"
   ],
-  "openIssues": 692,
+  "openIssues": 743,
   "homepage": "https://motty.page",
   "license": "Apache-2.0",
   "createdAt": "2026-10-22T09:56:24Z",
-  "pushedAt": "2026-12-24T16:44:58Z",
+  "pushedAt": "2026-12-25T16:30:08Z",
   "readmeExcerpt": "Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen. A browser build also runs from a Docker image, for a NAS, a headless server or any machine where you would rather not install a desktop app.\n\nThe full documentation lives at ; this file covers the project, the packages and how to build it.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
-  "descriptionZh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。"
+  "descriptionZh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 都在一个原生窗口中——Viva 上的 Go 桌面应用，无需 Webview。还可以通过 Docker 在浏览器中运行。"
 }

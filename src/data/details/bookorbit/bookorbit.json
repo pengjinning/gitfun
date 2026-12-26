@@ -1,6 +1,6 @@
 {
   "fullName": "bookorbit/bookorbit",
-  "fetchedAt": "2026-12-24T18:14:20.357Z",
+  "fetchedAt": "2026-12-26T00:27:55.982Z",
   "topics": [
     "audiobook-player",
     "digital-library",
@@ -14,11 +14,11 @@
     "self-hosted",
     "vue"
   ],
-  "openIssues": 791,
+  "openIssues": 778,
   "homepage": "https://bookorbit.app",
   "license": "AGPL-3.0",
   "createdAt": "2026-05-09T00:04:37Z",
-  "pushedAt": "2026-12-24T14:19:18Z",
+  "pushedAt": "2026-12-25T22:57:22Z",
   "readmeExcerpt": "📚 What is BookOrbit?\n\nBookOrbit is an open-source, self-hosted ecosystem for everything you read and listen to: ebooks, PDFs, audiobooks, and comics in one library, on iPhone, iPad, Apple Watch, Android, the web, Kobo, and KOReader. Start a chapter on one device and finish it on another; progress, highlights, and status follow you.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/279911312?v=4",
   "descriptionZh": "BookOrbit：您的阅读空间"

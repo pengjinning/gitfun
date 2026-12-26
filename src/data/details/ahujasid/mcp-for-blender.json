@@ -1,6 +1,6 @@
 {
   "fullName": "ahujasid/mcp-for-blender",
-  "fetchedAt": "2026-12-24T18:15:07.266Z",
+  "fetchedAt": "2026-12-26T00:28:01.074Z",
   "topics": [
     "3d-modeling",
     "ai",
@@ -14,12 +14,12 @@
     "model-context-protocol",
     "python"
   ],
-  "openIssues": 86,
+  "openIssues": 87,
   "homepage": "https://www.mcp-for-blender.com/",
   "license": "GPL-3.0",
   "createdAt": "2025-03-07T09:58:58Z",
   "pushedAt": "2026-12-21T11:01:24Z",
   "readmeExcerpt": "Note: the PyPI package blender-mcp is now mcp-for-blender. Existing setups keep working — uvx blender-mcp still runs the server and no config change is required. New installs should use mcp-for-blender.\n\nOne command sets up your AI apps and the Blender addon:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11807284?v=4",
-  "descriptionZh": "社区插件，可使用您选择的任何法学硕士来控制 Blender 3D。不隶属于官方 Blender 基金会。"
+  "descriptionZh": "使用您选择的任何 LLM 控制 Blender 3D 的社区插件。与官方Blender基金会无关。"
 }

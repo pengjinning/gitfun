@@ -1,6 +1,6 @@
 {
   "fullName": "RookieEnough/Orion-Store",
-  "fetchedAt": "2026-12-24T18:15:37.674Z",
+  "fetchedAt": "2026-12-26T00:29:02.592Z",
   "topics": [
     "foss",
     "magisk",
@@ -15,12 +15,12 @@
     "shizuku-android",
     "store"
   ],
-  "openIssues": 73,
+  "openIssues": 75,
   "homepage": "https://orionstore.pages.dev",
   "license": "GPL-3.0",
   "createdAt": "2025-11-28T11:15:56Z",
-  "pushedAt": "2026-12-22T18:17:47Z",
+  "pushedAt": "2026-12-25T08:33:14Z",
   "readmeExcerpt": "Orion Store 2.0 · Native at last\n\nOrion Store has been rebuilt from the ground up as a native Android app. The web app has been rewritten in Kotlin and Jetpack Compose on Material 3 Expressive, with spring motion, shape morphing, a new storefront and features that were never possible before. Updating from 1.x is a normal install over the old app, and your profile, XP, badges, favorites and settings come along.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/128968367?v=4",
-  "descriptionZh": "开源和纯净应用的终极之家。OrionStore 提供对社区精心挑选的 FOSS 应用的即时访问，以及必不可少的开源工具，且界面简洁明了。没有服务器，没有跟踪，只为您心爱的应用程序提供一个美观、现代的入口。"
+  "descriptionZh": "开源和纯净应用的终极归宿。OrionStore 提供对社区精心挑选的 FOSS 应用的即时访问，以及必不可少的开源工具，且界面简洁明了。没有服务器，没有跟踪，只有通往您喜爱的应用程序的美观、现代的门户。"
 }

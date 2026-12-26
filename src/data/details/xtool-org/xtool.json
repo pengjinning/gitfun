@@ -1,6 +1,6 @@
 {
   "fullName": "xtool-org/xtool",
-  "fetchedAt": "2026-12-24T18:14:41.995Z",
+  "fetchedAt": "2026-12-26T00:28:16.769Z",
   "topics": [
     "ios",
     "linux",
@@ -9,12 +9,12 @@
     "windows",
     "xcode"
   ],
-  "openIssues": 167,
+  "openIssues": 169,
   "homepage": "https://xtool.sh",
   "license": "MIT",
   "createdAt": "2024-11-17T08:18:44Z",
   "pushedAt": "2026-12-23T14:54:09Z",
   "readmeExcerpt": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.\n\nxtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/210473630?v=4",
-  "descriptionZh": "跨平台 Xcode 替换。 Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+  "descriptionZh": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。"
 }

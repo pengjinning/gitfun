@@ -1,6 +1,6 @@
 {
   "fullName": "leejet/stable-diffusion.cpp",
-  "fetchedAt": "2026-12-24T18:15:27.323Z",
+  "fetchedAt": "2026-12-26T00:28:54.929Z",
   "topics": [
     "cplusplus",
     "diffusion",
@@ -22,12 +22,12 @@
     "wan",
     "z-image"
   ],
-  "openIssues": 157,
+  "openIssues": 165,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2023-08-13T07:36:51Z",
-  "pushedAt": "2026-12-24T17:17:00Z",
-  "readmeExcerpt": "Diffusion model(SD,Flux,Wan,...) inference in pure C/C++\n\nNote that this project is under active development. \\ API and command-line option may change frequently.",
+  "pushedAt": "2026-12-25T20:06:42Z",
+  "readmeExcerpt": "stable-diffusion.cpp\n\nWhy stable-diffusion.cpp",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31925346?v=4",
-  "descriptionZh": "在任何 GPU 上，甚至在 4 GB VRAM 或更少的情况下，使用纯 C/C++ 进行快速扩散模型推理。 SD、FLUX、Wan、Qwen-Image、Z-Image、MiniMax-H3 等。"
+  "descriptionZh": "使用纯 C/C++ 在任何 GPU 上进行快速扩散模型推理，即使 VRAM 只有 4 GB 或更少。SD、FLUX、Wan、Qwen-Image、Z-Image、MiniMax-H3 等。"
 }

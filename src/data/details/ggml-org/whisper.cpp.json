@@ -1,6 +1,6 @@
 {
   "fullName": "ggml-org/whisper.cpp",
-  "fetchedAt": "2026-12-24T18:15:23.552Z",
+  "fetchedAt": "2026-12-26T00:28:50.940Z",
   "topics": [
     "inference",
     "openai",
@@ -9,12 +9,12 @@
     "transformer",
     "whisper"
   ],
-  "openIssues": 400,
+  "openIssues": 401,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2022-09-25T18:26:37Z",
   "pushedAt": "2026-12-11T11:43:49Z",
   "readmeExcerpt": "High-performance inference of OpenAI's Whisper automatic speech recognition (ASR) model:\n\nSupported platforms:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/134263123?v=4",
-  "descriptionZh": "OpenAI 的 Whisper 模型在 C/C++ 中的移植"
+  "descriptionZh": "OpenAI的Whisper模型在C/C++中的移植"
 }

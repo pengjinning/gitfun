@@ -1,6 +1,6 @@
 {
   "fullName": "yc-software/qm",
-  "fetchedAt": "2026-12-24T18:14:58.534Z",
+  "fetchedAt": "2026-12-26T00:28:30.870Z",
   "topics": [
     "ai",
     "assistant",
@@ -11,8 +11,8 @@
   "homepage": "https://labs.ycombinator.com/qm",
   "license": "MIT",
   "createdAt": "2026-07-29T20:03:08Z",
-  "pushedAt": "2026-12-24T18:12:43Z",
+  "pushedAt": "2026-12-25T23:06:33Z",
   "readmeExcerpt": "Teammates message QM in Slack or the web app to run code, query connected tools, publish internal web apps, and automate scheduled or webhook-triggered work. Each person, channel, shared chat, and bot gets an isolated scope (memory, files, permissions, crons, and an on-demand sandbox); Postgres keeps conversation transcripts and state in your cloud, and turns call your chosen model provider.\n\nUnlike vendor-hosted agents (ChatGPT Dots, Grok Bot), core, Postgres, and self-hosted sandboxes run in your own infrastructure under your own keys.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/153323858?v=4",
-  "descriptionZh": "适用于团队的多人游戏代理工具"
+  "descriptionZh": "适用于团队的多玩家客服代表工具"
 }

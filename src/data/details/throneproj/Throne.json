@@ -1,6 +1,6 @@
 {
   "fullName": "throneproj/Throne",
-  "fetchedAt": "2026-12-24T18:15:24.630Z",
+  "fetchedAt": "2026-12-26T00:28:52.657Z",
   "topics": [
     "amneziawg",
     "clash",
@@ -14,12 +14,12 @@
     "vpn",
     "windows"
   ],
-  "openIssues": 29,
+  "openIssues": 36,
   "homepage": "https://throneproj.github.io",
   "license": "GPL-3.0",
   "createdAt": "2024-02-07T20:43:12Z",
-  "pushedAt": "2026-12-24T06:30:02Z",
+  "pushedAt": "2026-12-25T13:44:39Z",
   "readmeExcerpt": "Throne manages proxy profiles and subscriptions, routes traffic with rule-based routing profiles, and works either as a system proxy or in Tun mode. It also runs headless, as a service or in a container, controlled with thronectl: see Headless Throne.\n\nPortable ZIPs and installers for every platform are on GitHub Releases. The installation guide covers the rest, including the Linux install script, the APT and RPM repositories, the AUR, the other package managers and building from source.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/220557208?v=4",
-  "descriptionZh": "跨平台 GUI 代理实用程序（由 sing-box 提供支持）"
+  "descriptionZh": "跨平台图形用户界面代理工具（由 sing-box 提供支持）"
 }

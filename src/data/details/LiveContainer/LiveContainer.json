@@ -1,13 +1,13 @@
 {
   "fullName": "LiveContainer/LiveContainer",
-  "fetchedAt": "2026-12-24T18:15:35.582Z",
+  "fetchedAt": "2026-12-26T00:27:50.869Z",
   "topics": [],
-  "openIssues": 51,
+  "openIssues": 52,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2023-07-14T23:02:29Z",
   "pushedAt": "2026-12-18T16:08:57Z",
   "readmeExcerpt": "Crowdin Project: &nbsp; &nbsp; Documentation:livecontainer.github.io\n\nLiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it. Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers. (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/206676373?v=4",
-  "descriptionZh": "无需实际安装即可运行 iOS 应用程序！"
+  "descriptionZh": "无需实际安装即可运行 iOS 应用！"
 }

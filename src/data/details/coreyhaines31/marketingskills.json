@@ -1,6 +1,6 @@
 {
   "fullName": "coreyhaines31/marketingskills",
-  "fetchedAt": "2026-12-24T18:15:00.084Z",
+  "fetchedAt": "2026-12-26T00:28:33.430Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,12 +23,12 @@
     "seo",
     "skill-md"
   ],
-  "openIssues": 89,
+  "openIssues": 97,
   "homepage": "https://marketing-skills.com",
   "license": "MIT",
   "createdAt": "2026-01-15T19:45:23Z",
-  "pushedAt": "2026-12-22T00:21:22Z",
+  "pushedAt": "2026-12-25T20:59:32Z",
   "readmeExcerpt": "A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the Agent Skills spec.\n\nBuilt by Corey Haines. Need hands-on help? Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing? Check out AI Marketing Training. Want an autonomous AI agent that uses these skills to be your CMO?…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/34802794?v=4",
-  "descriptionZh": "Claude Code 和 AI 代理的营销技巧。 CRO、文案、SEO、分析和增长工程。"
+  "descriptionZh": "适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。"
 }

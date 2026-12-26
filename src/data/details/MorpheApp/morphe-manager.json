@@ -1,6 +1,6 @@
 {
   "fullName": "MorpheApp/morphe-manager",
-  "fetchedAt": "2026-12-24T18:15:40.390Z",
+  "fetchedAt": "2026-12-26T00:29:04.302Z",
   "topics": [
     "android",
     "apk",
@@ -10,12 +10,12 @@
     "patches",
     "youtube"
   ],
-  "openIssues": 16,
+  "openIssues": 18,
   "homepage": "https://Morphe.software",
   "license": "GPL-3.0",
   "createdAt": "2025-11-26T16:29:57Z",
-  "pushedAt": "2026-12-24T12:08:51Z",
+  "pushedAt": "2026-12-26T00:12:39Z",
   "readmeExcerpt": "Want to watch ads? Us neither.\n\nMorphe is an Android app that patches YouTube, YouTube Music, and Reddit - stripping ads and giving you back control over your experience. No root required.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/246280111?v=4",
-  "descriptionZh": "适用于Android的Morphe应用程序修补程序"
+  "descriptionZh": "适用于Android的Morphe应用补丁程序"
 }

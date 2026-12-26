@@ -1,6 +1,6 @@
 {
   "fullName": "fluxcd/flux2",
-  "fetchedAt": "2026-12-24T18:15:16.010Z",
+  "fetchedAt": "2026-12-26T00:28:45.413Z",
   "topics": [
     "continuous-delivery",
     "gitops",
@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-21T11:11:24Z",
   "readmeExcerpt": "Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy.\n\nFlux version 2 (\"v2\") is built from the ground up to use Kubernetes' API extension system, and to integrate with Prometheus and other core components of the Kubernetes ecosystem. In version 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/52158677?v=4",
-  "descriptionZh": "适用于 Kubernetes 的开放且可扩展的持续交付解决方案。由 GitOps 工具包提供支持。"
+  "descriptionZh": "适用于 Kubernetes 的开放式、可扩展的持续交付解决方案。由 GitOps Toolkit 提供支持。"
 }

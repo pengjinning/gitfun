@@ -1,6 +1,6 @@
 {
   "fullName": "obra/superpowers",
-  "fetchedAt": "2026-12-24T18:14:12.265Z",
+  "fetchedAt": "2026-12-26T00:27:48.119Z",
   "topics": [
     "ai",
     "brainstorming",
@@ -11,11 +11,11 @@
     "subagent-driven-development",
     "superpowers"
   ],
-  "openIssues": 254,
+  "openIssues": 256,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2025-10-09T19:45:18Z",
-  "pushedAt": "2026-12-24T02:10:43Z",
+  "pushedAt": "2026-12-25T21:18:50Z",
   "readmeExcerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45416?v=4",
   "descriptionZh": "有效的代理技能框架和软件开发方法。"

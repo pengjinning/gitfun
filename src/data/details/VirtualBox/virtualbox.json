@@ -1,6 +1,6 @@
 {
   "fullName": "VirtualBox/virtualbox",
-  "fetchedAt": "2026-12-24T18:14:37.634Z",
+  "fetchedAt": "2026-12-26T00:28:13.479Z",
   "topics": [
     "emulation",
     "networking",
@@ -9,7 +9,7 @@
     "virtualization",
     "vm"
   ],
-  "openIssues": 615,
+  "openIssues": 618,
   "homepage": "https://www.virtualbox.org/",
   "license": "GPL-3.0",
   "createdAt": "2025-05-16T14:41:57Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "stablyai/orca",
-  "fetchedAt": "2026-12-24T18:13:53.539Z",
+  "fetchedAt": "2026-12-26T00:27:42.979Z",
   "topics": [
     "ade",
     "agent-ide",
@@ -23,11 +23,11 @@
     "worktrees",
     "yc-backed"
   ],
-  "openIssues": 14458,
+  "openIssues": 14122,
   "homepage": "https://orca.dev",
   "license": "MIT",
   "createdAt": "2026-03-17T03:28:57Z",
-  "pushedAt": "2026-12-24T18:12:08Z",
+  "pushedAt": "2026-12-26T00:27:14Z",
   "readmeExcerpt": "Bots inside of your ADE\n\nDownload Orca &nbsp;·&nbsp; Explore bots →",
   "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
   "descriptionZh": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"

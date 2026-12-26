@@ -1,6 +1,6 @@
 {
   "fullName": "bevyengine/bevy",
-  "fetchedAt": "2026-12-24T18:15:10.593Z",
+  "fetchedAt": "2026-12-26T00:28:39.335Z",
   "topics": [
     "bevy",
     "game-development",
@@ -9,12 +9,12 @@
     "open-source",
     "rust"
   ],
-  "openIssues": 3700,
+  "openIssues": 3723,
   "homepage": "https://bevy.org",
   "license": "Apache-2.0",
   "createdAt": "2020-01-18T21:13:55Z",
-  "pushedAt": "2026-12-24T03:43:09Z",
+  "pushedAt": "2026-12-25T06:52:35Z",
   "readmeExcerpt": "Bevy is a refreshingly simple data-driven game engine built in Rust. It is free and open-source forever!\n\nBevy is still in the early stages of development. Important features are missing. Documentation is sparse. A new version of Bevy containing breaking changes to the API is released approximately once every 3 months. We provide migration guides, but we can't guarantee migrations will always be easy. Use only if you are willing to work in this environment.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/60047606?v=4",
-  "descriptionZh": "用 Rust 构建的令人耳目一新的简单数据驱动游戏引擎"
+  "descriptionZh": "一款清新简约的数据驱动型游戏引擎，使用Rust编写"
 }

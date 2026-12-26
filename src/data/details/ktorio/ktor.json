@@ -1,6 +1,6 @@
 {
   "fullName": "ktorio/ktor",
-  "fetchedAt": "2026-12-24T18:14:48.049Z",
+  "fetchedAt": "2026-12-26T00:28:19.434Z",
   "topics": [
     "async",
     "asynchronous",
@@ -8,12 +8,12 @@
     "web",
     "web-framework"
   ],
-  "openIssues": 137,
+  "openIssues": 142,
   "homepage": "https://ktor.io",
   "license": "Apache-2.0",
   "createdAt": "2015-08-03T16:49:36Z",
-  "pushedAt": "2026-12-24T18:00:52Z",
+  "pushedAt": "2026-12-25T15:22:48Z",
   "readmeExcerpt": "Ktor is an asynchronous framework for creating microservices, web applications and more. Written in Kotlin from the\n\nFirst add the dependency to your project:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28214161?v=4",
-  "descriptionZh": "用于以最少的努力在 Kotlin 中快速创建连接应用程序的框架"
+  "descriptionZh": "使用 Kotlin 快速创建互连应用程序的框架，只需投入最少的精力"
 }

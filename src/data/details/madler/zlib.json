@@ -1,13 +1,13 @@
 {
   "fullName": "madler/zlib",
-  "fetchedAt": "2026-12-24T18:15:30.491Z",
+  "fetchedAt": "2026-12-26T00:28:57.214Z",
   "topics": [],
-  "openIssues": 255,
+  "openIssues": 254,
   "homepage": "http://zlib.net/",
   "license": null,
   "createdAt": "2011-09-10T03:27:31Z",
   "pushedAt": "2026-12-12T09:57:14Z",
   "readmeExcerpt": "ZLIB DATA COMPRESSION LIBRARY\n\nzlib 1.4.0.1 is a general purpose data compression library. All the code is thread safe (though see the FAQ for caveats). The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952 at https://datatracker.ietf.org/doc/html/rfc1950 (zlib format), rfc1951 (deflate format) and rfc1952 (gzip format).",
   "avatarUrl": "https://avatars.githubusercontent.com/u/240717?v=4",
-  "descriptionZh": "一个非常漂亮但又不引人注目的压缩库。"
+  "descriptionZh": "一个非常出色但又微妙不显眼的压缩库。"
 }

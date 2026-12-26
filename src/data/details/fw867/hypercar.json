@@ -1,12 +1,12 @@
 {
   "fullName": "fw867/hypercar",
-  "fetchedAt": "2026-12-24T18:14:45.908Z",
+  "fetchedAt": "2026-12-26T00:28:18.929Z",
   "topics": [],
   "openIssues": 6,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-10-23T03:39:12Z",
-  "pushedAt": "2026-12-24T17:30:26Z",
+  "pushedAt": "2026-12-25T16:49:34Z",
   "readmeExcerpt": "HyperCar 可以把 Android 手机上的地图、音乐和应用投到无线 CarPlay 车机、局域网浏览器或雅迪仪表。车机和雅迪仪表可使用 HyperCar 自绘界面，也可投出手机自带的小米 CarWith、OPPO / 真我 Car+ 或系统 CarLife+ 界面。浏览器使用自绘界面。\n\n官网 · 下载 APK · Wiki 使用指南 · 反馈问题",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2239543?v=4",
   "descriptionZh": null

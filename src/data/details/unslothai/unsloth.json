@@ -1,6 +1,6 @@
 {
   "fullName": "unslothai/unsloth",
-  "fetchedAt": "2026-12-24T18:15:01.670Z",
+  "fetchedAt": "2026-12-26T00:28:26.052Z",
   "topics": [
     "agent",
     "ai",
@@ -23,12 +23,12 @@
     "ui",
     "unsloth"
   ],
-  "openIssues": 1127,
+  "openIssues": 1171,
   "homepage": "https://unsloth.ai",
   "license": "Apache-2.0",
   "createdAt": "2023-11-29T16:50:09Z",
-  "pushedAt": "2026-12-24T18:13:33Z",
+  "pushedAt": "2026-12-26T00:28:00Z",
   "readmeExcerpt": "⚡ Get started Download the native Unsloth Desktop app for your operating system:\n\nDownload from Unsloth or GitHub Releases.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/150920049?v=4",
-  "descriptionZh": "在本地运行和训练法学硕士和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
+  "descriptionZh": "在本地运行和训练 LLM 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
 }

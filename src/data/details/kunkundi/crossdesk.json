@@ -1,6 +1,6 @@
 {
   "fullName": "kunkundi/crossdesk",
-  "fetchedAt": "2026-12-24T18:15:24.093Z",
+  "fetchedAt": "2026-12-26T00:28:51.480Z",
   "topics": [
     "cli",
     "cplusplus",
@@ -17,12 +17,12 @@
     "webrtc",
     "xmake"
   ],
-  "openIssues": 302,
+  "openIssues": 268,
   "homepage": "https://www.crossdesk.cn",
   "license": "GPL-3.0",
   "createdAt": "2023-11-20T06:31:52Z",
-  "pushedAt": "2026-12-24T11:23:46Z",
+  "pushedAt": "2026-12-25T16:06:22Z",
   "readmeExcerpt": "CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on MiniRTC and supports self-hosting.\n\nFeatures · Download and platforms · Build guide · Quick start · Terminal CLI · Agent / MCP · Agent skills · Direct IP · Trusted devices · Preview · User guide · Self-hosting · Documentation and feedback · Sponsor",
   "avatarUrl": "https://avatars.githubusercontent.com/u/29698109?v=4",
-  "descriptionZh": "一款轻量级、跨平台的远程桌面软件，支持 Web 客户端访问"
+  "descriptionZh": "一款轻量级跨平台远程桌面软件，支持 Web 客户端访问"
 }

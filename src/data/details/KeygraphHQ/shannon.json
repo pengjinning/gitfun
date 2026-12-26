@@ -1,6 +1,6 @@
 {
   "fullName": "KeygraphHQ/shannon",
-  "fetchedAt": "2026-12-24T18:14:57.991Z",
+  "fetchedAt": "2026-12-26T00:28:30.341Z",
   "topics": [
     "ai-penetration-testing",
     "ai-security",
@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-21T06:46:01Z",
   "readmeExcerpt": "Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\n\nAI agents and LLMs: start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/182008209?v=4",
-  "descriptionZh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。"
+  "descriptionZh": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。"
 }

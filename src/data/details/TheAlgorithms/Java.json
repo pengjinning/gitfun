@@ -1,6 +1,6 @@
 {
   "fullName": "TheAlgorithms/Java",
-  "fetchedAt": "2026-12-24T18:14:33.322Z",
+  "fetchedAt": "2026-12-26T00:28:08.432Z",
   "topics": [
     "algorithm",
     "algorithm-challenges",
@@ -13,12 +13,12 @@
     "sort",
     "sorting-algorithms"
   ],
-  "openIssues": 15,
+  "openIssues": 12,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2016-07-16T10:21:02Z",
-  "pushedAt": "2026-12-23T20:32:04Z",
+  "pushedAt": "2026-12-25T15:22:32Z",
   "readmeExcerpt": "You can run and edit the algorithms, or contribute to them using Gitpod.io (a free online development environment) with a single click.\n\nThese implementations are intended for learning purposes. As such, they may be less efficient than the Java standard library.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/20487725?v=4",
-  "descriptionZh": "所有算法均用 Java 实现"
+  "descriptionZh": "所有算法均以 Java 实现"
 }

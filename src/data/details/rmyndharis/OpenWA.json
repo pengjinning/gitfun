@@ -1,0 +1,26 @@
+{
+  "fullName": "rmyndharis/OpenWA",
+  "fetchedAt": "2026-12-26T00:27:42.407Z",
+  "topics": [
+    "api",
+    "bot",
+    "gateway",
+    "self-hosted",
+    "whatsapp",
+    "whatsapp-api",
+    "whatsapp-automation",
+    "whatsapp-bot",
+    "whatsapp-gateway",
+    "whatsapp-gateway-api",
+    "whatsapp-web",
+    "whatsapp-web-api"
+  ],
+  "openIssues": 6,
+  "homepage": "https://www.open-wa.org",
+  "license": "MIT",
+  "createdAt": "2026-02-02T12:14:45Z",
+  "pushedAt": "2026-12-25T13:42:36Z",
+  "readmeExcerpt": "OpenWA is a free, open-source WhatsApp API Gateway designed for developers who need full control over their messaging infrastructure—without vendor lock-in or hidden paywalls.\n\nBuilt on a pluggable architecture, OpenWA lets you select database engines (SQLite/PostgreSQL), media storage backends (Local/S3), and an optional Redis (queue, rate limits, WebSocket fan-out) through configuration rather than application-code changes. The storage backend is the live store for status media and, when chat-media archiving is enabled, archived chat media; other message media is returned inline to API and webhook consumers. Of the media, scripts/backup.sh archives only the local media directory, so an S3…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2390382?v=4",
+  "descriptionZh": "免费、开源、自托管 WhatsApp API 网关"
+}

@@ -1,17 +1,17 @@
 {
   "fullName": "google-gemini/gemini-skills",
-  "fetchedAt": "2026-12-24T18:14:16.668Z",
+  "fetchedAt": "2026-12-26T00:27:53.662Z",
   "topics": [
     "gemini",
     "gemini-api",
     "skills"
   ],
-  "openIssues": 26,
+  "openIssues": 27,
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "license": "Apache-2.0",
   "createdAt": "2026-02-06T04:17:28Z",
   "pushedAt": "2026-12-18T16:38:38Z",
   "readmeExcerpt": "A library of skills for the Gemini API, SDK and model interactions.\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?v=4",
-  "descriptionZh": "Gemini API、SDK 和模型/代理交互的技能"
+  "descriptionZh": "适用于 Gemini API、SDK 和模型/代理交互的技能"
 }

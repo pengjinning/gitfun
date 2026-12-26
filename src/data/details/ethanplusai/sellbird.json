@@ -1,6 +1,6 @@
 {
   "fullName": "ethanplusai/sellbird",
-  "fetchedAt": "2026-12-24T18:15:05.474Z",
+  "fetchedAt": "2026-12-26T00:28:37.194Z",
   "topics": [
     "ai-agent",
     "autonomous-agent",
@@ -20,12 +20,12 @@
     "sales-automation",
     "sellbird"
   ],
-  "openIssues": 200,
+  "openIssues": 203,
   "homepage": "https://sellbird.ai",
   "license": "AGPL-3.0",
   "createdAt": "2026-03-12T01:24:50Z",
-  "pushedAt": "2026-12-23T16:46:47Z",
+  "pushedAt": "2026-12-25T17:52:12Z",
   "readmeExcerpt": "Harvey is now Sellbird. Same project, same history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey.\n\nNew releases, features and the roadmap go out first on X: follow @sellbirdagent.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/249879463?v=4",
-  "descriptionZh": "Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。寻找公司和决策者，验证电子邮件，撰写个人冷电子邮件，发送并处理回复。"
+  "descriptionZh": "Sellbird（前身为Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。查找公司和决策者，验证电子邮件，撰写个性化的陌生拜访电子邮件，发送邮件并处理回复。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "open-telemetry/opentelemetry-kotlin",
-  "fetchedAt": "2026-12-24T18:14:48.561Z",
+  "fetchedAt": "2026-12-26T00:28:21.695Z",
   "topics": [
     "android",
     "ios",
@@ -20,5 +20,5 @@
   "pushedAt": "2026-12-21T15:21:22Z",
   "readmeExcerpt": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library.\n\nPlease read the docs to get started.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/49998002?v=4",
-  "descriptionZh": "OpenTelemetry 规范作为 Kotlin 多平台库的实现"
+  "descriptionZh": "OpenTelemetry 规范的实现，形式为 Kotlin 多平台库"
 }

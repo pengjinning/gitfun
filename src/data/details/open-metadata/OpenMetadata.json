@@ -1,6 +1,6 @@
 {
   "fullName": "open-metadata/OpenMetadata",
-  "fetchedAt": "2026-12-24T18:14:31.639Z",
+  "fetchedAt": "2026-12-26T00:28:08.980Z",
   "topics": [
     "context",
     "context-layer",
@@ -23,12 +23,12 @@
     "ontologies-api",
     "semantics"
   ],
-  "openIssues": 784,
+  "openIssues": 847,
   "homepage": "https://open-metadata.org",
   "license": "Apache-2.0",
   "createdAt": "2021-08-01T21:17:17Z",
-  "pushedAt": "2026-12-24T18:09:27Z",
+  "pushedAt": "2026-12-25T18:59:45Z",
   "readmeExcerpt": "The Open Context Layer for AI\n\nThe largest and fastest-growing open-source project for AI context, data cataloging, and metadata management.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/86132257?v=4",
-  "descriptionZh": "数据和人工智能的开放上下文层 OpenMetadata 是一个开放平台，用于为人类、人工智能助手和代理构建可信的数据上下文和业务语义。"
+  "descriptionZh": "OpenMetadata是用于为人类、AI助手和代理构建可信数据上下文和业务语义的开放平台，是面向数据和AI的开放上下文层。"
 }

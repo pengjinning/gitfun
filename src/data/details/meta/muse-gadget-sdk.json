@@ -1,12 +1,12 @@
 {
   "fullName": "meta/muse-gadget-sdk",
-  "fetchedAt": "2026-12-24T18:14:38.696Z",
+  "fetchedAt": "2026-12-26T00:28:13.973Z",
   "topics": [],
-  "openIssues": 148,
+  "openIssues": 145,
   "homepage": "https://meta.github.io/muse-gadget-sdk/",
   "license": "Apache-2.0",
   "createdAt": "2026-10-02T18:21:23Z",
-  "pushedAt": "2026-12-24T08:11:50Z",
+  "pushedAt": "2026-12-25T20:28:22Z",
   "readmeExcerpt": "Muse gadgets are open source devices you build yourself. Program an off-the-shelf ESP32 board or set up a Raspberry Pi with our device SDKs, then connect Muse to your displays, buttons, sensors, actuators, and whatever else you've got lying on your workbench.\n\nWe open sourced the SDKs and firmware here. It's built by hackers, for hackers, just for fun. Side effects of tinkering may include bricked boards, voided warranties, brownouts, or bankruptcies. Proceed at your own risk!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69631?v=4",
   "descriptionZh": "用于构建 Muse 小工具的开源 SDK"

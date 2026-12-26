@@ -1,6 +1,6 @@
 {
   "fullName": "Donchitos/Claude-Code-Game-Studios",
-  "fetchedAt": "2026-12-24T18:14:11.649Z",
+  "fetchedAt": "2026-12-26T00:27:48.653Z",
   "topics": [
     "ai-agents",
     "ai-assisted-development",
@@ -15,7 +15,7 @@
     "unity",
     "unreal-engine"
   ],
-  "openIssues": 106,
+  "openIssues": 107,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-02-12T05:21:38Z",
