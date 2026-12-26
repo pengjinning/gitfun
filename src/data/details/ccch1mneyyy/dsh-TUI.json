@@ -1,6 +1,6 @@
 {
   "fullName": "ccch1mneyyy/dsh-TUI",
-  "fetchedAt": "2026-12-25T12:15:48.278Z",
+  "fetchedAt": "2026-12-26T18:12:39.879Z",
   "topics": [
     "claude-code",
     "coding-agent",
@@ -12,11 +12,11 @@
     "terminal",
     "tui"
   ],
-  "openIssues": 116,
+  "openIssues": 109,
   "homepage": "https://tui.chimneys.ai/",
   "license": "MIT",
   "createdAt": "2026-08-13T12:49:31Z",
-  "pushedAt": "2026-12-25T12:15:45Z",
+  "pushedAt": "2026-12-26T17:46:36Z",
   "readmeExcerpt": "Windows one-click installer (x64): download dsh-tui-setup-win-x64.exe from Releases — per-user, no admin, fully offline, with Node and DSH bundled. CLI install (Node ^24.22.3 >=26.13.1 for current DSH, pnpm ≥10):\n\nnpm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui dsh-tui # or short alias: dst",
   "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
   "descriptionZh": null

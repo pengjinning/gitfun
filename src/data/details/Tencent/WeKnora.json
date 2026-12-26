@@ -1,6 +1,6 @@
 {
   "fullName": "Tencent/WeKnora",
-  "fetchedAt": "2026-12-25T12:16:03.488Z",
+  "fetchedAt": "2026-12-26T18:12:44.322Z",
   "topics": [
     "agent",
     "agentic",
@@ -23,11 +23,11 @@
     "vector-search",
     "wiki"
   ],
-  "openIssues": 1624,
+  "openIssues": 1609,
   "homepage": "https://weknora.weixin.qq.com",
   "license": null,
   "createdAt": "2025-07-22T08:01:23Z",
-  "pushedAt": "2026-12-25T08:06:52Z",
+  "pushedAt": "2026-12-26T17:47:20Z",
   "readmeExcerpt": "WeKnora is an open-source, LLM-powered knowledge framework for enterprise document understanding, semantic retrieval and reasoning. It brings a team's documents together so they can be searched, reasoned over and kept up to date.\n\nhttps://github.com/user-attachments/assets/de0e490a-e738-405e-bb3a-64b63edd7278",
   "avatarUrl": "https://avatars.githubusercontent.com/u/18461506?v=4",
   "descriptionZh": "开源LLM知识平台：将原始文档变成可查询的RAG、自主推理代理和自我维护的Wiki。"

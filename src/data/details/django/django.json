@@ -1,6 +1,6 @@
 {
   "fullName": "django/django",
-  "fetchedAt": "2026-12-25T12:16:37.360Z",
+  "fetchedAt": "2026-12-26T18:13:01.589Z",
   "topics": [
     "apps",
     "django",
@@ -12,7 +12,7 @@
     "views",
     "web"
   ],
-  "openIssues": 586,
+  "openIssues": 587,
   "homepage": "https://www.djangoproject.com/",
   "license": "BSD-3-Clause",
   "createdAt": "2012-04-28T02:47:18Z",

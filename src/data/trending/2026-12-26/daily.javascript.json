@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 10522,
-      "forks": 647,
+      "totalStars": 10671,
+      "forks": 661,
       "starsToday": 736,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 5998,
-      "forks": 377,
+      "totalStars": 6263,
+      "forks": 388,
       "starsToday": 1526,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 329300,
-      "forks": 47993,
+      "totalStars": 329549,
+      "forks": 48025,
       "starsToday": 910,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A practical guide to building enterprise AI agents across their full lifecycle.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4528,
-      "forks": 565,
+      "totalStars": 4531,
+      "forks": 566,
       "starsToday": 22,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 40248,
-      "forks": 7706,
+      "totalStars": 40284,
+      "forks": 7714,
       "starsToday": 147,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12618,
-      "forks": 933,
+      "totalStars": 12631,
+      "forks": 935,
       "starsToday": 42,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1731,
-      "forks": 330,
+      "totalStars": 1753,
+      "forks": 331,
       "starsToday": 70,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "通过扫码或机器人凭据把IM机器人接入DeepSeek Harness（支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord和WhatsApp）。 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4214,
+      "totalStars": 4219,
       "forks": 464,
       "starsToday": 10,
       "rank": 8

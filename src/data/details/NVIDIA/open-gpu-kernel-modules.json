@@ -1,13 +1,13 @@
 {
   "fullName": "NVIDIA/open-gpu-kernel-modules",
-  "fetchedAt": "2026-12-25T12:16:46.446Z",
+  "fetchedAt": "2026-12-26T18:12:51.422Z",
   "topics": [],
-  "openIssues": 795,
+  "openIssues": 798,
   "homepage": null,
   "license": null,
   "createdAt": "2022-05-02T22:00:04Z",
   "pushedAt": "2026-12-19T08:17:43Z",
   "readmeExcerpt": "This is the source release of the NVIDIA Linux open GPU kernel modules,\n\nTo install, first uninstall any existing NVIDIA kernel modules. Then,",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
-  "descriptionZh": "NVIDIA Linux 开放式 GPU 内核模块源代码"
+  "descriptionZh": "NVIDIA Linux开放GPU内核模块源码"
 }

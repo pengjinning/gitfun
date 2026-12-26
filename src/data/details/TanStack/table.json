@@ -1,6 +1,6 @@
 {
   "fullName": "TanStack/table",
-  "fetchedAt": "2026-12-25T12:15:49.674Z",
+  "fetchedAt": "2026-12-26T18:12:39.397Z",
   "topics": [
     "datagrid",
     "datagrids",
@@ -22,7 +22,7 @@
     "typescript",
     "vue"
   ],
-  "openIssues": 116,
+  "openIssues": 117,
   "homepage": "https://tanstack.com/table",
   "license": "MIT",
   "createdAt": "2016-10-20T17:25:08Z",

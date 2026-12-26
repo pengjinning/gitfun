@@ -1,8 +1,8 @@
 {
   "fullName": "docker-library/official-images",
-  "fetchedAt": "2026-12-25T12:16:42.374Z",
+  "fetchedAt": "2026-12-26T18:13:04.086Z",
   "topics": [],
-  "openIssues": 57,
+  "openIssues": 59,
   "homepage": "https://hub.docker.com/u/library",
   "license": "Apache-2.0",
   "createdAt": "2013-10-17T17:27:12Z",

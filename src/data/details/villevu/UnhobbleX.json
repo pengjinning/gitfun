@@ -1,0 +1,24 @@
+{
+  "fullName": "villevu/UnhobbleX",
+  "fetchedAt": "2026-12-26T18:13:02.657Z",
+  "topics": [
+    "batman-arkham",
+    "borderlands-2",
+    "game-mod",
+    "mafia-2",
+    "metro-2033",
+    "multithreading",
+    "pc-gaming",
+    "performance",
+    "physx",
+    "windows"
+  ],
+  "openIssues": 44,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-09T08:01:06Z",
+  "pushedAt": "2026-12-25T12:28:06Z",
+  "readmeExcerpt": "Many PhysX games from around 2010 run almost all their CPU physics effects (debris, fluids, cloth) on a single core. In heavy scenes that one core holds the whole game back. UnhobbleX spreads that work across your other cores, aiming for the same effects. Watch the video for more.\n\nThis tool is a work in progress. I've been testing it on my main Ryzen 7 3700X + Nvidia desktop, an R9 280X + FX-6300 desktop, an Intel iGPU laptop and a very old AMD desktop (Phenom X3 + HD 4650) on Windows 10 and 11.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/35978012?v=4",
+  "descriptionZh": "适用于经典 PhysX 游戏的 PhysX 多线程 CPU：地铁、无主之地 2、黑手党 2、蝙蝠侠：阿卡姆等。"
+}

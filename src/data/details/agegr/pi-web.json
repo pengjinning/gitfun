@@ -1,12 +1,12 @@
 {
   "fullName": "agegr/pi-web",
-  "fetchedAt": "2026-12-25T12:15:50.806Z",
+  "fetchedAt": "2026-12-26T18:12:38.916Z",
   "topics": [],
-  "openIssues": 15,
+  "openIssues": 5,
   "homepage": "https://agegr.github.io/pi-web/",
   "license": "MIT",
   "createdAt": "2026-03-22T13:46:04Z",
-  "pushedAt": "2026-12-25T05:31:39Z",
+  "pushedAt": "2026-12-26T18:03:21Z",
   "readmeExcerpt": "Local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser.\n\nSession workspace: browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, and compaction details. Two ways to branch: New session creates an independent session file from an earlier message; Edit from here creates a branch inside the current session. Reference another session: type # in the composer, choose a conversation, and include its bounded transcript as historical context in your…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/12794925?v=4",
   "descriptionZh": "pi 编码代理的 Web UI"

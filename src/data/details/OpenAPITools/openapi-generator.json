@@ -1,6 +1,6 @@
 {
   "fullName": "OpenAPITools/openapi-generator",
-  "fetchedAt": "2026-12-25T12:16:08.303Z",
+  "fetchedAt": "2026-12-26T18:12:44.814Z",
   "topics": [
     "api",
     "api-client",
@@ -16,7 +16,7 @@
     "restful-api",
     "sdk"
   ],
-  "openIssues": 5143,
+  "openIssues": 5123,
   "homepage": "https://openapi-generator.tech",
   "license": "Apache-2.0",
   "createdAt": "2018-05-12T09:57:56Z",

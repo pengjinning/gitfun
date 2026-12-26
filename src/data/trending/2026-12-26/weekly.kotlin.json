@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1383,
+      "totalStars": 1389,
       "forks": 155,
       "starsToday": 474,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11063,
-      "forks": 385,
+      "totalStars": 11173,
+      "forks": 388,
       "starsToday": 2157,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 565,
-      "forks": 87,
+      "totalStars": 574,
+      "forks": 88,
       "starsToday": 142,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3999,
-      "forks": 417,
+      "totalStars": 4009,
+      "forks": 419,
       "starsToday": 170,
       "rank": 4
     },
@@ -65,7 +65,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 14630,
-      "forks": 1358,
+      "forks": 1360,
       "starsToday": 34,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11850,
+      "totalStars": 11860,
       "forks": 593,
       "starsToday": 180,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53701,
-      "forks": 6537,
+      "totalStars": 53702,
+      "forks": 6538,
       "starsToday": 53,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 971,
+      "totalStars": 981,
       "forks": 106,
       "starsToday": 146,
       "rank": 8
@@ -129,8 +129,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6289,
-      "forks": 1132,
+      "totalStars": 6292,
+      "forks": 1133,
       "starsToday": 150,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2539,
-      "forks": 401,
+      "totalStars": 2543,
+      "forks": 402,
       "starsToday": 30,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32007,
+      "totalStars": 32022,
       "forks": 1686,
       "starsToday": 280,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15190,
-      "forks": 930,
+      "totalStars": 15208,
+      "forks": 932,
       "starsToday": 302,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Infinitely customisable Android launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 911,
-      "forks": 79,
+      "totalStars": 920,
+      "forks": 81,
       "starsToday": 183,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "A private messenger for Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29853,
+      "totalStars": 29854,
       "forks": 7003,
       "starsToday": 46,
       "rank": 15

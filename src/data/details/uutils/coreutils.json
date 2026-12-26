@@ -1,6 +1,6 @@
 {
   "fullName": "uutils/coreutils",
-  "fetchedAt": "2026-12-25T12:15:58.572Z",
+  "fetchedAt": "2026-12-26T18:12:42.357Z",
   "topics": [
     "busybox",
     "command-line-tool",
@@ -9,11 +9,11 @@
     "gnu-coreutils",
     "rust"
   ],
-  "openIssues": 1452,
+  "openIssues": 1531,
   "homepage": "https://uutils.org",
   "license": "MIT",
   "createdAt": "2013-08-02T16:22:56Z",
-  "pushedAt": "2026-12-25T11:38:43Z",
+  "pushedAt": "2026-12-26T10:57:15Z",
   "readmeExcerpt": "uutils coreutils is a cross-platform reimplementation of the GNU coreutils in Rust. While all programs have been implemented, some options might be missing or different behavior might be experienced.\n\nuutils coreutils aims to be a drop-in replacement for the GNU utils. Differences with GNU are treated as bugs.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5148717?v=4",
   "descriptionZh": "GNU coreutils 的跨平台 Rust 重写"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96718,
-      "forks": 10707,
+      "totalStars": 96735,
+      "forks": 10708,
       "starsToday": 269,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 114270,
+      "totalStars": 114275,
       "forks": 22641,
       "starsToday": 130,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4059,
-      "forks": 396,
+      "totalStars": 4092,
+      "forks": 399,
       "starsToday": 465,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30438,
-      "forks": 3007,
+      "totalStars": 30437,
+      "forks": 3005,
       "starsToday": 84,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 191660,
-      "forks": 26466,
+      "totalStars": 191673,
+      "forks": 26467,
       "starsToday": 333,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 183,
-      "forks": 769,
+      "forks": 774,
       "starsToday": 1,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44513,
-      "forks": 5910,
+      "totalStars": 44560,
+      "forks": 5920,
       "starsToday": 852,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63047,
-      "forks": 3439,
+      "totalStars": 63056,
+      "forks": 3440,
       "starsToday": 240,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7564,
+      "totalStars": 7568,
       "forks": 295,
       "starsToday": 85,
       "rank": 9
@@ -155,8 +155,8 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2258,
-      "forks": 256,
+      "totalStars": 2262,
+      "forks": 259,
       "starsToday": 62,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 357784,
-      "forks": 30283,
+      "totalStars": 357953,
+      "forks": 30297,
       "starsToday": 5798,
       "rank": 13
     }

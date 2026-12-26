@@ -1,6 +1,6 @@
 {
   "fullName": "yetone/magpie",
-  "fetchedAt": "2026-12-25T12:16:04.915Z",
+  "fetchedAt": "2026-12-26T18:12:42.909Z",
   "topics": [
     "ai-agents",
     "chatgpt",
@@ -18,11 +18,11 @@
     "macos",
     "windows"
   ],
-  "openIssues": 7713,
+  "openIssues": 7802,
   "homepage": "https://usemagpie.ai",
   "license": "MIT",
   "createdAt": "2026-09-23T16:22:35Z",
-  "pushedAt": "2026-12-25T12:11:02Z",
+  "pushedAt": "2026-12-26T18:01:15Z",
   "readmeExcerpt": "Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you pay for works in one agent and nowhere else. magpie puts all of that behind one app and one local gateway:\n\nPool every plan you pay for: the Claude, ChatGPT, Copilot, Gemini or Grok plan you're signed in to, a coding plan sold as a key (GLM, Kimi Code, Volcengine, Bailian, StepFun), pay-as-you-go keys and local models. Every agent can use every one of them. Pick any model for any agent from one list. magpie edits the one key that matters in the agent's own config. Keep going when a quota runs out: a provider's next account takes over, and a routing group moves on to another model…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
   "descriptionZh": "汇集您支付的每个计划 - Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等 - 并在任何代理中使用它们：Claude Code、Codex、Claude Desktop……当一个计划用完时，下一个将接管。"

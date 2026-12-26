@@ -1,6 +1,6 @@
 {
   "fullName": "acmesh-official/acme.sh",
-  "fetchedAt": "2026-12-25T12:16:24.255Z",
+  "fetchedAt": "2026-12-26T18:12:52.955Z",
   "topics": [
     "acme",
     "acme-challenge",
@@ -21,11 +21,11 @@
     "tls-certificate",
     "zerossl"
   ],
-  "openIssues": 115,
+  "openIssues": 118,
   "homepage": "https://acme.sh",
   "license": "GPL-3.0",
   "createdAt": "2015-12-26T12:56:33Z",
-  "pushedAt": "2026-12-25T03:42:26Z",
+  "pushedAt": "2026-12-26T08:40:13Z",
   "readmeExcerpt": "An ACME Protocol Client Written Purely in Shell\n\n🐚 An ACME protocol client written purely in Shell (Unix shell) language 📜 Full ACME protocol implementation 🔑 Support RSA, ECDSA, and ML-DSA certificate keys 🌐 Support SAN and wildcard certificates ⚡ Simple, powerful and very easy to use — only 3 minutes to learn! 🔧 Compatible with Bash, dash and sh 🚫 No dependencies on Python 🔄 One script to issue, renew and install your certificates automatically 👤 DOES NOT require root/sudoer access 🐳 Docker ready 🌍 IPv6 ready 📧 Cron job notifications for renewal or error",
   "avatarUrl": "https://avatars.githubusercontent.com/u/60454762?v=4",
   "descriptionZh": "用于 SSL/TLS 证书自动化的纯 Unix shell 脚本 ACME 客户端"

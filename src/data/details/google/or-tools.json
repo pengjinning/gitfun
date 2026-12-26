@@ -1,6 +1,6 @@
 {
   "fullName": "google/or-tools",
-  "fetchedAt": "2026-12-25T12:16:15.426Z",
+  "fetchedAt": "2026-12-26T18:12:36.859Z",
   "topics": [
     "combinatorial-optimization",
     "linear-programming",
@@ -8,7 +8,7 @@
     "optimization",
     "or-tools"
   ],
-  "openIssues": 136,
+  "openIssues": 138,
   "homepage": "https://developers.google.com/optimization/",
   "license": "Apache-2.0",
   "createdAt": "2015-02-21T01:25:35Z",

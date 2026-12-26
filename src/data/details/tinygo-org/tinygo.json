@@ -1,6 +1,6 @@
 {
   "fullName": "tinygo-org/tinygo",
-  "fetchedAt": "2026-12-25T12:16:44.558Z",
+  "fetchedAt": "2026-12-26T18:13:05.408Z",
   "topics": [
     "adafruit",
     "arduino",
@@ -22,11 +22,11 @@
     "wasm",
     "webassembly"
   ],
-  "openIssues": 536,
+  "openIssues": 530,
   "homepage": "https://tinygo.org",
   "license": null,
   "createdAt": "2018-06-07T16:39:19Z",
-  "pushedAt": "2026-12-25T11:44:22Z",
+  "pushedAt": "2026-12-26T18:03:37Z",
   "readmeExcerpt": "TinyGo is a Go compiler intended for use in small places such as microcontrollers, WebAssembly (wasm/wasi), and command-line tools.\n\nIt reuses libraries used by the Go language tools alongside LLVM to provide an alternative way to compile programs written in the Go programming language.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45223613?v=4",
   "descriptionZh": "适用于小平台的 Go 编译器。微控制器、WebAssembly (WASM/WASI) 和命令行工具。基于 LLVM。"

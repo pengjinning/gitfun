@@ -1,6 +1,6 @@
 {
   "fullName": "obsproject/obs-studio",
-  "fetchedAt": "2026-12-25T12:16:41.919Z",
+  "fetchedAt": "2026-12-26T18:13:03.559Z",
   "topics": [
     "c",
     "c-plus-plus",
@@ -14,7 +14,7 @@
     "video-recording",
     "youtube-live"
   ],
-  "openIssues": 1220,
+  "openIssues": 1222,
   "homepage": "https://obsproject.com",
   "license": "GPL-2.0",
   "createdAt": "2013-10-01T02:40:31Z",

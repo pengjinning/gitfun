@@ -1,6 +1,6 @@
 {
   "fullName": "nestjs/nest",
-  "fetchedAt": "2026-12-25T12:16:34.067Z",
+  "fetchedAt": "2026-12-26T18:12:59.202Z",
   "topics": [
     "framework",
     "hacktoberfest",
@@ -16,7 +16,7 @@
     "typescript-framework",
     "websockets"
   ],
-  "openIssues": 74,
+  "openIssues": 89,
   "homepage": "https://nestjs.com",
   "license": "MIT",
   "createdAt": "2017-02-04T20:12:52Z",

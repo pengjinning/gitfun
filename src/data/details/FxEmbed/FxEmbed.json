@@ -1,13 +1,13 @@
 {
   "fullName": "FxEmbed/FxEmbed",
-  "fetchedAt": "2026-12-25T12:16:35.049Z",
+  "fetchedAt": "2026-12-26T18:12:41.289Z",
   "topics": [],
-  "openIssues": 107,
+  "openIssues": 108,
   "homepage": "https://docs.fxembed.com",
   "license": "MIT",
   "createdAt": "2022-07-13T23:59:04Z",
-  "pushedAt": "2026-12-25T09:35:59Z",
+  "pushedAt": "2026-12-26T12:58:28Z",
   "readmeExcerpt": "Home of FxTwitter, FixupX, and FxBluesky\n\nEmbed videos, polls, quotes, translations, & more on Discord, Telegram, and others!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/109865441?v=4",
-  "descriptionZh": "修复 X/Twitter 和 Bluesky 嵌入！在 Discord、Telegram 等平台上使用多张图片、视频、投票、翻译等"
+  "descriptionZh": "修复 X/Twitter 和 Bluesky 嵌入！在 Discord、Telegram 等上使用多个图像、视频、民意调查、翻译等"
 }

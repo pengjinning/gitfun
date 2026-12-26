@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1987,
-      "forks": 497,
+      "totalStars": 1996,
+      "forks": 501,
       "starsToday": 74,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3920,
-      "forks": 351,
+      "totalStars": 3996,
+      "forks": 356,
       "starsToday": 402,
       "rank": 2
     },
@@ -51,9 +51,9 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13701,
-      "forks": 2128,
-      "starsToday": 88,
+      "totalStars": 13713,
+      "forks": 2130,
+      "starsToday": 45,
       "rank": 4
     },
     {
@@ -64,7 +64,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 836,
+      "totalStars": 843,
       "forks": 43,
       "starsToday": 40,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Extremely Fast Compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 12997,
+      "totalStars": 12999,
       "forks": 1722,
       "starsToday": 10,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "NVIDIA Linux open GPU kernel module source",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17781,
+      "totalStars": 17783,
       "forks": 2085,
       "starsToday": 7,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1121,
+      "totalStars": 1123,
       "forks": 105,
       "starsToday": 13,
       "rank": 8
@@ -129,7 +129,7 @@
       "description": "mGBA Game Boy Advance Emulator",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7734,
+      "totalStars": 7739,
       "forks": 1232,
       "starsToday": 9,
       "rank": 10

@@ -1,12 +1,12 @@
 {
   "fullName": "meta/astryx",
-  "fetchedAt": "2026-12-25T12:15:52.587Z",
+  "fetchedAt": "2026-12-26T18:12:38.478Z",
   "topics": [],
-  "openIssues": 764,
+  "openIssues": 743,
   "homepage": "http://astryx.atmeta.com",
   "license": "MIT",
   "createdAt": "2026-01-09T16:20:32Z",
-  "pushedAt": "2026-12-25T12:01:27Z",
+  "pushedAt": "2026-12-26T18:09:53Z",
   "readmeExcerpt": "Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.\n\nIt ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69631?v=4",
   "descriptionZh": "完全可定制且可供代理使用的开源设计系统"

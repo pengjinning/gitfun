@@ -1,6 +1,6 @@
 {
   "fullName": "yonaskolb/XcodeGen",
-  "fetchedAt": "2026-12-25T12:16:26.581Z",
+  "fetchedAt": "2026-12-26T18:13:06.495Z",
   "topics": [
     "ci",
     "cli",
@@ -12,12 +12,12 @@
     "xcodeproject",
     "yaml"
   ],
-  "openIssues": 385,
+  "openIssues": 387,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2017-07-19T12:56:04Z",
   "pushedAt": "2026-12-19T03:23:36Z",
   "readmeExcerpt": "XcodeGen is a command line tool written in Swift that generates your Xcode project using your folder structure and a project spec.\n\nThe project spec is a YAML or JSON file that defines your targets, configurations, schemes, custom build settings and many other options. All your source directories are automatically parsed and referenced appropriately while preserving your folder structure. Sensible defaults are used in many places, so you only need to customize what is needed. Very complex projects can also be defined using more advanced features.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2393781?v=4",
-  "descriptionZh": "用于生成Xcode项目的Swift命令行工具"
+  "descriptionZh": "用于生成 Xcode 项目的 Swift 命令行工具"
 }

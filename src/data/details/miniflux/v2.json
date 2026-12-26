@@ -1,6 +1,6 @@
 {
   "fullName": "miniflux/v2",
-  "fetchedAt": "2026-12-25T12:16:04.459Z",
+  "fetchedAt": "2026-12-26T18:12:43.852Z",
   "topics": [
     "atom",
     "feed",
@@ -17,7 +17,7 @@
   "homepage": "https://miniflux.app",
   "license": "Apache-2.0",
   "createdAt": "2017-11-20T05:07:17Z",
-  "pushedAt": "2026-12-24T18:06:48Z",
+  "pushedAt": "2026-12-26T05:34:24Z",
   "readmeExcerpt": "Miniflux is a minimalist and opinionated feed reader. It's simple, fast, lightweight, and easy to install.\n\nSupports RSS, Atom, and JSON Feed. Imports and exports OPML. Removes pixel trackers and tracking parameters. Blocks external JavaScript. Fetches the full content of articles, with custom scraper and rewrite rules. Filters articles with regex rules. Keyboard shortcuts, touch gestures, and a responsive interface. No mobile app needed. 25+ integrations with third-party services, webhooks, and a REST API. Works with mobile apps that support the Fever or Google Reader API. Authentication with passwords, passkeys, OAuth2, OpenID Connect, or a reverse proxy. Single Go binary. Only PostgreSQL…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10584991?v=4",
   "descriptionZh": "极简主义和固执己见的提要阅读器"

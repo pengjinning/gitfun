@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 18779,
-      "forks": 2638,
+      "totalStars": 19311,
+      "forks": 2686,
       "starsToday": 1295,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 7696,
-      "forks": 750,
+      "totalStars": 7890,
+      "forks": 756,
       "starsToday": 519,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 172329,
-      "forks": 17915,
+      "totalStars": 172713,
+      "forks": 17933,
       "starsToday": 1280,
       "rank": 3
     },
@@ -51,9 +51,9 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 15021,
-      "forks": 2660,
-      "starsToday": 127,
+      "totalStars": 15147,
+      "forks": 2663,
+      "starsToday": 247,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12151,
-      "forks": 1116,
+      "totalStars": 12563,
+      "forks": 1159,
       "starsToday": 1377,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": null,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 10852,
-      "forks": 2407,
+      "totalStars": 10941,
+      "forks": 2416,
       "starsToday": 251,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 26391,
-      "forks": 1734,
+      "totalStars": 26615,
+      "forks": 1743,
       "starsToday": 910,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61508,
-      "forks": 4759,
+      "totalStars": 61757,
+      "forks": 4784,
       "starsToday": 437,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 10521,
-      "forks": 647,
+      "totalStars": 10671,
+      "forks": 661,
       "starsToday": 736,
       "rank": 9
     },
@@ -129,9 +129,9 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6134,
-      "forks": 790,
-      "starsToday": 1180,
+      "totalStars": 6338,
+      "forks": 795,
+      "starsToday": 698,
       "rank": 10
     },
     {
@@ -142,9 +142,9 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6922,
-      "forks": 1101,
-      "starsToday": 33,
+      "totalStars": 7108,
+      "forks": 1112,
+      "starsToday": 214,
       "rank": 11
     },
     {
@@ -155,9 +155,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 37623,
-      "forks": 2859,
-      "starsToday": 271,
+      "totalStars": 37740,
+      "forks": 2866,
+      "starsToday": 230,
       "rank": 12
     },
     {
@@ -168,8 +168,8 @@
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 5991,
-      "forks": 377,
+      "totalStars": 6263,
+      "forks": 388,
       "starsToday": 1526,
       "rank": 13
     },
@@ -181,10 +181,23 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 85802,
-      "forks": 7040,
+      "totalStars": 86088,
+      "forks": 7056,
       "starsToday": 51,
       "rank": 14
+    },
+    {
+      "fullName": "agegr/pi-web",
+      "owner": "agegr",
+      "name": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 9270,
+      "forks": 1416,
+      "starsToday": 126,
+      "rank": 15
     }
   ]
 }

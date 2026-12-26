@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70758,
-      "forks": 10969,
+      "totalStars": 70761,
+      "forks": 10967,
       "starsToday": 266,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121780,
-      "forks": 11852,
+      "totalStars": 121806,
+      "forks": 11880,
       "starsToday": 2625,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 290,
-      "forks": 387,
+      "totalStars": 293,
+      "forks": 388,
       "starsToday": 161,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3223,
-      "forks": 254,
+      "totalStars": 3233,
+      "forks": 255,
       "starsToday": 1444,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15342,
-      "forks": 802,
+      "totalStars": 15358,
+      "forks": 804,
       "starsToday": 1099,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9755,
-      "forks": 3652,
+      "totalStars": 9759,
+      "forks": 3655,
       "starsToday": 301,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52818,
+      "totalStars": 52822,
       "forks": 1819,
       "starsToday": 862,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8923,
-      "forks": 510,
+      "totalStars": 8934,
+      "forks": 512,
       "starsToday": 989,
       "rank": 8
     },
@@ -129,7 +129,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15939,
+      "totalStars": 15955,
       "forks": 1514,
       "starsToday": 1347,
       "rank": 10
@@ -155,8 +155,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44248,
-      "forks": 1725,
+      "totalStars": 44250,
+      "forks": 1726,
       "starsToday": 689,
       "rank": 12
     },
@@ -194,7 +194,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 54433,
+      "totalStars": 54436,
       "forks": 7032,
       "starsToday": 378,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8573,
-      "forks": 853,
+      "totalStars": 8574,
+      "forks": 855,
       "starsToday": 22,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 938,
-      "forks": 145,
+      "totalStars": 939,
+      "forks": 146,
       "starsToday": 245,
       "rank": 17
     }

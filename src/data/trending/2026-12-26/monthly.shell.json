@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4059,
-      "forks": 396,
+      "totalStars": 4093,
+      "forks": 399,
       "starsToday": 1155,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343917,
-      "forks": 30458,
+      "totalStars": 344043,
+      "forks": 30474,
       "starsToday": 19570,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4846,
-      "forks": 793,
+      "totalStars": 4855,
+      "forks": 794,
       "starsToday": 810,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178169,
-      "forks": 29156,
+      "totalStars": 178206,
+      "forks": 29157,
       "starsToday": 8330,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 357784,
-      "forks": 30283,
+      "totalStars": 357953,
+      "forks": 30297,
       "starsToday": 25786,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3788,
+      "totalStars": 3793,
       "forks": 403,
       "starsToday": 342,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27530,
-      "forks": 3162,
+      "totalStars": 27531,
+      "forks": 3163,
       "starsToday": 811,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22175,
+      "totalStars": 22176,
       "forks": 1167,
       "starsToday": 459,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 28806,
-      "forks": 2373,
+      "totalStars": 28813,
+      "forks": 2374,
       "starsToday": 652,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17677,
-      "forks": 4666,
+      "totalStars": 17680,
+      "forks": 4668,
       "starsToday": 264,
       "rank": 10
     },
@@ -155,7 +155,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3373,
+      "totalStars": 3374,
       "forks": 286,
       "starsToday": 248,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3544,
+      "totalStars": 3548,
       "forks": 234,
       "starsToday": 289,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7564,
+      "totalStars": 7568,
       "forks": 295,
       "starsToday": 293,
       "rank": 14
@@ -207,8 +207,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27082,
-      "forks": 2781,
+      "totalStars": 27086,
+      "forks": 2782,
       "starsToday": 425,
       "rank": 16
     }

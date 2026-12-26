@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:13:36.298Z",
+  "fetchedAt": "2026-12-26T18:11:27.950Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -25,7 +25,7 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82105,
+      "totalStars": 82114,
       "forks": 41971,
       "starsToday": 155,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4446,
+      "totalStars": 4451,
       "forks": 817,
       "starsToday": 596,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30803,
-      "forks": 2945,
+      "totalStars": 30805,
+      "forks": 2946,
       "starsToday": 353,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38755,
-      "forks": 9434,
+      "totalStars": 38756,
+      "forks": 9437,
       "starsToday": 314,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14336,
-      "forks": 1976,
+      "totalStars": 14337,
+      "forks": 1980,
       "starsToday": 123,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 705,
-      "forks": 129,
+      "totalStars": 716,
+      "forks": 132,
       "starsToday": 149,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11309,
+      "totalStars": 11310,
       "forks": 1318,
       "starsToday": 77,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 1198,
-      "forks": 163,
+      "forks": 162,
       "starsToday": 185,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 60396,
-      "forks": 39832,
+      "forks": 39834,
       "starsToday": 48,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10203,
+      "totalStars": 10206,
       "forks": 4022,
       "starsToday": 31,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 23723,
-      "forks": 2087,
+      "totalStars": 23726,
+      "forks": 2089,
       "starsToday": 72,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16063,
-      "forks": 3467,
+      "totalStars": 16065,
+      "forks": 3468,
       "starsToday": 31,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Graphs for Everyone",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 17624,
-      "forks": 2769,
+      "totalStars": 17628,
+      "forks": 2768,
       "starsToday": 58,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9698,
-      "forks": 4505,
+      "forks": 4508,
       "starsToday": 13,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25680,
+      "totalStars": 25685,
       "forks": 6549,
       "starsToday": 53,
       "rank": 16
@@ -233,8 +233,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9612,
-      "forks": 2897,
+      "totalStars": 9614,
+      "forks": 2902,
       "starsToday": 32,
       "rank": 18
     },
@@ -273,7 +273,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9908,
-      "forks": 2524,
+      "forks": 2526,
       "starsToday": 23,
       "rank": 21
     }

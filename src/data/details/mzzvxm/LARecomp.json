@@ -1,12 +1,12 @@
 {
   "fullName": "mzzvxm/LARecomp",
-  "fetchedAt": "2026-12-25T12:16:14.112Z",
+  "fetchedAt": "2026-12-26T18:12:50.470Z",
   "topics": [],
-  "openIssues": 72,
+  "openIssues": 76,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-02-28T00:38:06Z",
-  "pushedAt": "2026-12-25T09:25:55Z",
+  "pushedAt": "2026-12-26T16:15:40Z",
   "readmeExcerpt": "LARecomp is a static recompilation project built on the ReXGlue SDK. It translates the code from your own Xbox 360 copy to run on your PC, with a new renderer on Direct3D 12, Vulkan or Metal.\n\nLARecomp does not distribute any game assets. You must bring your own legally obtained copy of the game. We do not provide game files or links to them, so please do not ask for them. How to dump your disc.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/131671554?v=4",
   "descriptionZh": "适用于 Windows、MacOS 和 Linux (x86-64) 的静态重新编译项目，基于 ReXGlue SDK 构建。"
