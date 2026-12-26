@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 958,
+      "totalStars": 962,
       "forks": 106,
       "starsToday": 48,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11831,
+      "totalStars": 11840,
       "forks": 592,
       "starsToday": 35,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1058,
-      "forks": 244,
+      "totalStars": 1061,
+      "forks": 246,
       "starsToday": 27,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14990,
-      "forks": 1932,
+      "totalStars": 14998,
+      "forks": 1931,
       "starsToday": 41,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2534,
+      "totalStars": 2537,
       "forks": 401,
       "starsToday": 7,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Infinitely customisable Android launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 902,
-      "forks": 77,
+      "totalStars": 909,
+      "forks": 78,
       "starsToday": 31,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6011,
-      "forks": 484,
+      "totalStars": 6020,
+      "forks": 485,
       "starsToday": 45,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15174,
+      "totalStars": 15183,
       "forks": 929,
       "starsToday": 32,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11174,
-      "forks": 763,
+      "totalStars": 11176,
+      "forks": 764,
       "starsToday": 25,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Multiplatform music player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 459,
+      "totalStars": 462,
       "forks": 111,
       "starsToday": 4,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2600,
+      "totalStars": 2601,
       "forks": 217,
       "starsToday": 7,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "A free, open-source YouTube Music client for Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3438,
+      "totalStars": 3445,
       "forks": 385,
       "starsToday": 20,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1688,
-      "forks": 276,
+      "totalStars": 1699,
+      "forks": 279,
       "starsToday": 43,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Bringing Astrid Tasks back from the dead",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5907,
+      "totalStars": 5909,
       "forks": 702,
       "starsToday": 4,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming with fluid Glassmorphism💫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1683,
+      "totalStars": 1687,
       "forks": 84,
       "starsToday": 22,
       "rank": 15

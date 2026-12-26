@@ -1,0 +1,22 @@
+{
+  "fullName": "scinfu/SwiftSoup",
+  "fetchedAt": "2026-12-26T06:17:48.317Z",
+  "topics": [
+    "dom",
+    "extract",
+    "html",
+    "html-document",
+    "parse",
+    "selector",
+    "swift",
+    "swiftsoup"
+  ],
+  "openIssues": 6,
+  "homepage": "https://scinfu.github.io/SwiftSoup/",
+  "license": "MIT",
+  "createdAt": "2016-11-18T23:20:04Z",
+  "pushedAt": "2026-12-25T06:02:54Z",
+  "readmeExcerpt": "SwiftSoup is a pure Swift library designed for seamless HTML parsing and manipulation across multiple platforms, including macOS, iOS, tvOS, watchOS, and Linux. It offers an intuitive API that leverages the best aspects of DOM traversal, CSS selectors, and jQuery-like methods for effortless data extraction and transformation. Built to conform to the WHATWG HTML5 specification, SwiftSoup ensures that parsed HTML is structured just like modern browsers do.\n\nKey Features: Parse and scrape HTML from a URL, file, or string. Find and extract data using DOM traversal or CSS selectors. Modify HTML elements, attributes, and text dynamically. Sanitize user-submitted content using a safe whitelist to…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/201132?v=4",
+  "descriptionZh": "SwiftSoup：纯Swift HTML解析器，具备最佳的DOM、CSS和jQuery（支持Linux、iOS、Mac、tvOS、watchOS）"
+}

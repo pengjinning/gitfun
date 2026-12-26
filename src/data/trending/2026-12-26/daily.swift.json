@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 9754,
-      "forks": 3646,
+      "forks": 3649,
       "starsToday": 28,
       "rank": 1
     },
@@ -51,7 +51,7 @@
       "description": "RSS reader for macOS and iOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 10642,
+      "totalStars": 10643,
       "forks": 803,
       "starsToday": 6,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "📱 Home Assistant for Apple platforms",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2460,
+      "totalStars": 2461,
       "forks": 606,
       "starsToday": 1,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9063,
+      "totalStars": 9065,
       "forks": 928,
       "starsToday": 5,
       "rank": 6
@@ -103,8 +103,8 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1972,
-      "forks": 509,
+      "totalStars": 1987,
+      "forks": 513,
       "starsToday": 177,
       "rank": 8
     },
@@ -116,10 +116,23 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15909,
-      "forks": 1509,
+      "totalStars": 15926,
+      "forks": 1511,
       "starsToday": 33,
       "rank": 9
+    },
+    {
+      "fullName": "scinfu/SwiftSoup",
+      "owner": "scinfu",
+      "name": "SwiftSoup",
+      "url": "https://github.com/scinfu/SwiftSoup",
+      "description": "SwiftSoup: Pure Swift HTML Parser, with best of DOM, CSS, and jquery (Supports Linux, iOS, Mac, tvOS, watchOS)",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 5152,
+      "forks": 421,
+      "starsToday": 0,
+      "rank": 10
     },
     {
       "fullName": "jaywcjlove/awesome-mac",
@@ -129,10 +142,10 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121736,
-      "forks": 11831,
+      "totalStars": 121753,
+      "forks": 11837,
       "starsToday": 76,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "onehumanbeing/esp32-iphone-agent",
@@ -142,10 +155,10 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6447,
+      "totalStars": 6451,
       "forks": 888,
       "starsToday": 22,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "steipete/CodexBar",
@@ -155,10 +168,10 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 23904,
+      "totalStars": 23908,
       "forks": 2366,
       "starsToday": 16,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "nicklockwood/SwiftFormat",
@@ -169,9 +182,9 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 8979,
-      "forks": 768,
+      "forks": 769,
       "starsToday": 0,
-      "rank": 13
+      "rank": 14
     }
   ]
 }

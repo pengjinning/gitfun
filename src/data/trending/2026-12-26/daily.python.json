@@ -1,22 +1,9 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
   "repos": [
-    {
-      "fullName": "Thysrael/Horizon",
-      "owner": "Thysrael",
-      "name": "Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 18039,
-      "forks": 2560,
-      "starsToday": 950,
-      "rank": 1
-    },
     {
       "fullName": "mlflow/mlflow",
       "owner": "mlflow",
@@ -25,10 +12,10 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30305,
-      "forks": 6845,
+      "totalStars": 30393,
+      "forks": 6852,
       "starsToday": 69,
-      "rank": 2
+      "rank": 1
     },
     {
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -38,10 +25,10 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 171754,
-      "forks": 17865,
+      "totalStars": 172021,
+      "forks": 17888,
       "starsToday": 1962,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "kalil0321/reverse-api-engineer",
@@ -51,10 +38,10 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11523,
-      "forks": 1068,
+      "totalStars": 11837,
+      "forks": 1094,
       "starsToday": 1504,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "BerriAI/litellm",
@@ -64,10 +51,10 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 66048,
-      "forks": 14421,
+      "totalStars": 66103,
+      "forks": 14429,
       "starsToday": 271,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "0x0funky/agent-sprite-forge",
@@ -77,10 +64,10 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 7403,
-      "forks": 729,
+      "totalStars": 7542,
+      "forks": 742,
       "starsToday": 142,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "googlecolab/google-colab-cli",
@@ -90,10 +77,10 @@
       "description": "A CLI for interacting with Google Colab runtimes",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5133,
-      "forks": 584,
+      "totalStars": 5148,
+      "forks": 587,
       "starsToday": 91,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "scipy/scipy",
@@ -103,10 +90,10 @@
       "description": "SciPy library main repository",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15351,
-      "forks": 6285,
+      "totalStars": 15355,
+      "forks": 6286,
       "starsToday": 7,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "nv-tlabs/kimodo",
@@ -116,10 +103,10 @@
       "description": "Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 4817,
-      "forks": 518,
+      "totalStars": 4825,
+      "forks": 521,
       "starsToday": 28,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "vllm-project/vllm",
@@ -129,10 +116,10 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 99599,
-      "forks": 26825,
+      "totalStars": 99612,
+      "forks": 26834,
       "starsToday": 58,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "NousResearch/hermes-agent",
@@ -142,10 +129,10 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 276230,
-      "forks": 63401,
+      "totalStars": 276291,
+      "forks": 63418,
       "starsToday": 283,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "sergebulaev/linkedin-skills",
@@ -155,10 +142,10 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6842,
-      "forks": 1092,
+      "totalStars": 6859,
+      "forks": 1096,
       "starsToday": 33,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "pydantic/pydantic",
@@ -168,10 +155,10 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30458,
-      "forks": 3420,
+      "totalStars": 30464,
+      "forks": 3421,
       "starsToday": 25,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "mitmproxy/mitmproxy",
@@ -181,10 +168,10 @@
       "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 48072,
-      "forks": 5215,
+      "totalStars": 48087,
+      "forks": 5214,
       "starsToday": 46,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "apple-aiml-research/ml-sharp",
@@ -194,10 +181,10 @@
       "description": "Sharp Monocular View Synthesis in Less Than a Second",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9868,
-      "forks": 723,
+      "totalStars": 9878,
+      "forks": 724,
       "starsToday": 220,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "google/skills",
@@ -207,10 +194,10 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 27662,
-      "forks": 2288,
+      "totalStars": 27678,
+      "forks": 2291,
       "starsToday": 354,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "TencentCloud/Octop",
@@ -220,10 +207,10 @@
       "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14021,
+      "totalStars": 14031,
       "forks": 1976,
       "starsToday": 48,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "future-agi/future-agi",
@@ -233,10 +220,10 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5787,
-      "forks": 786,
+      "totalStars": 5906,
+      "forks": 789,
       "starsToday": 1180,
-      "rank": 18
+      "rank": 17
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70758,
+      "totalStars": 70756,
       "forks": 10969,
       "starsToday": 266,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121736,
-      "forks": 11831,
+      "totalStars": 121753,
+      "forks": 11837,
       "starsToday": 2625,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 286,
-      "forks": 380,
+      "totalStars": 289,
+      "forks": 382,
       "starsToday": 161,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3196,
-      "forks": 253,
+      "totalStars": 3209,
+      "forks": 254,
       "starsToday": 1444,
       "rank": 4
     },
@@ -78,7 +78,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 9754,
-      "forks": 3646,
+      "forks": 3649,
       "starsToday": 301,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 52814,
-      "forks": 1820,
+      "forks": 1821,
       "starsToday": 862,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44237,
-      "forks": 1722,
+      "totalStars": 44244,
+      "forks": 1724,
       "starsToday": 689,
       "rank": 8
     },
@@ -129,8 +129,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15909,
-      "forks": 1509,
+      "totalStars": 15926,
+      "forks": 1511,
       "starsToday": 1347,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3466,
+      "totalStars": 3467,
       "forks": 587,
       "starsToday": 139,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30566,
+      "totalStars": 30568,
       "forks": 1082,
       "starsToday": 269,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9063,
+      "totalStars": 9065,
       "forks": 928,
       "starsToday": 97,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8912,
-      "forks": 510,
+      "totalStars": 8920,
+      "forks": 511,
       "starsToday": 989,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 936,
-      "forks": 146,
+      "totalStars": 937,
+      "forks": 145,
       "starsToday": 245,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3992,
-      "forks": 723,
+      "totalStars": 3993,
+      "forks": 724,
       "starsToday": 306,
       "rank": 16
     }

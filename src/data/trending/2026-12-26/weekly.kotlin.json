@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -25,7 +25,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10941,
+      "totalStars": 11020,
       "forks": 384,
       "starsToday": 2157,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 548,
+      "totalStars": 561,
       "forks": 85,
       "starsToday": 142,
       "rank": 3
@@ -64,8 +64,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53702,
-      "forks": 6536,
+      "totalStars": 53701,
+      "forks": 6537,
       "starsToday": 53,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 958,
+      "totalStars": 962,
       "forks": 106,
       "starsToday": 146,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11831,
+      "totalStars": 11840,
       "forks": 592,
       "starsToday": 180,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5020,
-      "forks": 477,
+      "totalStars": 5048,
+      "forks": 478,
       "starsToday": 966,
       "rank": 8
     },
@@ -129,7 +129,7 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6282,
+      "totalStars": 6285,
       "forks": 1132,
       "starsToday": 150,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2534,
+      "totalStars": 2537,
       "forks": 401,
       "starsToday": 30,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 31982,
-      "forks": 1682,
+      "totalStars": 31990,
+      "forks": 1685,
       "starsToday": 280,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3991,
+      "totalStars": 3996,
       "forks": 416,
       "starsToday": 170,
       "rank": 13
@@ -207,7 +207,7 @@
       "description": "Fast, reliable download accelerator and video downloader since 2013",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 9440,
+      "totalStars": 9443,
       "forks": 1263,
       "starsToday": 163,
       "rank": 16

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10941,
+      "totalStars": 11021,
       "forks": 384,
       "starsToday": 8500,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1659,
+      "totalStars": 1660,
       "forks": 148,
       "starsToday": 1235,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37828,
-      "forks": 4164,
+      "totalStars": 37848,
+      "forks": 4166,
       "starsToday": 3368,
       "rank": 3
     },
@@ -90,7 +90,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15174,
+      "totalStars": 15183,
       "forks": 929,
       "starsToday": 1395,
       "rank": 7
@@ -116,7 +116,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5292,
+      "totalStars": 5297,
       "forks": 441,
       "starsToday": 520,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8225,
+      "totalStars": 8232,
       "forks": 312,
       "starsToday": 583,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4278,
-      "forks": 163,
+      "totalStars": 4286,
+      "forks": 164,
       "starsToday": 1992,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12036,
+      "totalStars": 12051,
       "forks": 351,
       "starsToday": 1249,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11831,
+      "totalStars": 11840,
       "forks": 592,
       "starsToday": 580,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2972,
-      "forks": 421,
+      "totalStars": 2983,
+      "forks": 422,
       "starsToday": 1250,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1486,
+      "totalStars": 1487,
       "forks": 123,
       "starsToday": 593,
       "rank": 15

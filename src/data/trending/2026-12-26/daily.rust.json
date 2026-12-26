@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10209,
-      "forks": 604,
+      "totalStars": 10299,
+      "forks": 611,
       "starsToday": 294,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24557,
-      "forks": 2322,
+      "totalStars": 24556,
+      "forks": 2325,
       "starsToday": 9,
       "rank": 2
     },
@@ -51,8 +51,8 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 164053,
-      "forks": 10622,
+      "totalStars": 164113,
+      "forks": 10630,
       "starsToday": 298,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 264,
-      "forks": 70,
+      "totalStars": 297,
+      "forks": 80,
       "starsToday": 71,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8055,
+      "totalStars": 8061,
       "forks": 697,
       "starsToday": 59,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 220,
-      "forks": 61,
+      "totalStars": 225,
+      "forks": 62,
       "starsToday": 52,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1961,
-      "forks": 204,
+      "totalStars": 1980,
+      "forks": 207,
       "starsToday": 100,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 379,
+      "totalStars": 389,
       "forks": 60,
       "starsToday": 43,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 700,
-      "forks": 286,
+      "totalStars": 728,
+      "forks": 300,
       "starsToday": 44,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7808,
-      "forks": 317,
+      "totalStars": 7820,
+      "forks": 318,
       "starsToday": 87,
       "rank": 11
     }

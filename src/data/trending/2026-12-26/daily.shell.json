@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T00:26:32.738Z",
+  "fetchedAt": "2026-12-26T06:16:38.422Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178061,
-      "forks": 29134,
+      "totalStars": 178120,
+      "forks": 29149,
       "starsToday": 211,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 49053,
-      "forks": 6832,
+      "totalStars": 49061,
+      "forks": 6835,
       "starsToday": 56,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2252,
+      "totalStars": 2258,
       "forks": 256,
       "starsToday": 7,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 343732,
-      "forks": 30430,
+      "totalStars": 343787,
+      "forks": 30439,
       "starsToday": 451,
       "rank": 4
     },
@@ -77,8 +77,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44445,
-      "forks": 5901,
+      "totalStars": 44471,
+      "forks": 5905,
       "starsToday": 118,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 357512,
-      "forks": 30260,
+      "totalStars": 357637,
+      "forks": 30270,
       "starsToday": 622,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96686,
+      "totalStars": 96700,
       "forks": 10708,
       "starsToday": 47,
       "rank": 8
@@ -130,7 +130,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 183,
-      "forks": 767,
+      "forks": 769,
       "starsToday": 0,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that block WireGuard. No Docker, QR-code import, 2.0 on request for routers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1720,
+      "totalStars": 1721,
       "forks": 130,
       "starsToday": 2,
       "rank": 11
@@ -168,7 +168,7 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 715,
+      "totalStars": 716,
       "forks": 28,
       "starsToday": 7,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Archlinux Kernel based on different schedulers and some other performance improvements.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5110,
+      "totalStars": 5113,
       "forks": 199,
       "starsToday": 15,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, and case management. It also includes other tools such as osquery, CyberChef, Elasticsearch, Logstash, Kibana, Suricata, and Zeek.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5079,
+      "totalStars": 5080,
       "forks": 697,
       "starsToday": 0,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17676,
+      "totalStars": 17677,
       "forks": 4666,
       "starsToday": 10,
       "rank": 16
@@ -233,7 +233,7 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2531,
+      "totalStars": 2534,
       "forks": 116,
       "starsToday": 9,
       "rank": 18
