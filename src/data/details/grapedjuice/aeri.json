@@ -1,0 +1,33 @@
+{
+  "fullName": "grapedjuice/aeri",
+  "fetchedAt": "2026-12-27T06:17:33.593Z",
+  "topics": [
+    "cross-platform",
+    "desktop-app",
+    "discord-rich-presence",
+    "egui",
+    "electron-alternative",
+    "lastfm",
+    "linux",
+    "lyrics",
+    "macos",
+    "music-player",
+    "native-app",
+    "rodio",
+    "rust",
+    "rust-gui",
+    "synced-lyrics",
+    "windows",
+    "youtube-music",
+    "youtube-music-client",
+    "youtube-music-desktop"
+  ],
+  "openIssues": 106,
+  "homepage": "https://aerimusic.app/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-06T21:39:16Z",
+  "pushedAt": "2026-12-27T06:14:52Z",
+  "readmeExcerpt": "Most YouTube Music desktop apps are the website running in a hidden browser. Aeri draws everything itself, so it starts quickly, stays light and leaves your memory for everything else.\n\nAeri YouTube Music in Chrome Pear Desktop Memory with a song playing 130 MB 496 MB 638 MB Windows download 11 MB – 107 MB Installed size 36 MB – 397 MB Runs a web browser inside No Yes Yes",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/82706397?v=4",
+  "descriptionZh": "使用 Rust 构建的快速原生 YouTube Music 桌面应用程序，适用于 Windows、macOS 和 Linux。无 Electron，同步卡拉 OK 歌词，30 款主题。"
+}

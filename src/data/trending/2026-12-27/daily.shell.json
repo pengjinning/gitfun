@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 846,
+      "totalStars": 848,
       "forks": 27,
       "starsToday": 15,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4129,
-      "forks": 404,
+      "totalStars": 4167,
+      "forks": 406,
       "starsToday": 130,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178235,
-      "forks": 29158,
+      "totalStars": 178273,
+      "forks": 29167,
       "starsToday": 204,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17681,
-      "forks": 4669,
+      "totalStars": 17682,
+      "forks": 4673,
       "starsToday": 9,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22734,
+      "totalStars": 22735,
       "forks": 5561,
       "starsToday": 16,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "最好用的 V2Ray 一键安装脚本 & 管理脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 30022,
-      "forks": 16435,
+      "totalStars": 30024,
+      "forks": 16434,
       "starsToday": 6,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Archlinux Kernel based on different schedulers and some other performance improvements.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5122,
+      "totalStars": 5123,
       "forks": 200,
       "starsToday": 11,
       "rank": 7
@@ -103,10 +103,23 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 344133,
-      "forks": 30484,
+      "totalStars": 344209,
+      "forks": 30499,
       "starsToday": 428,
       "rank": 8
+    },
+    {
+      "fullName": "docker-mailserver/docker-mailserver",
+      "owner": "docker-mailserver",
+      "name": "docker-mailserver",
+      "url": "https://github.com/docker-mailserver/docker-mailserver",
+      "description": "Production-ready fullstack but simple mail server running inside a container.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 19831,
+      "forks": 2138,
+      "starsToday": 4,
+      "rank": 9
     },
     {
       "fullName": "nvm-sh/nvm",
@@ -116,10 +129,10 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96761,
+      "totalStars": 96767,
       "forks": 10713,
       "starsToday": 46,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "RROrg/rr",
@@ -132,7 +145,7 @@
       "totalStars": 8901,
       "forks": 1403,
       "starsToday": 1,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "armbian/build",
@@ -142,10 +155,10 @@
       "description": "The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5622,
+      "totalStars": 5621,
       "forks": 3345,
       "starsToday": 1,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "ophub/amlogic-s9xxx-armbian",
@@ -155,10 +168,10 @@
       "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 10493,
-      "forks": 3327,
+      "totalStars": 10494,
+      "forks": 3326,
       "starsToday": 1,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "aquasecurity/trivy-action",
@@ -171,7 +184,7 @@
       "totalStars": 1513,
       "forks": 367,
       "starsToday": 1,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "mattpocock/skills",
@@ -181,10 +194,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 358060,
-      "forks": 30302,
+      "totalStars": 358179,
+      "forks": 30318,
       "starsToday": 573,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "233boy/sing-box",
@@ -194,10 +207,10 @@
       "description": "最好用的 sing-box 一键安装脚本 & 管理脚本，自动创建 Hysteria2 协议；支持 TUIC，Trojan，REALITY 等所有常见的协议",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5974,
-      "forks": 1953,
+      "totalStars": 5977,
+      "forks": 1954,
       "starsToday": 5,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "omacom/omarchy-pkgs",
@@ -207,10 +220,10 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 184,
-      "forks": 777,
+      "totalStars": 185,
+      "forks": 778,
       "starsToday": 0,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "acmesh-official/acme.sh",
@@ -220,10 +233,10 @@
       "description": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 48091,
+      "totalStars": 48092,
       "forks": 5735,
       "starsToday": 3,
-      "rank": 17
+      "rank": 18
     }
   ]
 }

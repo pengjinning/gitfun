@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4055,
-      "forks": 362,
+      "totalStars": 4096,
+      "forks": 364,
       "starsToday": 1405,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25311,
-      "forks": 2483,
+      "totalStars": 25315,
+      "forks": 2484,
       "starsToday": 538,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2105,
-      "forks": 314,
+      "totalStars": 2113,
+      "forks": 315,
       "starsToday": 471,
       "rank": 3
     },
@@ -51,10 +51,23 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13845,
+      "totalStars": 13848,
       "forks": 1572,
       "starsToday": 190,
       "rank": 4
+    },
+    {
+      "fullName": "tr4m0ryp/tr4mpass",
+      "owner": "tr4m0ryp",
+      "name": "tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 2004,
+      "forks": 502,
+      "starsToday": 241,
+      "rank": 5
     },
     {
       "fullName": "PureDarwin/PureDarwin",
@@ -64,10 +77,10 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3590,
-      "forks": 312,
+      "totalStars": 3592,
+      "forks": 313,
       "starsToday": 180,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "openwrt/openwrt",
@@ -77,10 +90,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29908,
+      "totalStars": 29912,
       "forks": 13803,
       "starsToday": 200,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "php/php-src",
@@ -93,7 +106,7 @@
       "totalStars": 42069,
       "forks": 8590,
       "starsToday": 56,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "henrypp/memreduct",
@@ -103,10 +116,10 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11930,
-      "forks": 672,
+      "totalStars": 11936,
+      "forks": 673,
       "starsToday": 172,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "valkey-io/valkey",
@@ -116,10 +129,10 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28177,
-      "forks": 1628,
+      "totalStars": 28175,
+      "forks": 1631,
       "starsToday": 91,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "tmux/tmux",
@@ -130,9 +143,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 51028,
-      "forks": 3132,
+      "forks": 3134,
       "starsToday": 189,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "obsproject/obs-studio",
@@ -142,10 +155,10 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 81770,
-      "forks": 11734,
+      "totalStars": 81791,
+      "forks": 11735,
       "starsToday": 541,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -155,10 +168,10 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25577,
+      "totalStars": 25586,
       "forks": 1807,
       "starsToday": 148,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "apache/nuttx",
@@ -171,7 +184,7 @@
       "totalStars": 4185,
       "forks": 1850,
       "starsToday": 11,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "containers/bubblewrap",
@@ -181,10 +194,10 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10114,
+      "totalStars": 10118,
       "forks": 444,
       "starsToday": 165,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "aircrack-ng/aircrack-ng",
@@ -194,10 +207,10 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 8122,
+      "totalStars": 8124,
       "forks": 1443,
       "starsToday": 44,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "Dr-TSNG/ZygiskNext",
@@ -207,10 +220,10 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11807,
-      "forks": 653,
+      "totalStars": 11817,
+      "forks": 654,
       "starsToday": 244,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

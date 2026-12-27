@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-26T21:48:32Z",
   "readmeExcerpt": "Planning with Files for coding agents\n\nThis open-source planning skill helps Claude Code, Codex and Cursor avoid context drift and plan drift. It saves your goal, corrections and test results in three Markdown files so your agent can pick up the same task after a context reset, a crash or a handoff.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78882424?v=4",
-  "descriptionZh": null
+  "descriptionZh": "基于文件的规划（PWF）是一种面向 AI 编程代理的 Markdown 规划技能。在上下文重置后恢复工作，将并行任务分开，并记录已测试的内容。可与 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Hermes Agent 和 Pi 配合使用。"
 }

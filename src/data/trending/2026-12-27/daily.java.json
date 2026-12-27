@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 725,
-      "forks": 133,
+      "totalStars": 732,
+      "forks": 135,
       "starsToday": 35,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26943,
-      "forks": 7842,
+      "totalStars": 26945,
+      "forks": 7843,
       "starsToday": 7,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9909,
+      "totalStars": 9911,
       "forks": 2526,
       "starsToday": 9,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8439,
+      "totalStars": 8442,
       "forks": 3579,
       "starsToday": 15,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16357,
+      "totalStars": 16358,
       "forks": 4079,
       "starsToday": 3,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11710,
-      "forks": 3983,
+      "totalStars": 11718,
+      "forks": 3986,
       "starsToday": 20,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6740,
-      "forks": 1770,
+      "totalStars": 6742,
+      "forks": 1772,
       "starsToday": 5,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14340,
-      "forks": 1982,
+      "totalStars": 14343,
+      "forks": 1983,
       "starsToday": 19,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Termux X-server add-on.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5440,
-      "forks": 894,
+      "totalStars": 5446,
+      "forks": 895,
       "starsToday": 10,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5880,
+      "totalStars": 5884,
       "forks": 560,
       "starsToday": 32,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15415,
-      "forks": 3828,
+      "totalStars": 15416,
+      "forks": 3829,
       "starsToday": 5,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25053,
+      "totalStars": 25054,
       "forks": 6637,
       "starsToday": 1,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 14109,
-      "forks": 3855,
+      "forks": 3856,
       "starsToday": 0,
       "rank": 13
     },
@@ -194,8 +194,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15986,
-      "forks": 3513,
+      "totalStars": 15990,
+      "forks": 3514,
       "starsToday": 28,
       "rank": 15
     },
@@ -208,7 +208,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9698,
-      "forks": 4509,
+      "forks": 4512,
       "starsToday": 3,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 20854,
+      "totalStars": 20855,
       "forks": 6924,
       "starsToday": 1,
       "rank": 17
@@ -234,7 +234,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 26250,
-      "forks": 4749,
+      "forks": 4750,
       "starsToday": 1,
       "rank": 18
     }

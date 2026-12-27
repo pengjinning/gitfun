@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1395,
-      "forks": 156,
+      "totalStars": 1401,
+      "forks": 157,
       "starsToday": 333,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11252,
-      "forks": 388,
+      "totalStars": 11316,
+      "forks": 389,
       "starsToday": 2165,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 576,
-      "forks": 88,
+      "totalStars": 577,
+      "forks": 89,
       "starsToday": 151,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4011,
-      "forks": 422,
+      "totalStars": 4016,
+      "forks": 421,
       "starsToday": 186,
       "rank": 4
     },
@@ -77,7 +77,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11870,
+      "totalStars": 11874,
       "forks": 594,
       "starsToday": 203,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53707,
-      "forks": 6539,
+      "totalStars": 53706,
+      "forks": 6538,
       "starsToday": 55,
       "rank": 7
     },
@@ -116,8 +116,8 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 358,
-      "forks": 32,
+      "totalStars": 359,
+      "forks": 31,
       "starsToday": 105,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6296,
+      "totalStars": 6298,
       "forks": 1133,
       "starsToday": 160,
       "rank": 10
@@ -143,7 +143,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2544,
-      "forks": 402,
+      "forks": 403,
       "starsToday": 36,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32030,
+      "totalStars": 32041,
       "forks": 1687,
       "starsToday": 286,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15215,
+      "totalStars": 15221,
       "forks": 933,
       "starsToday": 305,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Infinitely customisable Android launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 924,
-      "forks": 82,
+      "totalStars": 926,
+      "forks": 83,
       "starsToday": 191,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "A private messenger for Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29855,
+      "totalStars": 29858,
       "forks": 7004,
       "starsToday": 44,
       "rank": 15

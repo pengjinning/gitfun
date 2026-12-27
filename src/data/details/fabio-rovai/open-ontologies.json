@@ -1,6 +1,6 @@
 {
   "fullName": "fabio-rovai/open-ontologies",
-  "fetchedAt": "2026-12-24T00:28:53.736Z",
+  "fetchedAt": "2026-12-27T06:17:33.044Z",
   "topics": [
     "ai-native",
     "description-logics",
@@ -21,12 +21,12 @@
     "sparql",
     "theorem-proving"
   ],
-  "openIssues": 6,
+  "openIssues": 5,
   "homepage": "https://tesseractsemantics.com",
   "license": "MIT",
   "createdAt": "2026-03-09T09:08:58Z",
-  "pushedAt": "2026-12-23T23:53:57Z",
-  "readmeExcerpt": "See the engine at work\n\nIn the demo, three triples go in, and three come out. A person asserts only that ex:Northwind is in a sanctioned jurisdiction. The engine derives that it needs enhanced due diligence. Someone else can check the derivation without having to trust you, this engine, or the model that wrote the ontology.",
+  "pushedAt": "2026-12-27T04:10:51Z",
+  "readmeExcerpt": "This is a simple installation process. You will need to download a single file for your operating system (macOS, Linux or Windows), and that is it.\n\ncurl -L -o open-ontologies \"https://github.com/fabio-rovai/open-ontologies/releases/latest/download/open-ontologies-$(uname -m sed s/arm64/aarch64/)-apple-darwin\" chmod +x open-ontologies && sudo mv open-ontologies /usr/local/bin/",
   "avatarUrl": "https://avatars.githubusercontent.com/u/146086869?v=4",
-  "descriptionZh": "计划、应用和回滚对生产本体的更改，并提供爆炸半径报告和审核员可以重新检查的证据。"
+  "descriptionZh": "规划、应用和回滚生产本体的变更，并提供影响范围报告和审计员可重新核查的证明。"
 }

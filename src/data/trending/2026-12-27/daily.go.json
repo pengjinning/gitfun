@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61884,
-      "forks": 4795,
+      "totalStars": 61992,
+      "forks": 4803,
       "starsToday": 433,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52564,
-      "forks": 5024,
+      "totalStars": 52616,
+      "forks": 5026,
       "starsToday": 307,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61881,
-      "forks": 8134,
+      "totalStars": 61898,
+      "forks": 8137,
       "starsToday": 90,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2013,
-      "forks": 316,
+      "totalStars": 2015,
+      "forks": 317,
       "starsToday": 12,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2814,
+      "totalStars": 2835,
       "forks": 170,
       "starsToday": 468,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 13312,
-      "forks": 576,
+      "totalStars": 13322,
+      "forks": 577,
       "starsToday": 47,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4198,
-      "forks": 450,
+      "totalStars": 4200,
+      "forks": 451,
       "starsToday": 34,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8936,
-      "forks": 663,
+      "totalStars": 8945,
+      "forks": 665,
       "starsToday": 67,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Minimalist and opinionated feed reader",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10081,
-      "forks": 1015,
+      "totalStars": 10082,
+      "forks": 1016,
       "starsToday": 6,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "MCP for xiaohongshu.com",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 17995,
-      "forks": 2634,
+      "totalStars": 18003,
+      "forks": 2636,
       "starsToday": 50,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable connectors",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11346,
+      "totalStars": 11349,
       "forks": 2077,
       "starsToday": 2,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2399,
-      "forks": 576,
+      "totalStars": 2408,
+      "forks": 580,
       "starsToday": 70,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 53864,
-      "forks": 19338,
+      "totalStars": 54137,
+      "forks": 19414,
       "starsToday": 1148,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52268,
-      "forks": 13187,
+      "totalStars": 52272,
+      "forks": 13190,
       "starsToday": 40,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40069,
-      "forks": 5768,
+      "totalStars": 40078,
+      "forks": 5773,
       "starsToday": 35,
       "rank": 15
     }

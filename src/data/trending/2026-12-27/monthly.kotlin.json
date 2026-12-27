@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "fetchedAt": "2026-12-27T06:16:27.520Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11253,
-      "forks": 388,
+      "totalStars": 11316,
+      "forks": 389,
       "starsToday": 8675,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 37949,
-      "forks": 4182,
+      "totalStars": 37976,
+      "forks": 4187,
       "starsToday": 3378,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1674,
-      "forks": 149,
+      "totalStars": 1682,
+      "forks": 150,
       "starsToday": 1235,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1395,
-      "forks": 156,
+      "totalStars": 1401,
+      "forks": 157,
       "starsToday": 815,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5074,
+      "totalStars": 5081,
       "forks": 193,
       "starsToday": 683,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12560,
+      "totalStars": 12563,
       "forks": 475,
       "starsToday": 475,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4315,
+      "totalStars": 4330,
       "forks": 165,
       "starsToday": 1944,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15214,
+      "totalStars": 15221,
       "forks": 933,
       "starsToday": 1399,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2299,
+      "totalStars": 2305,
       "forks": 130,
       "starsToday": 422,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11870,
+      "totalStars": 11874,
       "forks": 594,
       "starsToday": 597,
       "rank": 10
@@ -155,8 +155,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65133,
-      "forks": 19998,
+      "totalStars": 65140,
+      "forks": 20005,
       "starsToday": 939,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12093,
+      "totalStars": 12101,
       "forks": 352,
       "starsToday": 1262,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11757,
-      "forks": 1328,
+      "totalStars": 11758,
+      "forks": 1331,
       "starsToday": 372,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1497,
+      "totalStars": 1499,
       "forks": 124,
       "starsToday": 576,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2015,
-      "forks": 108,
+      "totalStars": 2022,
+      "forks": 109,
       "starsToday": 933,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2040,
+      "totalStars": 2041,
       "forks": 140,
       "starsToday": 809,
       "rank": 17
