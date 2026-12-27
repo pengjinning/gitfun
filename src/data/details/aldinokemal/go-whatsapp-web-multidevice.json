@@ -1,6 +1,6 @@
 {
   "fullName": "aldinokemal/go-whatsapp-web-multidevice",
-  "fetchedAt": "2026-12-26T00:28:04.321Z",
+  "fetchedAt": "2026-12-27T00:30:20.641Z",
   "topics": [
     "bot",
     "go",
@@ -15,12 +15,12 @@
     "whatsapp-multi-device",
     "whatsapp-web-multi-device"
   ],
-  "openIssues": 29,
+  "openIssues": 32,
   "homepage": "https://gowaoss.dev",
   "license": "MIT",
   "createdAt": "2022-02-09T16:19:30Z",
-  "pushedAt": "2026-12-25T23:17:07Z",
-  "readmeExcerpt": "What's new in GOWA v10\n\nVoice and video calls (experimental) — Make and answer one-to-one calls in the dashboard. Use REST and WebSockets for custom clients. CSV Blast — Send or schedule personalized messages for people who opted in. Scoped MCP access — Choose which devices and actions each OAuth client can use.",
+  "pushedAt": "2026-12-26T23:09:20Z",
+  "readmeExcerpt": "Link your WhatsApp accounts, then send messages, make calls and receive events over HTTP. GOWA runs in a single container and keeps its data in SQLite, so you don't need to set up a database first. It's MIT licensed and needs no license key or activation.\n\nServer Idle RAM Smallest memory limit that passed GOWA 28 MiB 128 MiB Evolution API 194 MiB 256 MiB WAHA 255 to 281 MiB 512 MiB",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14232125?v=4",
   "descriptionZh": "GOWA - WhatsApp REST API，支持UI、语音和视频通话、Webhook、多账户、MCP和Chatwoot。使用 Golang 构建，实现高效的内存使用。"
 }

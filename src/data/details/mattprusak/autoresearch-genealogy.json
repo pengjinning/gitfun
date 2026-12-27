@@ -1,0 +1,13 @@
+{
+  "fullName": "mattprusak/autoresearch-genealogy",
+  "fetchedAt": "2026-12-27T00:29:46.034Z",
+  "topics": [],
+  "openIssues": 5,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-03-18T17:57:50Z",
+  "pushedAt": "2026-12-25T16:51:55Z",
+  "readmeExcerpt": "A free toolkit for finding your ancestors with AI, and for knowing which of them you can trust.\n\nYou open this folder in an AI tool such as Claude Code and say \"Help me start my family tree\". It contains the research instructions, the checks, the archive guides and the templates.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10947100?v=4",
+  "descriptionZh": "用于人工智能辅助家谱研究的结构化提示、库模板和存档指南。专为克劳德代码而构建。"
+}

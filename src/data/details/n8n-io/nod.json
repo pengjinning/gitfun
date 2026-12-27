@@ -1,6 +1,6 @@
 {
   "fullName": "n8n-io/nod",
-  "fetchedAt": "2026-12-25T18:14:23.840Z",
+  "fetchedAt": "2026-12-27T00:30:47.156Z",
   "topics": [
     "agents",
     "ai-agent",
@@ -23,11 +23,11 @@
     "typescript",
     "whatsapp-bot"
   ],
-  "openIssues": 469,
+  "openIssues": 475,
   "homepage": "https://nod.n8n.io/",
   "license": "Apache-2.0",
   "createdAt": "2026-09-25T13:46:42Z",
-  "pushedAt": "2026-12-25T15:52:49Z",
+  "pushedAt": "2026-12-26T23:24:03Z",
   "readmeExcerpt": "Runs on your computer or server. Files, memory, and saved logins stay there. Your model provider gets what each task needs. Uses the model you choose. OpenAI, Anthropic, Gemini, OpenRouter, Bedrock, Vertex AI, Azure, 20+ more, or your own server. Or sign in with ChatGPT Plus or Pro. Follows your rules. The server checks each app action, and each website step that can change something, against your request and rules. Anything they don't cover waits for your yes. Keeps secrets out of the model. Vault enters passwords, codes, and cards privately on the website. Shows what it did. Every action and sign-in is in Usage, with costs and a monthly limit on API models.\n\napp · Telegram ·…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45487711?v=4",
   "descriptionZh": "拥有自己计算机的开源个人代理。它可以催缴发票、为您准备通话、在真实网站上取消试用，并在采取行动前征求您的意见。在您的计算机上运行，使用您选择的模型。由 n8n 提供。"

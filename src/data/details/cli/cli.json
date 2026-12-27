@@ -1,13 +1,13 @@
 {
   "fullName": "cli/cli",
-  "fetchedAt": "2026-12-26T00:28:41.513Z",
+  "fetchedAt": "2026-12-27T00:31:02.646Z",
   "topics": [
     "cli",
     "git",
     "github-api-v4",
     "golang"
   ],
-  "openIssues": 1187,
+  "openIssues": 1189,
   "homepage": "https://cli.github.com",
   "license": "MIT",
   "createdAt": "2019-10-03T15:24:53Z",

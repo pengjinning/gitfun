@@ -1,6 +1,6 @@
 {
   "fullName": "seemoo-lab/openhaystack",
-  "fetchedAt": "2026-12-26T00:28:15.652Z",
+  "fetchedAt": "2026-12-27T00:30:32.386Z",
   "topics": [
     "airtag",
     "apple",
@@ -12,7 +12,7 @@
     "offline-finding",
     "reverse-engineering"
   ],
-  "openIssues": 147,
+  "openIssues": 148,
   "homepage": "https://owlink.org",
   "license": "AGPL-3.0",
   "createdAt": "2021-02-22T13:23:06Z",

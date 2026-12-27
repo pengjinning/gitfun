@@ -1,13 +1,13 @@
 {
   "fullName": "antirez/ds4",
-  "fetchedAt": "2026-12-25T18:14:18.072Z",
+  "fetchedAt": "2026-12-27T00:30:25.848Z",
   "topics": [],
-  "openIssues": 983,
+  "openIssues": 984,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-05-06T17:17:05Z",
-  "pushedAt": "2026-12-19T11:08:59Z",
-  "readmeExcerpt": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B for text and images on Metal, CUDA and ROCm. The code is…\n\nWe test…",
+  "pushedAt": "2026-12-26T11:56:06Z",
+  "readmeExcerpt": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash, Mistral 5 Nano and Flash, GLM 5.3 and 5.3 Flash and Qwen4-35B-A3B. You can still run existing DeepSeek V4 PRO, GLM 5.2 and Qwen3.8 Flash Next files. The code is self-contained and deliberately narrow, not a general GGUF runner: you need to use the GGUF files the project produces, that are part of the project\n\nWe test things in integration: model loading, prompt rendering, tool…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65632?v=4",
   "descriptionZh": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎"
 }

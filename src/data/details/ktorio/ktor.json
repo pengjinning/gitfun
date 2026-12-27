@@ -1,6 +1,6 @@
 {
   "fullName": "ktorio/ktor",
-  "fetchedAt": "2026-12-26T00:28:19.434Z",
+  "fetchedAt": "2026-12-27T00:30:37.054Z",
   "topics": [
     "async",
     "asynchronous",
@@ -8,7 +8,7 @@
     "web",
     "web-framework"
   ],
-  "openIssues": 142,
+  "openIssues": 145,
   "homepage": "https://ktor.io",
   "license": "Apache-2.0",
   "createdAt": "2015-08-03T16:49:36Z",

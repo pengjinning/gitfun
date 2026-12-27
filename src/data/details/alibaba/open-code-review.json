@@ -1,6 +1,6 @@
 {
   "fullName": "alibaba/open-code-review",
-  "fetchedAt": "2026-12-26T00:27:39.485Z",
+  "fetchedAt": "2026-12-27T00:29:41.549Z",
   "topics": [
     "agent",
     "agent-skills",
@@ -9,7 +9,7 @@
     "harness",
     "repository-level-context"
   ],
-  "openIssues": 327,
+  "openIssues": 354,
   "homepage": "https://open-codereview.ai",
   "license": "Apache-2.0",
   "createdAt": "2026-05-18T02:16:36Z",

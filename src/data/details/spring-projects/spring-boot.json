@@ -1,13 +1,13 @@
 {
   "fullName": "spring-projects/spring-boot",
-  "fetchedAt": "2026-12-26T00:28:06.126Z",
+  "fetchedAt": "2026-12-27T00:30:21.750Z",
   "topics": [
     "framework",
     "java",
     "spring",
     "spring-boot"
   ],
-  "openIssues": 527,
+  "openIssues": 530,
   "homepage": "https://spring.io/projects/spring-boot",
   "license": "Apache-2.0",
   "createdAt": "2012-10-19T15:02:57Z",

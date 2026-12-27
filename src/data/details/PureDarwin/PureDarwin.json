@@ -1,16 +1,16 @@
 {
   "fullName": "PureDarwin/PureDarwin",
-  "fetchedAt": "2026-12-26T00:28:12.329Z",
+  "fetchedAt": "2026-12-27T00:30:27.408Z",
   "topics": [
     "darwin",
     "hacktoberfest",
     "operating-system"
   ],
-  "openIssues": 29,
+  "openIssues": 30,
   "homepage": "https://www.puredarwin.org/handbook/_Handbook.html",
   "license": null,
   "createdAt": "2014-12-07T14:19:10Z",
-  "pushedAt": "2026-12-25T21:14:16Z",
+  "pushedAt": "2026-12-26T19:43:50Z",
   "readmeExcerpt": "Darwin is the Open Source operating system from Apple that forms the basis for Mac OS X and PureDarwin. PureDarwin is a community project that aims to make Darwin more usable (some people think of it as the informal successor to OpenDarwin).\n\nPureDarwin builds Darwin from Apple's open source releases and fills the gaps with its own code: drivers, frameworks, a desktop and a Nix build that produces bootable images.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10107359?v=4",
   "descriptionZh": "Darwin是macOS的开源核心，而PureDarwin是一个将Darwin扩展为完整、可用的操作系统的社区项目。"

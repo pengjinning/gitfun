@@ -1,6 +1,6 @@
 {
   "fullName": "hacksider/Deep-Live-Cam",
-  "fetchedAt": "2026-12-25T18:14:11.198Z",
+  "fetchedAt": "2026-12-27T00:30:01.733Z",
   "topics": [
     "ai",
     "ai-deep-fake",
@@ -21,7 +21,7 @@
     "webcam",
     "webcamera"
   ],
-  "openIssues": 57,
+  "openIssues": 56,
   "homepage": "https://deeplivecam.net/",
   "license": "AGPL-3.0",
   "createdAt": "2023-09-24T13:19:31Z",

@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2026-12-27T00:28:33.977Z",
+  "period": "daily",
+  "language": "Rust",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "pydantic/monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 10391,
+      "forks": 621,
+      "starsToday": 277,
+      "rank": 1
+    },
+    {
+      "fullName": "EasyTier/EasyTier",
+      "owner": "EasyTier",
+      "name": "EasyTier",
+      "url": "https://github.com/EasyTier/EasyTier",
+      "description": "A simple, decentralized mesh VPN with WireGuard support.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 15993,
+      "forks": 1684,
+      "starsToday": 26,
+      "rank": 2
+    },
+    {
+      "fullName": "stalwartlabs/stalwart",
+      "owner": "stalwartlabs",
+      "name": "stalwart",
+      "url": "https://github.com/stalwartlabs/stalwart",
+      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 17279,
+      "forks": 1171,
+      "starsToday": 45,
+      "rank": 3
+    },
+    {
+      "fullName": "alphaXiv/OpenResearch",
+      "owner": "alphaXiv",
+      "name": "OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 9324,
+      "forks": 682,
+      "starsToday": 151,
+      "rank": 4
+    },
+    {
+      "fullName": "max-sixty/worktrunk",
+      "owner": "max-sixty",
+      "name": "worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 13155,
+      "forks": 544,
+      "starsToday": 19,
+      "rank": 5
+    },
+    {
+      "fullName": "uutils/coreutils",
+      "owner": "uutils",
+      "name": "coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "description": "Cross-platform Rust rewrite of the GNU coreutils",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 24570,
+      "forks": 2335,
+      "starsToday": 11,
+      "rank": 6
+    },
+    {
+      "fullName": "storytold/lightcraft",
+      "owner": "storytold",
+      "name": "lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 17287,
+      "forks": 6413,
+      "starsToday": 34,
+      "rank": 7
+    },
+    {
+      "fullName": "jazzenchen/agent-hud-open",
+      "owner": "jazzenchen",
+      "name": "agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 2036,
+      "forks": 213,
+      "starsToday": 70,
+      "rank": 8
+    }
+  ]
+}

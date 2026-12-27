@@ -1,6 +1,6 @@
 {
   "fullName": "ZSeven-W/op-studio",
-  "fetchedAt": "2026-12-26T00:27:44.754Z",
+  "fetchedAt": "2026-12-27T00:30:13.388Z",
   "topics": [
     "agent",
     "agent-team",
@@ -27,8 +27,8 @@
   "homepage": "https://op.zseven.tech",
   "license": "MIT",
   "createdAt": "2026-02-17T10:51:46Z",
-  "pushedAt": "2026-12-25T13:36:03Z",
+  "pushedAt": "2026-12-27T00:16:43Z",
   "readmeExcerpt": "OP Studio is the new name for OpenPencil. Your existing .op files still open. A document can hold interface layouts, screen transitions, slides and editable 3D parts together. Save the source once and choose a different export for each use.\n\nInstall · Try a model · Work with an agent · CLI and MCP · Embed the editor · Build from source",
   "avatarUrl": "https://avatars.githubusercontent.com/u/218180147?v=4",
-  "descriptionZh": "OP Studio（以前称为 OpenPencil）是一款开源 AI 原生编辑器，用于矢量设计、原型和可编辑 3D 场景。使用 Rust 和jian 构建，具有内置的 MCP 服务器和 GLB 导出。"
+  "descriptionZh": "OP Studio（前身为 OpenPencil）是一款开源的 AI 原生编辑器，用于矢量设计、原型制作和可编辑的 3D 场景。使用 Rust 和 Jian 构建，内置 MCP 服务器并支持 GLB 导出。"
 }

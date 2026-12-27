@@ -1,6 +1,6 @@
 {
   "fullName": "fluxcd/flux2",
-  "fetchedAt": "2026-12-26T00:28:45.413Z",
+  "fetchedAt": "2026-12-27T00:31:04.711Z",
   "topics": [
     "continuous-delivery",
     "gitops",
@@ -9,7 +9,7 @@
     "kubernetes",
     "kustomize"
   ],
-  "openIssues": 258,
+  "openIssues": 260,
   "homepage": "https://fluxcd.io",
   "license": "Apache-2.0",
   "createdAt": "2020-04-24T09:38:21Z",

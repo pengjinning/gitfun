@@ -1,6 +1,6 @@
 {
   "fullName": "DietrichGebert/ponytail",
-  "fetchedAt": "2026-12-26T00:28:32.958Z",
+  "fetchedAt": "2026-12-27T00:30:52.181Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -13,7 +13,7 @@
     "prompt-engineering",
     "yagni"
   ],
-  "openIssues": 476,
+  "openIssues": 482,
   "homepage": "https://ponytail.dev",
   "license": "MIT",
   "createdAt": "2026-06-12T00:52:37Z",

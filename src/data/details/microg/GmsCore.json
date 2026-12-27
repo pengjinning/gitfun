@@ -1,6 +1,6 @@
 {
   "fullName": "microg/GmsCore",
-  "fetchedAt": "2026-12-26T00:28:48.200Z",
+  "fetchedAt": "2026-12-27T00:29:50.076Z",
   "topics": [
     "android",
     "auth",
@@ -17,7 +17,7 @@
     "mobile",
     "push-notifications"
   ],
-  "openIssues": 1577,
+  "openIssues": 1579,
   "homepage": "https://microg.org",
   "license": "Apache-2.0",
   "createdAt": "2014-04-23T19:28:47Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "avelino/awesome-go",
-  "fetchedAt": "2026-12-25T18:14:27.307Z",
+  "fetchedAt": "2026-12-27T00:31:02.097Z",
   "topics": [
     "awesome",
     "awesome-list",
@@ -9,12 +9,12 @@
     "golang-library",
     "hacktoberfest"
   ],
-  "openIssues": 86,
+  "openIssues": 99,
   "homepage": "https://awesome-go.com",
   "license": "MIT",
   "createdAt": "2014-07-06T13:42:15Z",
-  "pushedAt": "2026-12-25T11:22:28Z",
+  "pushedAt": "2026-12-26T23:19:31Z",
   "readmeExcerpt": "We use the Golang Bridge community Slack for instant communication, follow the form here to join.\n\nAwesome Go has no monthly fee, but we have employees who work hard to keep it running. With money raised, we can repay the effort of each person involved! You can see how we calculate our billing and distribution as it is open to the entire community. Want to be a supporter of the project click here.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31996?v=4",
-  "descriptionZh": "精心整理的优秀 Go 框架、库和软件列表"
+  "descriptionZh": "精选的优秀Go框架、库和软件列表"
 }

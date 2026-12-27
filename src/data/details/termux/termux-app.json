@@ -1,6 +1,6 @@
 {
   "fullName": "termux/termux-app",
-  "fetchedAt": "2026-12-26T00:28:47.614Z",
+  "fetchedAt": "2026-12-27T00:31:08.163Z",
   "topics": [
     "android",
     "hacktoberfest",
@@ -8,7 +8,7 @@
     "terminal",
     "termux"
   ],
-  "openIssues": 671,
+  "openIssues": 673,
   "homepage": "https://f-droid.org/en/packages/com.termux",
   "license": null,
   "createdAt": "2015-10-23T09:42:46Z",
