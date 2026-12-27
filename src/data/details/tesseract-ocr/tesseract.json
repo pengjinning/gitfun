@@ -1,6 +1,6 @@
 {
   "fullName": "tesseract-ocr/tesseract",
-  "fetchedAt": "2026-12-26T18:13:03.105Z",
+  "fetchedAt": "2026-12-27T18:13:17.564Z",
   "topics": [
     "hacktoberfest",
     "lstm",
@@ -10,7 +10,7 @@
     "tesseract",
     "tesseract-ocr"
   ],
-  "openIssues": 512,
+  "openIssues": 511,
   "homepage": "https://tesseract-ocr.github.io/",
   "license": "Apache-2.0",
   "createdAt": "2014-08-12T18:04:59Z",

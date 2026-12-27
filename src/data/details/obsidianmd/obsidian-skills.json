@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-14T17:54:00Z",
   "readmeExcerpt": "Agent Skills for use with Obsidian.\n\nThese skills follow the Agent Skills specification, so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenClaw, OpenCode, and many more.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65011256?v=4",
-  "descriptionZh": null
+  "descriptionZh": "教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。"
 }

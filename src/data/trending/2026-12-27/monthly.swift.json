@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70768,
+      "totalStars": 70769,
       "forks": 10968,
       "starsToday": 267,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121866,
-      "forks": 11910,
+      "totalStars": 121893,
+      "forks": 11934,
       "starsToday": 2630,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 296,
-      "forks": 396,
+      "totalStars": 297,
+      "forks": 397,
       "starsToday": 170,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 15371,
-      "forks": 808,
+      "forks": 809,
       "starsToday": 1113,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "An an app similar to iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3263,
-      "forks": 259,
+      "totalStars": 3273,
+      "forks": 260,
       "starsToday": 1194,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8946,
+      "totalStars": 8951,
       "forks": 513,
       "starsToday": 1005,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9766,
-      "forks": 3659,
+      "totalStars": 9770,
+      "forks": 3661,
       "starsToday": 301,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52826,
-      "forks": 1822,
+      "totalStars": 52832,
+      "forks": 1823,
       "starsToday": 864,
       "rank": 8
     },
@@ -129,7 +129,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3470,
+      "totalStars": 3477,
       "forks": 588,
       "starsToday": 140,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15995,
-      "forks": 1518,
+      "totalStars": 16024,
+      "forks": 1521,
       "starsToday": 1352,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30573,
+      "totalStars": 30576,
       "forks": 1084,
       "starsToday": 263,
       "rank": 12
@@ -194,7 +194,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8344,
+      "totalStars": 8347,
       "forks": 514,
       "starsToday": 168,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 944,
-      "forks": 148,
+      "totalStars": 945,
+      "forks": 149,
       "starsToday": 240,
       "rank": 16
     }

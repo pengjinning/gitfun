@@ -1,6 +1,6 @@
 {
   "fullName": "Fate-Grand-Automata/FGA",
-  "fetchedAt": "2026-12-26T18:13:04.860Z",
+  "fetchedAt": "2026-12-27T18:13:20.044Z",
   "topics": [
     "accessibility",
     "android",
@@ -10,7 +10,7 @@
     "mediaprojection",
     "opencv"
   ],
-  "openIssues": 202,
+  "openIssues": 204,
   "homepage": "https://fate-grand-automata.github.io",
   "license": "MIT",
   "createdAt": "2020-03-06T10:28:35Z",

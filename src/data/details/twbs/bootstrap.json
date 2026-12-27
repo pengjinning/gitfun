@@ -1,6 +1,6 @@
 {
   "fullName": "twbs/bootstrap",
-  "fetchedAt": "2026-12-26T18:12:59.688Z",
+  "fetchedAt": "2026-12-27T18:13:14.711Z",
   "topics": [
     "bootstrap",
     "css",
@@ -10,7 +10,7 @@
     "sass",
     "scss"
   ],
-  "openIssues": 364,
+  "openIssues": 392,
   "homepage": "https://getbootstrap.com",
   "license": "MIT",
   "createdAt": "2011-07-29T21:19:00Z",

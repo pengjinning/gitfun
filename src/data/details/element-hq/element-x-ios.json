@@ -11,5 +11,5 @@
   "pushedAt": "2026-12-26T02:18:06Z",
   "readmeExcerpt": "Element X iOS is the next-generation Matrix client provided by Element.\n\nCompared to the previous-generation Element Classic, it is a total rewrite using the Matrix Rust SDK underneath and targeting devices running iOS 18+.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13446337?v=4",
-  "descriptionZh": null
+  "descriptionZh": "基于matrix-rust-sdk使用SwiftUI构建的下一代iOS版Matrix客户端。"
 }

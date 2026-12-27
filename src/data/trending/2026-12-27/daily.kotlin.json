@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 376,
-      "forks": 88,
-      "starsToday": 10,
+      "totalStars": 382,
+      "forks": 89,
+      "starsToday": 11,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1781,
-      "forks": 289,
-      "starsToday": 72,
+      "totalStars": 1792,
+      "forks": 291,
+      "starsToday": 54,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3717,
-      "forks": 306,
+      "totalStars": 3722,
+      "forks": 307,
       "starsToday": 21,
       "rank": 3
     },
@@ -51,23 +51,10 @@
       "description": "Material 3 Expressive keyboard for Android: glide typing, themes, and JavaScript plugins",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 401,
+      "totalStars": 404,
       "forks": 50,
       "starsToday": 10,
       "rank": 4
-    },
-    {
-      "fullName": "ahXN00/OwnTV",
-      "owner": "ahXN00",
-      "name": "OwnTV",
-      "url": "https://github.com/ahXN00/OwnTV",
-      "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1117,
-      "forks": 249,
-      "starsToday": 24,
-      "rank": 5
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -77,10 +64,10 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38008,
-      "forks": 4191,
+      "totalStars": 38037,
+      "forks": 4200,
       "starsToday": 126,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "feice11/mochi-compose",
@@ -90,10 +77,10 @@
       "description": "Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 415,
-      "forks": 37,
+      "totalStars": 430,
+      "forks": 38,
       "starsToday": 60,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "ZalithLauncher/ZalithLauncher2",
@@ -103,10 +90,10 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2521,
-      "forks": 837,
+      "totalStars": 2527,
+      "forks": 847,
       "starsToday": 11,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "T31n/Geto",
@@ -116,10 +103,10 @@
       "description": "Apply device settings to your apps.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1476,
+      "totalStars": 1478,
       "forks": 54,
       "starsToday": 2,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "carlelieser/shizzi",
@@ -132,7 +119,7 @@
       "totalStars": 494,
       "forks": 55,
       "starsToday": 15,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "orailnoor/DroidDesk",
@@ -142,10 +129,10 @@
       "description": "DroidDesk turns your Android phone into a real Linux desktop using Termux, Termux X11, TUR, and Proot. Run VS Code, Firefox, LibreOffice, Blender, and more with X11 or VNC support for monitor setup.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5146,
-      "forks": 463,
+      "totalStars": 5149,
+      "forks": 464,
       "starsToday": 22,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "kododake/AABrowser",
@@ -155,10 +142,10 @@
       "description": "Android Auto WEB Browser",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 868,
+      "totalStars": 867,
       "forks": 242,
       "starsToday": 11,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "utkarshdalal/GameNative",
@@ -168,10 +155,10 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12568,
-      "forks": 578,
+      "totalStars": 12576,
+      "forks": 581,
       "starsToday": 30,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "gkd-kit/gkd",
@@ -181,10 +168,10 @@
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 46921,
+      "totalStars": 46927,
       "forks": 2204,
       "starsToday": 39,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "romanvht/ByeByeDPI",
@@ -194,10 +181,10 @@
       "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7691,
+      "totalStars": 7695,
       "forks": 380,
       "starsToday": 21,
-      "rank": 15
+      "rank": 14
     }
   ]
 }

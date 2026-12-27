@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-25T15:32:23Z",
   "readmeExcerpt": "Download videos and audio files from video platforms supported by yt-dlp (formerly youtube-dl).\n\nEmbed metadata and video thumbnail into extracted audio files supported by mutagen.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/69683722?v=4",
-  "descriptionZh": null
+  "descriptionZh": "🦭 基于 yt-dlp 的安卓视频/音频下载器"
 }

@@ -15,5 +15,5 @@
   "pushedAt": "2026-12-27T05:02:26Z",
   "readmeExcerpt": "Trio is an open source automated insulin delivery (OS-AID) system for iOS based on the OpenAPS algorithm, with adaptations for Trio.\n\nTrio builds on years of work from the #WeAreNotWaiting diabetes community. Trio emerged from that broader body of work and is now developed as its own independent open-source project with the backing and support of the Nightscout Foundation. Since then, it has seen substantial contributions from many developers, resulting in a wide range of new features and enhancements.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7661012?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Trio - 一种基于OpenAPS算法并经过调整的iOS自动化胰岛素输送系统。"
 }

@@ -21,5 +21,5 @@
   "pushedAt": "2026-12-27T11:09:46Z",
   "readmeExcerpt": "The Pi-hole® is a DNS sinkhole that protects your devices from unwanted content without installing any client-side software.\n\nEasy-to-install: our dialogs walk you through the simple installation process in less than ten minutes Resolute: content is blocked in non-browser locations, such as ad-laden mobile apps and smart TVs Responsive: seamlessly speeds up the feel of everyday browsing by caching DNS queries Lightweight: runs smoothly with minimal hardware and software requirements Robust: a command-line interface that is quality assured for interoperability Insightful: a beautiful responsive Web Interface dashboard to view and control your Pi-hole Versatile: can optionally function as a…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16827203?v=4",
-  "descriptionZh": null
+  "descriptionZh": "互联网广告的黑洞"
 }

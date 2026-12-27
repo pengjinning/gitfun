@@ -1,6 +1,6 @@
 {
   "fullName": "arjun988/blender-skills",
-  "fetchedAt": "2026-12-26T00:28:27.031Z",
+  "fetchedAt": "2026-12-27T18:13:20.514Z",
   "topics": [
     "3d-models",
     "agent",
@@ -14,12 +14,12 @@
     "game-development",
     "mcp"
   ],
-  "openIssues": 10,
+  "openIssues": 5,
   "homepage": "https://blender-skills.vercel.app",
   "license": "MIT",
   "createdAt": "2026-07-05T08:36:06Z",
-  "pushedAt": "2026-12-10T16:47:06Z",
-  "readmeExcerpt": "Marketplace listing is currently under review by Anthropic. Install directly from GitHub in the meantime.\n\nWorks with Cursor, Claude Code, Kiro, and Codex — same skill pack, Blender MCP execution.",
+  "pushedAt": "2026-12-27T15:13:13Z",
+  "readmeExcerpt": "Works with Cursor, Claude Code, Kiro, Codex, Muse, and Antigravity — same skill pack, Blender MCP execution.\n\nOne command (run from your project; needs Node 18+):",
   "avatarUrl": "https://avatars.githubusercontent.com/u/95240136?v=4",
   "descriptionZh": "94 项适用于 Cursor、Claude Code、Kiro 和 Codex 的专业 Blender 技能 -> 由 MCP 提供支持的生产管线，从粗模到引擎导出。"
 }

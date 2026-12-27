@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-27T11:03:33Z",
   "readmeExcerpt": "Most local search and \"second-brain\" tools treat every user's laptop the same: one frozen generic embedding model and one hand-tuned ranking formula that never learns from how you work. Meanwhile, coding agents brute-force binary folders with ls and grep, burning time and tokens.\n\nAutoRAG is self-evolving RAG built to intentionally overfit retrieval to your documents and your queries. As you search across PDFs, Office/HWP docs, audio, video, emails, chats, and coding sessions, it learns from your own usage and fine-tunes lightweight models directly on your machine — so retrieval keeps getting sharper on your terms, files, and habits over time.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
-  "descriptionZh": null
+  "descriptionZh": "本地 RAG 通过设备上的小模型微调（LTR + Query-LoRA）过度拟合您的文件、电子邮件和聊天记录。搜索 PDF、Office/HWP、音频、Slack、Discord 和编程会话——无需 Docker。"
 }

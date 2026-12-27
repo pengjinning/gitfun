@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-14T00:18:09Z",
   "readmeExcerpt": "This archive contains the source code of VeraCrypt. It is based on the original TrueCrypt 7.1a with security enhancements and modifications.\n\nYou may use the source code contained in this archive only if you accept and agree to the license terms contained in the file 'License.txt', which is included in this archive.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7925881?v=4",
-  "descriptionZh": null
+  "descriptionZh": "基于TrueCrypt的强安全性磁盘加密"
 }

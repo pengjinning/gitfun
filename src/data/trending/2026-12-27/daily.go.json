@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62092,
-      "forks": 4812,
+      "totalStars": 62123,
+      "forks": 4815,
       "starsToday": 624,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 89857,
+      "totalStars": 89860,
       "forks": 8910,
       "starsToday": 22,
       "rank": 2
@@ -38,9 +38,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2875,
-      "forks": 172,
-      "starsToday": 468,
+      "totalStars": 2923,
+      "forks": 171,
+      "starsToday": 163,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "🌸 A command-line fuzzy finder",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 85054,
-      "forks": 3125,
+      "totalStars": 85061,
+      "forks": 3126,
       "starsToday": 28,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26498,
+      "totalStars": 26499,
       "forks": 3276,
       "starsToday": 8,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32217,
-      "forks": 1979,
+      "totalStars": 32246,
+      "forks": 1980,
       "starsToday": 104,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10117,
-      "forks": 929,
+      "totalStars": 10119,
+      "forks": 928,
       "starsToday": 9,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "The Kubernetes Package Manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30836,
-      "forks": 8026,
+      "totalStars": 30835,
+      "forks": 8027,
       "starsToday": 10,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 68473,
-      "forks": 11213,
+      "totalStars": 68479,
+      "forks": 11214,
       "starsToday": 27,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Cost monitoring for Kubernetes workloads and cloud costs",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6870,
+      "totalStars": 6873,
       "forks": 1007,
       "starsToday": 0,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 45027,
-      "forks": 4453,
+      "totalStars": 45031,
+      "forks": 4455,
       "starsToday": 12,
       "rank": 11
     },
@@ -155,10 +155,23 @@
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 13335,
+      "totalStars": 13343,
       "forks": 580,
-      "starsToday": 47,
+      "starsToday": 46,
       "rank": 12
+    },
+    {
+      "fullName": "margbug01/OpenBar",
+      "owner": "margbug01",
+      "name": "OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 1083,
+      "forks": 202,
+      "starsToday": 108,
+      "rank": 13
     },
     {
       "fullName": "openbkn-ai/bkn-foundry",
@@ -168,10 +181,10 @@
       "description": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2856,
+      "totalStars": 2865,
       "forks": 256,
       "starsToday": 76,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "go-git/go-git",
@@ -181,10 +194,10 @@
       "description": "A highly extensible Git implementation in pure Go.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7884,
+      "totalStars": 7885,
       "forks": 1130,
       "starsToday": 0,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "dagucloud/dagu",
@@ -194,10 +207,10 @@
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4956,
-      "forks": 505,
+      "totalStars": 4958,
+      "forks": 506,
       "starsToday": 25,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "gastownhall/gascity",
@@ -207,10 +220,10 @@
       "description": "Orchestration-builder SDK for multi-agent coding workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1717,
-      "forks": 522,
+      "totalStars": 1718,
+      "forks": 524,
       "starsToday": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "karmada-io/karmada",
@@ -221,9 +234,9 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 5800,
-      "forks": 1306,
+      "forks": 1307,
       "starsToday": 0,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "sqlc-dev/sqlc",
@@ -234,9 +247,9 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 18679,
-      "forks": 1162,
+      "forks": 1161,
       "starsToday": 7,
-      "rank": 18
+      "rank": 19
     },
     {
       "fullName": "vllm-project/aibrix",
@@ -246,10 +259,10 @@
       "description": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5276,
-      "forks": 840,
+      "totalStars": 5277,
+      "forks": 842,
       "starsToday": 2,
-      "rank": 19
+      "rank": 20
     }
   ]
 }

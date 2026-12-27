@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4136,
-      "forks": 367,
+      "totalStars": 4187,
+      "forks": 369,
       "starsToday": 1405,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2123,
-      "forks": 317,
+      "totalStars": 2130,
+      "forks": 323,
       "starsToday": 471,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13849,
+      "totalStars": 13853,
       "forks": 1573,
       "starsToday": 190,
       "rank": 3
@@ -51,23 +51,10 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25329,
-      "forks": 2485,
+      "totalStars": 25337,
+      "forks": 2486,
       "starsToday": 538,
       "rank": 4
-    },
-    {
-      "fullName": "tr4m0ryp/tr4mpass",
-      "owner": "tr4m0ryp",
-      "name": "tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 2009,
-      "forks": 505,
-      "starsToday": 241,
-      "rank": 5
     },
     {
       "fullName": "valkey-io/valkey",
@@ -77,10 +64,10 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28175,
-      "forks": 1634,
+      "totalStars": 28178,
+      "forks": 1633,
       "starsToday": 91,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "openwrt/openwrt",
@@ -90,10 +77,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29916,
-      "forks": 13807,
+      "totalStars": 29921,
+      "forks": 13815,
       "starsToday": 200,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "tmux/tmux",
@@ -103,10 +90,10 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51033,
-      "forks": 3135,
+      "totalStars": 51045,
+      "forks": 3136,
       "starsToday": 189,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "microsoft/PowerToys",
@@ -116,10 +103,10 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143077,
+      "totalStars": 143098,
       "forks": 8804,
       "starsToday": 579,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "PureDarwin/PureDarwin",
@@ -129,10 +116,10 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3594,
+      "totalStars": 3596,
       "forks": 313,
       "starsToday": 180,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "betaflight/betaflight",
@@ -142,10 +129,10 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11975,
-      "forks": 4250,
+      "totalStars": 11978,
+      "forks": 4251,
       "starsToday": 53,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "libuv/libuv",
@@ -155,10 +142,10 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27414,
+      "totalStars": 27416,
       "forks": 4060,
       "starsToday": 26,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "veracrypt/VeraCrypt",
@@ -168,10 +155,10 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 12485,
-      "forks": 1448,
+      "totalStars": 12490,
+      "forks": 1449,
       "starsToday": 114,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -181,10 +168,10 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25592,
+      "totalStars": 25597,
       "forks": 1808,
       "starsToday": 148,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "containers/bubblewrap",
@@ -194,10 +181,10 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10120,
+      "totalStars": 10122,
       "forks": 444,
       "starsToday": 165,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "php/php-src",
@@ -208,9 +195,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 42069,
-      "forks": 8591,
+      "forks": 8592,
       "starsToday": 56,
-      "rank": 16
+      "rank": 15
     }
   ]
 }

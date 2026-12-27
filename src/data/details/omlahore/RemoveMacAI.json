@@ -21,5 +21,5 @@
   "pushedAt": "2026-12-27T12:14:37Z",
   "readmeExcerpt": "Turn off Apple Intelligence and delete its models. The app starts with just that. If you want to debloat further, it can also stop the analytics and ads, quiet the pop-ups, switch off other apps' background updaters and get disk space back. You see every change before it happens. Settings can be restored. Storage cleanup deletes snapshots and unavailable simulators right away.\n\nBuilt on pared by 4evy, who did the hard work first: mapping Apple's asset service, the model sets and the settings keys the Apple Intelligence part relies on.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/119071446?v=4",
-  "descriptionZh": null
+  "descriptionZh": "在您的 Mac 上关闭 Apple Intelligence 并删除其模型。针对分析、广告和弹出窗口的可选调整。原生应用和命令行界面，每项更改都可以撤销。"
 }

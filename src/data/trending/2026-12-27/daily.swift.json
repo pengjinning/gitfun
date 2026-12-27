@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1727,
+      "totalStars": 1731,
       "forks": 260,
       "starsToday": 11,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "An an app similar to iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3263,
-      "forks": 259,
+      "totalStars": 3273,
+      "forks": 260,
       "starsToday": 39,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15366,
-      "forks": 1976,
+      "totalStars": 15371,
+      "forks": 1981,
       "starsToday": 15,
       "rank": 3
     },
@@ -51,9 +51,9 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8946,
+      "totalStars": 8951,
       "forks": 513,
-      "starsToday": 26,
+      "starsToday": 19,
       "rank": 4
     },
     {
@@ -64,7 +64,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3827,
+      "totalStars": 3832,
       "forks": 170,
       "starsToday": 20,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "iOS 27 MobileGestalt editor",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1566,
+      "totalStars": 1570,
       "forks": 114,
       "starsToday": 32,
       "rank": 6
@@ -103,7 +103,7 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 736,
+      "totalStars": 743,
       "forks": 76,
       "starsToday": 31,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13838,
-      "forks": 1071,
+      "totalStars": 13842,
+      "forks": 1072,
       "starsToday": 32,
       "rank": 9
     },
@@ -129,9 +129,9 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121866,
-      "forks": 11910,
-      "starsToday": 88,
+      "totalStars": 121893,
+      "forks": 11934,
+      "starsToday": 97,
       "rank": 10
     }
   ]

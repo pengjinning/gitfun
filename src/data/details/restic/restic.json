@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-27T09:22:03Z",
   "readmeExcerpt": "restic is a backup program that is fast, efficient and secure. It supports the three major operating systems (Linux, macOS, Windows) and a few smaller ones (FreeBSD, OpenBSD).\n\nFor detailed usage and installation instructions check out the documentation.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10073512?v=4",
-  "descriptionZh": null
+  "descriptionZh": "快速、安全、高效的备份程序"
 }

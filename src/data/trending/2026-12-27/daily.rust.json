@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:14:02.570Z",
+  "fetchedAt": "2026-12-27T18:11:53.242Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10425,
-      "forks": 627,
-      "starsToday": 277,
+      "totalStars": 10438,
+      "forks": 628,
+      "starsToday": 67,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24570,
-      "forks": 2342,
-      "starsToday": 11,
+      "totalStars": 24571,
+      "forks": 2345,
+      "starsToday": 12,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 2035,
-      "forks": 953,
+      "totalStars": 2347,
+      "forks": 1130,
       "starsToday": 1142,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Durable, searchable memory of your past agent sessions.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1577,
-      "forks": 115,
+      "totalStars": 1640,
+      "forks": 118,
       "starsToday": 336,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 231,
-      "forks": 27,
+      "totalStars": 242,
+      "forks": 29,
       "starsToday": 65,
       "rank": 5
     },
@@ -90,7 +90,7 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5620,
+      "totalStars": 5657,
       "forks": 358,
       "starsToday": 114,
       "rank": 7
@@ -103,9 +103,9 @@
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 17314,
-      "forks": 6414,
-      "starsToday": 34,
+      "totalStars": 17334,
+      "forks": 6416,
+      "starsToday": 57,
       "rank": 8
     },
     {
@@ -116,8 +116,8 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 39191,
-      "forks": 4014,
+      "totalStars": 39201,
+      "forks": 4015,
       "starsToday": 18,
       "rank": 9
     }
