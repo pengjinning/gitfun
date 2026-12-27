@@ -1,0 +1,13 @@
+{
+  "fullName": "ps5-payload-dev/sdk",
+  "fetchedAt": "2026-12-27T12:16:06.272Z",
+  "topics": [],
+  "openIssues": 10,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2024-04-06T09:53:45Z",
+  "pushedAt": "2026-12-23T06:29:32Z",
+  "readmeExcerpt": "Several artifacts in this repository originate from the [PS5SDK][PS5SDK] project.\n\nOn Debian-flavored operating systems, you can invoke the following commands to install dependencies used by the SDK. john@localhost:ps5-payload-dev/sdk$ sudo apt-get update && sudo apt-get upgrade # optional john@localhost:ps5-payload-dev/sdk$ sudo apt-get install bash clang-18 lld-18 wget # required john@localhost:ps5-payload-dev/sdk$ sudo apt-get install socat cmake meson pkg-config python3 python3-pyelftools # optional",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/166182419?v=4",
+  "descriptionZh": "用于PS5负载的SDK，采用动态链接"
+}

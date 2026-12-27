@@ -1,0 +1,19 @@
+{
+  "fullName": "microsoft/agent-lightning",
+  "fetchedAt": "2026-12-27T12:15:28.707Z",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "llm",
+    "mlops",
+    "reinforcement-learning"
+  ],
+  "openIssues": 210,
+  "homepage": "https://microsoft.github.io/agent-lightning/",
+  "license": "MIT",
+  "createdAt": "2025-06-18T07:28:45Z",
+  "pushedAt": "2026-12-18T09:05:25Z",
+  "readmeExcerpt": "Agent Lightning was completely refactored in v1.0. For legacy releases earlier than v1.0, see this branch.\n\n[2026/11] We release a Score Centering example for math reasoning, with GRPO and score centering presets, INT8 inference, and an INT4 Attention KV cache. [2026/10] Read our AGL-SKILL: Coding Harnesses as Agentic Optimizers technical report on using coding harnesses to optimize other agents across five benchmarks. [2026/09] We release a new coding agent example based on an MoE model. Pure RL improves Qwen3.5-35B-A3B on SWE-bench Verified from 47.8% to 61.6% after training it on only 1.8K training examples! [2026/08] We release agent-opt, a skill that helps a coding agent improve another…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "点亮 AI 代理的终极训练器。"
+}

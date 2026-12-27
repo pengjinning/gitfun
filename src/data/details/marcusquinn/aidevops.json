@@ -1,0 +1,33 @@
+{
+  "fullName": "marcusquinn/aidevops",
+  "fetchedAt": "2026-12-27T12:16:12.492Z",
+  "topics": [
+    "agents",
+    "agents-md",
+    "ai",
+    "ai-agents",
+    "ai-assistant",
+    "ai-assistants",
+    "ai-assisted-development",
+    "ai-code-review",
+    "ai-coding",
+    "ai-dev-ops",
+    "ai-devops",
+    "ai-system-admin",
+    "claude",
+    "devops",
+    "devops-tools",
+    "git-workflow",
+    "git-worktrees",
+    "opencode",
+    "opencode-plugin"
+  ],
+  "openIssues": 6,
+  "homepage": "https://www.aidevops.sh",
+  "license": "MIT",
+  "createdAt": "2025-11-09T05:15:11Z",
+  "pushedAt": "2026-12-27T11:57:17Z",
+  "readmeExcerpt": "aidevops.sh is a free, open-source AI DevOps framework and multi-harness operating layer — shipping a native OpenCode plugin alongside first-class integrations for Google Antigravity, Claude Code, Codex CLI, Grok Build (formerly Cursor), Gemini CLI, and 10+ other AI coding harnesses. It carries work from intent to a verified outcome across software development, infrastructure, security, business, marketing, SEO/GEO, research, and creative production.\n\nAI coding assistants generate diffs and plans quickly, yet shipping reliable work still stalls in the gap between a plausible answer and work that is verified, safe, and worth the cost. aidevops is a collaborative, token-efficient harness built…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6428977?v=4",
+  "descriptionZh": "Vibe-Coding 很简单。DevOps很难。OpenCode & Git代币高效AI代理自动化，助力您的应用程序、业务和个人开发。具有鲜明特色的工具、服务、CLI 和 API 栈，旨在实现速度、安全性和全天候成果。开源至上。一切都采用最先进的技术。适用于 GitHub 和团队协作的最佳 AI 工具。"
+}

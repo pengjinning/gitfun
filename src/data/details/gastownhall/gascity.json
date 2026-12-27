@@ -1,0 +1,13 @@
+{
+  "fullName": "gastownhall/gascity",
+  "fetchedAt": "2026-12-27T12:15:41.239Z",
+  "topics": [],
+  "openIssues": 2096,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-02-22T01:40:16Z",
+  "pushedAt": "2026-12-27T12:15:30Z",
+  "readmeExcerpt": "on your repositories. You hand it work; it breaks the work into tasks, runs agents on them in parallel, gates each step on review, and tracks everything in a dashboard. How the work gets done is a formula, and the default setup ships formulas for building features, fixing issues, and reviewing PRs.\n\nGas City is open source under the MIT license and stewarded by",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/255961667?v=4",
+  "descriptionZh": "用于多代理编码工作流的编排生成器 SDK"
+}

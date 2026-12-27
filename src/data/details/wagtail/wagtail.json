@@ -1,0 +1,19 @@
+{
+  "fullName": "wagtail/wagtail",
+  "fetchedAt": "2026-12-27T12:16:33.320Z",
+  "topics": [
+    "cms",
+    "django",
+    "hacktoberfest",
+    "python",
+    "wagtail"
+  ],
+  "openIssues": 1005,
+  "homepage": "https://wagtail.org",
+  "license": "BSD-3-Clause",
+  "createdAt": "2014-02-03T12:41:59Z",
+  "pushedAt": "2026-12-24T23:11:46Z",
+  "readmeExcerpt": "Wagtail is an open source content management system built on Django, with a strong community and commercial support. It's focused on user experience, and offers precise control for designers and developers.\n\nA fast, attractive interface for authors Complete control over front-end design and structure Scales to millions of pages and thousands of editors Fast out of the box, cache-friendly when you need it Content API for 'headless' sites with decoupled front-end Runs on a Raspberry Pi or a multi-datacenter cloud platform StreamField encourages flexible content without compromising structure Powerful, integrated search, using Elasticsearch or PostgreSQL Excellent support for images and embedded…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/23708009?v=4",
+  "descriptionZh": "一款以灵活性和用户体验为重点的 Django 内容管理系统"
+}

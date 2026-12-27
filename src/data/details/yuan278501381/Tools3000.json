@@ -1,6 +1,6 @@
 {
   "fullName": "yuan278501381/Tools3000",
-  "fetchedAt": "2026-12-26T12:15:09.206Z",
+  "fetchedAt": "2026-12-27T12:15:54.897Z",
   "topics": [
     "clipboard-manager",
     "file-search",
@@ -23,12 +23,12 @@
     "windows",
     "windows-utilities"
   ],
-  "openIssues": 31,
+  "openIssues": 51,
   "homepage": "https://tools3000.org/",
   "license": "GPL-3.0",
   "createdAt": "2026-06-19T09:10:22Z",
-  "pushedAt": "2026-12-26T09:15:46Z",
+  "pushedAt": "2026-12-27T09:23:01Z",
   "readmeExcerpt": "Tools3000 unifies instant NTFS & SMB/NAS/UNC file, app, command, bookmark, Web search & Quick Launch Hub (plus Directory Opus 13 Everything IPC, Explorer Type-to-Search, CLI & local AI MCP), full-text document search, native QuickLook preview (Explorer / DOpus 13 / 360 Desktop), persistent clipboard history with Recycle Bin, native To Do with AI planning, standalone multi-engine Translator, Action Workflows 2.0 & per-app Super Panel (with one-shot region release & Alt + Left-Drag triggers), Text Expander with wildcard/regex & script execution, opt-in Window Manager (SnapZones / Workspaces / Fluent Alt+Tab), Mouse & Keyboard Remapper (with multi-app groups & F13–F24), File Dialog jump…\n\nQuick…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16939037?v=4",
-  "descriptionZh": "纯原生 C++20/Rust 一体化 Windows 套件（GPUI/Slint、0 Electron/WebView2）：即时 NTFS 和全文搜索 (+ MCP)、剪贴板、50 语言离线 OCR 和翻译、捕获/引脚/Studio、QuickLook、待办事项、工作流程/Lua、SnapZones 和 <2 MB 查看器。"
+  "descriptionZh": "纯原生 C++20/Rust 一体化 Windows 套件（GPUI/Slint，0 Electron/WebView2）：即时 NTFS 和全文搜索（+ MCP）、剪贴板、50 种语言的离线 OCR 和翻译、截图/置顶/Studio、QuickLook、待办事项、工作流/Lua、SnapZones 和 <2 MB 的查看器。"
 }

@@ -1,0 +1,19 @@
+{
+  "fullName": "wangrongding/wechat-bot",
+  "fetchedAt": "2026-12-27T12:15:24.370Z",
+  "topics": [
+    "chatgpt",
+    "openai",
+    "wechat",
+    "wechatbot",
+    "wechaty"
+  ],
+  "openIssues": 121,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2021-12-15T06:04:18Z",
+  "pushedAt": "2026-12-25T02:25:49Z",
+  "readmeExcerpt": "A WeChat / IM agent project based on Wechaty.\n\nIt can route IM messages received from WeChat QR-code login, Lark IM events, Telegram Bot API polling, or WhatsApp Cloud API webhooks to ChatGPT, DeepSeek, Ollama, Claude, Pi, and other services. It can also use wx-cli (the wx binary) to access local WeChat chats, contacts, group members, favorites, and Moments cache, then run statistics or AI analysis for a group chat or a specific friend.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/42437658?v=4",
+  "descriptionZh": "🤖 适用于 Telegram、WhatsApp、Lark 和微信的多平台即时通讯 AI 代理。连接 ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi，实现自动回复、社区分析、联系人管理和不活跃好友检测。"
+}

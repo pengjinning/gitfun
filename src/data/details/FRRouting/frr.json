@@ -1,0 +1,31 @@
+{
+  "fullName": "FRRouting/frr",
+  "fetchedAt": "2026-12-27T12:16:07.272Z",
+  "topics": [
+    "babel",
+    "bgp",
+    "eigrp",
+    "evpn",
+    "is-is",
+    "ldp",
+    "mpls",
+    "msdp",
+    "networking",
+    "nhrp",
+    "ospf",
+    "pbr",
+    "pim",
+    "rip",
+    "ripng",
+    "routing",
+    "vrrp"
+  ],
+  "openIssues": 1103,
+  "homepage": "https://frrouting.org/",
+  "license": null,
+  "createdAt": "2016-12-15T21:56:38Z",
+  "pushedAt": "2026-12-26T22:23:17Z",
+  "readmeExcerpt": "FRR is free software that implements and manages various IPv4 and IPv6 routing protocols. It runs on nearly all distributions of Linux and BSD and supports all modern CPU architectures. The project website is frrouting.org.\n\nFRR currently supports the following protocols:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24592672?v=4",
+  "descriptionZh": "FRRouting协议套件"
+}

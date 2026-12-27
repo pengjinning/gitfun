@@ -1,6 +1,6 @@
 {
   "fullName": "react/react",
-  "fetchedAt": "2026-12-26T12:15:33.730Z",
+  "fetchedAt": "2026-12-27T12:16:32.228Z",
   "topics": [
     "declarative",
     "frontend",
@@ -9,7 +9,7 @@
     "react",
     "ui"
   ],
-  "openIssues": 1783,
+  "openIssues": 1790,
   "homepage": "https://react.dev",
   "license": "MIT",
   "createdAt": "2013-05-24T16:15:54Z",

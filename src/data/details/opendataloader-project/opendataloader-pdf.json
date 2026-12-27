@@ -1,6 +1,6 @@
 {
   "fullName": "opendataloader-project/opendataloader-pdf",
-  "fetchedAt": "2026-12-26T12:15:44.498Z",
+  "fetchedAt": "2026-12-27T12:16:43.844Z",
   "topics": [
     "ai",
     "bounding-box",
@@ -20,7 +20,7 @@
     "python",
     "rag"
   ],
-  "openIssues": 31,
+  "openIssues": 32,
   "homepage": "https://opendataloader.org/dataloader",
   "license": "Apache-2.0",
   "createdAt": "2025-05-13T05:48:02Z",

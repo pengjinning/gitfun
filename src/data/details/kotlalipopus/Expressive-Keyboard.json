@@ -1,0 +1,20 @@
+{
+  "fullName": "kotlalipopus/Expressive-Keyboard",
+  "fetchedAt": "2026-12-27T12:16:20.072Z",
+  "topics": [
+    "android",
+    "ime",
+    "jetpack-compose",
+    "keyboard",
+    "kotlin",
+    "material3"
+  ],
+  "openIssues": 43,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-23T15:16:02Z",
+  "pushedAt": "2026-12-23T17:23:10Z",
+  "readmeExcerpt": "An Android keyboard built with Kotlin, Jetpack Compose and the Material 3 Expressive components (androidx.compose.material3 1.5): MaterialExpressiveTheme with the expressive motion scheme, MaterialShapes, LoadingIndicator, wavy progress indicators and connected toggle button groups. Highly customizable and extensible with plugins and JavaScript mods.\n\nGet the latest APK from Releases.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/184691161?v=4",
+  "descriptionZh": "适用于Android的Material 3 Expressive键盘：滑动输入、主题和JavaScript插件"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "karmada-io/karmada",
+  "fetchedAt": "2026-12-27T12:15:41.710Z",
+  "topics": [
+    "cloud-computing",
+    "cloud-native",
+    "containers",
+    "k8s",
+    "kubernetes",
+    "multi-cluster",
+    "multicloud"
+  ],
+  "openIssues": 1026,
+  "homepage": "https://karmada.io",
+  "license": "Apache-2.0",
+  "createdAt": "2020-11-10T11:35:54Z",
+  "pushedAt": "2026-12-26T01:58:12Z",
+  "readmeExcerpt": "Karmada: Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration\n\nKarmada (Kubernetes Armada) is a Kubernetes management system that enables you to run your cloud-native applications across multiple Kubernetes clusters and clouds, with no changes to your applications. By speaking Kubernetes-native APIs and providing advanced scheduling capabilities, Karmada enables truly open, multi-cloud Kubernetes.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/74165798?v=4",
+  "descriptionZh": "开放式、多云、多集群Kubernetes编排"
+}

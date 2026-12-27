@@ -1,0 +1,20 @@
+{
+  "fullName": "go-git/go-git",
+  "fetchedAt": "2026-12-27T12:15:40.139Z",
+  "topics": [
+    "git",
+    "git-client",
+    "git-library",
+    "git-server",
+    "go-git",
+    "golang"
+  ],
+  "openIssues": 322,
+  "homepage": "https://pkg.go.dev/github.com/go-git/go-git/v6",
+  "license": "Apache-2.0",
+  "createdAt": "2019-12-19T10:27:02Z",
+  "pushedAt": "2026-12-20T19:17:43Z",
+  "readmeExcerpt": "go-git is a highly extensible git implementation library written in pure Go.\n\nIt can be used to manipulate git repositories at low level (plumbing) or high level (porcelain), through an idiomatic Go API. It also supports several types of storage, such as in-memory filesystems, or custom implementations, thanks to the Storer interface.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/57653224?v=4",
+  "descriptionZh": "纯Go语言编写的高度可扩展的Git实现。"
+}

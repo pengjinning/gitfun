@@ -1,0 +1,21 @@
+{
+  "fullName": "HeyPuter/everything",
+  "fetchedAt": "2026-12-27T12:15:14.661Z",
+  "topics": [
+    "adobe",
+    "cad",
+    "microsoft",
+    "office",
+    "photoshop",
+    "saas",
+    "spreadsheet"
+  ],
+  "openIssues": 86,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-13T16:18:22Z",
+  "pushedAt": "2026-12-18T00:54:12Z",
+  "readmeExcerpt": "The world’s software. Rebuilt, and open-sourced.\n\nThe Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/103972607?v=4",
+  "descriptionZh": "我们正在从头开始重建和开源世界软件。"
+}

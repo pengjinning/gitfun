@@ -1,9 +1,22 @@
 {
-  "fetchedAt": "2026-12-27T06:16:27.520Z",
+  "fetchedAt": "2026-12-27T12:14:02.570Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
   "repos": [
+    {
+      "fullName": "andreknieriem/open-headunit",
+      "owner": "andreknieriem",
+      "name": "open-headunit",
+      "url": "https://github.com/andreknieriem/open-headunit",
+      "description": "Headunit App for displaying Android Auto and Apple CarPlay",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 4022,
+      "forks": 423,
+      "starsToday": 186,
+      "rank": 1
+    },
     {
       "fullName": "Mahmud0808/TeleDrive",
       "owner": "Mahmud0808",
@@ -12,10 +25,10 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1401,
-      "forks": 157,
+      "totalStars": 1404,
+      "forks": 160,
       "starsToday": 333,
-      "rank": 1
+      "rank": 2
     },
     {
       "fullName": "realidkroo/Mochy-Music",
@@ -25,35 +38,22 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11316,
-      "forks": 389,
+      "totalStars": 11381,
+      "forks": 393,
       "starsToday": 2165,
-      "rank": 2
-    },
-    {
-      "fullName": "fw867/hypercar",
-      "owner": "fw867",
-      "name": "hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 577,
-      "forks": 89,
-      "starsToday": 151,
       "rank": 3
     },
     {
-      "fullName": "andreknieriem/open-headunit",
-      "owner": "andreknieriem",
-      "name": "open-headunit",
-      "url": "https://github.com/andreknieriem/open-headunit",
-      "description": "Headunit App for displaying Android Auto and Apple CarPlay",
+      "fullName": "deniscerri/ytdlnis",
+      "owner": "deniscerri",
+      "name": "ytdlnis",
+      "url": "https://github.com/deniscerri/ytdlnis",
+      "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4016,
-      "forks": 421,
-      "starsToday": 186,
+      "totalStars": 11878,
+      "forks": 594,
+      "starsToday": 203,
       "rank": 4
     },
     {
@@ -64,23 +64,36 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14631,
+      "totalStars": 14632,
       "forks": 1361,
       "starsToday": 36,
       "rank": 5
     },
     {
-      "fullName": "deniscerri/ytdlnis",
-      "owner": "deniscerri",
-      "name": "ytdlnis",
-      "url": "https://github.com/deniscerri/ytdlnis",
-      "description": "Full-featured audio/video downloader for Android using yt-dlp",
+      "fullName": "fw867/hypercar",
+      "owner": "fw867",
+      "name": "hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11874,
-      "forks": 594,
-      "starsToday": 203,
+      "totalStars": 583,
+      "forks": 90,
+      "starsToday": 151,
       "rank": 6
+    },
+    {
+      "fullName": "tanujnotes/Supernova",
+      "owner": "tanujnotes",
+      "name": "Supernova",
+      "url": "https://github.com/tanujnotes/Supernova",
+      "description": "Infinitely customisable Android launcher.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 932,
+      "forks": 86,
+      "starsToday": 191,
+      "rank": 7
     },
     {
       "fullName": "JetBrains/kotlin",
@@ -90,36 +103,10 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53706,
+      "totalStars": 53707,
       "forks": 6538,
       "starsToday": 55,
-      "rank": 7
-    },
-    {
-      "fullName": "prototux/AARE",
-      "owner": "prototux",
-      "name": "AARE",
-      "url": "https://github.com/prototux/AARE",
-      "description": "An open-source reimplementation of the phone side of Android Auto",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 986,
-      "forks": 107,
-      "starsToday": 164,
       "rank": 8
-    },
-    {
-      "fullName": "impin2rex/Laya",
-      "owner": "impin2rex",
-      "name": "Laya",
-      "url": "https://github.com/impin2rex/Laya",
-      "description": null,
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 359,
-      "forks": 31,
-      "starsToday": 105,
-      "rank": 9
     },
     {
       "fullName": "capcom6/android-sms-gateway",
@@ -129,10 +116,10 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6298,
+      "totalStars": 6304,
       "forks": 1133,
       "starsToday": 160,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "Fate-Grand-Automata/FGA",
@@ -145,6 +132,19 @@
       "totalStars": 2544,
       "forks": 403,
       "starsToday": 36,
+      "rank": 10
+    },
+    {
+      "fullName": "prototux/AARE",
+      "owner": "prototux",
+      "name": "AARE",
+      "url": "https://github.com/prototux/AARE",
+      "description": "An open-source reimplementation of the phone side of Android Auto",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 988,
+      "forks": 107,
+      "starsToday": 164,
       "rank": 11
     },
     {
@@ -155,10 +155,62 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32041,
+      "totalStars": 32055,
       "forks": 1687,
       "starsToday": 286,
       "rank": 12
+    },
+    {
+      "fullName": "topjohnwu/Magisk",
+      "owner": "topjohnwu",
+      "name": "Magisk",
+      "url": "https://github.com/topjohnwu/Magisk",
+      "description": "The Magic Mask for Android",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 65145,
+      "forks": 20011,
+      "starsToday": 223,
+      "rank": 13
+    },
+    {
+      "fullName": "macedonga/visor",
+      "owner": "macedonga",
+      "name": "visor",
+      "url": "https://github.com/macedonga/visor",
+      "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 376,
+      "forks": 88,
+      "starsToday": 58,
+      "rank": 14
+    },
+    {
+      "fullName": "LegadoTeam/legado",
+      "owner": "LegadoTeam",
+      "name": "legado",
+      "url": "https://github.com/LegadoTeam/legado",
+      "description": "Legado 3.0 Book Reader with powerful controls",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 2379,
+      "forks": 537,
+      "starsToday": 106,
+      "rank": 15
+    },
+    {
+      "fullName": "compose-miuix-ui/miuix",
+      "owner": "compose-miuix-ui",
+      "name": "miuix",
+      "url": "https://github.com/compose-miuix-ui/miuix",
+      "description": "A UI library for Compose Multiplatform",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 2187,
+      "forks": 171,
+      "starsToday": 153,
+      "rank": 16
     },
     {
       "fullName": "maxrave-dev/SimpMusic",
@@ -168,36 +220,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15221,
-      "forks": 933,
+      "totalStars": 15232,
+      "forks": 937,
       "starsToday": 305,
-      "rank": 13
-    },
-    {
-      "fullName": "tanujnotes/Supernova",
-      "owner": "tanujnotes",
-      "name": "Supernova",
-      "url": "https://github.com/tanujnotes/Supernova",
-      "description": "Infinitely customisable Android launcher.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 926,
-      "forks": 83,
-      "starsToday": 191,
-      "rank": 14
-    },
-    {
-      "fullName": "signalapp/Signal-Android",
-      "owner": "signalapp",
-      "name": "Signal-Android",
-      "url": "https://github.com/signalapp/Signal-Android",
-      "description": "A private messenger for Android.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 29858,
-      "forks": 7004,
-      "starsToday": 44,
-      "rank": 15
+      "rank": 17
     }
   ]
 }

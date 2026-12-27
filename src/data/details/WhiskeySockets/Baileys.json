@@ -1,0 +1,22 @@
+{
+  "fullName": "WhiskeySockets/Baileys",
+  "fetchedAt": "2026-12-27T12:15:16.379Z",
+  "topics": [
+    "bun",
+    "deno",
+    "nodejs",
+    "reverse-engineering",
+    "typescript",
+    "websockets",
+    "whatsapp-web",
+    "ws"
+  ],
+  "openIssues": 148,
+  "homepage": "https://baileys.wiki/",
+  "license": "MIT",
+  "createdAt": "2022-01-12T20:38:14Z",
+  "pushedAt": "2026-12-27T09:43:27Z",
+  "readmeExcerpt": "Please refrain from installing Baileys directly from master. Follow the NPM releases instead. They are on a regular basis now.\n\nBaileys is back in active development. See the project status for the December 2026 release run and who maintains it.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131354555?v=4",
+  "descriptionZh": "用于 WhatsApp Web 的基于套接字的 TS/JavaScript API"
+}

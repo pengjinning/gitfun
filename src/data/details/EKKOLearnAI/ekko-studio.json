@@ -1,0 +1,33 @@
+{
+  "fullName": "EKKOLearnAI/ekko-studio",
+  "fetchedAt": "2026-12-27T12:16:28.039Z",
+  "topics": [
+    "agent",
+    "ai-agent",
+    "chat-ui",
+    "coding-agents",
+    "dashboard",
+    "ekko-studio",
+    "hermes",
+    "hermes-agent",
+    "hermes-studio",
+    "hermes-web-ui",
+    "llm",
+    "multi-agent",
+    "multi-model",
+    "multi-platform",
+    "self-hosted",
+    "typescript",
+    "vue3",
+    "web-ui",
+    "workflow-automation"
+  ],
+  "openIssues": 651,
+  "homepage": "https://ekkostudio.xyz",
+  "license": "MIT",
+  "createdAt": "2026-04-11T07:38:18Z",
+  "pushedAt": "2026-12-27T00:23:37Z",
+  "readmeExcerpt": "Choose an Agent for a conversation, give a BOT a name and character, or browse the plugin catalog. These screens are from the mobile H5 preview of App 1.1.1.\n\nThe official download page lists the Android APK, Google Play, and App Store options under App. Download Ekko Studio for your phone",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/152005280?v=4",
+  "descriptionZh": "Ekko Studio 是一款以本地为先的 AI 工作空间，适用于多代理聊天、编码和可视化工作流，可在桌面端和网页端使用。"
+}

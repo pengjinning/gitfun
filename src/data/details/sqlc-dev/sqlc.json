@@ -1,0 +1,23 @@
+{
+  "fullName": "sqlc-dev/sqlc",
+  "fetchedAt": "2026-12-27T12:15:42.226Z",
+  "topics": [
+    "code-generator",
+    "go",
+    "kotlin",
+    "mysql",
+    "orm",
+    "postgresql",
+    "python",
+    "sql",
+    "sqlite"
+  ],
+  "openIssues": 712,
+  "homepage": "https://sqlc.dev",
+  "license": "MIT",
+  "createdAt": "2019-06-21T21:11:35Z",
+  "pushedAt": "2026-12-26T19:33:00Z",
+  "readmeExcerpt": "sqlc generates type-safe code from SQL. Here's how it works:\n\nYou write queries in SQL. You run sqlc to generate code with type-safe interfaces to those queries. You write application code that calls the generated code.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/136738596?v=4",
+  "descriptionZh": "从 SQL 生成类型安全的代码"
+}

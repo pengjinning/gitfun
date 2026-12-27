@@ -1,6 +1,6 @@
 {
   "fullName": "pulumi/pulumi",
-  "fetchedAt": "2026-12-26T12:15:41.396Z",
+  "fetchedAt": "2026-12-27T12:16:42.230Z",
   "topics": [
     "aws",
     "azure",
@@ -21,7 +21,7 @@
     "serverless",
     "typescript"
   ],
-  "openIssues": 2529,
+  "openIssues": 2534,
   "homepage": "https://www.pulumi.com",
   "license": "Apache-2.0",
   "createdAt": "2016-10-31T21:02:47Z",

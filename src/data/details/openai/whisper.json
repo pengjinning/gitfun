@@ -1,0 +1,13 @@
+{
+  "fullName": "openai/whisper",
+  "fetchedAt": "2026-12-27T12:15:14.174Z",
+  "topics": [],
+  "openIssues": 226,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2022-09-16T20:02:54Z",
+  "pushedAt": "2026-08-31T17:19:19Z",
+  "readmeExcerpt": "[[Blog]](https://openai.com/blog/whisper) [[Paper]](https://arxiv.org/abs/2212.04356) [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md) [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb)\n\nWhisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "descriptionZh": "通过大规模弱监督实现鲁棒语音识别"
+}

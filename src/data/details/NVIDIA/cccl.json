@@ -1,0 +1,33 @@
+{
+  "fullName": "NVIDIA/cccl",
+  "fetchedAt": "2026-12-27T12:15:59.216Z",
+  "topics": [
+    "accelerated-computing",
+    "cpp",
+    "cpp-programming",
+    "cuda",
+    "cuda-cpp",
+    "cuda-kernels",
+    "cuda-library",
+    "cuda-programming",
+    "gpu",
+    "gpu-acceleration",
+    "gpu-computing",
+    "gpu-programming",
+    "hpc",
+    "modern-cpp",
+    "nvidia",
+    "nvidia-gpu",
+    "parallel-algorithm",
+    "parallel-computing",
+    "parallel-programming"
+  ],
+  "openIssues": 1946,
+  "homepage": "https://nvidia.github.io/cccl/",
+  "license": null,
+  "createdAt": "2020-09-17T18:58:41Z",
+  "pushedAt": "2026-12-27T11:28:53Z",
+  "readmeExcerpt": "Welcome to the CUDA Core Compute Libraries (CCCL) where our mission is to make CUDA more delightful.\n\nThis repository unifies three essential CUDA C++ libraries into a single, convenient repository:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "descriptionZh": "CUDA 核心计算库"
+}

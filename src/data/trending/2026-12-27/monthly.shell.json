@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T06:16:27.520Z",
+  "fetchedAt": "2026-12-27T12:14:02.570Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4167,
-      "forks": 406,
+      "totalStars": 4204,
+      "forks": 407,
       "starsToday": 1270,
       "rank": 1
+    },
+    {
+      "fullName": "obsidianmd/obsidian-skills",
+      "owner": "obsidianmd",
+      "name": "obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 60045,
+      "forks": 4164,
+      "starsToday": 6068,
+      "rank": 2
     },
     {
       "fullName": "obra/superpowers",
@@ -25,10 +38,10 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 344209,
-      "forks": 30499,
+      "totalStars": 344307,
+      "forks": 30514,
       "starsToday": 19140,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "rawfilejson/awesome-osint-arsenal",
@@ -38,22 +51,9 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4865,
-      "forks": 794,
+      "totalStars": 4867,
+      "forks": 798,
       "starsToday": 821,
-      "rank": 3
-    },
-    {
-      "fullName": "msitarzewski/agency-agents",
-      "owner": "msitarzewski",
-      "name": "agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 178273,
-      "forks": 29168,
-      "starsToday": 8356,
       "rank": 4
     },
     {
@@ -64,10 +64,23 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 358179,
-      "forks": 30318,
+      "totalStars": 358305,
+      "forks": 30331,
       "starsToday": 25612,
       "rank": 5
+    },
+    {
+      "fullName": "msitarzewski/agency-agents",
+      "owner": "msitarzewski",
+      "name": "agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 178313,
+      "forks": 29173,
+      "starsToday": 8356,
+      "rank": 6
     },
     {
       "fullName": "cloudflare/skills",
@@ -77,10 +90,10 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3793,
-      "forks": 404,
+      "totalStars": 3795,
+      "forks": 405,
       "starsToday": 346,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "VoltAgent/awesome-claude-code-subagents",
@@ -90,10 +103,10 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27537,
+      "totalStars": 27543,
       "forks": 3163,
       "starsToday": 811,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "dockur/macos",
@@ -103,22 +116,9 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22180,
+      "totalStars": 22181,
       "forks": 1167,
       "starsToday": 458,
-      "rank": 8
-    },
-    {
-      "fullName": "OthmanAdi/planning-with-files",
-      "owner": "OthmanAdi",
-      "name": "planning-with-files",
-      "url": "https://github.com/OthmanAdi/planning-with-files",
-      "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 28817,
-      "forks": 2376,
-      "starsToday": 650,
       "rank": 9
     },
     {
@@ -129,8 +129,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17682,
-      "forks": 4673,
+      "totalStars": 17684,
+      "forks": 4675,
       "starsToday": 262,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13912,
+      "totalStars": 13915,
       "forks": 3237,
       "starsToday": 112,
       "rank": 11
@@ -161,19 +161,6 @@
       "rank": 12
     },
     {
-      "fullName": "jqssun/android-titanium-browser",
-      "owner": "jqssun",
-      "name": "android-titanium-browser",
-      "url": "https://github.com/jqssun/android-titanium-browser",
-      "description": "Secure open-source Android browser with support for extensions",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 3549,
-      "forks": 233,
-      "starsToday": 284,
-      "rank": 13
-    },
-    {
       "fullName": "InfinityLoop1308/PipePipe",
       "owner": "InfinityLoop1308",
       "name": "PipePipe",
@@ -181,10 +168,10 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7574,
+      "totalStars": 7576,
       "forks": 296,
       "starsToday": 299,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "Dammyjay93/interface-design",
@@ -194,9 +181,22 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6259,
-      "forks": 402,
+      "totalStars": 6260,
+      "forks": 403,
       "starsToday": 235,
+      "rank": 14
+    },
+    {
+      "fullName": "jqssun/android-titanium-browser",
+      "owner": "jqssun",
+      "name": "android-titanium-browser",
+      "url": "https://github.com/jqssun/android-titanium-browser",
+      "description": "Secure open-source Android browser with support for extensions",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3549,
+      "forks": 234,
+      "starsToday": 284,
       "rank": 15
     },
     {
@@ -207,8 +207,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27089,
-      "forks": 2783,
+      "totalStars": 27093,
+      "forks": 2784,
       "starsToday": 422,
       "rank": 16
     }

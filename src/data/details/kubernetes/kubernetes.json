@@ -1,13 +1,13 @@
 {
   "fullName": "kubernetes/kubernetes",
-  "fetchedAt": "2026-12-26T12:15:38.347Z",
+  "fetchedAt": "2026-12-27T12:16:37.435Z",
   "topics": [
     "cncf",
     "containers",
     "go",
     "kubernetes"
   ],
-  "openIssues": 3322,
+  "openIssues": 3324,
   "homepage": "https://kubernetes.io",
   "license": "Apache-2.0",
   "createdAt": "2014-06-06T22:56:04Z",

@@ -1,0 +1,13 @@
+{
+  "fullName": "microsoft/BitNet",
+  "fetchedAt": "2026-12-27T12:15:57.002Z",
+  "topics": [],
+  "openIssues": 383,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2024-08-05T09:07:38Z",
+  "pushedAt": "2026-07-27T05:52:06Z",
+  "readmeExcerpt": "bitnet.cpp is the official inference framework for 1-bit LLMs (e.g., BitNet b1.58). It offers a suite of optimized kernels that support fast and lossless inference of 1.58-bit models on CPU and GPU (NPU support coming next).\n\nTry it out via this online demo, or build and run it on your own CPU or GPU.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "1-bit LLM 的官方推理框架"
+}

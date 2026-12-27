@@ -1,0 +1,17 @@
+{
+  "fullName": "linux-surface/linux-surface",
+  "fetchedAt": "2026-12-27T12:16:13.057Z",
+  "topics": [
+    "linux",
+    "linux-surface",
+    "surface-devices"
+  ],
+  "openIssues": 938,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2018-10-27T21:12:19Z",
+  "pushedAt": "2026-12-24T08:59:44Z",
+  "readmeExcerpt": "Linux running on the Microsoft Surface devices. Follow the instructions below to install the latest kernel.\n\nWhy / About this Project",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/59315171?v=4",
+  "descriptionZh": "适用于 Surface 设备的 Linux 内核"
+}

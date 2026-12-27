@@ -1,6 +1,6 @@
 {
   "fullName": "zhouxiaoka/autoclip",
-  "fetchedAt": "2026-12-26T12:16:03.437Z",
+  "fetchedAt": "2026-12-27T12:17:08.493Z",
   "topics": [
     "ai-agent",
     "ai-video-editor",
@@ -23,11 +23,11 @@
     "xiaohongshu",
     "youtube-shorts"
   ],
-  "openIssues": 15,
+  "openIssues": 47,
   "homepage": "https://autoclip.tv/",
   "license": "MIT",
   "createdAt": "2025-07-08T04:51:15Z",
-  "pushedAt": "2026-12-26T11:30:59Z",
+  "pushedAt": "2026-12-27T03:38:25Z",
   "readmeExcerpt": "Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.\n\nLocal-first by design: cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with Ollama / LM Studio + Whisper / SenseVoice.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/78066887?v=4",
   "descriptionZh": null

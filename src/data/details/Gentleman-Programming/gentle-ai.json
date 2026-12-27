@@ -1,0 +1,31 @@
+{
+  "fullName": "Gentleman-Programming/gentle-ai",
+  "fetchedAt": "2026-12-27T12:15:36.352Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codex",
+    "coding-agents",
+    "copilot",
+    "cursor",
+    "developer-tools",
+    "golang",
+    "llm",
+    "mcp",
+    "opencode",
+    "persistent-memory",
+    "pi",
+    "spec-driven-development"
+  ],
+  "openIssues": 261,
+  "homepage": "https://gentlemanprogramming.com/gentle-ai/",
+  "license": "MIT",
+  "createdAt": "2026-02-27T23:28:01Z",
+  "pushedAt": "2026-12-27T01:37:15Z",
+  "readmeExcerpt": "The cost of a fresh session is not the tokens — it is you, re-explaining the same decisions every morning. Engram removes that: your agent writes down what it learns as it goes and reaches for it before it reaches for you, so context accumulates instead of resetting.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97131605?v=4",
+  "descriptionZh": "Gentle-AI 可配置您已在使用的 AI 编程代理：Claude Code、Cursor、OpenCode、Codex、Pi 等。选择持久记忆、有机驱动开发、精选技能、MCP 服务器、角色和可选的受限审核。开源，无代理锁定。"
+}

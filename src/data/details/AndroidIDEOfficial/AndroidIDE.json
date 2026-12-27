@@ -1,0 +1,30 @@
+{
+  "fullName": "AndroidIDEOfficial/AndroidIDE",
+  "fetchedAt": "2026-12-27T12:15:46.160Z",
+  "topics": [
+    "android",
+    "android-ide",
+    "androidide",
+    "autocomplete",
+    "collaborate",
+    "contributions-welcome",
+    "editor",
+    "gradle",
+    "ide",
+    "java",
+    "kotlin",
+    "looking-for-contributors",
+    "mobile-development",
+    "mobile-ide",
+    "openjdk",
+    "openjdk17"
+  ],
+  "openIssues": 197,
+  "homepage": "https://m.androidide.com",
+  "license": "GPL-3.0",
+  "createdAt": "2021-07-20T13:31:14Z",
+  "pushedAt": "2024-10-18T06:15:49Z",
+  "readmeExcerpt": "Gradle support. JDK 11 and JDK 17 available for use. Terminal with necessary packages. Custom environment variables (for Build & Terminal). SDK Manager (Available via terminal). API information for classes and their members (since, removed, deprecated). Language servers - [x] Layout inflater - [x] Resolve resource references - [x] Auto-complete resource values when user edits attributes using the attribute editor - [x] Drag & Drop - [x] Visual attribute editor - [x] Android Widgets String Translator\n\n[<img src=\"https://fdroid.gitlab.io/artwork/badge/get-it-on.svg\" alt=\"Get it on F-Droid\" [<img src=\"https://github.com/Kunzisoft/Github-badge/raw/main/get-it-on-github.svg\" alt=\"Get it on F-Droid\"",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/113872686?v=4",
+  "descriptionZh": "AndroidIDE是一款用于开发功能齐全的Android应用的Android集成开发环境。"
+}

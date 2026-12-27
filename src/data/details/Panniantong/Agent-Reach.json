@@ -1,0 +1,31 @@
+{
+  "fullName": "Panniantong/Agent-Reach",
+  "fetchedAt": "2026-12-27T12:15:13.094Z",
+  "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+  ],
+  "openIssues": 276,
+  "homepage": "https://agent-reach.ai",
+  "license": "MIT",
+  "createdAt": "2026-02-24T02:10:24Z",
+  "pushedAt": "2026-12-24T13:38:02Z",
+  "readmeExcerpt": "现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎：\n\n要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。 视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。 中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。 干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/73925474?v=4",
+  "descriptionZh": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "mack-a/v2ray-agent",
-  "fetchedAt": "2026-12-26T12:15:17.197Z",
+  "fetchedAt": "2026-12-27T12:16:08.853Z",
   "topics": [
     "cloudflare",
     "grpc-cloudflare",
@@ -23,7 +23,7 @@
     "xray-install",
     "xtls-rprx-vision"
   ],
-  "openIssues": 22,
+  "openIssues": 23,
   "homepage": "https://www.v2ray-agent.com",
   "license": "AGPL-3.0",
   "createdAt": "2019-11-06T02:41:38Z",

@@ -1,0 +1,21 @@
+{
+  "fullName": "preactjs/preact",
+  "fetchedAt": "2026-12-27T12:15:25.910Z",
+  "topics": [
+    "components",
+    "dom",
+    "jsx",
+    "preact",
+    "react",
+    "vdom",
+    "virtual-dom"
+  ],
+  "openIssues": 49,
+  "homepage": "https://preactjs.com",
+  "license": "MIT",
+  "createdAt": "2015-09-11T02:40:18Z",
+  "pushedAt": "2026-12-27T08:57:57Z",
+  "readmeExcerpt": "All the power of Virtual DOM components, without the overhead:\n\nFamiliar React API & patterns: ES6 Class, hooks, and Functional Components Extensive React compatibility via a simple [preact/compat] alias Everything you need: JSX, VDOM , [DevTools], HMR , SSR . Highly optimized diff algorithm and seamless hydration from Server Side Rendering Supports all modern browsers Transparent asynchronous rendering with a pluggable scheduler",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26872990?v=4",
+  "descriptionZh": "⚛️ 快速的 3kB React 替代方案，具有相同的现代化 API。组件和虚拟 DOM。"
+}

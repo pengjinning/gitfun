@@ -1,6 +1,6 @@
 {
   "fullName": "macedonga/visor",
-  "fetchedAt": "2026-12-26T12:15:24.568Z",
+  "fetchedAt": "2026-12-27T12:16:18.926Z",
   "topics": [
     "android",
     "bluetooth",
@@ -13,12 +13,12 @@
     "reverse-engineering",
     "smart-glasses"
   ],
-  "openIssues": 11,
+  "openIssues": 16,
   "homepage": "https://visor.macedonga.com",
   "license": "AGPL-3.0",
   "createdAt": "2026-09-23T13:29:02Z",
   "pushedAt": "2026-12-25T20:34:36Z",
   "readmeExcerpt": "Visor works with Ray-Ban Meta, Oakley Meta and the other Meta glasses. It speaks the glasses' own protocol over Bluetooth and Wi-Fi Direct.\n\nVisor is an independent project. It is not affiliated with, endorsed by or sponsored by Meta Platforms or EssilorLuxottica.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19750900?v=4",
-  "descriptionZh": "一款适用于Android、iOS、Windows、macOS和Linux的去元宇宙化Meta Glasses客户端。"
+  "descriptionZh": "一款适用于Android、iOS、Windows、macOS和Linux的去元宇宙化Meta眼镜客户端。"
 }

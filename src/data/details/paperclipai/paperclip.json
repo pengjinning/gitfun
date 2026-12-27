@@ -1,6 +1,6 @@
 {
   "fullName": "paperclipai/paperclip",
-  "fetchedAt": "2026-12-20T06:18:38.163Z",
+  "fetchedAt": "2026-12-27T12:15:18.028Z",
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -23,12 +23,12 @@
     "project-management",
     "workflow-automation"
   ],
-  "openIssues": 6937,
+  "openIssues": 7025,
   "homepage": "https://paperclip.ing",
   "license": "MIT",
   "createdAt": "2026-03-02T15:01:51Z",
-  "pushedAt": "2026-12-20T06:15:08Z",
+  "pushedAt": "2026-12-27T11:35:41Z",
   "readmeExcerpt": "Open-source orchestration for teams of AI agents.\n\nIf OpenClaw is an employee, Paperclip is the company.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
-  "descriptionZh": "每个人都在使用的开源应用程序，用于管理工作中的代理"
+  "descriptionZh": "每个人都用它来管理工作中的座席的开源应用程序"
 }

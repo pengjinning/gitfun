@@ -1,0 +1,19 @@
+{
+  "fullName": "openbkn-ai/bkn-foundry",
+  "fetchedAt": "2026-12-27T12:15:39.590Z",
+  "topics": [
+    "context-enginnering",
+    "ontology",
+    "ontology-engineering",
+    "ontology-platform",
+    "opensource-ontology-platform"
+  ],
+  "openIssues": 90,
+  "homepage": "https://openbkn.ai",
+  "license": null,
+  "createdAt": "2026-05-26T08:49:49Z",
+  "pushedAt": "2026-12-27T11:30:32Z",
+  "readmeExcerpt": "OpenBKN is an ontology-driven business knowledge network platform. Through ontology modeling, it turns the data and logic scattered across documents, systems, processes, rules, and expert experience into a business knowledge network that agents can understand, execute, and verify — so agents land accurately, safely, and reliably in real business environments, not just generating answers but continuously creating executable, traceable, and verifiable business value.\n\nBKN Foundry is the technical foundation of OpenBKN, providing that business knowledge network with unified data access, safe execution, and governance.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/287941476?v=4",
+  "descriptionZh": "BKN Foundry 是 OpenBKN 的本体后端基础。它将本体驱动的业务语义转换为运行时服务：数据、逻辑、操作、安全治理和可观测性。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "veracrypt/VeraCrypt",
-  "fetchedAt": "2026-12-22T18:14:46.883Z",
+  "fetchedAt": "2026-12-27T12:16:54.457Z",
   "topics": [
     "encryption",
     "encryption-algorithms",
@@ -9,12 +9,12 @@
     "veracrypt",
     "veracrypt-source"
   ],
-  "openIssues": 548,
+  "openIssues": 551,
   "homepage": "https://veracrypt.jp",
   "license": null,
   "createdAt": "2014-11-08T22:12:36Z",
   "pushedAt": "2026-12-14T00:18:09Z",
   "readmeExcerpt": "This archive contains the source code of VeraCrypt. It is based on the original TrueCrypt 7.1a with security enhancements and modifications.\n\nYou may use the source code contained in this archive only if you accept and agree to the license terms contained in the file 'License.txt', which is included in this archive.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7925881?v=4",
-  "descriptionZh": "基于TrueCrypt的磁盘加密，安全性强"
+  "descriptionZh": null
 }

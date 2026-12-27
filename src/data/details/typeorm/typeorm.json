@@ -1,0 +1,28 @@
+{
+  "fullName": "typeorm/typeorm",
+  "fetchedAt": "2026-12-27T12:15:20.684Z",
+  "topics": [
+    "active-record",
+    "cockroachdb",
+    "data-mapper",
+    "database",
+    "hacktoberfest",
+    "javascript",
+    "mariadb",
+    "mysql",
+    "orm",
+    "postgresql",
+    "sqlite",
+    "sqlserver",
+    "typeorm",
+    "typescript"
+  ],
+  "openIssues": 845,
+  "homepage": "http://typeorm.io",
+  "license": "MIT",
+  "createdAt": "2016-02-29T07:41:14Z",
+  "pushedAt": "2026-12-26T21:29:05Z",
+  "readmeExcerpt": "TypeORM is an ORM that can run in Node.js, Browser, Cordova, Ionic, React Native, NativeScript, Expo, and Electron platforms and can be used with TypeScript and JavaScript (ES2023). Its goal is to always support the latest JavaScript features and provide additional features that help you to develop any kind of application that uses databases - from small applications with a few tables to large-scale enterprise applications with multiple databases.\n\nTypeORM supports more databases than any other JS/TS ORM: Google Spanner, Microsoft SqlServer, MySQL/MariaDB, MongoDB, Oracle, Postgres, SAP HANA and SQLite, as well as derived databases and different drivers.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20165699?v=4",
+  "descriptionZh": "适用于 Node.js 的 TypeScript 和 JavaScript ORM — 支持 PostgreSQL、MySQL、MariaDB、SQLite、SQL Server、Oracle 等。"
+}

@@ -1,0 +1,26 @@
+{
+  "fullName": "huggingface/funes",
+  "fetchedAt": "2026-12-27T12:15:31.865Z",
+  "topics": [
+    "agent-memory",
+    "ai-agents",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "lance",
+    "llm-agents",
+    "mcp",
+    "pi",
+    "rust"
+  ],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-06-18T11:33:31Z",
+  "pushedAt": "2026-12-25T06:12:25Z",
+  "readmeExcerpt": "Durable memory for your AI coding agents. funes indexes your past sessions across all of them and lets any agent recall the past decisions, rationale, and findings. Your memory is a dataset you can publish to the Hugging Face Hub — then any machine, teammate, or agent can recall from it.\n\nPut a question to a memory and borrow a coding agent to answer it: funes recalls the relevant sessions, hands them over, and you get one grounded answer that names the sessions it drew from — nothing installed. Here it reads the public huggingface/funes-memory dataset named right in the command.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "descriptionZh": "对您过去的客服代表会话进行持久、可搜索的记录。"
+}

@@ -1,0 +1,19 @@
+{
+  "fullName": "rockerBOO/awesome-neovim",
+  "fetchedAt": "2026-12-27T12:16:11.465Z",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "neovim",
+    "neovim-plugins",
+    "nvim-lua"
+  ],
+  "openIssues": 24,
+  "homepage": null,
+  "license": "CC0-1.0",
+  "createdAt": "2020-09-18T18:40:59Z",
+  "pushedAt": "2026-12-27T07:31:29Z",
+  "readmeExcerpt": "A collection of awesome Neovim plugins. Mostly targeting Neovim specific features. This means Vim-compatible plugins are not listed here.\n\nNeovim is a Vim-based text editor engineered for extensibility and usability, to encourage new applications and contributions. It has some builtin plugins as well as a rich API for many more to be developed.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/15027?v=4",
+  "descriptionZh": "精选的优秀 Neovim 插件。"
+}

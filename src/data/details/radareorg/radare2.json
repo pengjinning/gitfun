@@ -1,0 +1,24 @@
+{
+  "fullName": "radareorg/radare2",
+  "fetchedAt": "2026-12-27T12:16:05.230Z",
+  "topics": [
+    "binary-analysis",
+    "c",
+    "commandline",
+    "disassembler",
+    "forensics",
+    "hacktoberfest",
+    "malware-analysis",
+    "radare2",
+    "reverse-engineering",
+    "security"
+  ],
+  "openIssues": 798,
+  "homepage": "https://www.radare.org",
+  "license": null,
+  "createdAt": "2012-07-03T07:42:26Z",
+  "pushedAt": "2026-12-27T12:08:23Z",
+  "readmeExcerpt": "Radare2: Libre Reversing Framework for Unix Geeks\n\nCurrent git master branch is 6.2.7, next release will be 6.2.8.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2842539?v=4",
+  "descriptionZh": "类 UNIX 反向工程框架和命令行工具集"
+}

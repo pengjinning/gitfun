@@ -1,0 +1,24 @@
+{
+  "fullName": "junegunn/fzf",
+  "fetchedAt": "2026-12-27T12:15:35.286Z",
+  "topics": [
+    "bash",
+    "cli",
+    "fish",
+    "fzf",
+    "go",
+    "neovim",
+    "tmux",
+    "unix",
+    "vim",
+    "zsh"
+  ],
+  "openIssues": 330,
+  "homepage": "https://junegunn.github.io/fzf/",
+  "license": "MIT",
+  "createdAt": "2013-10-23T16:04:23Z",
+  "pushedAt": "2026-12-27T10:07:22Z",
+  "readmeExcerpt": "Show your love for fzf -- T-shirts, mugs, and stickers now available!\n\nfzf is a general-purpose command-line fuzzy finder and an interactive terminal toolkit.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/700826?v=4",
+  "descriptionZh": "🌸 命令行模糊查找工具"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "msys2/MINGW-packages",
+  "fetchedAt": "2026-12-27T12:16:11.970Z",
+  "topics": [],
+  "openIssues": 390,
+  "homepage": "https://packages.msys2.org",
+  "license": "BSD-3-Clause",
+  "createdAt": "2013-11-16T13:47:02Z",
+  "pushedAt": "2026-12-27T08:13:28Z",
+  "readmeExcerpt": "This repository contains package scripts for MinGW-w64 targets to build under MSYS2.\n\nMSYS2 is an independent rewrite of MSYS providing a Unix-like environment and command-line interface for Windows making it possible to port software running on POSIX systems (such as Linux, BSD, and Unix systems) to Windows.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6759993?v=4",
+  "descriptionZh": "用于 MinGW-w64 目标的软件包脚本，以便在 MSYS2 下进行构建。"
+}

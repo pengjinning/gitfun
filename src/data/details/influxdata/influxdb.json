@@ -1,6 +1,6 @@
 {
   "fullName": "influxdata/influxdb",
-  "fetchedAt": "2026-12-24T12:17:26.126Z",
+  "fetchedAt": "2026-12-27T12:15:32.961Z",
   "topics": [
     "database",
     "go",
@@ -11,7 +11,7 @@
     "rust",
     "time-series"
   ],
-  "openIssues": 2203,
+  "openIssues": 2206,
   "homepage": "https://influxdata.com",
   "license": "Apache-2.0",
   "createdAt": "2013-09-26T14:31:10Z",

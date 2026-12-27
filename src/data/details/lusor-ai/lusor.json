@@ -1,0 +1,24 @@
+{
+  "fullName": "lusor-ai/lusor",
+  "fetchedAt": "2026-12-27T12:15:15.242Z",
+  "topics": [
+    "android",
+    "android-automation",
+    "blood",
+    "herdr-layout",
+    "herdr-mod",
+    "ios-automation",
+    "iphone",
+    "mobile-automation",
+    "phone-agent",
+    "phone-use"
+  ],
+  "openIssues": 15,
+  "homepage": "https://lusor.ai",
+  "license": "MIT",
+  "createdAt": "2026-10-01T14:47:05Z",
+  "pushedAt": "2026-12-27T08:16:50Z",
+  "readmeExcerpt": "Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai. Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic phone. scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Android over CDP.\n\nStart with Command or URL Local CLI npx lusor-ai Remote MCP https://mcp.lusor.ai/mcp Kits and App…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/280057085?v=4",
+  "descriptionZh": "将座席带到移动设备上。在云中大规模部署真实的 iPhone 和 Android 设备。"
+}

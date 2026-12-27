@@ -1,0 +1,13 @@
+{
+  "fullName": "T31n/Geto",
+  "fetchedAt": "2026-12-27T12:16:21.644Z",
+  "topics": [],
+  "openIssues": 30,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2023-11-27T03:02:49Z",
+  "pushedAt": "2026-11-24T06:54:12Z",
+  "readmeExcerpt": "The only reason I created this app is to turn off that damn Developer Options when using a banking app. The only annoying thing about it is you have to go to the Settings app. When you turn off that switch button, your Developer Options configurations will be reset to default. The good thing is that when you modify your settings through its Shared Preferences, you won't lose all your settings once the Developer Options is modified. So basically, you have to grant this app with android.permission.WRITESECURESETTINGS in order for it to modify your Settings values.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/141921460?v=4",
+  "descriptionZh": "将设备设置应用于您的应用。"
+}

@@ -1,0 +1,26 @@
+{
+  "fullName": "opencost/opencost",
+  "fetchedAt": "2026-12-27T12:15:38.026Z",
+  "topics": [
+    "aws",
+    "azure",
+    "cncf",
+    "cost",
+    "cost-optimization",
+    "finops",
+    "gcp",
+    "k8s",
+    "kubernetes",
+    "monitoring",
+    "opencost",
+    "prometheus"
+  ],
+  "openIssues": 574,
+  "homepage": "http://opencost.io",
+  "license": "Apache-2.0",
+  "createdAt": "2019-03-27T21:49:05Z",
+  "pushedAt": "2026-12-22T19:01:02Z",
+  "readmeExcerpt": "OpenCost give teams visibility into current and historical Kubernetes and cloud spend and resource allocation. These models provide cost transparency in Kubernetes environments that support multiple applications, teams, departments, etc. It also provides visibility into the cloud costs across multiple providers.\n\nOpenCost was originally developed and open sourced by Kubecost. This project combines a specification as well as a Golang implementation of these detailed requirements. The web UI is available in the opencost/opencost-ui repository.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/105945214?v=4",
+  "descriptionZh": "Kubernetes工作负载和云成本的成本监控"
+}

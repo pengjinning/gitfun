@@ -1,6 +1,6 @@
 {
   "fullName": "wilsonfreitas/awesome-quant",
-  "fetchedAt": "2026-12-21T12:17:19.951Z",
+  "fetchedAt": "2026-12-27T12:16:33.841Z",
   "topics": [
     "algorithmic-trading-engine",
     "algorithmic-trading-library",
@@ -23,12 +23,12 @@
     "trading-strategies",
     "yahoo-finance"
   ],
-  "openIssues": 504,
+  "openIssues": 569,
   "homepage": "https://wilsonfreitas.github.io/awesome-quant/",
   "license": null,
   "createdAt": "2015-09-30T09:53:49Z",
-  "pushedAt": "2026-12-21T01:06:49Z",
+  "pushedAt": "2026-12-27T01:02:15Z",
   "readmeExcerpt": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).\n\nfor use cases, tradeoffs, and validation questions.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1583922?v=4",
-  "descriptionZh": "为 Quants（定量金融）提供的超棒库、软件包和资源的精选列表"
+  "descriptionZh": "精心整理的超赞库、包和资源清单，专为量化分析师（量化金融）打造"
 }

@@ -1,0 +1,24 @@
+{
+  "fullName": "feice11/mochi-compose",
+  "fetchedAt": "2026-12-27T12:16:20.588Z",
+  "topics": [
+    "agsl",
+    "android",
+    "animation",
+    "compose",
+    "ios",
+    "ios-design",
+    "jetpack-compose",
+    "kotlin",
+    "liquid-glass",
+    "ui-library"
+  ],
+  "openIssues": 5,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-19T02:44:25Z",
+  "pushedAt": "2026-12-27T10:24:11Z",
+  "readmeExcerpt": "With Mochi you mix and match how your app looks. Switch between the Mochi, Material 3, iOS and Nothing looks with one line, or change colors, lists, controls, liquid glass and top bars one by one:\n\nprivate val MyLook = MochiLooks.Ios.customize { colors = MochiLookColors.Wallpaper // 从壁纸取色 lists = MochiListStyle.Separate // 列表每行分开 controls = M3ControlStyle // Material 3 的开关、滑块和勾选框 glass = null // 不用液态玻璃",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151984269?v=4",
+  "descriptionZh": "具有 iOS 风格的动态效果、G2 连续圆角和 AGSL 液态玻璃的 Jetpack Compose 组件。"
+}

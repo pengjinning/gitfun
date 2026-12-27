@@ -1,6 +1,6 @@
 {
   "fullName": "CherryHQ/cherry-studio",
-  "fetchedAt": "2026-12-26T12:16:05.290Z",
+  "fetchedAt": "2026-12-27T12:17:04.864Z",
   "topics": [
     "agent-skills",
     "agent-workspace",
@@ -16,12 +16,12 @@
     "mcp-client",
     "workflow-automation"
   ],
-  "openIssues": 4113,
+  "openIssues": 4128,
   "homepage": "https://cherryai.com",
   "license": "AGPL-3.0",
   "createdAt": "2024-05-24T01:56:26Z",
-  "pushedAt": "2026-12-26T11:38:03Z",
+  "pushedAt": "2026-12-27T12:09:46Z",
   "readmeExcerpt": "Cherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, build knowledge bases, create images, and automate everyday tasks in one place.\n\nDownload Desktop · Getting Started",
   "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4",
-  "descriptionZh": "用于多模型聊天和工作流自动化的开源 AI 工作空间。使用技能、MCP 和计算机使用功能构建 AI 代理。"
+  "descriptionZh": null
 }

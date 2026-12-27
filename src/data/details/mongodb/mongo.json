@@ -1,13 +1,13 @@
 {
   "fullName": "mongodb/mongo",
-  "fetchedAt": "2026-12-26T12:15:51.866Z",
+  "fetchedAt": "2026-12-27T12:16:50.309Z",
   "topics": [
     "c-plus-plus",
     "database",
     "mongodb",
     "nosql"
   ],
-  "openIssues": 59,
+  "openIssues": 58,
   "homepage": "https://www.mongodb.com/",
   "license": null,
   "createdAt": "2009-01-15T16:15:18Z",

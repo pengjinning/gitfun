@@ -1,0 +1,33 @@
+{
+  "fullName": "MervinPraison/PraisonAI",
+  "fetchedAt": "2026-12-27T12:17:10.162Z",
+  "topics": [
+    "agents",
+    "ai",
+    "ai-agent-framework",
+    "ai-agent-sdk",
+    "ai-agents",
+    "ai-agents-sdk",
+    "aiagents",
+    "air-gapped",
+    "framework",
+    "llm",
+    "multi-agent",
+    "multi-agent-system",
+    "multi-agents",
+    "on-premise",
+    "openclaw",
+    "private-ai",
+    "python",
+    "regulated-industries",
+    "self-hosted"
+  ],
+  "openIssues": 174,
+  "homepage": "https://praison.ai",
+  "license": "MIT",
+  "createdAt": "2024-03-19T16:45:25Z",
+  "pushedAt": "2026-12-27T10:27:26Z",
+  "readmeExcerpt": "AI agents that run on your own computers, even fully offline.\n\n2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/454862?v=4",
+  "descriptionZh": null
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "carlelieser/shizzi",
+  "fetchedAt": "2026-12-27T12:16:22.216Z",
+  "topics": [],
+  "openIssues": 21,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-08-03T14:51:15Z",
+  "pushedAt": "2026-11-25T17:58:16Z",
+  "readmeExcerpt": "Creates a test TUN interface, sets it as the preferred tethering upstream, and forwards hotspot traffic through a Go datapath. Supports IPv4 and IPv6.\n\nAndroid 13 and up work outright. On Android 11 and 12 it depends on the device's tethering module; the app checks on first launch and offers to install the module it needs. That module is 64-bit only, so a 32-bit device needs Android See compatibility.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5779399?v=4",
+  "descriptionZh": "使用 Shizuku 实现适用于 Android 的无 Root Wi-Fi 共享绕过。"
+}

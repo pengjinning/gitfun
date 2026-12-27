@@ -1,0 +1,19 @@
+{
+  "fullName": "Cyridd/cmpunlocker",
+  "fetchedAt": "2026-12-27T12:16:05.748Z",
+  "topics": [
+    "cmp",
+    "cmp-40hx",
+    "cmp40hx",
+    "nvidia",
+    "nvidia-gpu"
+  ],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-08-21T11:13:47Z",
+  "pushedAt": "2026-12-27T10:46:24Z",
+  "readmeExcerpt": "Hardware-research project for the NVIDIA CMP 40HX (TU106, PCI device ID 10de:1f0b), covering both Linux and Windows.\n\nLinux — open-kernel-module patches for NVIDIA 580.173.02, 610.57.04, 615.71.09, 615.78.08 and 620.70.06 (default), installed by install.sh (with optional --profiling and --pipeline-unlock); a separate pre-driver compute unlock validated on 610.43.03, 615.78.08 and 620.70.06; and a version-independent LDPRELOAD RM pipeline shim. Windows / UEFI (windows/): a Rust UEFI unlock application and Go installer, checker and uninstaller tools. None of them loads a third-party kernel driver. See windows/README.md.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/91778490?v=4",
+  "descriptionZh": "在 Linux 和 Windows 上解锁 NVIDIA CMP 40HX：RT 内核、Tensor/计算、PCIe Gen3 x16、显示输出（DP + DVI-D）、+2 SM、8 GiB ReBAR 和 Vulkan 降速修复。无需刷写 VBIOS。"
+}

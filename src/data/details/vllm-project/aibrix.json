@@ -1,0 +1,13 @@
+{
+  "fullName": "vllm-project/aibrix",
+  "fetchedAt": "2026-12-27T12:15:42.767Z",
+  "topics": [],
+  "openIssues": 461,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2024-06-10T23:06:10Z",
+  "pushedAt": "2026-12-27T07:31:44Z",
+  "readmeExcerpt": "AIBrix is a Kubernetes control plane for production LLM inference. You bring the engine — vLLM, SGLang, or TensorRT-LLM — and AIBrix routes each request from live engine state, scales on inference metrics, and manages models, LoRA adapters, and KV cache.\n\nUse it when you run many models or replicas, mix GPU types, or need to hold cost and latency targets.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/136984999?v=4",
+  "descriptionZh": "用于 GenAI 推理的经济高效且可插拔的基础设施组件"
+}

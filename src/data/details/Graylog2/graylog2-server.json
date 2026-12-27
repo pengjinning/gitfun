@@ -1,0 +1,29 @@
+{
+  "fullName": "Graylog2/graylog2-server",
+  "fetchedAt": "2026-12-27T12:15:50.537Z",
+  "topics": [
+    "amqp",
+    "gelf",
+    "graylog",
+    "hacktoberfest",
+    "kafka",
+    "log-analysis",
+    "log-collector",
+    "log-management",
+    "log-viewer",
+    "logging",
+    "logging-server",
+    "secure-logging",
+    "security",
+    "siem",
+    "syslog"
+  ],
+  "openIssues": 2095,
+  "homepage": "https://www.graylog.org",
+  "license": null,
+  "createdAt": "2010-05-17T21:27:02Z",
+  "pushedAt": "2026-12-25T01:06:21Z",
+  "readmeExcerpt": "Welcome! Graylog is a free and open log management platform.\n\nYou can read more about the project on our website and check out the documentation on the documentation site.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/474892?v=4",
+  "descriptionZh": "免费且开放的日志管理"
+}

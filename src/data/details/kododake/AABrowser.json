@@ -1,0 +1,13 @@
+{
+  "fullName": "kododake/AABrowser",
+  "fetchedAt": "2026-12-27T12:16:23.273Z",
+  "topics": [],
+  "openIssues": 7,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2025-10-10T06:18:00Z",
+  "pushedAt": "2026-11-21T15:36:15Z",
+  "readmeExcerpt": "The ultimate WebView browser experience for Android Auto head units. Transform your \"parked time\" with a sleek, modern browser designed specifically for the road.\n\nBeware of Fake Websites Fake websites impersonating AA Browser have appeared. This GitHub repository (https://github.com/kododake/AABrowser) is the ONLY official source. To prevent malware infections and financial damage, absolutely do not trust or download from any other websites.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/80098041?v=4",
+  "descriptionZh": "Android Auto 网络浏览器"
+}

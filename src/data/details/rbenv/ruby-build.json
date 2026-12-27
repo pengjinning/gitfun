@@ -1,0 +1,18 @@
+{
+  "fullName": "rbenv/ruby-build",
+  "fetchedAt": "2026-12-27T12:16:13.566Z",
+  "topics": [
+    "hacktoberfest",
+    "rbenv-plugin",
+    "ruby",
+    "version-manager"
+  ],
+  "openIssues": 6,
+  "homepage": "https://rbenv.org/man/ruby-build.1",
+  "license": "MIT",
+  "createdAt": "2011-08-02T13:47:29Z",
+  "pushedAt": "2026-12-26T23:32:20Z",
+  "readmeExcerpt": "ruby-build is a command-line tool that simplifies installation of any Ruby version from source on Unix-like systems.\n\nIt is available as a plugin for [rbenv][] as the rbenv install command, or as a standalone program as the ruby-build command.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10675212?v=4",
+  "descriptionZh": "一款用于在类 Unix 系统上下载、编译和安装 Ruby 的工具。"
+}

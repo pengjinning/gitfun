@@ -1,0 +1,13 @@
+{
+  "fullName": "hexgrad/kokoro",
+  "fetchedAt": "2026-12-27T12:15:26.506Z",
+  "topics": [],
+  "openIssues": 241,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2025-01-10T21:37:05Z",
+  "pushedAt": "2025-08-06T22:28:53Z",
+  "readmeExcerpt": "An inference library for Kokoro-82M. You can pip install kokoro.\n\nKokoro is an open-weight TTS model with 82 million parameters. Despite its lightweight architecture, it delivers comparable quality to larger models while being significantly faster and more cost-efficient. With Apache-licensed weights, Kokoro can be deployed anywhere from production environments to personal projects.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/166769057?v=4",
+  "descriptionZh": null
+}

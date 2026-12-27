@@ -1,12 +1,12 @@
 {
   "fullName": "spring-projects/spring-framework",
-  "fetchedAt": "2026-12-26T12:15:45.519Z",
+  "fetchedAt": "2026-12-27T12:15:51.606Z",
   "topics": [
     "spring",
     "spring-framework",
     "spring-mvc"
   ],
-  "openIssues": 514,
+  "openIssues": 517,
   "homepage": "https://spring.io/projects/spring-framework",
   "license": "Apache-2.0",
   "createdAt": "2010-12-08T04:04:45Z",

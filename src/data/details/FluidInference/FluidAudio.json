@@ -1,6 +1,6 @@
 {
   "fullName": "FluidInference/FluidAudio",
-  "fetchedAt": "2026-12-26T12:15:22.972Z",
+  "fetchedAt": "2026-12-27T12:17:19.714Z",
   "topics": [
     "ane",
     "asr",
@@ -29,5 +29,5 @@
   "pushedAt": "2026-12-20T15:14:59Z",
   "readmeExcerpt": "FluidAudio is a Swift SDK for fully local, low-latency audio AI on Apple devices, with inference offloaded to the Apple Neural Engine (ANE), resulting in less memory and generally faster inference.\n\nThe SDK includes state-of-the-art speaker diarization, transcription, and voice activity detection via open-source models (MIT/Apache 2.0) that can be integrated with just a few lines of code. Models are optimized for background processing, ambient computing and always on workloads by running inference on the ANE, minimizing CPU usage and avoiding GPU/MPS entirely.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/216957621?v=4",
-  "descriptionZh": "应用程序中的 Frontier CoreML 音频模型 — 文本转语音、语音转文本、语音活动检测和说话人分类。在 Swift 中，由 SOTA 开源提供支持。"
+  "descriptionZh": null
 }

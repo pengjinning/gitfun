@@ -1,0 +1,20 @@
+{
+  "fullName": "restic/restic",
+  "fetchedAt": "2026-12-27T12:17:11.762Z",
+  "topics": [
+    "backup",
+    "dedupe",
+    "deduplication",
+    "go",
+    "restic",
+    "secure-by-default"
+  ],
+  "openIssues": 698,
+  "homepage": "https://restic.net",
+  "license": "BSD-2-Clause",
+  "createdAt": "2014-04-27T14:07:58Z",
+  "pushedAt": "2026-12-27T09:22:03Z",
+  "readmeExcerpt": "restic is a backup program that is fast, efficient and secure. It supports the three major operating systems (Linux, macOS, Windows) and a few smaller ones (FreeBSD, OpenBSD).\n\nFor detailed usage and installation instructions check out the documentation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10073512?v=4",
+  "descriptionZh": null
+}

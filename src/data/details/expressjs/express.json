@@ -1,0 +1,18 @@
+{
+  "fullName": "expressjs/express",
+  "fetchedAt": "2026-12-27T12:15:23.783Z",
+  "topics": [
+    "express",
+    "javascript",
+    "nodejs",
+    "server"
+  ],
+  "openIssues": 296,
+  "homepage": "https://expressjs.com",
+  "license": "MIT",
+  "createdAt": "2009-06-26T18:56:01Z",
+  "pushedAt": "2026-12-01T10:19:48Z",
+  "readmeExcerpt": "Fast, unopinionated, minimalist web framework for Node.js.\n\n[![NPM Version][npm-version-image]][npm-url] [![NPM Downloads][npm-downloads-image]][npm-downloads-url] [![Linux Build][github-actions-ci-image]][github-actions-ci-url] [![Test Coverage][coveralls-image]][coveralls-url] [![OpenSSF Scorecard Badge][ossf-scorecard-badge]][ossf-scorecard-visualizer]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5658226?v=4",
+  "descriptionZh": "适用于 Node 的快速、无偏见、极简主义的 Web 框架。"
+}

@@ -1,0 +1,17 @@
+{
+  "fullName": "apache/struts",
+  "fetchedAt": "2026-12-27T12:16:48.708Z",
+  "topics": [
+    "java",
+    "struts",
+    "web-framework"
+  ],
+  "openIssues": 76,
+  "homepage": "https://struts.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2014-01-15T08:00:08Z",
+  "pushedAt": "2026-12-26T22:34:20Z",
+  "readmeExcerpt": "The Apache Struts web framework\n\nThe Apache Struts web framework is a free open-source solution for creating Java web applications.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Struts是一个免费的开源MVC框架，用于创建优雅、现代的Java Web应用程序。"
+}

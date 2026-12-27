@@ -1,0 +1,13 @@
+{
+  "fullName": "orailnoor/DroidDesk",
+  "fetchedAt": "2026-12-27T12:16:22.763Z",
+  "topics": [],
+  "openIssues": 103,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-04-20T14:17:25Z",
+  "pushedAt": "2026-10-27T10:16:32Z",
+  "readmeExcerpt": "Run a full Linux desktop on any Android phone. Not a terminal. Not an emulator. A complete desktop environment with direct kernel access -- VS Code, Blender, Metasploit, local AI, all of it.\n\nConnect your phone to a monitor and it becomes a Linux PC. Unplug it and your entire setup comes with you.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34442749?v=4",
+  "descriptionZh": "DroidDesk 使用 Termux、Termux X11、TUR 和 Proot，将您的安卓手机变成真正的 Linux 桌面。运行 VS Code、Firefox、LibreOffice、Blender 等软件，并支持 X11 或 VNC 进行显示器设置。"
+}

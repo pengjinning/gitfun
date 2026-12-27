@@ -1,0 +1,28 @@
+{
+  "fullName": "fastapi/fastapi",
+  "fetchedAt": "2026-12-27T12:15:29.233Z",
+  "topics": [
+    "api",
+    "async",
+    "fastapi",
+    "framework",
+    "json",
+    "json-schema",
+    "openapi",
+    "pydantic",
+    "python",
+    "rest",
+    "sse",
+    "streaming",
+    "web",
+    "websockets"
+  ],
+  "openIssues": 41,
+  "homepage": "https://fastapi.tiangolo.com/",
+  "license": "MIT",
+  "createdAt": "2018-12-08T08:21:47Z",
+  "pushedAt": "2026-12-25T15:26:02Z",
+  "readmeExcerpt": "FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints.\n\nThe key features are:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/156354296?v=4",
+  "descriptionZh": "FastAPI 框架，高性能、易于学习、编码快速、可直接投入生产"
+}

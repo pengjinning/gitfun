@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T06:16:27.520Z",
+  "fetchedAt": "2026-12-27T12:14:02.570Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70767,
-      "forks": 10969,
+      "totalStars": 70768,
+      "forks": 10968,
       "starsToday": 267,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121847,
-      "forks": 11902,
+      "totalStars": 121866,
+      "forks": 11910,
       "starsToday": 2630,
       "rank": 2
     },
@@ -39,22 +39,9 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 296,
-      "forks": 395,
+      "forks": 396,
       "starsToday": 170,
       "rank": 3
-    },
-    {
-      "fullName": "FrizzleM/SideInstaller",
-      "owner": "FrizzleM",
-      "name": "SideInstaller",
-      "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An an app similar to iLoader, but fully on-device on iOS 27",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 3254,
-      "forks": 258,
-      "starsToday": 1194,
-      "rank": 4
     },
     {
       "fullName": "seemoo-lab/openhaystack",
@@ -64,36 +51,23 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15363,
+      "totalStars": 15371,
       "forks": 808,
       "starsToday": 1113,
+      "rank": 4
+    },
+    {
+      "fullName": "FrizzleM/SideInstaller",
+      "owner": "FrizzleM",
+      "name": "SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An an app similar to iLoader, but fully on-device on iOS 27",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3263,
+      "forks": 259,
+      "starsToday": 1194,
       "rank": 5
-    },
-    {
-      "fullName": "TelegramMessenger/Telegram-iOS",
-      "owner": "TelegramMessenger",
-      "name": "Telegram-iOS",
-      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
-      "description": "Telegram-iOS",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 9764,
-      "forks": 3659,
-      "starsToday": 301,
-      "rank": 6
-    },
-    {
-      "fullName": "apple/container",
-      "owner": "apple",
-      "name": "container",
-      "url": "https://github.com/apple/container",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 52825,
-      "forks": 1820,
-      "starsToday": 864,
-      "rank": 7
     },
     {
       "fullName": "momenbasel/PureMac",
@@ -103,36 +77,36 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8942,
-      "forks": 512,
+      "totalStars": 8946,
+      "forks": 513,
       "starsToday": 1005,
+      "rank": 6
+    },
+    {
+      "fullName": "TelegramMessenger/Telegram-iOS",
+      "owner": "TelegramMessenger",
+      "name": "Telegram-iOS",
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
+      "description": "Telegram-iOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 9766,
+      "forks": 3659,
+      "starsToday": 301,
+      "rank": 7
+    },
+    {
+      "fullName": "apple/container",
+      "owner": "apple",
+      "name": "container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 52826,
+      "forks": 1822,
+      "starsToday": 864,
       "rank": 8
-    },
-    {
-      "fullName": "FluidInference/FluidAudio",
-      "owner": "FluidInference",
-      "name": "FluidAudio",
-      "url": "https://github.com/FluidInference/FluidAudio",
-      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 3470,
-      "forks": 587,
-      "starsToday": 140,
-      "rank": 9
-    },
-    {
-      "fullName": "LiveContainer/LiveContainer",
-      "owner": "LiveContainer",
-      "name": "LiveContainer",
-      "url": "https://github.com/LiveContainer/LiveContainer",
-      "description": "Run iOS apps without actually installing them!",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 15977,
-      "forks": 1517,
-      "starsToday": 1352,
-      "rank": 10
     },
     {
       "fullName": "yonaskolb/XcodeGen",
@@ -143,22 +117,35 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 9066,
-      "forks": 930,
+      "forks": 931,
       "starsToday": 95,
-      "rank": 11
+      "rank": 9
     },
     {
-      "fullName": "exelban/stats",
-      "owner": "exelban",
-      "name": "stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
+      "fullName": "FluidInference/FluidAudio",
+      "owner": "FluidInference",
+      "name": "FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44264,
-      "forks": 1730,
-      "starsToday": 674,
-      "rank": 12
+      "totalStars": 3470,
+      "forks": 588,
+      "starsToday": 140,
+      "rank": 10
+    },
+    {
+      "fullName": "LiveContainer/LiveContainer",
+      "owner": "LiveContainer",
+      "name": "LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15995,
+      "forks": 1518,
+      "starsToday": 1352,
+      "rank": 11
     },
     {
       "fullName": "rxhanson/Rectangle",
@@ -168,10 +155,36 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30570,
-      "forks": 1083,
+      "totalStars": 30573,
+      "forks": 1084,
       "starsToday": 263,
+      "rank": 12
+    },
+    {
+      "fullName": "apple/swift-nio",
+      "owner": "apple",
+      "name": "swift-nio",
+      "url": "https://github.com/apple/swift-nio",
+      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 8574,
+      "forks": 856,
+      "starsToday": 23,
       "rank": 13
+    },
+    {
+      "fullName": "DataDog/dd-sdk-ios",
+      "owner": "DataDog",
+      "name": "dd-sdk-ios",
+      "url": "https://github.com/DataDog/dd-sdk-ios",
+      "description": "Datadog SDK for iOS - Swift and Objective-C.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 291,
+      "forks": 180,
+      "starsToday": 4,
+      "rank": 14
     },
     {
       "fullName": "osaurus-ai/osaurus",
@@ -184,33 +197,7 @@
       "totalStars": 8344,
       "forks": 514,
       "starsToday": 168,
-      "rank": 14
-    },
-    {
-      "fullName": "vsouza/awesome-ios",
-      "owner": "vsouza",
-      "name": "awesome-ios",
-      "url": "https://github.com/vsouza/awesome-ios",
-      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 54442,
-      "forks": 7032,
-      "starsToday": 384,
       "rank": 15
-    },
-    {
-      "fullName": "apple/swift-nio",
-      "owner": "apple",
-      "name": "swift-nio",
-      "url": "https://github.com/apple/swift-nio",
-      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 8574,
-      "forks": 855,
-      "starsToday": 23,
-      "rank": 16
     },
     {
       "fullName": "kaishi00/hermes-conduit",
@@ -220,10 +207,10 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 943,
-      "forks": 147,
+      "totalStars": 944,
+      "forks": 148,
       "starsToday": 240,
-      "rank": 17
+      "rank": 16
     }
   ]
 }

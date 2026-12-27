@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T06:16:27.520Z",
+  "fetchedAt": "2026-12-27T12:14:02.570Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,22 +12,22 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 12905,
-      "forks": 1351,
+      "totalStars": 12921,
+      "forks": 1354,
       "starsToday": 2021,
       "rank": 1
     },
     {
-      "fullName": "electron/electron",
-      "owner": "electron",
-      "name": "electron",
-      "url": "https://github.com/electron/electron",
-      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "fullName": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 124673,
-      "forks": 18020,
-      "starsToday": 292,
+      "totalStars": 15675,
+      "forks": 2713,
+      "starsToday": 939,
       "rank": 2
     },
     {
@@ -38,23 +38,10 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5083,
-      "forks": 568,
+      "totalStars": 5103,
+      "forks": 570,
       "starsToday": 557,
       "rank": 3
-    },
-    {
-      "fullName": "villevu/UnhobbleX",
-      "owner": "villevu",
-      "name": "UnhobbleX",
-      "url": "https://github.com/villevu/UnhobbleX",
-      "description": "Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 2680,
-      "forks": 80,
-      "starsToday": 1364,
-      "rank": 4
     },
     {
       "fullName": "dmlc/xgboost",
@@ -65,22 +52,9 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 29255,
-      "forks": 9056,
+      "forks": 9057,
       "starsToday": 162,
-      "rank": 5
-    },
-    {
-      "fullName": "ClickHouse/ClickHouse",
-      "owner": "ClickHouse",
-      "name": "ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 51788,
-      "forks": 9548,
-      "starsToday": 189,
-      "rank": 6
+      "rank": 4
     },
     {
       "fullName": "jrouwe/JoltPhysics",
@@ -90,10 +64,10 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13676,
-      "forks": 1204,
+      "totalStars": 13700,
+      "forks": 1206,
       "starsToday": 333,
-      "rank": 7
+      "rank": 5
     },
     {
       "fullName": "godotengine/godot",
@@ -103,36 +77,49 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 122935,
-      "forks": 28140,
+      "totalStars": 122960,
+      "forks": 28145,
       "starsToday": 622,
+      "rank": 6
+    },
+    {
+      "fullName": "villevu/UnhobbleX",
+      "owner": "villevu",
+      "name": "UnhobbleX",
+      "url": "https://github.com/villevu/UnhobbleX",
+      "description": "Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 2694,
+      "forks": 80,
+      "starsToday": 1364,
+      "rank": 7
+    },
+    {
+      "fullName": "ClickHouse/ClickHouse",
+      "owner": "ClickHouse",
+      "name": "ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 51791,
+      "forks": 9550,
+      "starsToday": 189,
       "rank": 8
     },
     {
-      "fullName": "0xShug0/audio.cpp",
-      "owner": "0xShug0",
-      "name": "audio.cpp",
-      "url": "https://github.com/0xShug0/audio.cpp",
-      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+      "fullName": "electron/electron",
+      "owner": "electron",
+      "name": "electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5166,
-      "forks": 690,
-      "starsToday": 250,
+      "totalStars": 124676,
+      "forks": 18021,
+      "starsToday": 292,
       "rank": 9
-    },
-    {
-      "fullName": "MariaDB/server",
-      "owner": "MariaDB",
-      "name": "server",
-      "url": "https://github.com/MariaDB/server",
-      "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 8868,
-      "forks": 2325,
-      "starsToday": 79,
-      "rank": 10
     },
     {
       "fullName": "mongodb/mongo",
@@ -145,7 +132,33 @@
       "totalStars": 28862,
       "forks": 5877,
       "starsToday": 142,
+      "rank": 10
+    },
+    {
+      "fullName": "0xShug0/audio.cpp",
+      "owner": "0xShug0",
+      "name": "audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 5169,
+      "forks": 691,
+      "starsToday": 250,
       "rank": 11
+    },
+    {
+      "fullName": "MariaDB/server",
+      "owner": "MariaDB",
+      "name": "server",
+      "url": "https://github.com/MariaDB/server",
+      "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 8870,
+      "forks": 2325,
+      "starsToday": 79,
+      "rank": 12
     },
     {
       "fullName": "microsoft/onnxruntime",
@@ -155,10 +168,10 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 321,
-      "forks": 208,
+      "totalStars": 326,
+      "forks": 210,
       "starsToday": 91,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "tesseract-ocr/tesseract",
@@ -168,22 +181,9 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 78116,
-      "forks": 10973,
+      "totalStars": 78119,
+      "forks": 10974,
       "starsToday": 154,
-      "rank": 13
-    },
-    {
-      "fullName": "grpc/grpc",
-      "owner": "grpc",
-      "name": "grpc",
-      "url": "https://github.com/grpc/grpc",
-      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 45564,
-      "forks": 11343,
-      "starsToday": 70,
       "rank": 14
     },
     {
@@ -194,10 +194,23 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 18018,
+      "totalStars": 18020,
       "forks": 3309,
       "starsToday": 164,
       "rank": 15
+    },
+    {
+      "fullName": "tensorflow/tensorflow",
+      "owner": "tensorflow",
+      "name": "tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 200363,
+      "forks": 76803,
+      "starsToday": 323,
+      "rank": 16
     }
   ]
 }
