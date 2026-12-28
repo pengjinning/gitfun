@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4041,
-      "forks": 427,
+      "totalStars": 4054,
+      "forks": 429,
       "starsToday": 187,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11902,
-      "forks": 597,
+      "totalStars": 11913,
+      "forks": 598,
       "starsToday": 208,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14634,
+      "totalStars": 14635,
       "forks": 1362,
       "starsToday": 38,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1423,
+      "totalStars": 1428,
       "forks": 163,
       "starsToday": 213,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 602,
-      "forks": 94,
+      "totalStars": 610,
+      "forks": 95,
       "starsToday": 146,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11754,
-      "forks": 408,
+      "totalStars": 11848,
+      "forks": 410,
       "starsToday": 2171,
       "rank": 6
     },
@@ -104,7 +104,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 5027,
-      "forks": 1950,
+      "forks": 1951,
       "starsToday": 27,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65181,
-      "forks": 20018,
+      "totalStars": 65186,
+      "forks": 20019,
       "starsToday": 228,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2545,
-      "forks": 405,
+      "forks": 404,
       "starsToday": 33,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 388,
-      "forks": 92,
+      "totalStars": 391,
+      "forks": 95,
       "starsToday": 66,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53715,
-      "forks": 6539,
+      "totalStars": 53717,
+      "forks": 6538,
       "starsToday": 53,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1002,
+      "totalStars": 1005,
       "forks": 109,
       "starsToday": 171,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32083,
-      "forks": 1691,
+      "totalStars": 32099,
+      "forks": 1693,
       "starsToday": 303,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Multiplatform music player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 473,
-      "forks": 115,
+      "totalStars": 475,
+      "forks": 116,
       "starsToday": 38,
       "rank": 15
     }

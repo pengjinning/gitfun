@@ -15,5 +15,5 @@
   "pushedAt": "2026-12-28T00:18:47Z",
   "readmeExcerpt": "A free dual pane, Material Design file manager for Android with focus on APKs and the goal to be an open source alternative to MT Manager\n\nMP Manager can browse and manage local, root and network storage in two panes and supports a variety of APK functions; signing, decompiling, DEX, resource editing, patching and dumping. Full documentation with screenshots is available on the website.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/56937889?v=4",
-  "descriptionZh": null
+  "descriptionZh": "双窗格 Android 文件管理器，专注于 APK"
 }

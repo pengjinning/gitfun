@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-26T19:40:31Z",
   "readmeExcerpt": "Rclone (\"rsync for cloud storage\") is a command-line program to sync files and directories to and from different cloud storage providers.\n\nVirtual storage providers",
   "avatarUrl": "https://avatars.githubusercontent.com/u/24937341?v=4",
-  "descriptionZh": null
+  "descriptionZh": "“用于云存储的 rsync” - Google Drive、S3、Dropbox、Backblaze B2、OneDrive、Swift、Hubic、Wasabi、Google Cloud Storage、Azure Blob、Azure Files、Yandex Files"
 }

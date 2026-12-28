@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-28T01:34:30Z",
   "readmeExcerpt": "Completely free AI video generator — Built on Agnes AI's free models: no subscription, no credits, no watermark, no high-end GPU. Generate a free 4–12 s, 720P AI short video from text or images with agnes-video-2.5-flash, or turn one idea into a narrated, auto-subtitled multi-shot story (1–30 shots). Six task types, checkpoint resume, manual mode, multi reference images and long task mode for busy queues. All AI compute runs in the cloud — a regular laptop is all you need. Two independent editions: the Web Version above (no install) and the Downloadable Version (more features, one command).\n\n🚀 Two Independent Editions — Plus an Agent Skill",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5205437?v=4",
-  "descriptionZh": null
+  "descriptionZh": "免费 AI 视频生成器——开源且自托管。将文本/图像转换为 4–12 秒的 720P 短片和多镜头故事，并提供免费的 TTS 旁白 + 字幕。无需订阅，无水印，无需 GPU。由 Agnes AI 提供技术支持。"
 }

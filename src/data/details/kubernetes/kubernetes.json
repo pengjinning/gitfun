@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-27T16:00:14Z",
   "readmeExcerpt": "Kubernetes, also known as K8s, is an open source system for managing [containerized applications] across multiple hosts. It provides basic mechanisms for the deployment, maintenance, and scaling of applications.\n\nKubernetes builds upon a decade and a half of experience at Google running production workloads at scale using a system called [Borg], combined with best-of-breed ideas and practices from the community.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
-  "descriptionZh": null
+  "descriptionZh": "生产级容器调度和管理"
 }

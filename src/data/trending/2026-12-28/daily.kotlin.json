@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1807,
+      "totalStars": 1811,
       "forks": 294,
-      "starsToday": 49,
+      "starsToday": 18,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 456,
-      "forks": 38,
-      "starsToday": 63,
+      "totalStars": 465,
+      "forks": 40,
+      "starsToday": 34,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11784,
-      "forks": 1337,
+      "totalStars": 11791,
+      "forks": 1341,
       "starsToday": 15,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Spotify ui的第三方音乐客户端，支持网易云、酷狗、QQ 音乐账号，逐字歌词，适用于 Android / Windows / Linux / macOS",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 725,
+      "totalStars": 727,
       "forks": 41,
       "starsToday": 9,
       "rank": 4
@@ -64,9 +64,9 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12594,
-      "forks": 582,
-      "starsToday": 34,
+      "totalStars": 12597,
+      "forks": 583,
+      "starsToday": 22,
       "rank": 5
     },
     {
@@ -77,8 +77,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22746,
-      "forks": 5815,
+      "totalStars": 22766,
+      "forks": 5822,
       "starsToday": 73,
       "rank": 6
     },
@@ -90,9 +90,9 @@
       "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7707,
-      "forks": 380,
-      "starsToday": 14,
+      "totalStars": 7709,
+      "forks": 381,
+      "starsToday": 17,
       "rank": 7
     },
     {
@@ -103,7 +103,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12157,
+      "totalStars": 12165,
       "forks": 356,
       "starsToday": 49,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1145,
+      "totalStars": 1148,
       "forks": 82,
       "starsToday": 14,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 653,
+      "totalStars": 657,
       "forks": 38,
       "starsToday": 13,
       "rank": 10
@@ -143,8 +143,8 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2532,
-      "forks": 854,
-      "starsToday": 11,
+      "forks": 856,
+      "starsToday": 8,
       "rank": 11
     },
     {
@@ -155,9 +155,9 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38111,
-      "forks": 4207,
-      "starsToday": 119,
+      "totalStars": 38137,
+      "forks": 4210,
+      "starsToday": 111,
       "rank": 12
     }
   ]

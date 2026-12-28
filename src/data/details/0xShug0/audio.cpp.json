@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-28T07:14:23Z",
   "readmeExcerpt": "audio.cpp is a high-performance C++ audio inference framework built on top of ggml, designed to make modern local audio models practical, portable, and fast.\n\nTired of juggling a dozen Conda environments, hundreds of Python packages, and dependency conflicts just to try a few audio models? audio.cpp gives those paths a shared native runtime instead. Runs on Windows, Linux, and macOS, with support for NVIDIA, AMD, Apple Silicon, and CPU-only machines.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/231717474?v=4",
-  "descriptionZh": null
+  "descriptionZh": "一款由 ggml 提供支持的一体化纯 C++ 音频模型推理引擎。支持 TTS、STT、VAD、语音转换、音乐生成等功能，性能高度优化。无需 Python 依赖。"
 }

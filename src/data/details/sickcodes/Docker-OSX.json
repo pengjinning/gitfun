@@ -20,5 +20,5 @@
   "pushedAt": "2025-11-11T05:23:57Z",
   "readmeExcerpt": "Run Mac OS X in Docker with near-native performance! X11 Forwarding! iMessage security research! iPhone USB working! macOS in a Docker container!\n\nConduct Security Research on macOS using both Linux & Windows!",
   "avatarUrl": "https://avatars.githubusercontent.com/u/65906298?v=4",
-  "descriptionZh": null
+  "descriptionZh": "在 Docker 中运行 macOS 虚拟机！在 Docker 中运行接近原生的 OSX-KVM！X11 转发！用于 OS X 安全研究的 CI/CD！Docker Mac 容器。"
 }

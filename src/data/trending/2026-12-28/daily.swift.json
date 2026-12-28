@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16073,
-      "forks": 1536,
+      "totalStars": 16095,
+      "forks": 1544,
       "starsToday": 82,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 767,
+      "totalStars": 780,
       "forks": 81,
-      "starsToday": 30,
+      "starsToday": 38,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15392,
-      "forks": 2000,
-      "starsToday": 15,
+      "totalStars": 15395,
+      "forks": 2007,
+      "starsToday": 26,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3856,
+      "totalStars": 3865,
       "forks": 171,
-      "starsToday": 17,
+      "starsToday": 35,
       "rank": 4
     },
     {
@@ -64,9 +64,9 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44300,
-      "forks": 1736,
-      "starsToday": 29,
+      "totalStars": 44304,
+      "forks": 1737,
+      "starsToday": 34,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3291,
+      "totalStars": 3304,
       "forks": 262,
-      "starsToday": 47,
+      "starsToday": 37,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "The mouse and trackpad utility for Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7397,
-      "forks": 225,
+      "totalStars": 7399,
+      "forks": 227,
       "starsToday": 11,
       "rank": 7
     },
@@ -103,9 +103,9 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13863,
-      "forks": 1074,
-      "starsToday": 26,
+      "totalStars": 13869,
+      "forks": 1075,
+      "starsToday": 30,
       "rank": 8
     },
     {
@@ -116,9 +116,9 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1735,
-      "forks": 263,
-      "starsToday": 15,
+      "totalStars": 1739,
+      "forks": 264,
+      "starsToday": 10,
       "rank": 9
     },
     {
@@ -129,7 +129,7 @@
       "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 11102,
+      "totalStars": 11120,
       "forks": 1305,
       "starsToday": 60,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 549,
-      "forks": 128,
+      "totalStars": 551,
+      "forks": 129,
       "starsToday": 12,
       "rank": 11
     },
@@ -155,9 +155,9 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121940,
-      "forks": 11979,
-      "starsToday": 96,
+      "totalStars": 121967,
+      "forks": 11994,
+      "starsToday": 86,
       "rank": 12
     },
     {
@@ -168,7 +168,7 @@
       "description": "Dynamic Island for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 5556,
+      "totalStars": 5558,
       "forks": 436,
       "starsToday": 7,
       "rank": 13
@@ -181,9 +181,9 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6898,
-      "forks": 535,
-      "starsToday": 8,
+      "totalStars": 6899,
+      "forks": 536,
+      "starsToday": 10,
       "rank": 14
     }
   ]

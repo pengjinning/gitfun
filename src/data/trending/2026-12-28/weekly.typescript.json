@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "weekly",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 14902,
-      "forks": 941,
+      "totalStars": 15078,
+      "forks": 952,
       "starsToday": 8024,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 6367,
-      "forks": 954,
+      "totalStars": 6425,
+      "forks": 962,
       "starsToday": 3707,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 124579,
-      "forks": 8127,
+      "totalStars": 124621,
+      "forks": 8130,
       "starsToday": 1863,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 85100,
-      "forks": 9354,
+      "totalStars": 85107,
+      "forks": 9358,
       "starsToday": 592,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 130145,
-      "forks": 16949,
+      "totalStars": 130198,
+      "forks": 16959,
       "starsToday": 2225,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 100818,
-      "forks": 54652,
+      "totalStars": 100821,
+      "forks": 54649,
       "starsToday": 156,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 49379,
+      "totalStars": 49385,
       "forks": 5289,
       "starsToday": 170,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 8317,
-      "forks": 230,
+      "totalStars": 8400,
+      "forks": 234,
       "starsToday": 2769,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27002,
-      "forks": 3385,
+      "totalStars": 27024,
+      "forks": 3388,
       "starsToday": 557,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 7565,
+      "totalStars": 7574,
       "forks": 1317,
       "starsToday": 879,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 37301,
-      "forks": 1281,
+      "totalStars": 37302,
+      "forks": 1282,
       "starsToday": 175,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 12474,
-      "forks": 3193,
+      "totalStars": 12668,
+      "forks": 3234,
       "starsToday": 1653,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 218934,
-      "forks": 14281,
+      "totalStars": 219651,
+      "forks": 14325,
       "starsToday": 18778,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 33704,
-      "forks": 1676,
+      "totalStars": 33707,
+      "forks": 1673,
       "starsToday": 214,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "totalStars": 77514,
-      "forks": 8616,
+      "forks": 8618,
       "starsToday": 238,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 41137,
+      "totalStars": 41138,
       "forks": 1837,
       "starsToday": 140,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 8658,
-      "forks": 777,
+      "totalStars": 8664,
+      "forks": 778,
       "starsToday": 1042,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 30518,
-      "forks": 8250,
+      "totalStars": 30521,
+      "forks": 8252,
       "starsToday": 74,
       "rank": 18
     },
@@ -246,10 +246,23 @@
       "description": null,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 11257,
-      "forks": 2442,
+      "totalStars": 11277,
+      "forks": 2444,
       "starsToday": 777,
       "rank": 19
+    },
+    {
+      "fullName": "agegr/pi-web",
+      "owner": "agegr",
+      "name": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 9714,
+      "forks": 1465,
+      "starsToday": 937,
+      "rank": 20
     }
   ]
 }

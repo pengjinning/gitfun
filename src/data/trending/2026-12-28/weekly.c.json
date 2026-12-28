@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4275,
-      "forks": 389,
+      "totalStars": 4328,
+      "forks": 392,
       "starsToday": 1523,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13862,
+      "totalStars": 13865,
       "forks": 1574,
       "starsToday": 187,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2152,
-      "forks": 329,
+      "totalStars": 2174,
+      "forks": 332,
       "starsToday": 406,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25349,
+      "totalStars": 25352,
       "forks": 2487,
       "starsToday": 328,
       "rank": 4
@@ -65,7 +65,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 28183,
-      "forks": 1633,
+      "forks": 1635,
       "starsToday": 94,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143147,
-      "forks": 8811,
+      "totalStars": 143170,
+      "forks": 8813,
       "starsToday": 586,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29937,
-      "forks": 13829,
+      "totalStars": 29942,
+      "forks": 13840,
       "starsToday": 189,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51064,
-      "forks": 3140,
+      "totalStars": 51067,
+      "forks": 3139,
       "starsToday": 200,
       "rank": 8
     },
@@ -129,7 +129,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11850,
+      "totalStars": 11856,
       "forks": 653,
       "starsToday": 271,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7748,
-      "forks": 6628,
+      "totalStars": 7753,
+      "forks": 6631,
       "starsToday": 93,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27418,
-      "forks": 4064,
+      "totalStars": 27419,
+      "forks": 4063,
       "starsToday": 29,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11984,
-      "forks": 4251,
+      "totalStars": 11987,
+      "forks": 4255,
       "starsToday": 53,
       "rank": 13
     }

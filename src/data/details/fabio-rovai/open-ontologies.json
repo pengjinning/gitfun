@@ -1,6 +1,6 @@
 {
   "fullName": "fabio-rovai/open-ontologies",
-  "fetchedAt": "2026-12-27T06:17:33.044Z",
+  "fetchedAt": "2026-12-28T18:14:01.241Z",
   "topics": [
     "ai-native",
     "description-logics",
@@ -21,12 +21,12 @@
     "sparql",
     "theorem-proving"
   ],
-  "openIssues": 5,
+  "openIssues": 10,
   "homepage": "https://tesseractsemantics.com",
   "license": "MIT",
   "createdAt": "2026-03-09T09:08:58Z",
-  "pushedAt": "2026-12-27T04:10:51Z",
+  "pushedAt": "2026-12-28T16:41:13Z",
   "readmeExcerpt": "This is a simple installation process. You will need to download a single file for your operating system (macOS, Linux or Windows), and that is it.\n\ncurl -L -o open-ontologies \"https://github.com/fabio-rovai/open-ontologies/releases/latest/download/open-ontologies-$(uname -m sed s/arm64/aarch64/)-apple-darwin\" chmod +x open-ontologies && sudo mv open-ontologies /usr/local/bin/",
   "avatarUrl": "https://avatars.githubusercontent.com/u/146086869?v=4",
-  "descriptionZh": "规划、应用和回滚生产本体的变更，并提供影响范围报告和审计员可重新核查的证明。"
+  "descriptionZh": "规划、应用和回滚生产本体的变更，并提供影响范围报告以及审计员可以重新核查的证明。"
 }

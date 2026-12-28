@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-27T09:24:28Z",
   "readmeExcerpt": "Only install YMusic from ymusic.io or GitHub Releases. Anyone can build a modified copy, and a fake app can steal your Google account when you sign in. The authors are not responsible for any misuse of the application.\n\nJust another YouTube client, try it out yourself. Missing something? Open a new issue.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/317754690?v=4",
-  "descriptionZh": null
+  "descriptionZh": "多平台音乐播放器。"
 }

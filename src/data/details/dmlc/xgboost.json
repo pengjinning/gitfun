@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-28T08:12:18Z",
   "readmeExcerpt": "eXtreme Gradient Boosting\n\nXGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. It implements machine learning algorithms under the Gradient Boosting framework. XGBoost provides a parallel tree boosting (also known as GBDT, GBM) that solve many data science problems in a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11508361?v=4",
-  "descriptionZh": null
+  "descriptionZh": "可扩展、可移植和分布式梯度提升 (GBDT、GBRT 或 GBM) 库，适用于 Python、R、Java、Scala、C 等。可在单台机器、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行"
 }

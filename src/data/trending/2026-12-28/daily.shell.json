@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44840,
-      "forks": 5976,
+      "totalStars": 44879,
+      "forks": 5981,
       "starsToday": 178,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4391,
-      "forks": 421,
+      "totalStars": 4432,
+      "forks": 422,
       "starsToday": 154,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2555,
+      "totalStars": 2557,
       "forks": 119,
       "starsToday": 8,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 344781,
-      "forks": 30565,
+      "totalStars": 344941,
+      "forks": 30574,
       "starsToday": 430,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "OSS-Fuzz - continuous fuzzing for open source software.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13063,
+      "totalStars": 13065,
       "forks": 3078,
       "starsToday": 5,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1392,
-      "forks": 185,
+      "totalStars": 1396,
+      "forks": 186,
       "starsToday": 15,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2276,
+      "totalStars": 2278,
       "forks": 262,
       "starsToday": 7,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Hestia Control Panel | A lightweight and powerful control panel for the modern web.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4634,
-      "forks": 994,
+      "totalStars": 4635,
+      "forks": 995,
       "starsToday": 0,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "一键DD/重装脚本 (One-click reinstall OS on VPS)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 14636,
+      "totalStars": 14641,
       "forks": 2311,
       "starsToday": 10,
       "rank": 9
@@ -142,7 +142,7 @@
       "description": "Open source, compact, and material designed cursor set.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4457,
+      "totalStars": 4461,
       "forks": 160,
       "starsToday": 14,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 79294,
+      "totalStars": 79312,
       "forks": 2933,
       "starsToday": 103,
       "rank": 12
@@ -168,23 +168,10 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17688,
+      "totalStars": 17692,
       "forks": 4682,
       "starsToday": 7,
       "rank": 13
-    },
-    {
-      "fullName": "docker-mailserver/docker-mailserver",
-      "owner": "docker-mailserver",
-      "name": "docker-mailserver",
-      "url": "https://github.com/docker-mailserver/docker-mailserver",
-      "description": "Production-ready fullstack but simple mail server running inside a container.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 19835,
-      "forks": 2137,
-      "starsToday": 8,
-      "rank": 14
     },
     {
       "fullName": "sickcodes/Docker-OSX",
@@ -194,10 +181,10 @@
       "description": "Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 53053,
+      "totalStars": 53054,
       "forks": 2869,
       "starsToday": 8,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "VivaLaVent/ps5-bazzite-deck",
@@ -210,7 +197,7 @@
       "totalStars": 719,
       "forks": 29,
       "starsToday": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "yetone/alma-releases",
@@ -220,10 +207,10 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 857,
+      "totalStars": 861,
       "forks": 29,
       "starsToday": 12,
-      "rank": 17
+      "rank": 16
     }
   ]
 }

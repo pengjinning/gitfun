@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "monthly",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 218934,
-      "forks": 14281,
+      "totalStars": 219651,
+      "forks": 14325,
       "starsToday": 75708,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27835,
-      "forks": 1812,
+      "totalStars": 28012,
+      "forks": 1822,
       "starsToday": 11767,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 28269,
-      "forks": 3094,
+      "totalStars": 28358,
+      "forks": 3101,
       "starsToday": 8280,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 114901,
-      "forks": 18825,
+      "totalStars": 115276,
+      "forks": 18877,
       "starsToday": 33103,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 115329,
-      "forks": 11074,
+      "totalStars": 115555,
+      "forks": 11117,
       "starsToday": 24087,
       "rank": 5
     },
@@ -77,23 +77,10 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 96314,
-      "forks": 14759,
+      "totalStars": 96340,
+      "forks": 14763,
       "starsToday": 5346,
       "rank": 6
-    },
-    {
-      "fullName": "arjun988/blender-skills",
-      "owner": "arjun988",
-      "name": "blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 10031,
-      "forks": 822,
-      "starsToday": 4758,
-      "rank": 7
     },
     {
       "fullName": "THU-MAIC/OpenMAIC",
@@ -103,10 +90,10 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 49538,
-      "forks": 7580,
+      "totalStars": 49573,
+      "forks": 7589,
       "starsToday": 4766,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "immich-app/immich",
@@ -116,10 +103,10 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 124580,
-      "forks": 8127,
+      "totalStars": 124621,
+      "forks": 8130,
       "starsToday": 4564,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "honojs/hono",
@@ -129,10 +116,10 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 33704,
-      "forks": 1676,
+      "totalStars": 33707,
+      "forks": 1673,
       "starsToday": 858,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "google-labs-code/stitch-skills",
@@ -142,10 +129,10 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 19109,
-      "forks": 1662,
+      "totalStars": 19122,
+      "forks": 1664,
       "starsToday": 5677,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "vercel-labs/skills",
@@ -155,10 +142,10 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 45451,
-      "forks": 4169,
+      "totalStars": 45505,
+      "forks": 4174,
       "starsToday": 4358,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "motiondivision/motion",
@@ -168,10 +155,10 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 37574,
-      "forks": 1833,
+      "totalStars": 37587,
+      "forks": 1835,
       "starsToday": 1975,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "trpc/trpc",
@@ -181,10 +168,10 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 41137,
+      "totalStars": 41138,
       "forks": 1837,
       "starsToday": 553,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "KeygraphHQ/shannon",
@@ -194,10 +181,10 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 55366,
-      "forks": 6528,
+      "totalStars": 55384,
+      "forks": 6530,
       "starsToday": 3129,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "ant-design/ant-design",
@@ -207,10 +194,10 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 100818,
-      "forks": 54652,
+      "totalStars": 100821,
+      "forks": 54649,
       "starsToday": 521,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "l0ng-ai/openidea",
@@ -220,10 +207,10 @@
       "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 17522,
-      "forks": 1766,
+      "totalStars": 17565,
+      "forks": 1768,
       "starsToday": 6991,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "google-labs-code/design.md",
@@ -233,10 +220,10 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 30310,
+      "totalStars": 30318,
       "forks": 2377,
       "starsToday": 1218,
-      "rank": 18
+      "rank": 17
     },
     {
       "fullName": "CherryHQ/cherry-studio",
@@ -246,10 +233,10 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 54884,
-      "forks": 5475,
+      "totalStars": 54901,
+      "forks": 5478,
       "starsToday": 1165,
-      "rank": 19
+      "rank": 18
     },
     {
       "fullName": "Marker-Inc-Korea/AutoRAG",
@@ -259,10 +246,10 @@
       "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 6180,
+      "totalStars": 6193,
       "forks": 581,
       "starsToday": 1802,
-      "rank": 20
+      "rank": 19
     },
     {
       "fullName": "pascalorg/editor",
@@ -272,10 +259,10 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27002,
-      "forks": 3385,
+      "totalStars": 27024,
+      "forks": 3388,
       "starsToday": 1236,
-      "rank": 21
+      "rank": 20
     },
     {
       "fullName": "TanStack/query",
@@ -285,10 +272,10 @@
       "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 50906,
-      "forks": 4230,
+      "totalStars": 50907,
+      "forks": 4233,
       "starsToday": 588,
-      "rank": 22
+      "rank": 21
     },
     {
       "fullName": "CodebuffAI/freebuff",
@@ -298,10 +285,10 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 15207,
-      "forks": 1669,
+      "totalStars": 15216,
+      "forks": 1673,
       "starsToday": 931,
-      "rank": 23
+      "rank": 22
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 2862,
-      "forks": 1346,
-      "starsToday": 1183,
+      "totalStars": 3325,
+      "forks": 1526,
+      "starsToday": 873,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 271,
-      "forks": 31,
-      "starsToday": 60,
+      "totalStars": 280,
+      "forks": 32,
+      "starsToday": 43,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5741,
-      "forks": 364,
-      "starsToday": 120,
+      "totalStars": 5788,
+      "forks": 366,
+      "starsToday": 135,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6738,
-      "forks": 766,
+      "totalStars": 6773,
+      "forks": 775,
       "starsToday": 107,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 1360,
-      "forks": 342,
+      "totalStars": 1370,
+      "forks": 344,
       "starsToday": 32,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 495,
+      "totalStars": 506,
       "forks": 75,
       "starsToday": 38,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 12203,
+      "totalStars": 12213,
       "forks": 1419,
       "starsToday": 42,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 279,
+      "totalStars": 288,
       "forks": 57,
       "starsToday": 11,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 539,
-      "forks": 115,
+      "totalStars": 548,
+      "forks": 116,
       "starsToday": 16,
       "rank": 9
     }

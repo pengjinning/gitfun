@@ -1,6 +1,6 @@
 {
   "fullName": "0x0funky/agent-sprite-forge",
-  "fetchedAt": "2026-12-27T18:13:01.682Z",
+  "fetchedAt": "2026-12-28T18:13:51.589Z",
   "topics": [
     "agent-skills",
     "antigravity",
@@ -12,11 +12,11 @@
     "pixel-art",
     "sprite-generator"
   ],
-  "openIssues": 25,
+  "openIssues": 12,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-04-23T20:52:52Z",
-  "pushedAt": "2026-12-27T16:57:19Z",
+  "pushedAt": "2026-12-28T13:38:02Z",
   "readmeExcerpt": "Languages: English 繁體中文 简体中文 日本語 한국어\n\nOne AI subscription is enough",
   "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?v=4",
   "descriptionZh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"

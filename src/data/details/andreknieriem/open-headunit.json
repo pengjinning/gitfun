@@ -13,5 +13,5 @@
   "pushedAt": "2026-12-25T19:35:41Z",
   "readmeExcerpt": "Open Headunit is an Android app that allows you to turn your Android tablet or phone into an Android Auto and Apple CarPlay (experimental) receiver. This project is a revived version of the original headunit project by the great Michael Reid. The original project can be found here: https://github.com/mikereidis/headunit\n\nIt runs on Android 4.1 and newer (Android 5.0 and newer for the Play Store build). Besides the stores above, you can download APKs from the Releases page.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4500367?v=4",
-  "descriptionZh": null
+  "descriptionZh": "用于显示 Android Auto 和 Apple CarPlay 的车载主机应用"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7670,
-      "forks": 1404,
+      "totalStars": 7682,
+      "forks": 1405,
       "starsToday": 63,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3899,
-      "forks": 309,
+      "totalStars": 3904,
+      "forks": 310,
       "starsToday": 29,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26873,
-      "forks": 9890,
-      "starsToday": 2,
+      "totalStars": 26875,
+      "forks": 9892,
+      "starsToday": 8,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15426,
+      "totalStars": 15428,
       "forks": 3830,
-      "starsToday": 5,
+      "starsToday": 11,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3545,
-      "forks": 322,
+      "totalStars": 3549,
+      "forks": 323,
       "starsToday": 12,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 24333,
+      "totalStars": 24337,
       "forks": 13632,
       "starsToday": 7,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": null,
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1663,
-      "forks": 294,
+      "totalStars": 1664,
+      "forks": 295,
       "starsToday": 6,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 28680,
-      "forks": 6797,
+      "totalStars": 28683,
+      "forks": 6798,
       "starsToday": 19,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Modern super user interface implementation on Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4536,
-      "forks": 533,
+      "totalStars": 4538,
+      "forks": 534,
       "starsToday": 5,
       "rank": 9
     },
@@ -129,9 +129,9 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6493,
-      "forks": 334,
-      "starsToday": 53,
+      "totalStars": 6499,
+      "forks": 335,
+      "starsToday": 24,
       "rank": 10
     },
     {
@@ -142,8 +142,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41681,
-      "forks": 4170,
+      "totalStars": 41689,
+      "forks": 4173,
       "starsToday": 33,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4995,
-      "forks": 3782,
+      "totalStars": 4996,
+      "forks": 3785,
       "starsToday": 4,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Apache Druid: a high performance real-time analytics database.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14110,
-      "forks": 3860,
+      "totalStars": 14111,
+      "forks": 3862,
       "starsToday": 0,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": null,
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4015,
+      "totalStars": 4016,
       "forks": 161,
       "starsToday": 3,
       "rank": 14
@@ -194,9 +194,9 @@
       "description": "Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8964,
+      "totalStars": 8967,
       "forks": 3151,
-      "starsToday": 0,
+      "starsToday": 3,
       "rank": 15
     },
     {
@@ -207,9 +207,9 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 766,
-      "forks": 139,
-      "starsToday": 37,
+      "totalStars": 771,
+      "forks": 141,
+      "starsToday": 22,
       "rank": 16
     },
     {
@@ -220,7 +220,7 @@
       "description": "a fast, scalable, multi-language and extensible build system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26258,
+      "totalStars": 26263,
       "forks": 4753,
       "starsToday": 8,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2769,
-      "forks": 3177,
+      "totalStars": 2776,
+      "forks": 3182,
       "starsToday": 7,
       "rank": 18
     },
@@ -246,7 +246,7 @@
       "description": "The automation tower defense RTS",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30261,
+      "totalStars": 30265,
       "forks": 3860,
       "starsToday": 10,
       "rank": 19
@@ -259,9 +259,9 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6062,
+      "totalStars": 6067,
       "forks": 529,
-      "starsToday": 9,
+      "starsToday": 10,
       "rank": 20
     },
     {
@@ -272,8 +272,8 @@
       "description": "A Minecraft: Java Edition launcher, based on PojavLauncher",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1156,
-      "forks": 774,
+      "totalStars": 1158,
+      "forks": 780,
       "starsToday": 0,
       "rank": 21
     }

@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-28T10:54:08Z",
   "readmeExcerpt": "mongod - The database server. mongos - Sharding router.\n\nhttps://www.mongodb.com/try/download/community Using homebrew brew tap mongodb/brew Using docker image docker pull mongodb/mongodb-community-server",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45120?v=4",
-  "descriptionZh": null
+  "descriptionZh": "MongoDB 数据库"
 }

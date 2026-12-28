@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-28T08:04:08Z",
   "readmeExcerpt": "GSD Core is a context-engineering and spec-driven development framework that drives AI coding agents (Claude Code, Codex, Antigravity CLI, Kimi CLI, Copilot, Cursor, and more) through a disciplined phase loop. It solves context rot — the quality degradation that accumulates as an AI fills its context window — by running all heavy research, planning, and execution work in fresh-context subagents while keeping your main session lean.\n\nEach milestone repeats the same five-step loop, one phase at a time:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/286935422?v=4",
-  "descriptionZh": null
+  "descriptionZh": "以规范为导向的工作流程，将 AI 编码代理从规划阶段带到经过验证的交付阶段。Claude Code 和其他运行时。"
 }

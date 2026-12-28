@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-23T20:18:15Z",
   "readmeExcerpt": "This repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-  "descriptionZh": null
+  "descriptionZh": "OpenAI 插件"
 }

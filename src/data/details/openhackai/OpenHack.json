@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-28T10:07:32Z",
   "readmeExcerpt": "OpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\nSource scans map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself. Pentests test a running web app you are authorized to test from a Docker sandbox, reproduce each finding with a separate agent, and write and run a proof of concept. See the benchmarks.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/244944567?v=4",
-  "descriptionZh": null
+  "descriptionZh": "排名第一的开源渗透测试工具"
 }

@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-27T17:35:57Z",
   "readmeExcerpt": "containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability. It is available as a daemon for Linux and Windows, which can manage the complete container lifecycle of its host system: image transfer and storage, container execution and supervision, low-level storage and network attachments, etc.\n\ncontainerd is a member of CNCF with 'graduated' status.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14037953?v=4",
-  "descriptionZh": null
+  "descriptionZh": "开放且可靠的容器运行时"
 }

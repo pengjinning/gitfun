@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-24T18:13:29Z",
   "readmeExcerpt": "FX Steam Launcher is a macOS app that downloads Valve's signed SteamOS image and runs it, unmodified, in a virtual machine on Hypervisor.framework. The Mac's GPU reaches SteamOS through Vulkan on Metal. Steam, Proton and FEX run inside SteamOS as they do on Valve's hardware; the launcher provides the VM, the window, controllers, sound and its own updates.\n\nA Mac with Apple silicon and macOS 15 or later. The KosmicKrisp Vulkan driver needs macOS 26. About 27 GB free while the disk is created; the launcher checks the space first. The disk is sparse and grows as you install games. A Steam account.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4425268?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Valve 的官方 ARM64 SteamOS 运行在 Apple Silicon 的轻量级虚拟机上：libkrun + Venus + MoltenVK、控制器、CoreAudio 音频"
 }

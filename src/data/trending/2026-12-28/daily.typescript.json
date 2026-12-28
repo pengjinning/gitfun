@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 2212,
-      "forks": 366,
+      "totalStars": 2416,
+      "forks": 390,
       "starsToday": 922,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27835,
-      "forks": 1812,
-      "starsToday": 783,
+      "totalStars": 28011,
+      "forks": 1822,
+      "starsToday": 687,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 12474,
-      "forks": 3193,
-      "starsToday": 492,
+      "totalStars": 12667,
+      "forks": 3234,
+      "starsToday": 799,
       "rank": 3
     },
     {
@@ -51,10 +51,23 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 115329,
-      "forks": 11074,
-      "starsToday": 606,
+      "totalStars": 115554,
+      "forks": 11117,
+      "starsToday": 647,
       "rank": 4
+    },
+    {
+      "fullName": "agegr/pi-web",
+      "owner": "agegr",
+      "name": "pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 9714,
+      "forks": 1465,
+      "starsToday": 263,
+      "rank": 5
     },
     {
       "fullName": "HeyPuter/puter",
@@ -64,10 +77,10 @@
       "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 44449,
+      "totalStars": 44456,
       "forks": 4176,
       "starsToday": 36,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "tashfeenahmed/freellmapi",
@@ -77,10 +90,10 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 69875,
-      "forks": 10808,
+      "totalStars": 70020,
+      "forks": 10844,
       "starsToday": 385,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "iptv-org/iptv",
@@ -90,10 +103,10 @@
       "description": "Collection of publicly available IPTV channels from all over the world",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 147845,
-      "forks": 8825,
+      "totalStars": 147868,
+      "forks": 8824,
       "starsToday": 126,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "Marker-Inc-Korea/AutoRAG",
@@ -103,10 +116,10 @@
       "description": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 6180,
+      "totalStars": 6193,
       "forks": 581,
       "starsToday": 71,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "garrytan/gbrain",
@@ -116,10 +129,10 @@
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 34926,
-      "forks": 5152,
-      "starsToday": 178,
-      "rank": 9
+      "totalStars": 34941,
+      "forks": 5154,
+      "starsToday": 82,
+      "rank": 10
     },
     {
       "fullName": "anthropics/claude-code-action",
@@ -129,10 +142,10 @@
       "description": null,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 11257,
-      "forks": 2442,
-      "starsToday": 287,
-      "rank": 10
+      "totalStars": 11277,
+      "forks": 2444,
+      "starsToday": 112,
+      "rank": 11
     },
     {
       "fullName": "ruvnet/ruflo",
@@ -142,10 +155,10 @@
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 85499,
-      "forks": 10051,
+      "totalStars": 85528,
+      "forks": 10052,
       "starsToday": 122,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "Companion-Inc/feynman",
@@ -155,10 +168,10 @@
       "description": "The open source AI research agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 10819,
-      "forks": 1146,
+      "totalStars": 10873,
+      "forks": 1147,
       "starsToday": 238,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "Hacker-Valley-Media/Interceptor",
@@ -168,10 +181,10 @@
       "description": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 868,
-      "forks": 125,
+      "totalStars": 874,
+      "forks": 126,
       "starsToday": 52,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "Bennettxai/FounderOS",
@@ -181,10 +194,10 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 2636,
-      "forks": 613,
+      "totalStars": 2668,
+      "forks": 617,
       "starsToday": 135,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "meta/astryx",
@@ -194,10 +207,10 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 38116,
-      "forks": 2897,
-      "starsToday": 366,
-      "rank": 15
+      "totalStars": 38139,
+      "forks": 2899,
+      "starsToday": 124,
+      "rank": 16
     },
     {
       "fullName": "rahilp/second-brain-cloudflare",
@@ -207,10 +220,10 @@
       "description": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 1064,
-      "forks": 154,
+      "totalStars": 1074,
+      "forks": 156,
       "starsToday": 41,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "croffasia/itsaplan",
@@ -220,10 +233,10 @@
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 3525,
-      "forks": 481,
+      "totalStars": 3530,
+      "forks": 482,
       "starsToday": 21,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "supermosh/supermosh.github.io",
@@ -233,10 +246,10 @@
       "description": "Datamosh in the browser",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 559,
+      "totalStars": 563,
       "forks": 42,
       "starsToday": 18,
-      "rank": 18
+      "rank": 19
     },
     {
       "fullName": "Duskriver/dsh-opencode-go",
@@ -246,10 +259,10 @@
       "description": "opencode-go订阅用户最佳DSH插件",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 544,
+      "totalStars": 545,
       "forks": 37,
       "starsToday": 14,
-      "rank": 19
+      "rank": 20
     }
   ]
 }

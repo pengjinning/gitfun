@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "monthly",
   "language": "Rust",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 138083,
-      "forks": 22839,
+      "totalStars": 138155,
+      "forks": 22847,
       "starsToday": 6507,
       "rank": 1
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 15188,
+      "forks": 712,
+      "starsToday": 6875,
+      "rank": 2
     },
     {
       "fullName": "ruvnet/RuView",
@@ -25,10 +38,10 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 110660,
-      "forks": 14242,
+      "totalStars": 110693,
+      "forks": 14249,
       "starsToday": 5583,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "longbridge/nsh",
@@ -38,10 +51,10 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5714,
-      "forks": 510,
+      "totalStars": 5742,
+      "forks": 512,
       "starsToday": 2135,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "Ray-lea/Argus",
@@ -51,10 +64,10 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 41034,
-      "forks": 1325,
+      "totalStars": 41531,
+      "forks": 1343,
       "starsToday": 36797,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "magnitudedev/magnitude",
@@ -64,10 +77,10 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 25809,
-      "forks": 2203,
+      "totalStars": 25862,
+      "forks": 2208,
       "starsToday": 16754,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "1jehuang/jcode",
@@ -77,10 +90,10 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24196,
-      "forks": 2825,
+      "totalStars": 24210,
+      "forks": 2826,
       "starsToday": 2233,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "zed-industries/gpui",
@@ -90,10 +103,10 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 9082,
-      "forks": 614,
+      "totalStars": 9104,
+      "forks": 622,
       "starsToday": 6506,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "bevyengine/bevy",
@@ -103,10 +116,10 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 50931,
-      "forks": 5284,
+      "totalStars": 50943,
+      "forks": 5287,
       "starsToday": 966,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "FortoGraphy/prism-download-manager",
@@ -116,10 +129,10 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7509,
-      "forks": 408,
+      "totalStars": 7570,
+      "forks": 411,
       "starsToday": 5388,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "andrewyng/openworker",
@@ -129,10 +142,10 @@
       "description": null,
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24260,
-      "forks": 3414,
+      "totalStars": 24267,
+      "forks": 3416,
       "starsToday": 4704,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "CapSoftware/Cap",
@@ -142,10 +155,10 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 27210,
-      "forks": 2738,
+      "totalStars": 27229,
+      "forks": 2740,
       "starsToday": 1555,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "fastrepl/anarlog",
@@ -155,10 +168,10 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15038,
-      "forks": 1103,
+      "totalStars": 15110,
+      "forks": 1106,
       "starsToday": 4900,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "grapedjuice/aeri",
@@ -168,10 +181,10 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6876,
-      "forks": 619,
+      "totalStars": 6918,
+      "forks": 621,
       "starsToday": 5617,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "AlexsJones/llmfit",
@@ -181,10 +194,10 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 42056,
+      "totalStars": 42068,
       "forks": 2782,
       "starsToday": 2738,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "cube-js/cube",
@@ -194,10 +207,10 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 21806,
+      "totalStars": 21811,
       "forks": 2278,
       "starsToday": 530,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "dmtrKovalenko/fframes",
@@ -207,10 +220,10 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7941,
-      "forks": 329,
+      "totalStars": 7969,
+      "forks": 330,
       "starsToday": 4995,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

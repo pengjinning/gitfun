@@ -15,5 +15,5 @@
   "pushedAt": "2026-12-22T20:49:28Z",
   "readmeExcerpt": "Generative AI Red-teaming & Assessment Kit\n\ngarak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
-  "descriptionZh": null
+  "descriptionZh": "LLM 漏洞扫描器"
 }

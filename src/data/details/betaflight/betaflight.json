@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-28T10:48:44Z",
   "readmeExcerpt": "Betaflight is free, open-source flight control software for every kind of drone, from racing and freestyle to cinematic filming, long range, micros and wings. It exists so that every pilot, whatever they fly and whoever made their hardware, gets precise, predictable and reliable flight, and so that the knowledge behind it stays open to everyone.\n\nThis repository holds the Betaflight firmware that runs on the flight controller.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19597933?v=4",
-  "descriptionZh": null
+  "descriptionZh": "开源飞行控制器固件"
 }

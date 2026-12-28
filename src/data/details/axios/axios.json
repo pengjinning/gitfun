@@ -15,5 +15,5 @@
   "pushedAt": "2026-12-28T10:36:16Z",
   "readmeExcerpt": "💎 Platinum sponsors\n\nMake XMLHttpRequests from the browser. Make http requests from Node.js. Use the Promise API for asynchronous request handling. Intercept requests and responses to add custom logic or transform data. Transform request and response data. Cancel requests with built-in cancellation APIs. Serialize and parse JSON data. Serialize data objects to multipart/form-data or application/x-www-form-urlencoded. Add client-side protection against Cross-Site Request Forgery.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/32372333?v=4",
-  "descriptionZh": null
+  "descriptionZh": "适用于浏览器和node.js的基于Promise的HTTP客户端"
 }

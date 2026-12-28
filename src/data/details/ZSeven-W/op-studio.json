@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-28T11:21:26Z",
   "readmeExcerpt": "OP Studio is the new name for OpenPencil. Your existing .op files still open. A document can hold interface layouts, screen transitions, slides and editable 3D parts together. Save the source once and choose a different export for each use.\n\nInstall · Try a model · Work with an agent · CLI and MCP · Embed the editor · Build from source",
   "avatarUrl": "https://avatars.githubusercontent.com/u/218180147?v=4",
-  "descriptionZh": null
+  "descriptionZh": "OP Studio（前身为 OpenPencil）是一款开源的 AI 原生编辑器，用于矢量设计、原型和可编辑的 3D 场景。使用 Rust 和 Jian 构建，内置 MCP 服务器和 GLB 导出功能。"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7748,
-      "forks": 6628,
+      "totalStars": 7753,
+      "forks": 6631,
       "starsToday": 21,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25076,
-      "forks": 2572,
+      "totalStars": 25111,
+      "forks": 2576,
       "starsToday": 134,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 43909,
-      "forks": 7611,
+      "totalStars": 43915,
+      "forks": 7616,
       "starsToday": 17,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3447,
-      "forks": 257,
+      "totalStars": 3472,
+      "forks": 258,
       "starsToday": 105,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "WebAssembly Micro Runtime (WAMR)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 6279,
+      "totalStars": 6280,
       "forks": 914,
       "starsToday": 1,
       "rank": 5
@@ -77,10 +77,23 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 18731,
+      "totalStars": 18734,
       "forks": 2416,
       "starsToday": 4,
       "rank": 6
+    },
+    {
+      "fullName": "mruby/mruby",
+      "owner": "mruby",
+      "name": "mruby",
+      "url": "https://github.com/mruby/mruby",
+      "description": "Lightweight Ruby",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 5631,
+      "forks": 889,
+      "starsToday": 0,
+      "rank": 7
     },
     {
       "fullName": "lz4/lz4",
@@ -90,10 +103,10 @@
       "description": "Extremely Fast Compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13009,
-      "forks": 1727,
+      "totalStars": 13012,
+      "forks": 1728,
       "starsToday": 6,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "mackron/miniaudio",
@@ -103,10 +116,10 @@
       "description": "Audio playback and capture library written in C, in a single source file.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7845,
-      "forks": 678,
+      "totalStars": 7846,
+      "forks": 679,
       "starsToday": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "isod89/sloop-fm1",
@@ -116,10 +129,10 @@
       "description": "A live groovebox firmware for the M-VAVE FM-1",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1091,
+      "totalStars": 1092,
       "forks": 178,
       "starsToday": 8,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "mamcjr/BOTWRecompAndroid",
@@ -129,10 +142,10 @@
       "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1487,
+      "totalStars": 1488,
       "forks": 114,
       "starsToday": 14,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "arendst/Tasmota",
@@ -143,9 +156,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 25132,
-      "forks": 5261,
+      "forks": 5262,
       "starsToday": 8,
-      "rank": 11
+      "rank": 12
     }
   ]
 }

@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-24T14:47:20Z",
   "readmeExcerpt": "This is the main/hub repository for NZ:P, a Call of Duty: Zombies \"de-make\" powered by various enhanced forks of the Quake engine, in development since 2009. This hub repository serves as a place to host nightly builds as well as a means of bug reporting on a game-wide (non-component) scale. See the breakdown for source code and other components.\n\nThe game itself is feature-equivalent with Call of Duty: World at War on a generic level. Gameplay components are implemented with minor parity differences. Most World at War maps and their unique features are not yet represented. Various small additions and changes from Call of Duty: Black Ops are present as a means of gameplay smoothing, but not…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/91418801?v=4",
-  "descriptionZh": null
+  "descriptionZh": "《使命召唤：僵尸》复刻版，由各种《雷神之锤》移植版提供支持。https://docs.nzp.gay/"
 }

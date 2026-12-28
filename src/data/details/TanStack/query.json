@@ -26,5 +26,5 @@
   "pushedAt": "2026-12-28T11:02:28Z",
   "readmeExcerpt": "An async state management library built to simplify fetching, caching, synchronizing, and updating server state.\n\nCaching, refetching, pagination & infinite scroll Mutations, dependent queries & background updates Prefetching, cancellation & React Suspense support",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72518640?v=4",
-  "descriptionZh": null
+  "descriptionZh": "🤖 强大的异步状态管理、服务器状态实用工具和 Web 数据获取。TS/JS、React Query、Solid Query、Svelte Query 和 Vue Query。"
 }

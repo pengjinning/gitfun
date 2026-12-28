@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-28T00:34:02Z",
   "readmeExcerpt": "Free, open-source, offline voice-to-text dictation and local meeting transcription for macOS. Dictate into any Mac app on Apple Silicon or Intel, clean up transcripts on-device with local AI, and record meetings with speaker labels, with no bot and no cloud required.\n\nThis repository hosts the GPLv3 macOS app (macOS 15 Sequoia and later). FluidVoice is also available for iPhone, Windows, and Linux via the downloads below.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/224717674?v=4",
-  "descriptionZh": null
+  "descriptionZh": "最快且唯一的 macOS 听写应用，具备最准确的设备端语音转文本功能和经过定制训练的 AI 清理模型。Windows、iOS、Android、Linux - 测试版已就绪！Wispr Flow 的本地替代品。关注 https://x.com/fluidvoiceapp，了解更多信息"
 }

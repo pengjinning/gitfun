@@ -28,5 +28,5 @@
   "pushedAt": "2026-12-28T10:45:47Z",
   "readmeExcerpt": "Opinionated Code Formatter\n\nPrettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/25822731?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Prettier 是一款具有鲜明风格的formatter。"
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "weekly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 127969,
-      "forks": 44636,
+      "totalStars": 127979,
+      "forks": 44641,
       "starsToday": 304,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 91097,
+      "totalStars": 91100,
       "forks": 8496,
       "starsToday": 324,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62204,
-      "forks": 4825,
+      "totalStars": 62211,
+      "forks": 4827,
       "starsToday": 2532,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2396,
-      "forks": 269,
+      "totalStars": 2415,
+      "forks": 271,
       "starsToday": 913,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 89876,
-      "forks": 8913,
+      "totalStars": 89878,
+      "forks": 8914,
       "starsToday": 136,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1135,
-      "forks": 209,
+      "totalStars": 1163,
+      "forks": 214,
       "starsToday": 539,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 33636,
+      "totalStars": 33641,
       "forks": 3554,
       "starsToday": 94,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 50663,
+      "totalStars": 50665,
       "forks": 10609,
       "starsToday": 166,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 40903,
-      "forks": 6376,
+      "forks": 6377,
       "starsToday": 67,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 32756,
-      "forks": 4211,
+      "forks": 4212,
       "starsToday": 72,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2991,
+      "totalStars": 3027,
       "forks": 174,
       "starsToday": 1399,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 52894,
+      "totalStars": 52895,
       "forks": 10714,
       "starsToday": 122,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2463,
-      "forks": 595,
+      "totalStars": 2469,
+      "forks": 597,
       "starsToday": 318,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 138690,
-      "forks": 19614,
+      "totalStars": 138701,
+      "forks": 19615,
       "starsToday": 466,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 23595,
-      "forks": 3431,
+      "forks": 3432,
       "starsToday": 72,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 66223,
-      "forks": 6444,
+      "totalStars": 66226,
+      "forks": 6446,
       "starsToday": 180,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 191688,
-      "forks": 19952,
+      "totalStars": 191730,
+      "forks": 19961,
       "starsToday": 910,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 10535,
+      "totalStars": 10559,
       "forks": 1556,
       "starsToday": 401,
       "rank": 18
@@ -246,7 +246,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26505,
+      "totalStars": 26506,
       "forks": 3278,
       "starsToday": 57,
       "rank": 19
@@ -259,8 +259,8 @@
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 26064,
-      "forks": 1562,
+      "totalStars": 26066,
+      "forks": 1563,
       "starsToday": 50,
       "rank": 20
     },
@@ -272,7 +272,7 @@
       "description": "An open and reliable container runtime",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 21665,
+      "totalStars": 21666,
       "forks": 4317,
       "starsToday": 64,
       "rank": 21
@@ -285,8 +285,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62004,
-      "forks": 5963,
+      "totalStars": 62009,
+      "forks": 5965,
       "starsToday": 202,
       "rank": 22
     }

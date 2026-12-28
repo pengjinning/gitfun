@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:16:13.015Z",
+  "fetchedAt": "2026-12-28T18:12:49.143Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4391,
-      "forks": 421,
+      "totalStars": 4432,
+      "forks": 422,
       "starsToday": 1411,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60115,
-      "forks": 4169,
+      "totalStars": 60140,
+      "forks": 4170,
       "starsToday": 5962,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 344781,
-      "forks": 30565,
+      "totalStars": 344946,
+      "forks": 30574,
       "starsToday": 18680,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 358985,
-      "forks": 30384,
+      "totalStars": 359263,
+      "forks": 30400,
       "starsToday": 25490,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4882,
-      "forks": 802,
+      "totalStars": 4899,
+      "forks": 803,
       "starsToday": 829,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3801,
+      "totalStars": 3806,
       "forks": 409,
       "starsToday": 341,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6267,
+      "totalStars": 6269,
       "forks": 403,
       "starsToday": 229,
       "rank": 7
@@ -116,7 +116,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17688,
+      "totalStars": 17692,
       "forks": 4682,
       "starsToday": 259,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27573,
-      "forks": 3168,
+      "totalStars": 27579,
+      "forks": 3170,
       "starsToday": 809,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22188,
+      "totalStars": 22190,
       "forks": 1166,
       "starsToday": 462,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13918,
+      "totalStars": 13919,
       "forks": 3236,
       "starsToday": 117,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178566,
-      "forks": 29203,
+      "totalStars": 178633,
+      "forks": 29212,
       "starsToday": 8292,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7597,
+      "totalStars": 7601,
       "forks": 299,
       "starsToday": 309,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27100,
-      "forks": 2786,
+      "totalStars": 27106,
+      "forks": 2788,
       "starsToday": 414,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "🤖 A minimal and customizable Docker image running the Android emulator as a service.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8047,
-      "forks": 644,
+      "totalStars": 8051,
+      "forks": 645,
       "starsToday": 592,
       "rank": 16
     }
