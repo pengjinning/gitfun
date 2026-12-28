@@ -1,6 +1,6 @@
 {
   "fullName": "cockroachdb/cockroach",
-  "fetchedAt": "2026-12-27T00:30:19.053Z",
+  "fetchedAt": "2026-12-28T00:30:29.524Z",
   "topics": [
     "cockroachdb",
     "database",
@@ -9,7 +9,7 @@
     "hacktoberfest",
     "sql"
   ],
-  "openIssues": 7702,
+  "openIssues": 7703,
   "homepage": "https://www.cockroachlabs.com",
   "license": null,
   "createdAt": "2014-02-06T00:18:47Z",

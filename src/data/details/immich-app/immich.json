@@ -1,6 +1,6 @@
 {
   "fullName": "immich-app/immich",
-  "fetchedAt": "2026-12-27T00:30:00.291Z",
+  "fetchedAt": "2026-12-28T00:30:15.498Z",
   "topics": [
     "backup-tool",
     "flutter",
@@ -19,7 +19,7 @@
     "typescript",
     "videos"
   ],
-  "openIssues": 660,
+  "openIssues": 669,
   "homepage": "https://immich.app",
   "license": "AGPL-3.0",
   "createdAt": "2022-02-03T15:56:27Z",

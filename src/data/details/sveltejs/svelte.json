@@ -1,16 +1,16 @@
 {
   "fullName": "sveltejs/svelte",
-  "fetchedAt": "2026-12-27T00:30:07.052Z",
+  "fetchedAt": "2026-12-28T00:30:22.566Z",
   "topics": [
     "compiler",
     "template",
     "ui"
   ],
-  "openIssues": 1004,
+  "openIssues": 1013,
   "homepage": "https://svelte.dev",
   "license": "MIT",
   "createdAt": "2016-11-20T18:13:05Z",
-  "pushedAt": "2026-12-26T17:31:40Z",
+  "pushedAt": "2026-12-27T21:11:00Z",
   "readmeExcerpt": "Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM.\n\nLearn more at the Svelte website, or stop by the Discord chatroom.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/23617963?v=4",
   "descriptionZh": "面向普通大众的网页开发"

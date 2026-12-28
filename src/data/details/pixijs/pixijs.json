@@ -1,6 +1,6 @@
 {
   "fullName": "pixijs/pixijs",
-  "fetchedAt": "2026-12-27T00:30:04.973Z",
+  "fetchedAt": "2026-12-28T00:30:18.353Z",
   "topics": [
     "canvas",
     "canvas2d",
@@ -18,7 +18,7 @@
     "webgl",
     "webgpu"
   ],
-  "openIssues": 556,
+  "openIssues": 562,
   "homepage": "http://pixijs.com",
   "license": "MIT",
   "createdAt": "2013-01-21T22:40:50Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "simular-ai/Agent-S",
-  "fetchedAt": "2026-12-27T00:30:33.404Z",
+  "fetchedAt": "2026-12-28T00:30:41.013Z",
   "topics": [
     "agent-computer-interface",
     "ai-agents",
@@ -16,7 +16,7 @@
     "planning",
     "retrieval-augmented-generation"
   ],
-  "openIssues": 100,
+  "openIssues": 101,
   "homepage": "https://www.simular.ai",
   "license": "Apache-2.0",
   "createdAt": "2024-10-09T15:43:12Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "maxrave-dev/SimpMusic",
-  "fetchedAt": "2026-12-27T00:30:38.687Z",
+  "fetchedAt": "2026-12-28T00:30:46.239Z",
   "topics": [
     "android",
     "android-16",
@@ -21,12 +21,12 @@
     "youtube",
     "youtube-music"
   ],
-  "openIssues": 516,
+  "openIssues": 522,
   "homepage": "https://simpmusic.org/",
   "license": "GPL-3.0",
   "createdAt": "2023-04-15T04:53:33Z",
   "pushedAt": "2026-12-26T18:06:11Z",
   "readmeExcerpt": "kotlin-footguns — the Kotlin, Compose Multiplatform and desktop JVM traps this project ran into the hard way. Star it if it saves you a night.\n\nDiscord · GitHub Issues · Reddit",
   "avatarUrl": "https://avatars.githubusercontent.com/u/113747128?v=4",
-  "descriptionZh": "一款使用 YouTube Music 作为后端的跨平台音乐应用"
+  "descriptionZh": null
 }

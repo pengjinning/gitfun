@@ -1,6 +1,6 @@
 {
   "fullName": "affaan-m/ECC",
-  "fetchedAt": "2026-12-27T00:29:45.041Z",
+  "fetchedAt": "2026-12-28T00:30:05.980Z",
   "topics": [
     "ai-agents",
     "anthropic",
@@ -11,7 +11,7 @@
     "mcp",
     "productivity"
   ],
-  "openIssues": 286,
+  "openIssues": 301,
   "homepage": "https://ecc.tools",
   "license": "MIT",
   "createdAt": "2026-01-18T00:51:51Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "Thysrael/Horizon",
-  "fetchedAt": "2026-12-27T00:29:40.016Z",
+  "fetchedAt": "2026-12-28T00:30:03.780Z",
   "topics": [
     "aggregator",
     "feishu-bot",
@@ -12,11 +12,11 @@
     "python",
     "webhook"
   ],
-  "openIssues": 30,
+  "openIssues": 18,
   "homepage": "https://www.horizon1123.top",
   "license": "MIT",
   "createdAt": "2026-02-20T08:22:45Z",
-  "pushedAt": "2026-12-27T00:02:01Z",
+  "pushedAt": "2026-12-28T00:02:33Z",
   "readmeExcerpt": "v2.0.0: Custom Profiles\n\nAll releases → · Changelog",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72613958?v=4",
   "descriptionZh": null
