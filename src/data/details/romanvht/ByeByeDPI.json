@@ -1,16 +1,16 @@
 {
   "fullName": "romanvht/ByeByeDPI",
-  "fetchedAt": "2026-12-27T12:16:24.810Z",
+  "fetchedAt": "2026-12-28T12:18:37.384Z",
   "topics": [
     "android",
     "byedpi"
   ],
-  "openIssues": 5,
+  "openIssues": 6,
   "homepage": "https://byebyedpi.xyz",
   "license": "GPL-3.0",
   "createdAt": "2024-08-31T13:56:18Z",
   "pushedAt": "2026-12-10T15:39:33Z",
   "readmeExcerpt": "Приложение для Android, которое локально запускает ByeDPI и перенаправляет весь трафик через него.\n\nПриложение не является VPN. Оно использует VPN-режим на Android для перенаправления трафика, но не передает ничего на удаленный сервер. Оно не шифрует трафик и не скрывает ваш IP-адрес.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/36431458?v=4",
-  "descriptionZh": "该应用程序在本地运行ByeDPI，并将所有流量重定向至其。"
+  "descriptionZh": null
 }

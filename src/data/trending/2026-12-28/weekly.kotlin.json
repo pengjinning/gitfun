@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T06:26:00.969Z",
+  "fetchedAt": "2026-12-28T12:16:13.015Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,36 +12,10 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4036,
+      "totalStars": 4041,
       "forks": 427,
       "starsToday": 187,
       "rank": 1
-    },
-    {
-      "fullName": "Mahmud0808/TeleDrive",
-      "owner": "Mahmud0808",
-      "name": "TeleDrive",
-      "url": "https://github.com/Mahmud0808/TeleDrive",
-      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1418,
-      "forks": 162,
-      "starsToday": 213,
-      "rank": 2
-    },
-    {
-      "fullName": "realidkroo/Mochy-Music",
-      "owner": "realidkroo",
-      "name": "Mochy-Music",
-      "url": "https://github.com/realidkroo/Mochy-Music",
-      "description": "A modern, cool, sleek music player. made with <3",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 11664,
-      "forks": 405,
-      "starsToday": 2171,
-      "rank": 3
     },
     {
       "fullName": "deniscerri/ytdlnis",
@@ -51,10 +25,10 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11898,
+      "totalStars": 11902,
       "forks": 597,
       "starsToday": 208,
-      "rank": 4
+      "rank": 2
     },
     {
       "fullName": "ktorio/ktor",
@@ -64,10 +38,23 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14633,
-      "forks": 1360,
+      "totalStars": 14634,
+      "forks": 1362,
       "starsToday": 38,
-      "rank": 5
+      "rank": 3
+    },
+    {
+      "fullName": "Mahmud0808/TeleDrive",
+      "owner": "Mahmud0808",
+      "name": "TeleDrive",
+      "url": "https://github.com/Mahmud0808/TeleDrive",
+      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 1423,
+      "forks": 163,
+      "starsToday": 213,
+      "rank": 4
     },
     {
       "fullName": "fw867/hypercar",
@@ -77,36 +64,23 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 594,
-      "forks": 91,
+      "totalStars": 602,
+      "forks": 94,
       "starsToday": 146,
+      "rank": 5
+    },
+    {
+      "fullName": "realidkroo/Mochy-Music",
+      "owner": "realidkroo",
+      "name": "Mochy-Music",
+      "url": "https://github.com/realidkroo/Mochy-Music",
+      "description": "A modern, cool, sleek music player. made with <3",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 11754,
+      "forks": 408,
+      "starsToday": 2171,
       "rank": 6
-    },
-    {
-      "fullName": "tanujnotes/Supernova",
-      "owner": "tanujnotes",
-      "name": "Supernova",
-      "url": "https://github.com/tanujnotes/Supernova",
-      "description": "Infinitely customisable Android launcher.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 948,
-      "forks": 89,
-      "starsToday": 197,
-      "rank": 7
-    },
-    {
-      "fullName": "JetBrains/kotlin",
-      "owner": "JetBrains",
-      "name": "kotlin",
-      "url": "https://github.com/JetBrains/kotlin",
-      "description": "The Kotlin Programming Language.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 53711,
-      "forks": 6538,
-      "starsToday": 53,
-      "rank": 8
     },
     {
       "fullName": "capcom6/android-sms-gateway",
@@ -116,9 +90,35 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6317,
-      "forks": 1135,
+      "totalStars": 6322,
+      "forks": 1137,
       "starsToday": 177,
+      "rank": 7
+    },
+    {
+      "fullName": "keiyoushi/extensions-source",
+      "owner": "keiyoushi",
+      "name": "extensions-source",
+      "url": "https://github.com/keiyoushi/extensions-source",
+      "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 5027,
+      "forks": 1950,
+      "starsToday": 27,
+      "rank": 8
+    },
+    {
+      "fullName": "topjohnwu/Magisk",
+      "owner": "topjohnwu",
+      "name": "Magisk",
+      "url": "https://github.com/topjohnwu/Magisk",
+      "description": "The Magic Mask for Android",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 65181,
+      "forks": 20018,
+      "starsToday": 228,
       "rank": 9
     },
     {
@@ -135,6 +135,32 @@
       "rank": 10
     },
     {
+      "fullName": "macedonga/visor",
+      "owner": "macedonga",
+      "name": "visor",
+      "url": "https://github.com/macedonga/visor",
+      "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 388,
+      "forks": 92,
+      "starsToday": 66,
+      "rank": 11
+    },
+    {
+      "fullName": "JetBrains/kotlin",
+      "owner": "JetBrains",
+      "name": "kotlin",
+      "url": "https://github.com/JetBrains/kotlin",
+      "description": "The Kotlin Programming Language.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 53715,
+      "forks": 6539,
+      "starsToday": 53,
+      "rank": 12
+    },
+    {
       "fullName": "prototux/AARE",
       "owner": "prototux",
       "name": "AARE",
@@ -142,10 +168,10 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 999,
-      "forks": 108,
+      "totalStars": 1002,
+      "forks": 109,
       "starsToday": 171,
-      "rank": 11
+      "rank": 13
     },
     {
       "fullName": "JunkFood02/Seal",
@@ -155,75 +181,23 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32078,
-      "forks": 1690,
+      "totalStars": 32083,
+      "forks": 1691,
       "starsToday": 303,
-      "rank": 12
-    },
-    {
-      "fullName": "topjohnwu/Magisk",
-      "owner": "topjohnwu",
-      "name": "Magisk",
-      "url": "https://github.com/topjohnwu/Magisk",
-      "description": "The Magic Mask for Android",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 65167,
-      "forks": 20016,
-      "starsToday": 228,
-      "rank": 13
-    },
-    {
-      "fullName": "macedonga/visor",
-      "owner": "macedonga",
-      "name": "visor",
-      "url": "https://github.com/macedonga/visor",
-      "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 385,
-      "forks": 91,
-      "starsToday": 66,
       "rank": 14
     },
     {
-      "fullName": "LegadoTeam/legado",
-      "owner": "LegadoTeam",
-      "name": "legado",
-      "url": "https://github.com/LegadoTeam/legado",
-      "description": "Legado 3.0 Book Reader with powerful controls",
+      "fullName": "ymusic-io/YMusicV4",
+      "owner": "ymusic-io",
+      "name": "YMusicV4",
+      "url": "https://github.com/ymusic-io/YMusicV4",
+      "description": "Multiplatform music player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2390,
-      "forks": 538,
-      "starsToday": 110,
+      "totalStars": 473,
+      "forks": 115,
+      "starsToday": 38,
       "rank": 15
-    },
-    {
-      "fullName": "compose-miuix-ui/miuix",
-      "owner": "compose-miuix-ui",
-      "name": "miuix",
-      "url": "https://github.com/compose-miuix-ui/miuix",
-      "description": "A UI library for Compose Multiplatform",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 2204,
-      "forks": 171,
-      "starsToday": 151,
-      "rank": 16
-    },
-    {
-      "fullName": "maxrave-dev/SimpMusic",
-      "owner": "maxrave-dev",
-      "name": "SimpMusic",
-      "url": "https://github.com/maxrave-dev/SimpMusic",
-      "description": "A cross-platform music app using YouTube Music for backend",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 15256,
-      "forks": 941,
-      "starsToday": 285,
-      "rank": 17
     }
   ]
 }

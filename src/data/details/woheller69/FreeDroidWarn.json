@@ -1,0 +1,13 @@
+{
+  "fullName": "woheller69/FreeDroidWarn",
+  "fetchedAt": "2026-12-28T12:18:03.077Z",
+  "topics": [],
+  "openIssues": 14,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2025-08-26T11:53:34Z",
+  "pushedAt": "2026-10-28T16:02:01Z",
+  "readmeExcerpt": "From 2026/2027 onward, Google will require developer verification for all Android apps on certified devices, including those installed outside of the Play Store.\n\nThis library shows an alert dialog with a deprecation warning informing the user that the developer is not going to provide verification. It uses this text:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68678880?v=4",
+  "descriptionZh": null
+}

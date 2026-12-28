@@ -1,0 +1,31 @@
+{
+  "fullName": "rahilp/second-brain-cloudflare",
+  "fetchedAt": "2026-12-28T12:17:35.118Z",
+  "topics": [
+    "ai-memory",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "cloudflare",
+    "cloudflare-workers",
+    "d1",
+    "ios-shortcuts",
+    "mcp",
+    "model-context-protocol",
+    "obsidian-plugin",
+    "personal-knowledge-management",
+    "second-brain",
+    "semantic-search",
+    "typescript",
+    "vectorize",
+    "workers"
+  ],
+  "openIssues": 11,
+  "homepage": "https://www.thesecondbrain.dev",
+  "license": "MIT",
+  "createdAt": "2026-05-09T23:10:58Z",
+  "pushedAt": "2026-12-27T14:03:38Z",
+  "readmeExcerpt": "The desktop app is the easiest way to start. It builds your Second Brain and connects your AI tools in about two minutes, with no terminal or Cloudflare setup required. Prefer your own deploy? Use the Deploy to Cloudflare button above.\n\nNew in 4.2: Memory Explorer. In apps that support MCP Apps, such as Claude and ChatGPT, ask \"show me my memories\" and a panel opens right in the chat. Search your memories, switch between yours and your team's, filter by project, and attach one to your next message. It's read-only, so it can't change or delete anything.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13054343?v=4",
+  "descriptionZh": "每个人工智能工具都有一个内存层。存储任何内容一次 - 在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中调用它。在 Cloudflare 的免费套餐上自行托管。"
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "oapi-codegen/oapi-codegen",
+  "fetchedAt": "2026-12-28T12:17:55.187Z",
+  "topics": [
+    "go",
+    "golang",
+    "openapi",
+    "openapi-codegen",
+    "openapi-generator",
+    "openapi3",
+    "rest-api",
+    "rest-api-client",
+    "swagger"
+  ],
+  "openIssues": 245,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2019-02-27T23:59:59Z",
+  "pushedAt": "2026-12-28T05:25:40Z",
+  "readmeExcerpt": "oapi-codegen is a command-line tool and library to convert OpenAPI specifications to Go code, be it server-side implementations, API clients, or simply HTTP models.\n\nUsing oapi-codegen allows you to reduce the boilerplate required to create or integrate with services based on OpenAPI 3.0 and OpenAPI 3.1, and instead focus on writing your business logic, and working on the real value-add for your organisation.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/142752710?v=4",
+  "descriptionZh": "根据 OpenAPI 3 规范生成 Go 客户端和服务器样板"
+}

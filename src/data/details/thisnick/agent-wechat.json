@@ -1,12 +1,12 @@
 {
   "fullName": "thisnick/agent-wechat",
-  "fetchedAt": "2026-12-27T12:15:31.345Z",
+  "fetchedAt": "2026-12-28T12:17:26.039Z",
   "topics": [],
-  "openIssues": 45,
+  "openIssues": 65,
   "homepage": "https://thisnick.github.io/agent-wechat/",
   "license": "MIT",
   "createdAt": "2026-02-01T10:54:54Z",
-  "pushedAt": "2026-12-27T09:54:14Z",
+  "pushedAt": "2026-12-28T11:16:17Z",
   "readmeExcerpt": "Open source WeChat client alternative for desktop, AI agents, and automation.\n\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11659178?v=4",
   "descriptionZh": null

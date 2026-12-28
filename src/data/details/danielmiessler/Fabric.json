@@ -1,6 +1,6 @@
 {
   "fullName": "danielmiessler/Fabric",
-  "fetchedAt": "2026-12-27T12:15:38.514Z",
+  "fetchedAt": "2026-12-28T12:17:49.834Z",
   "topics": [
     "ai",
     "augmentation",
@@ -8,12 +8,12 @@
     "life",
     "work"
   ],
-  "openIssues": 22,
+  "openIssues": 21,
   "homepage": "https://danielmiessler.com/p/fabric-origin-story",
   "license": "MIT",
   "createdAt": "2024-01-03T23:18:31Z",
-  "pushedAt": "2026-12-27T09:55:43Z",
+  "pushedAt": "2026-12-28T11:10:52Z",
   "readmeExcerpt": "Since the start of modern AI in late 2022 we've seen an extraordinary number of AI applications for accomplishing tasks. There are thousands of websites, chat-bots, mobile apps, and other interfaces for using all the different AI out there.\n\nIt's all really exciting and powerful, but it's not easy to integrate this functionality into our lives.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/50654?v=4",
-  "descriptionZh": "Fabric 是一个开源框架，旨在利用人工智能增强人类的能力。它提供了一个模块化系统，使用一套众包的 AI 提示来解决具体问题，这套提示可以在任何地方使用。"
+  "descriptionZh": "Fabric 是一个使用人工智能增强人类能力的开源框架。它提供了一个模块化系统，用于使用一组可在任何地方使用的众包人工智能提示来解决特定问题。"
 }

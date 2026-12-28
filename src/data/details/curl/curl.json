@@ -1,0 +1,33 @@
+{
+  "fullName": "curl/curl",
+  "fetchedAt": "2026-12-28T12:18:16.343Z",
+  "topics": [
+    "c",
+    "client",
+    "curl",
+    "ftp",
+    "gopher",
+    "http",
+    "https",
+    "imaps",
+    "ldap",
+    "libcurl",
+    "library",
+    "mqtt",
+    "pop3",
+    "scp",
+    "sftp",
+    "transfer-data",
+    "transferring-data",
+    "user-agent",
+    "websocket"
+  ],
+  "openIssues": 97,
+  "homepage": "https://curl.se/",
+  "license": null,
+  "createdAt": "2010-03-18T22:32:22Z",
+  "pushedAt": "2026-12-28T10:11:42Z",
+  "readmeExcerpt": "curl is a command-line tool for transferring data from or to a server using URLs. It supports these protocols: DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS.\n\nLearn how to use curl by reading [the man page](https://curl.se/docs/manpage.html) or [everything curl](https://everything.curl.dev/).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/16928085?v=4",
+  "descriptionZh": "用于使用 URL 语法传输数据的命令行工具和库，支持 DICT、FILE、FTP、FTPS、GOPHER、GOPHERS、HTTP、HTTPS、IMAP、IMAPS、LDAP、LDAPS、MQTT、MQTTS、POP3、POP3S、RTSP、RTSPS、SCP、SFTP、SMTP、SMTPS、TELNET、TFTP、WS 和 WSS。 libcurl 提供了无数强大的功能"
+}

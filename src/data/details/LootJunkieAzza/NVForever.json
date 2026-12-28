@@ -1,0 +1,13 @@
+{
+  "fullName": "LootJunkieAzza/NVForever",
+  "fetchedAt": "2026-12-28T12:17:48.244Z",
+  "topics": [],
+  "openIssues": 970,
+  "homepage": "http://nv-forever.com",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-06T17:02:47Z",
+  "pushedAt": "2026-12-28T12:12:04Z",
+  "readmeExcerpt": "An open-source, clean-room reimplementation of the Fallout: New Vegas engine, in the spirit of OpenMW. It runs on the data files of your own copy of the game; it ships no Bethesda content and contains no Bethesda or Gamebryo code.\n\nNVForever is not affiliated with or endorsed by Bethesda Softworks, ZeniMax Media, Microsoft or Obsidian Entertainment. See LEGAL.md.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/236273649?v=4",
+  "descriptionZh": "NVForever 用 Rust 重建了新的维加斯游戏引擎"
+}

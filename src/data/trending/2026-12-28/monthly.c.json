@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T06:26:00.969Z",
+  "fetchedAt": "2026-12-28T12:16:13.015Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159389,
-      "forks": 14574,
+      "totalStars": 159436,
+      "forks": 14580,
       "starsToday": 3716,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143124,
-      "forks": 8807,
+      "totalStars": 143147,
+      "forks": 8811,
       "starsToday": 2006,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17300,
+      "totalStars": 17301,
       "forks": 3275,
       "starsToday": 266,
       "rank": 3
@@ -51,10 +51,23 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4250,
-      "forks": 387,
+      "totalStars": 4275,
+      "forks": 389,
       "starsToday": 2643,
       "rank": 4
+    },
+    {
+      "fullName": "madler/zlib",
+      "owner": "madler",
+      "name": "zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 7467,
+      "forks": 2969,
+      "starsToday": 216,
+      "rank": 5
     },
     {
       "fullName": "VirtualBox/virtualbox",
@@ -65,9 +78,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 1776,
-      "forks": 440,
+      "forks": 442,
       "starsToday": 267,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "valkey-io/valkey",
@@ -77,10 +90,10 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28179,
+      "totalStars": 28183,
       "forks": 1633,
       "starsToday": 413,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "git/git",
@@ -90,10 +103,10 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 64994,
-      "forks": 28791,
+      "totalStars": 64996,
+      "forks": 28792,
       "starsToday": 661,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "luka-dev/mib2q-carplay-rgi",
@@ -103,49 +116,10 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 809,
-      "forks": 116,
+      "totalStars": 817,
+      "forks": 117,
       "starsToday": 269,
-      "rank": 8
-    },
-    {
-      "fullName": "openwrt/openwrt",
-      "owner": "openwrt",
-      "name": "openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 29934,
-      "forks": 13823,
-      "starsToday": 607,
       "rank": 9
-    },
-    {
-      "fullName": "Dr-TSNG/ZygiskNext",
-      "owner": "Dr-TSNG",
-      "name": "ZygiskNext",
-      "url": "https://github.com/Dr-TSNG/ZygiskNext",
-      "description": "Standalone implementation of Zygisk",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 11841,
-      "forks": 653,
-      "starsToday": 688,
-      "rank": 10
-    },
-    {
-      "fullName": "madler/zlib",
-      "owner": "madler",
-      "name": "zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7468,
-      "forks": 2969,
-      "starsToday": 216,
-      "rank": 11
     },
     {
       "fullName": "ESPARGOS/esp-sdr",
@@ -155,10 +129,49 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2145,
-      "forks": 327,
+      "totalStars": 2152,
+      "forks": 329,
       "starsToday": 758,
+      "rank": 10
+    },
+    {
+      "fullName": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 25349,
+      "forks": 2487,
+      "starsToday": 959,
+      "rank": 11
+    },
+    {
+      "fullName": "openwrt/openwrt",
+      "owner": "openwrt",
+      "name": "openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 29937,
+      "forks": 13829,
+      "starsToday": 607,
       "rank": 12
+    },
+    {
+      "fullName": "Dr-TSNG/ZygiskNext",
+      "owner": "Dr-TSNG",
+      "name": "ZygiskNext",
+      "url": "https://github.com/Dr-TSNG/ZygiskNext",
+      "description": "Standalone implementation of Zygisk",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 11850,
+      "forks": 653,
+      "starsToday": 688,
+      "rank": 13
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -168,35 +181,22 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25610,
+      "totalStars": 25612,
       "forks": 1812,
       "starsToday": 505,
-      "rank": 13
-    },
-    {
-      "fullName": "libuv/libuv",
-      "owner": "libuv",
-      "name": "libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 27417,
-      "forks": 4064,
-      "starsToday": 77,
       "rank": 14
     },
     {
-      "fullName": "KernelSU-Next/KernelSU-Next",
-      "owner": "KernelSU-Next",
-      "name": "KernelSU-Next",
-      "url": "https://github.com/KernelSU-Next/KernelSU-Next",
-      "description": "An advanced Kernel based root solution for Android",
+      "fullName": "henrypp/memreduct",
+      "owner": "henrypp",
+      "name": "memreduct",
+      "url": "https://github.com/henrypp/memreduct",
+      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5362,
-      "forks": 1401,
-      "starsToday": 390,
+      "totalStars": 11958,
+      "forks": 674,
+      "starsToday": 613,
       "rank": 15
     }
   ]

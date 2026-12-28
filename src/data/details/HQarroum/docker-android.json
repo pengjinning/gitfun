@@ -1,6 +1,6 @@
 {
   "fullName": "HQarroum/docker-android",
-  "fetchedAt": "2026-12-25T12:16:46.951Z",
+  "fetchedAt": "2026-12-28T12:19:36.246Z",
   "topics": [
     "android",
     "android-emulator",
@@ -15,5 +15,5 @@
   "pushedAt": "2026-11-22T12:46:30Z",
   "readmeExcerpt": "Current version: 1.1.0\n\n📋 Table of contents",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1384633?v=4",
-  "descriptionZh": "🤖 一个精简且可定制的 Docker 镜像，将 Android 模拟器作为服务运行。"
+  "descriptionZh": null
 }

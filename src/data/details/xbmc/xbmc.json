@@ -1,0 +1,31 @@
+{
+  "fullName": "xbmc/xbmc",
+  "fetchedAt": "2026-12-28T12:18:08.864Z",
+  "topics": [
+    "android",
+    "c-plus-plus",
+    "entertainment-hub",
+    "hacktoberfest",
+    "home-theater",
+    "ios",
+    "kodi",
+    "linux",
+    "macos",
+    "media-center",
+    "media-player",
+    "multimedia",
+    "python",
+    "windows-desktop",
+    "windows-uwp",
+    "xbmc",
+    "xml"
+  ],
+  "openIssues": 663,
+  "homepage": "https://kodi.tv/",
+  "license": "GPL-2.0",
+  "createdAt": "2011-01-03T21:18:51Z",
+  "pushedAt": "2026-12-28T12:05:18Z",
+  "readmeExcerpt": "Kodi is an award-winning free and open source software media player and entertainment hub for digital media. Available as a native application for Android, Linux, BSD, macOS, iOS, tvOS and Windows operating systems, Kodi runs on most common processor architectures.\n\nCreated in 2003 by a group of like minded programmers, Kodi is a non-profit project run by the XBMC Foundation and developed by volunteers located around the world. More than 500 software developers have contributed to Kodi to date, and 100-plus translators have worked to expand its reach, making it available in more than 70 languages.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/199122?v=4",
+  "descriptionZh": "Kodi 是一款屡获殊荣的免费开源家庭影院/媒体中心软件和数字媒体娱乐中心。凭借其漂亮的界面和强大的换肤引擎，它可用于 Android、BSD、Linux、macOS、iOS、tvOS 和 Windows。"
+}

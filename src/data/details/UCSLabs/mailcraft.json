@@ -1,0 +1,24 @@
+{
+  "fullName": "UCSLabs/mailcraft",
+  "fetchedAt": "2026-12-28T12:17:46.148Z",
+  "topics": [
+    "calendar",
+    "egui",
+    "email-client",
+    "imap",
+    "mcp",
+    "microsoft-graph",
+    "outlook",
+    "rust",
+    "smtp",
+    "wasm"
+  ],
+  "openIssues": 732,
+  "homepage": "https://mailcraft.work",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-12T21:30:57Z",
+  "pushedAt": "2026-12-28T12:17:24Z",
+  "readmeExcerpt": "Mail: accounts, nested folders and favourites, a virtualised message list grouped by date (or sender, importance), sort, filters, conversations, pinning, a reading pane (right, bottom or off) whose text you can select and copy, flags with due dates, colour categories, importance, junk and archive, move and copy (or drag onto a folder), two-step delete with a question before anything is gone for good, Send / Receive › Work Offline, and how far back each account keeps its mail in full on this computer (older mail keeps its headers and preview and comes down again when opened), flag and delete on the row under the pointer, a click on a row's left edge to switch read and unread, a double-click…\n\nS…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/278048116?v=4",
+  "descriptionZh": "MailCraft：一个开源、干净的邮件、日历和联系人程序，采用纯 Rust，适用于 Microsoft 365、Outlook.com 和 IMAP。公开测试版。"
+}

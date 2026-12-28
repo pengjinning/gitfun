@@ -1,0 +1,18 @@
+{
+  "fullName": "emscripten-core/emscripten",
+  "fetchedAt": "2026-12-28T12:19:05.601Z",
+  "topics": [
+    "emscripten",
+    "hacktoberfest",
+    "wasm",
+    "webassembly"
+  ],
+  "openIssues": 2540,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2011-02-12T05:23:30Z",
+  "pushedAt": "2026-12-24T09:16:39Z",
+  "readmeExcerpt": "Emscripten compiles C and C++ to WebAssembly using LLVM and Binaryen. Emscripten output can run on the Web, in Node.js, and in wasm runtimes.\n\nEmscripten provides Web support for popular portable APIs such as OpenGL and SDL2, allowing complex graphical native applications to be ported, such as and Google Earth. It can probably port your codebase, too!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/46011144?v=4",
+  "descriptionZh": null
+}

@@ -1,12 +1,12 @@
 {
   "fullName": "yetone/alma-releases",
-  "fetchedAt": "2026-12-27T12:16:07.833Z",
+  "fetchedAt": "2026-12-28T12:18:27.593Z",
   "topics": [],
-  "openIssues": 192,
+  "openIssues": 195,
   "homepage": "https://alma.now",
   "license": null,
   "createdAt": "2025-12-03T09:13:40Z",
-  "pushedAt": "2026-12-27T12:12:51Z",
+  "pushedAt": "2026-12-28T12:00:23Z",
   "readmeExcerpt": "Alma's release builds live here.\n\nBug reports and feature requests: come to the Discord server at https://discord.gg/h5brCvjVDM, where replies are quickest.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
   "descriptionZh": null

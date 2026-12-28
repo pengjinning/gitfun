@@ -1,6 +1,6 @@
 {
   "fullName": "pi-hole/pi-hole",
-  "fetchedAt": "2026-12-27T12:16:55.949Z",
+  "fetchedAt": "2026-12-28T12:19:08.989Z",
   "topics": [
     "ad-blocker",
     "blocker",
@@ -14,12 +14,12 @@
     "raspberry-pi",
     "shell"
   ],
-  "openIssues": 43,
+  "openIssues": 48,
   "homepage": "https://pi-hole.net",
   "license": null,
   "createdAt": "2014-06-08T15:02:55Z",
-  "pushedAt": "2026-12-27T11:09:46Z",
+  "pushedAt": "2026-12-27T19:18:01Z",
   "readmeExcerpt": "The Pi-hole® is a DNS sinkhole that protects your devices from unwanted content without installing any client-side software.\n\nEasy-to-install: our dialogs walk you through the simple installation process in less than ten minutes Resolute: content is blocked in non-browser locations, such as ad-laden mobile apps and smart TVs Responsive: seamlessly speeds up the feel of everyday browsing by caching DNS queries Lightweight: runs smoothly with minimal hardware and software requirements Robust: a command-line interface that is quality assured for interoperability Insightful: a beautiful responsive Web Interface dashboard to view and control your Pi-hole Versatile: can optionally function as a…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16827203?v=4",
-  "descriptionZh": "互联网广告的黑洞"
+  "descriptionZh": null
 }

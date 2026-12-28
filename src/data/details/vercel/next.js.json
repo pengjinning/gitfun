@@ -1,6 +1,6 @@
 {
   "fullName": "vercel/next.js",
-  "fetchedAt": "2026-12-27T12:16:30.728Z",
+  "fetchedAt": "2026-12-28T12:18:43.275Z",
   "topics": [
     "blog",
     "browser",
@@ -17,12 +17,12 @@
     "universal",
     "vercel"
   ],
-  "openIssues": 4394,
+  "openIssues": 4398,
   "homepage": "https://nextjs.org",
   "license": "MIT",
   "createdAt": "2016-10-05T23:32:51Z",
-  "pushedAt": "2026-12-27T12:12:19Z",
+  "pushedAt": "2026-12-28T11:11:25Z",
   "readmeExcerpt": "Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds.\n\nVisit our Learn Next.js course to get started with Next.js. Visit the Next.js Showcase to see more sites built with Next.js.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14985020?v=4",
-  "descriptionZh": "React 框架"
+  "descriptionZh": null
 }

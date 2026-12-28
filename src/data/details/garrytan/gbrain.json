@@ -1,12 +1,12 @@
 {
   "fullName": "garrytan/gbrain",
-  "fetchedAt": "2026-12-27T12:15:20.195Z",
+  "fetchedAt": "2026-12-28T12:17:31.736Z",
   "topics": [],
-  "openIssues": 1548,
+  "openIssues": 1537,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-04-05T14:40:56Z",
-  "pushedAt": "2026-12-27T11:56:30Z",
+  "pushedAt": "2026-12-28T12:15:13Z",
   "readmeExcerpt": "GBrain gives your AI agents shared, cited memory over plain Markdown. Save a decision in Claude Code and retrieve it in Codex, Cursor, or ChatGPT over MCP or the CLI.\n\nWhen a decision changes, can your agent find the correction? In our 2,160-trial synthetic benchmark, on the 36-task evaluation over 100,000 synthetic records, each of three models scored 18 of 36 (50.0%) with keyword search. Marking outdated records and following citations to corrections in an isolated retrieval harness raised each model to 34 of 36 (94.4%, +44.4 percentage points). We tested a research prototype harness, not a released version of GBrain. In our follow-up benchmark on the same 100,000-record tasks, unmodified…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4",
   "descriptionZh": "加里固执己见的 OpenClaw/Hermes 特工大脑"

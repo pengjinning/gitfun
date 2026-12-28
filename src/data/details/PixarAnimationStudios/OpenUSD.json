@@ -1,0 +1,13 @@
+{
+  "fullName": "PixarAnimationStudios/OpenUSD",
+  "fetchedAt": "2026-12-28T12:18:10.517Z",
+  "topics": [],
+  "openIssues": 971,
+  "homepage": "http://www.openusd.org",
+  "license": null,
+  "createdAt": "2016-05-06T00:02:56Z",
+  "pushedAt": "2026-12-24T20:57:45Z",
+  "readmeExcerpt": "Universal Scene Description\n\nUniversal Scene Description (USD) is an efficient, scalable system for authoring, reading, and streaming time-sampled scene description for interchange between graphics applications.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1672744?v=4",
+  "descriptionZh": "通用场景描述"
+}

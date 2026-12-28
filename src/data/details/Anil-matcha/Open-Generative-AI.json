@@ -1,6 +1,6 @@
 {
   "fullName": "Anil-matcha/Open-Generative-AI",
-  "fetchedAt": "2026-12-27T12:17:07.479Z",
+  "fetchedAt": "2026-12-28T12:19:20.776Z",
   "topics": [
     "ai-image-generation",
     "ai-video-generation",
@@ -23,12 +23,12 @@
     "uncensored-ai-image-video-generator",
     "wan-video"
   ],
-  "openIssues": 38,
+  "openIssues": 39,
   "homepage": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
   "license": "MIT",
   "createdAt": "2023-05-09T14:12:37Z",
-  "pushedAt": "2026-12-27T07:49:10Z",
+  "pushedAt": "2026-12-28T12:18:23Z",
   "readmeExcerpt": "The free, open-source alternative to AI Video Platforms. Generate AI images and videos using 600+ state-of-the-art models across 14 studios — no content filters, no closed ecosystem, no subscription fees.\n\nCommunity: Join Discord for discussions and support",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4326215?v=4",
-  "descriptionZh": "无审查 AI 图片和视频生成器 — 免费的 AI 图片和视频生成工作室，提供 1000 多个模型（Flux、Midjourney、Kling、Sora、Veo）。无内容过滤。自托管，采用 MIT 许可证。"
+  "descriptionZh": null
 }

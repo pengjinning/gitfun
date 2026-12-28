@@ -1,0 +1,21 @@
+{
+  "fullName": "projectdiscovery/katana",
+  "fetchedAt": "2026-12-28T12:17:51.921Z",
+  "topics": [
+    "cli",
+    "crawler",
+    "gocrawler",
+    "hacktoberfest",
+    "headless",
+    "spider-framework",
+    "web-spider"
+  ],
+  "openIssues": 33,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2021-01-02T16:56:05Z",
+  "pushedAt": "2026-12-28T06:32:53Z",
+  "readmeExcerpt": "A next-generation crawling and spidering framework\n\n- Fast And fully configurable web crawling - Standard and Headless mode - JavaScript parsing / crawling - Customizable automatic form filling - Scope control - Preconfigured field / Regex - Customizable output - Preconfigured fields - INPUT - STDIN, URL and LIST - OUTPUT - STDOUT, FILE and JSON",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/50994705?v=4",
+  "descriptionZh": "下一代爬行和蜘蛛框架。"
+}

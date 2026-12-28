@@ -1,6 +1,6 @@
 {
   "fullName": "CodebuffAI/freebuff",
-  "fetchedAt": "2026-12-26T00:27:54.721Z",
+  "fetchedAt": "2026-12-28T12:19:19.225Z",
   "topics": [
     "ai-agent",
     "ai-coding-agent",
@@ -23,12 +23,12 @@
     "vibe-coding",
     "web-development"
   ],
-  "openIssues": 385,
+  "openIssues": 397,
   "homepage": "https://freebuff.com",
   "license": "Apache-2.0",
   "createdAt": "2024-07-09T21:21:56Z",
-  "pushedAt": "2026-12-25T15:24:09Z",
-  "readmeExcerpt": "The largest free AI coding agent, used by over a million developers. Free unlimited usage of powerful coding models funded by ads — no subscription, credit card, or API key required.\n\nFreebuff brings specialized coding agents, full-stack web deployment, and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone — alongside Buffy, Freebuff's free unlimited personal AI assistant. Built by the team behind Codebuff and backed by Y Combinator.",
+  "pushedAt": "2026-12-28T12:04:32Z",
+  "readmeExcerpt": "The largest, best-funded free AI coding agent, used by over 1.25 million developers. Free unlimited usage of powerful coding models funded by ads — no credit card or API key required.\n\nFreebuff brings specialized coding agents, full-stack web deployment, and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone — alongside Buffy, Freebuff's free unlimited personal AI assistant. Built in San Francisco by the team behind Codebuff (including five Y Combinator founders), Freebuff raised $15M total including a $13.3M Series A led by Standard Capital (Dalton Caldwell, Partner Emeritus at Y Combinator)…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/189203002?v=4",
-  "descriptionZh": "免费的无限量 AI 编程代理，适用于桌面、终端（CLI）、浏览器和全栈应用程序部署，另有 Buffy 个人 AI 助手。超过 100 万名开发者在使用。"
+  "descriptionZh": null
 }

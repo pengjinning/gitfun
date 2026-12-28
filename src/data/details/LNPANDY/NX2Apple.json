@@ -1,0 +1,28 @@
+{
+  "fullName": "LNPANDY/NX2Apple",
+  "fetchedAt": "2026-12-28T12:18:32.570Z",
+  "topics": [
+    "apple-silicon",
+    "custom-format",
+    "homebrew",
+    "ios",
+    "ipa",
+    "ipad",
+    "ipados",
+    "iphone",
+    "metal",
+    "native-port",
+    "nintendo-switch",
+    "nxnative",
+    "romfs",
+    "switch-games"
+  ],
+  "openIssues": 129,
+  "homepage": "https://lnpandy.github.io/NX2Apple/",
+  "license": "MIT",
+  "createdAt": "2026-10-20T18:16:07Z",
+  "pushedAt": "2026-12-28T11:41:01Z",
+  "readmeExcerpt": "NX2Apple runs Nintendo Switch games on your Mac and iPhone from your own game dumps. It is not an emulator: the game's own code runs natively on Apple silicon, and Metal draws it. The macOS launcher (or the Windows launcher for iOS builds) does the build in a few clicks (unpack, rewrite, translate the shaders, pack) and keeps your games in a library you start with Play, the way a Switch does.\n\nIt is a community fork of nxnative, which does the actual work (the code rewriter, the Horizon host, NVN on Metal and every game's profile). This fork adds the launcher and a short list of patches, and follows nxnative every day.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?v=4",
+  "descriptionZh": null
+}

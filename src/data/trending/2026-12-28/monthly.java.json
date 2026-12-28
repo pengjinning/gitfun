@@ -1,22 +1,9 @@
 {
-  "fetchedAt": "2026-12-28T06:26:00.969Z",
+  "fetchedAt": "2026-12-28T12:16:13.015Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
   "repos": [
-    {
-      "fullName": "keycloak/keycloak",
-      "owner": "keycloak",
-      "name": "keycloak",
-      "url": "https://github.com/keycloak/keycloak",
-      "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 38778,
-      "forks": 9453,
-      "starsToday": 756,
-      "rank": 1
-    },
     {
       "fullName": "apache/kafka",
       "owner": "apache",
@@ -25,9 +12,22 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34563,
-      "forks": 15811,
+      "totalStars": 34564,
+      "forks": 15816,
       "starsToday": 528,
+      "rank": 1
+    },
+    {
+      "fullName": "keycloak/keycloak",
+      "owner": "keycloak",
+      "name": "keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 38780,
+      "forks": 9455,
+      "starsToday": 756,
       "rank": 2
     },
     {
@@ -38,23 +38,10 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30824,
-      "forks": 11248,
+      "totalStars": 30830,
+      "forks": 11256,
       "starsToday": 440,
       "rank": 3
-    },
-    {
-      "fullName": "skydeadpeng/hongguo-android-cast",
-      "owner": "skydeadpeng",
-      "name": "hongguo-android-cast",
-      "url": "https://github.com/skydeadpeng/hongguo-android-cast",
-      "description": "红果短剧 Android 客户端（手机 / TV / DLNA 投屏 + IPTV 电视直播）：支持红果短剧后台连播/无损合并/云同步；内置 IPTV 直播（默认源/智能测速/M3U/TXT/4K 原画投屏与切线）及 21 个影视来源（爱看机器人/韩小圈/苹果CMS/黄果等，支持多清晰度与线路切换及投屏）。",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 549,
-      "forks": 65,
-      "starsToday": 351,
-      "rank": 4
     },
     {
       "fullName": "yashoncode/meetube",
@@ -64,10 +51,10 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 867,
-      "forks": 90,
+      "totalStars": 874,
+      "forks": 91,
       "starsToday": 452,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "hxreborn/morphe-patches",
@@ -77,23 +64,10 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 954,
+      "totalStars": 959,
       "forks": 59,
       "starsToday": 495,
-      "rank": 6
-    },
-    {
-      "fullName": "termux/termux-app",
-      "owner": "termux",
-      "name": "termux-app",
-      "url": "https://github.com/termux/termux-app",
-      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 68069,
-      "forks": 8893,
-      "starsToday": 2402,
-      "rank": 7
+      "rank": 5
     },
     {
       "fullName": "MorpheApp/morphe-patches",
@@ -103,10 +77,10 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5919,
-      "forks": 559,
+      "totalStars": 5918,
+      "forks": 561,
       "starsToday": 734,
-      "rank": 8
+      "rank": 6
     },
     {
       "fullName": "aleixrodriala/newtube",
@@ -116,10 +90,10 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1375,
-      "forks": 111,
+      "totalStars": 1377,
+      "forks": 110,
       "starsToday": 412,
-      "rank": 9
+      "rank": 7
     },
     {
       "fullName": "zalexdev/strykerapp",
@@ -129,10 +103,23 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2585,
+      "totalStars": 2589,
       "forks": 386,
       "starsToday": 423,
-      "rank": 10
+      "rank": 8
+    },
+    {
+      "fullName": "termux/termux-app",
+      "owner": "termux",
+      "name": "termux-app",
+      "url": "https://github.com/termux/termux-app",
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 68094,
+      "forks": 8894,
+      "starsToday": 2402,
+      "rank": 9
     },
     {
       "fullName": "AbdurazaaqMohammed/MP-Manager",
@@ -142,36 +129,10 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1212,
-      "forks": 162,
+      "totalStars": 1214,
+      "forks": 165,
       "starsToday": 506,
-      "rank": 11
-    },
-    {
-      "fullName": "halo-dev/halo",
-      "owner": "halo-dev",
-      "name": "halo",
-      "url": "https://github.com/halo-dev/halo",
-      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 40884,
-      "forks": 10305,
-      "starsToday": 544,
-      "rank": 12
-    },
-    {
-      "fullName": "microg/GmsCore",
-      "owner": "microg",
-      "name": "GmsCore",
-      "url": "https://github.com/microg/GmsCore",
-      "description": "Free implementation of Play Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 16006,
-      "forks": 3518,
-      "starsToday": 550,
-      "rank": 13
+      "rank": 10
     },
     {
       "fullName": "traccar/traccar",
@@ -181,9 +142,48 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8457,
-      "forks": 3581,
+      "totalStars": 8460,
+      "forks": 3582,
       "starsToday": 264,
+      "rank": 11
+    },
+    {
+      "fullName": "microg/GmsCore",
+      "owner": "microg",
+      "name": "GmsCore",
+      "url": "https://github.com/microg/GmsCore",
+      "description": "Free implementation of Play Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 16014,
+      "forks": 3519,
+      "starsToday": 550,
+      "rank": 12
+    },
+    {
+      "fullName": "termux/termux-api",
+      "owner": "termux",
+      "name": "termux-api",
+      "url": "https://github.com/termux/termux-api",
+      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 4954,
+      "forks": 1096,
+      "starsToday": 236,
+      "rank": 13
+    },
+    {
+      "fullName": "quarkusio/quarkus",
+      "owner": "quarkusio",
+      "name": "quarkus",
+      "url": "https://github.com/quarkusio/quarkus",
+      "description": "Quarkus: Supersonic Subatomic Java.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 16069,
+      "forks": 3471,
+      "starsToday": 98,
       "rank": 14
     },
     {
@@ -194,23 +194,10 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41676,
-      "forks": 4169,
+      "totalStars": 41681,
+      "forks": 4170,
       "starsToday": 795,
       "rank": 15
-    },
-    {
-      "fullName": "libgdx/libgdx",
-      "owner": "libgdx",
-      "name": "libgdx",
-      "url": "https://github.com/libgdx/libgdx",
-      "description": "Desktop/Android/HTML5/iOS Java game development framework",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 25694,
-      "forks": 6553,
-      "starsToday": 181,
-      "rank": 16
     },
     {
       "fullName": "spring-projects/spring-framework",
@@ -221,35 +208,22 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 60396,
-      "forks": 39893,
+      "forks": 39894,
       "starsToday": 163,
+      "rank": 16
+    },
+    {
+      "fullName": "libgdx/libgdx",
+      "owner": "libgdx",
+      "name": "libgdx",
+      "url": "https://github.com/libgdx/libgdx",
+      "description": "Desktop/Android/HTML5/iOS Java game development framework",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 25695,
+      "forks": 6552,
+      "starsToday": 181,
       "rank": 17
-    },
-    {
-      "fullName": "termux/termux-api",
-      "owner": "termux",
-      "name": "termux-api",
-      "url": "https://github.com/termux/termux-api",
-      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 4951,
-      "forks": 1095,
-      "starsToday": 236,
-      "rank": 18
-    },
-    {
-      "fullName": "quarkusio/quarkus",
-      "owner": "quarkusio",
-      "name": "quarkus",
-      "url": "https://github.com/quarkusio/quarkus",
-      "description": "Quarkus: Supersonic Subatomic Java.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 16067,
-      "forks": 3471,
-      "starsToday": 98,
-      "rank": 19
     },
     {
       "fullName": "apache/cassandra",
@@ -259,10 +233,23 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10210,
-      "forks": 4023,
+      "totalStars": 10212,
+      "forks": 4024,
       "starsToday": 94,
-      "rank": 20
+      "rank": 18
+    },
+    {
+      "fullName": "crimera/piko",
+      "owner": "crimera",
+      "name": "piko",
+      "url": "https://github.com/crimera/piko",
+      "description": "morphe patches for twitter and instagram",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 6493,
+      "forks": 334,
+      "starsToday": 400,
+      "rank": 19
     },
     {
       "fullName": "RikkaApps/Shizuku-API",
@@ -273,9 +260,9 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 3021,
-      "forks": 1449,
+      "forks": 1451,
       "starsToday": 189,
-      "rank": 21
+      "rank": 20
     }
   ]
 }

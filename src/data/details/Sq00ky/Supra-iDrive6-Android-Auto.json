@@ -1,0 +1,13 @@
+{
+  "fullName": "Sq00ky/Supra-iDrive6-Android-Auto",
+  "fetchedAt": "2026-12-28T12:18:11.563Z",
+  "topics": [],
+  "openIssues": 199,
+  "homepage": "https://nbtaad.com/",
+  "license": null,
+  "createdAt": "2026-10-17T00:43:16Z",
+  "pushedAt": "2026-12-27T02:28:39Z",
+  "readmeExcerpt": "A Note on Bench Setups & Retrofits I cannot provide support for bench setups. I cannot provide support for retrofits. I cannot guarantee hardware compatibility. I'm not familiar enough with 4 -> 6, or 5 -> 6, and cannot verify the hardware will work. I need to test on things I have easy access to, and I just don't have that hardware. I went through maybe 60-90 rounds of testing on my real car, and I cannot do that with you remotely.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44957111?v=4",
+  "descriptionZh": "该存储库包含在 BMW iDrive6 和 J29 Toyota Supra 上本地运行的代码。"
+}

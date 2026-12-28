@@ -1,0 +1,23 @@
+{
+  "fullName": "pmndrs/postprocessing",
+  "fetchedAt": "2026-12-28T12:17:40.355Z",
+  "topics": [
+    "2d-filter-effects",
+    "composer",
+    "effects",
+    "image-effects",
+    "image-processing",
+    "post-processing",
+    "real-time",
+    "three-js",
+    "webgl"
+  ],
+  "openIssues": 35,
+  "homepage": null,
+  "license": "Zlib",
+  "createdAt": "2015-12-08T13:20:11Z",
+  "pushedAt": "2026-12-27T17:33:15Z",
+  "readmeExcerpt": "A post processing library for three.js.\n\nDemo&ensp;&middot;&ensp;Sandbox&ensp;&middot;&ensp;Documentation&ensp;&middot;&ensp;Wiki",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45790596?v=4",
+  "descriptionZh": "Three.js 的后处理库。"
+}

@@ -1,0 +1,20 @@
+{
+  "fullName": "MagicMirrorOrg/MagicMirror",
+  "fetchedAt": "2026-12-28T12:17:39.845Z",
+  "topics": [
+    "domotics",
+    "javascript",
+    "magicmirror",
+    "mirror",
+    "raspberry-pi",
+    "smarthome"
+  ],
+  "openIssues": 15,
+  "homepage": "https://magicmirror.builders",
+  "license": "MIT",
+  "createdAt": "2014-02-19T15:48:09Z",
+  "pushedAt": "2026-12-28T11:18:20Z",
+  "readmeExcerpt": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. MagicMirror² is built by the creator of the original MagicMirror with the incredible help of a growing community of contributors.\n\nMagicMirror² focuses on a modular plugin system and uses Electron as an application wrapper. So no more web server or browser installs necessary!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/153594697?v=4",
+  "descriptionZh": "MagicMirror² 是一个开源模块化智能镜子平台。随着可安装模块的不断增加，MagicMirror² 可以让您将走廊或浴室的镜子变成您的个人助理。"
+}

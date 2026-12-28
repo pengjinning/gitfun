@@ -1,17 +1,31 @@
 {
   "fullName": "78/xiaozhi-esp32",
-  "fetchedAt": "2026-12-26T12:15:08.226Z",
+  "fetchedAt": "2026-12-28T12:18:13.115Z",
   "topics": [
+    "aec",
+    "ai-companion",
+    "ai-toys",
     "chatbot",
+    "esp-idf",
     "esp32",
-    "mcp"
+    "esp32-s3",
+    "full-duplex",
+    "iot",
+    "llm",
+    "mcp",
+    "opus",
+    "plush-toy",
+    "smart-home",
+    "voice-ai",
+    "voice-assistant",
+    "wake-word"
   ],
-  "openIssues": 726,
+  "openIssues": 730,
   "homepage": "https://xiaozhi.me",
   "license": "MIT",
   "createdAt": "2024-08-31T10:08:16Z",
-  "pushedAt": "2026-12-26T09:19:57Z",
-  "readmeExcerpt": "👉 Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】\n\nAs a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control via the MCP protocol.",
+  "pushedAt": "2026-12-28T09:55:09Z",
+  "readmeExcerpt": "👉 Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】\n\nXiaoZhi AI is a real-time voice and multimodal AI interaction system for smart hardware, uniting hardware terminals, open communication protocols, the xiaozhi.me cloud agent platform, and device/cloud MCP tooling. Through standardized open protocols (MQTT + UDP encrypted audio streaming by default for production, and WebSocket for development), devices connect to cloud real-time voice conversation, emotion-aware personas, speaker recognition, voice cloning, long-term memory, knowledge bases, and vision understanding—powering smart toys, desktop companion robots, smart home appliances,…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4488133?v=4",
   "descriptionZh": null
 }

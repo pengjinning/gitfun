@@ -1,0 +1,32 @@
+{
+  "fullName": "2hjaito/davish",
+  "fetchedAt": "2026-12-28T12:17:49.367Z",
+  "topics": [
+    "android",
+    "devops",
+    "golang",
+    "homelab",
+    "ios",
+    "linux",
+    "macos",
+    "self-hosted",
+    "server-management",
+    "server-monitor",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "svelte",
+    "sysadmin",
+    "terminal",
+    "wails",
+    "windows"
+  ],
+  "openIssues": 11,
+  "homepage": "https://davish.app",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-26T16:57:09Z",
+  "pushedAt": "2026-12-28T09:59:33Z",
+  "readmeExcerpt": "Open it and you're in. No login screen, no web panel: Davish connects to the server you used last with your SSH key and puts you on its desktop. Nothing extra listens on the server, so there is no new port to open or protect. Agentless. Davish only needs sshd and SFTP. Everything runs from your machine over SSH; nothing is copied to, installed on or left behind on the server. You see every command. Anything destructive (stop a service, remove a file, restart a container, replace a crontab) shows the exact command before it runs. The command log records everything Davish ran on your behalf, and exports the changes as a shell script you can read and run again. Secrets stay in your keychain.…\n\nTe…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/89396036?v=4",
+  "descriptionZh": "您的服务器，作为桌面。具有类似操作系统 UI 的轻量级 SSH 客户端，适用于 macOS、Windows、Linux、Android 和 iOS。服务器上无需安装任何内容。"
+}

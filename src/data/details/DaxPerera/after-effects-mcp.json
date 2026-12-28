@@ -1,0 +1,25 @@
+{
+  "fullName": "DaxPerera/after-effects-mcp",
+  "fetchedAt": "2026-12-28T12:17:38.332Z",
+  "topics": [
+    "after-effects",
+    "ai",
+    "automation",
+    "javascript",
+    "mcp",
+    "model-context-protocol",
+    "motion-graphics",
+    "nodejs",
+    "remote-control",
+    "typescript",
+    "video-editing"
+  ],
+  "openIssues": 28,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-04-12T17:48:12Z",
+  "pushedAt": "2026-04-01T03:23:05Z",
+  "readmeExcerpt": "✨ A Model Context Protocol (MCP) server for Adobe After Effects that enables AI assistants and other applications to control After Effects through a standardized protocol.\n\n🎥 Core Composition Features List all compositions in a project Get project information such as frame rate, dimensions, and duration",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/155803241?v=4",
+  "descriptionZh": "适用于 Adob​​e After Effects 的 MCP 服务器。使用 ExtendScript 通过模型上下文协议启用远程控制（组合、文本、形状、实体、属性）。"
+}

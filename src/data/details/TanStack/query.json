@@ -1,6 +1,6 @@
 {
   "fullName": "TanStack/query",
-  "fetchedAt": "2026-12-27T12:15:17.484Z",
+  "fetchedAt": "2026-12-28T12:19:18.627Z",
   "topics": [
     "async",
     "cache",
@@ -19,12 +19,12 @@
     "update",
     "vue"
   ],
-  "openIssues": 155,
+  "openIssues": 134,
   "homepage": "https://tanstack.com/query",
   "license": "MIT",
   "createdAt": "2019-09-10T19:23:58Z",
-  "pushedAt": "2026-12-27T11:32:25Z",
+  "pushedAt": "2026-12-28T11:02:28Z",
   "readmeExcerpt": "An async state management library built to simplify fetching, caching, synchronizing, and updating server state.\n\nCaching, refetching, pagination & infinite scroll Mutations, dependent queries & background updates Prefetching, cancellation & React Suspense support",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72518640?v=4",
-  "descriptionZh": "🤖 强大的异步状态管理、服务器状态实用程序和网络数据获取。 TS/JS、React 查询、Solid 查询、Svelte 查询和 Vue 查询。"
+  "descriptionZh": null
 }

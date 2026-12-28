@@ -1,0 +1,26 @@
+{
+  "fullName": "ashishps1/awesome-low-level-design",
+  "fetchedAt": "2026-12-28T12:17:59.914Z",
+  "topics": [
+    "awesome",
+    "design-patterns",
+    "interview",
+    "interview-practice",
+    "interview-questions",
+    "lld",
+    "low-level-design",
+    "machine-coding",
+    "object-oriented-programming",
+    "oops",
+    "solid-principles",
+    "uml"
+  ],
+  "openIssues": 84,
+  "homepage": "https://algomaster.io/learn/low-level-design/",
+  "license": "GPL-3.0",
+  "createdAt": "2023-11-17T10:15:12Z",
+  "pushedAt": "2026-12-05T13:07:54Z",
+  "readmeExcerpt": "This repository contains resources to learn Low Level Design (LLD) / Object Oriented Design (OOD) and prepare for interviews. It covers OOP fundamentals, design patterns, UML, concurrency and commonly asked interview questions.\n\n💻 Low Level Design Interview Problems Easy Problems",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8646889?v=4",
+  "descriptionZh": "学习底层设计 (LLD) 并使用免费资源准备面试。"
+}

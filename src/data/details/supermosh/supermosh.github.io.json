@@ -1,0 +1,26 @@
+{
+  "fullName": "supermosh/supermosh.github.io",
+  "fetchedAt": "2026-12-28T12:17:36.158Z",
+  "topics": [
+    "algorithmic-art",
+    "art",
+    "browser",
+    "datamosh",
+    "datamoshing",
+    "generative-art",
+    "glitch",
+    "glitch-art",
+    "glitch-effect",
+    "video",
+    "video-editing",
+    "video-editing-software"
+  ],
+  "openIssues": 12,
+  "homepage": "https://supermosh.github.io",
+  "license": "GPL-3.0",
+  "createdAt": "2021-07-01T10:07:51Z",
+  "pushedAt": "2026-12-28T11:06:51Z",
+  "readmeExcerpt": "The first browser-based datamosh editor\n\nDatamoshing is one of the most sought-after video glitch effect, but demands complex technical expertise to achieve.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/86776439?v=4",
+  "descriptionZh": "浏览器中的 Datamosh"
+}

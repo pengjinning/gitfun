@@ -1,0 +1,18 @@
+{
+  "fullName": "Leviidev/Husk",
+  "fetchedAt": "2026-12-28T12:17:56.701Z",
+  "topics": [
+    "android",
+    "emulator",
+    "ios",
+    "ios-development"
+  ],
+  "openIssues": 74,
+  "homepage": "https://itslevii.dev",
+  "license": "GPL-2.0",
+  "createdAt": "2026-09-12T03:08:51Z",
+  "pushedAt": "2026-12-27T22:20:39Z",
+  "readmeExcerpt": "Add an APK, tap it, and it opens full-screen.\n\nTranslation layer — the game’s own 64-bit Android code runs on the iPhone. Husk stands in for Android around it (C library, Java, GL, Vulkan, audio, input). No Android boot; a game starts in seconds. Emulation — a full LineageOS guest under QEMU, for apps the translation layer cannot run yet. PS4 — fake packages and game folders on iOS 17.4+.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/281482210?v=4",
+  "descriptionZh": "在 iOS 上运行 Android。本机或模拟。"
+}

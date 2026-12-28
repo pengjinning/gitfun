@@ -1,0 +1,24 @@
+{
+  "fullName": "crmne/zapfast",
+  "fetchedAt": "2026-12-28T12:17:45.588Z",
+  "topics": [
+    "chat",
+    "desktop-app",
+    "egui",
+    "linux",
+    "macos",
+    "messaging",
+    "rust",
+    "whatsapp",
+    "whatsapp-client",
+    "windows"
+  ],
+  "openIssues": 250,
+  "homepage": "https://zapfast.rocks/",
+  "license": "MIT",
+  "createdAt": "2026-08-29T15:52:40Z",
+  "pushedAt": "2026-12-28T05:44:54Z",
+  "readmeExcerpt": "ZapFast is a WhatsApp client written in Rust with egui and fastframe, the framework behind a family of native desktop apps. It links to your phone as a companion device through whatsapp-rust and has no browser engine. In our Linux test it opens in under a second and uses about 200 MB of idle RAM, against 1.13 GB for WhatsApp Web. See the measurements.\n\nThe interface is available in English, Chinese (Simplified and Traditional), Arabic, Czech, Dutch, French, German, Hebrew, Indonesian, Italian, Javanese, Polish, Portuguese (Brazil and Portugal), Russian, Spanish, Sundanese, Turkish, and Ukrainian.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/106617?v=4",
+  "descriptionZh": "ZapFast：使用 Rust 和 egui 编写的快速、原生 WhatsApp 客户端"
+}

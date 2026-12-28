@@ -1,0 +1,27 @@
+{
+  "fullName": "arendst/Tasmota",
+  "fetchedAt": "2026-12-28T12:18:20.649Z",
+  "topics": [
+    "arduino",
+    "automation",
+    "esp32",
+    "esp8266",
+    "firmware",
+    "iot",
+    "knx",
+    "mqtt",
+    "ota",
+    "smart-home",
+    "sonoff",
+    "tasmota",
+    "tuya"
+  ],
+  "openIssues": 14,
+  "homepage": "https://tasmota.github.io/docs",
+  "license": "GPL-3.0",
+  "createdAt": "2017-01-28T13:37:08Z",
+  "pushedAt": "2026-12-27T20:17:38Z",
+  "readmeExcerpt": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Written for PlatformIO.\n\nIn light of current events we like to support the people behind PlatformIO Project, especially Ivan Kravets, and wish them the strength to help stop the war. See platformio-is-ukrainian-project-please-help-us-stop-the-war for what you can do.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11044339?v=4",
+  "descriptionZh": "基于 ESP8266 和 ESP32 的设备的替代固件，可使用 WebUI 轻松配置、OTA 更新、使用计时器或规则的自动化、可扩展性以及对 MQTT、HTTP、串行或 KNX 的完全本地控制。完整文档位于"
+}

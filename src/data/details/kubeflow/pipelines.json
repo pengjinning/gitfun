@@ -1,0 +1,21 @@
+{
+  "fullName": "kubeflow/pipelines",
+  "fetchedAt": "2026-12-28T12:17:54.594Z",
+  "topics": [
+    "data-science",
+    "kubeflow",
+    "kubeflow-pipelines",
+    "kubernetes",
+    "machine-learning",
+    "mlops",
+    "pipeline"
+  ],
+  "openIssues": 520,
+  "homepage": "https://www.kubeflow.org/docs/components/pipelines/",
+  "license": "Apache-2.0",
+  "createdAt": "2018-05-12T00:31:47Z",
+  "pushedAt": "2026-12-28T04:10:55Z",
+  "readmeExcerpt": "Overview of the Kubeflow pipelines service\n\nKubeflow is a machine learning (ML) toolkit that is dedicated to making deployments of ML workflows on Kubernetes simple, portable, and scalable.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33164907?v=4",
+  "descriptionZh": "Kubeflow 的机器学习管道"
+}

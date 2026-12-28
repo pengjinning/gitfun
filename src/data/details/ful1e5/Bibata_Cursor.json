@@ -1,6 +1,6 @@
 {
   "fullName": "ful1e5/Bibata_Cursor",
-  "fetchedAt": "2026-12-27T12:16:10.385Z",
+  "fetchedAt": "2026-12-28T12:18:24.865Z",
   "topics": [
     "cursor",
     "linux",
@@ -14,5 +14,5 @@
   "pushedAt": "2026-09-25T10:14:30Z",
   "readmeExcerpt": "⚠️ Notice: Final Major Version v2.x.x\n\nI've launched the successor to this project at https://www.github.com/ful1e5/bibata for downloading and personalizing Bibata, now the main source for new features. I recommend downloading from there. This repository is still maintained for Linux packages.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/24286590?v=4",
-  "descriptionZh": "开源、紧凑且采用材质设计的鼠标光标集。"
+  "descriptionZh": null
 }

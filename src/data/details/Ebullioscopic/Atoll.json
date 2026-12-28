@@ -1,0 +1,18 @@
+{
+  "fullName": "Ebullioscopic/Atoll",
+  "fetchedAt": "2026-12-28T12:18:33.551Z",
+  "topics": [
+    "dynamicisland",
+    "hacktoberfest",
+    "macbook",
+    "macos"
+  ],
+  "openIssues": 80,
+  "homepage": "https://getatoll.app",
+  "license": "GPL-3.0",
+  "createdAt": "2024-11-01T05:06:09Z",
+  "pushedAt": "2026-12-28T00:13:05Z",
+  "readmeExcerpt": "Atoll turns the MacBook notch into a quiet, native surface for media, live activities, timers, and system HUDs. It stays out of the way until you reach for it.\n\nDownload the latest DMG from Releases, drag Atoll to Applications, and grant the permissions it asks for. Updates arrive in-app.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83903166?v=4",
+  "descriptionZh": null
+}

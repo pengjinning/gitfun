@@ -1,6 +1,6 @@
 {
   "fullName": "TokisanGames/Terrain3D",
-  "fetchedAt": "2026-12-27T12:17:15.508Z",
+  "fetchedAt": "2026-12-28T12:19:31.024Z",
   "topics": [
     "game-development",
     "gamedev",
@@ -21,8 +21,8 @@
   "homepage": null,
   "license": "MIT",
   "createdAt": "2023-01-22T12:48:26Z",
-  "pushedAt": "2026-12-26T14:22:33Z",
+  "pushedAt": "2026-12-27T20:57:42Z",
   "readmeExcerpt": "Written in C++ as a GDExtension addon, which works with official builds of Godot Engine Can be accessed by GDScript, C#, and any language Godot supports Terrains as small as 64x64m up to 65.5x65.5km (4295km^2) in non-contiguous and variable sized regions Up to 10 levels of detail for the terrain mesh Foliage instancing, with up to 10 levels of detail, and a shadow impostor Sculpting, holes, texture painting, texture detiling, painting colors and wetness Imports heightmaps from HTerrain, Gaea, World Creator, World Machine, Unity, Unreal and any tool that can export a heightmap. See heightmaps\n\nGames Using Terrain3D",
   "avatarUrl": "https://avatars.githubusercontent.com/u/632766?v=4",
-  "descriptionZh": "适用于 Godot 4 的高性能可编辑地形系统。"
+  "descriptionZh": null
 }

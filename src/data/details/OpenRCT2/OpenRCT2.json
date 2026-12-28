@@ -1,6 +1,6 @@
 {
   "fullName": "OpenRCT2/OpenRCT2",
-  "fetchedAt": "2026-12-27T12:15:54.320Z",
+  "fetchedAt": "2026-12-28T12:18:12.090Z",
   "topics": [
     "c-plus-plus",
     "cmake",
@@ -21,12 +21,12 @@
     "visual-studio",
     "windows"
   ],
-  "openIssues": 1460,
+  "openIssues": 1456,
   "homepage": "https://openrct2.io",
   "license": "GPL-3.0",
   "createdAt": "2014-04-01T23:32:25Z",
-  "pushedAt": "2026-12-27T04:02:55Z",
+  "pushedAt": "2026-12-28T10:12:17Z",
   "readmeExcerpt": "An open-source re-implementation of RollerCoaster Tycoon 2, a construction and management simulation video game that simulates amusement park management.\n\nChat takes place on Discord. You will need to create a Discord account if you don't yet have one.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8473908?v=4",
-  "descriptionZh": "《过山车大亨 2》的开源重制版🎢"
+  "descriptionZh": "RollerCoaster Tycoon 2 的开源重新实现 🎢"
 }

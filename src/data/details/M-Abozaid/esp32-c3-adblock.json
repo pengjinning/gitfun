@@ -1,0 +1,23 @@
+{
+  "fullName": "M-Abozaid/esp32-c3-adblock",
+  "fetchedAt": "2026-12-28T12:18:09.393Z",
+  "topics": [
+    "adblocker",
+    "arduino",
+    "dns",
+    "dns-sinkhole",
+    "esp32",
+    "esp32-c3",
+    "iot",
+    "pi-hole",
+    "platformio"
+  ],
+  "openIssues": 37,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-06-19T18:14:43Z",
+  "pushedAt": "2026-12-11T06:49:42Z",
+  "readmeExcerpt": "A Pi-hole-style DNS ad-blocker that runs on a $2 ESP32-C3 — no PSRAM required. Also builds for the ESP8266 (NodeMCU / D1 mini, 4 MB flash) — see ESP8266 notes.\n\n📰 Featured on Tom's Hardware, XDA Developers, and Korben.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/23200283?v=4",
+  "descriptionZh": "2 美元 ESP32-C3（无 PSRAM）上的 Pi-hole 级 DNS 广告拦截器：537k 域作为闪存中的 40 位 FNV-1a 哈希值，进行二进制搜索。 UDP DNS 污水坑 + Web 仪表板。 https://youtube.com/shorts/RaxszOUMi8E?feature=share"
+}

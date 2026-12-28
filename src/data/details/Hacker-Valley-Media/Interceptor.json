@@ -1,0 +1,30 @@
+{
+  "fullName": "Hacker-Valley-Media/Interceptor",
+  "fetchedAt": "2026-12-28T12:17:33.961Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-tools",
+    "browser-automation",
+    "browser-extension",
+    "browser-use",
+    "cli",
+    "computer-use",
+    "desktop-automation",
+    "ios",
+    "iphone",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "ui-automation",
+    "workflow-automation"
+  ],
+  "openIssues": 12,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-03-18T15:24:40Z",
+  "pushedAt": "2026-12-23T18:25:08Z",
+  "readmeExcerpt": "Interceptor reads GitHub stats, fills a Numbers sheet, and builds an on-screen overlay.\n\nhttps://github.com/user-attachments/assets/b8af57d1-8a22-4955-8b2b-f43f09d52286",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/99617597?v=4",
+  "descriptionZh": "人工智能代理的浏览器自动化和计算机使用。一台 CLI 和 MCP 服务器，适用于您登录的浏览器、本机 macOS 应用程序和真正的 iPhone。"
+}

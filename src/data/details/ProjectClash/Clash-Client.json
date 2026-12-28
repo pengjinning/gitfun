@@ -1,13 +1,13 @@
 {
   "fullName": "ProjectClash/Clash-Client",
-  "fetchedAt": "2026-12-27T12:16:17.813Z",
+  "fetchedAt": "2026-12-28T12:18:28.178Z",
   "topics": [],
-  "openIssues": 67,
+  "openIssues": 70,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-09-27T05:56:44Z",
   "pushedAt": "2026-12-18T23:48:32Z",
   "readmeExcerpt": "A native, rule-based proxy client for iPhone, iPad, Mac and Apple TV, powered by the Clash kernel.\n\nUse the App Store link to install the official app. The instructions below are for building from source.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/334401670?v=4",
-  "descriptionZh": "适用于 iOS、iPadOS、macOS 和 tvOS 的原生 Clash 客户端。相同的配置文件。相同的规则。Clash，您记忆中的样子。"
+  "descriptionZh": null
 }

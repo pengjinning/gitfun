@@ -1,0 +1,15 @@
+{
+  "fullName": "Duskriver/dsh-opencode-go",
+  "fetchedAt": "2026-12-28T12:17:36.664Z",
+  "topics": [
+    "dsh-plugin"
+  ],
+  "openIssues": 12,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-09-15T14:48:57Z",
+  "pushedAt": "2026-12-28T04:42:04Z",
+  "readmeExcerpt": "Use OpenCode Go models in DeepSeek Harness (DSH). Check your quota and switch accounts while chatting, or review usage and spending by model.\n\nYou'll need DSH 0.3.x (starting with 0.3.0-rc.1) or DSH 0.4.x (starting with 0.4.0-alpha.1), and an OpenCode Go API key.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/91771232?v=4",
+  "descriptionZh": null
+}

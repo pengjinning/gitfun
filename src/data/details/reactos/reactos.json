@@ -1,0 +1,27 @@
+{
+  "fullName": "reactos/reactos",
+  "fetchedAt": "2026-12-28T12:18:18.184Z",
+  "topics": [
+    "c",
+    "drivers",
+    "gpl",
+    "hacktoberfest",
+    "kernel",
+    "operating-system",
+    "os",
+    "osdev",
+    "reactos",
+    "win32",
+    "win32api",
+    "windows",
+    "x86"
+  ],
+  "openIssues": 172,
+  "homepage": "https://reactos.org/",
+  "license": "GPL-2.0",
+  "createdAt": "2017-10-03T08:04:52Z",
+  "pushedAt": "2026-12-27T22:42:40Z",
+  "readmeExcerpt": "Quick Links Website &bull; Official chat &bull; Wiki &bull; Forum &bull; Community Discord &bull; JIRA Bug Tracker &bull; ReactOS Git mirror &bull;\n\nReactOS™ is an Open Source effort to develop a quality operating system that is compatible with applications and drivers written for the Microsoft® Windows™ NT family of operating systems (NT4, 2000, XP, 2003, Vista, 7).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1056157?v=4",
+  "descriptionZh": "免费的 Windows 兼容操作系统"
+}

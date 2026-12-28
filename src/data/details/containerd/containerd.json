@@ -1,6 +1,6 @@
 {
   "fullName": "containerd/containerd",
-  "fetchedAt": "2026-12-27T12:16:43.319Z",
+  "fetchedAt": "2026-12-28T12:18:54.876Z",
   "topics": [
     "cncf",
     "containerd",
@@ -11,12 +11,12 @@
     "kubernetes",
     "oci"
   ],
-  "openIssues": 596,
+  "openIssues": 594,
   "homepage": "https://containerd.io",
   "license": "Apache-2.0",
   "createdAt": "2015-11-13T00:27:43Z",
-  "pushedAt": "2026-12-27T05:14:28Z",
+  "pushedAt": "2026-12-27T17:35:57Z",
   "readmeExcerpt": "containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability. It is available as a daemon for Linux and Windows, which can manage the complete container lifecycle of its host system: image transfer and storage, container execution and supervision, low-level storage and network attachments, etc.\n\ncontainerd is a member of CNCF with 'graduated' status.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14037953?v=4",
-  "descriptionZh": "开放且可靠的容器运行时"
+  "descriptionZh": null
 }

@@ -1,0 +1,29 @@
+{
+  "fullName": "wasm-micro-runtime/wasm-micro-runtime",
+  "fetchedAt": "2026-12-28T12:18:17.429Z",
+  "topics": [
+    "aot",
+    "assembly-script",
+    "embedded",
+    "hacktoberfest",
+    "interpreter",
+    "iot",
+    "jit",
+    "pthread",
+    "runtime",
+    "sgx",
+    "wasi-nn",
+    "wasi-threads",
+    "wasm",
+    "wasm-socket",
+    "webassembly"
+  ],
+  "openIssues": 646,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2019-05-02T21:32:09Z",
+  "pushedAt": "2026-12-24T02:52:07Z",
+  "readmeExcerpt": "Notice: We've Arrived WAMR has arrived to its new home. Honestly, you shouldn’t see much of a difference. Github’s tools mean that the repositories and forks you have of the WAMR project should continue to work with no changes. However, if you run into any difficulty at all the table below should help. – If you are still stuck, please do send us an email to this google message group and we’ll do our best to help.\n\nDelayed Domain Transfer There is just one exception at the moment and that is the domain wamr.dev. This hasn’t been moved over yet. However, we hope this will happen soon.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/60162353?v=4",
+  "descriptionZh": "WebAssembly 微运行时 (WAMR)"
+}

@@ -1,13 +1,13 @@
 {
   "fullName": "opa334/Dopamine",
-  "fetchedAt": "2026-12-27T12:16:03.146Z",
+  "fetchedAt": "2026-12-28T12:18:15.294Z",
   "topics": [],
-  "openIssues": 117,
+  "openIssues": 119,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2023-01-31T21:28:44Z",
   "pushedAt": "2026-12-24T22:36:24Z",
   "readmeExcerpt": "A rootless semi-untethered jailbreak for iOS 15.0 - 17.3.1 (arm64e), iOS 15.0 - 18.7.1, 26.0 - 26.0.1 (A12/A13) and iOS 15.0 - 18.7.1 (arm64). More details will follow here soon.\n\nPlease note that all issues related to version support will be deleted without response.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/18235760?v=4",
-  "descriptionZh": "Dopamine 是一款适用于 iOS 15 至 26(.0.1) 的半无依越狱工具"
+  "descriptionZh": "Dopamine 是一款针对 iOS 15 至 26(.0.1) 的半自由越狱工具"
 }

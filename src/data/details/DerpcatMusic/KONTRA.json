@@ -1,6 +1,6 @@
 {
   "fullName": "DerpcatMusic/KONTRA",
-  "fetchedAt": "2026-12-27T12:15:32.429Z",
+  "fetchedAt": "2026-12-28T12:17:44.592Z",
   "topics": [
     "audio",
     "audio-plugin",
@@ -15,12 +15,12 @@
     "virtual-instrument",
     "vst3"
   ],
-  "openIssues": 22,
+  "openIssues": 23,
   "homepage": "https://derpcatmusic.github.io/KONTRA/",
   "license": "Apache-2.0",
   "createdAt": "2026-10-01T14:44:53Z",
-  "pushedAt": "2026-12-27T12:06:05Z",
+  "pushedAt": "2026-12-28T09:38:43Z",
   "readmeExcerpt": "One free, open-source sampler for the libraries you paid for.\n\nKONTRA is a plugin that plays Kontakt and UVI / Falcon sample libraries, aiming to sound and behave like the originals and then to do more.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/35739233?v=4",
-  "descriptionZh": "免费的开源采样器，可播放Kontakt和UVI/Falcon音色库。适用于Windows、macOS和Linux的CLAP、VST3、AU和独立版本。"
+  "descriptionZh": "免费的开源采样器，可播放 Kontakt 和 UVI / Falcon 库。 CLAP、VST3、AU 以及适用于 Windows、macOS 和 Linux 的独立版本。"
 }

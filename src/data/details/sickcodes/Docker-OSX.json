@@ -1,0 +1,24 @@
+{
+  "fullName": "sickcodes/Docker-OSX",
+  "fetchedAt": "2026-12-28T12:18:26.460Z",
+  "topics": [
+    "container",
+    "docker",
+    "docker-osx",
+    "kvm",
+    "macos",
+    "os",
+    "osx",
+    "osx-kvm",
+    "x",
+    "x11"
+  ],
+  "openIssues": 420,
+  "homepage": "https://hub.docker.com/r/sickcodes/docker-osx",
+  "license": "GPL-3.0",
+  "createdAt": "2020-06-04T11:01:37Z",
+  "pushedAt": "2025-11-11T05:23:57Z",
+  "readmeExcerpt": "Run Mac OS X in Docker with near-native performance! X11 Forwarding! iMessage security research! iPhone USB working! macOS in a Docker container!\n\nConduct Security Research on macOS using both Linux & Windows!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65906298?v=4",
+  "descriptionZh": null
+}

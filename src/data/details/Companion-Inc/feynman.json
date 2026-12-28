@@ -1,0 +1,20 @@
+{
+  "fullName": "Companion-Inc/feynman",
+  "fetchedAt": "2026-12-28T12:17:33.368Z",
+  "topics": [
+    "ai-agent",
+    "arxiv",
+    "cli",
+    "literature-review",
+    "pi-coding-agent",
+    "research"
+  ],
+  "openIssues": 8,
+  "homepage": "https://feynman.is",
+  "license": "MIT",
+  "createdAt": "2026-03-19T18:53:05Z",
+  "pushedAt": "2026-12-26T14:44:36Z",
+  "readmeExcerpt": "Windows (PowerShell):\n\nOr with npm and Node.js 22.22 or newer: npm install -g @companion-ai/feynman.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/231637121?v=4",
+  "descriptionZh": "开源人工智能研究代理。"
+}

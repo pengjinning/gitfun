@@ -1,0 +1,26 @@
+{
+  "fullName": "wingedpanther/cleanmytv",
+  "fetchedAt": "2026-12-28T12:18:37.927Z",
+  "topics": [
+    "ad-free",
+    "adb",
+    "android",
+    "android-tv",
+    "chromecast",
+    "debloat",
+    "google-tv",
+    "launcher",
+    "macos",
+    "mi-box",
+    "tv",
+    "windows"
+  ],
+  "openIssues": 39,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-20T16:53:50Z",
+  "pushedAt": "2026-12-24T15:02:54Z",
+  "readmeExcerpt": "A free Mac, Windows and Linux app that cleans up your Android TV over Wi-Fi. It switches off the preinstalled bloat and puts in CleanMyTV Home, an ad-free home screen you set up from your computer. You don't need Python, Java, Android Studio or adb.\n\nThe per-TV cleanup lists come from cleanyourtv by @gathint. Thanks, Gathin.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/15865285?v=4",
+  "descriptionZh": null
+}
