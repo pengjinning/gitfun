@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T00:28:55.128Z",
+  "fetchedAt": "2026-12-28T06:26:00.969Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 15948,
-      "forks": 2749,
+      "totalStars": 16127,
+      "forks": 2769,
       "starsToday": 649,
       "rank": 1
     },
@@ -38,7 +38,7 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 200381,
+      "totalStars": 200383,
       "forks": 76816,
       "starsToday": 62,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 837,
-      "forks": 70,
+      "totalStars": 845,
+      "forks": 72,
       "starsToday": 50,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16732,
+      "totalStars": 16735,
       "forks": 2001,
       "starsToday": 4,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2517,
-      "forks": 175,
+      "totalStars": 2547,
+      "forks": 176,
       "starsToday": 74,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 423,
+      "totalStars": 431,
       "forks": 59,
       "starsToday": 59,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 8793,
-      "forks": 3053,
+      "totalStars": 8795,
+      "forks": 3054,
       "starsToday": 11,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 44526,
-      "forks": 4437,
+      "totalStars": 44537,
+      "forks": 4439,
       "starsToday": 50,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 43057,
-      "forks": 4087,
+      "totalStars": 43075,
+      "forks": 4088,
       "starsToday": 42,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 43183,
+      "totalStars": 43195,
       "forks": 5134,
       "starsToday": 52,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 6639,
+      "totalStars": 6641,
       "forks": 577,
       "starsToday": 15,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13746,
-      "forks": 1218,
+      "totalStars": 13765,
+      "forks": 1222,
       "starsToday": 85,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 37061,
-      "forks": 6690,
+      "totalStars": 37067,
+      "forks": 6692,
       "starsToday": 47,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9725,
-      "forks": 825,
+      "totalStars": 9732,
+      "forks": 827,
       "starsToday": 33,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 19357,
-      "forks": 4609,
+      "totalStars": 19366,
+      "forks": 4610,
       "starsToday": 17,
       "rank": 16
     },
@@ -221,7 +221,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 2621,
-      "forks": 609,
+      "forks": 610,
       "starsToday": 2,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 64077,
-      "forks": 6217,
+      "totalStars": 64074,
+      "forks": 6215,
       "starsToday": 30,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 18473,
-      "forks": 2737,
+      "totalStars": 18475,
+      "forks": 2739,
       "starsToday": 23,
       "rank": 19
     },
@@ -259,7 +259,7 @@
       "description": "Open source IFC library and geometry engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3142,
+      "totalStars": 3146,
       "forks": 1072,
       "starsToday": 15,
       "rank": 20

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T00:28:55.128Z",
+  "fetchedAt": "2026-12-28T06:26:00.969Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15423,
+      "totalStars": 15425,
       "forks": 3830,
       "starsToday": 5,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": null,
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1447,
+      "totalStars": 1448,
       "forks": 133,
       "starsToday": 12,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5914,
-      "forks": 558,
+      "totalStars": 5919,
+      "forks": 559,
       "starsToday": 35,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26869,
-      "forks": 9885,
+      "totalStars": 26872,
+      "forks": 9888,
       "starsToday": 2,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Style and Grammar Checker for 25+ Languages",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15418,
+      "totalStars": 15419,
       "forks": 1630,
       "starsToday": 6,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5460,
-      "forks": 430,
+      "totalStars": 5462,
+      "forks": 431,
       "starsToday": 10,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "AndroidIDE is an IDE for Android to develop full featured Android apps.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3621,
+      "totalStars": 3623,
       "forks": 834,
       "starsToday": 9,
       "rank": 7
@@ -116,7 +116,7 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25054,
+      "totalStars": 25053,
       "forks": 6637,
       "starsToday": 1,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6483,
+      "totalStars": 6488,
       "forks": 331,
       "starsToday": 53,
       "rank": 10
@@ -155,7 +155,7 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9913,
+      "totalStars": 9914,
       "forks": 2527,
       "starsToday": 6,
       "rank": 12
@@ -181,8 +181,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82157,
-      "forks": 41979,
+      "totalStars": 82156,
+      "forks": 41981,
       "starsToday": 41,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 757,
-      "forks": 138,
+      "totalStars": 763,
+      "forks": 139,
       "starsToday": 37,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3479,
-      "forks": 1483,
+      "totalStars": 3480,
+      "forks": 1484,
       "starsToday": 1,
       "rank": 16
     },
@@ -246,8 +246,8 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6056,
-      "forks": 528,
+      "totalStars": 6058,
+      "forks": 529,
       "starsToday": 9,
       "rank": 19
     },
@@ -259,8 +259,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60395,
-      "forks": 39886,
+      "totalStars": 60396,
+      "forks": 39893,
       "starsToday": 7,
       "rank": 20
     },
@@ -272,7 +272,7 @@
       "description": "All Code of LLD Playlist",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1544,
+      "totalStars": 1546,
       "forks": 1013,
       "starsToday": 1,
       "rank": 21
@@ -285,7 +285,7 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26947,
+      "totalStars": 26948,
       "forks": 7846,
       "starsToday": 9,
       "rank": 22

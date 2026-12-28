@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T00:28:55.128Z",
+  "fetchedAt": "2026-12-28T06:26:00.969Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Flipper Zero firmware source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17272,
+      "totalStars": 17277,
       "forks": 3607,
       "starsToday": 12,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3423,
+      "totalStars": 3433,
       "forks": 256,
       "starsToday": 105,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4225,
-      "forks": 380,
+      "totalStars": 4250,
+      "forks": 387,
       "starsToday": 187,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4363,
-      "forks": 1815,
+      "totalStars": 4366,
+      "forks": 1816,
       "starsToday": 9,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7741,
-      "forks": 6622,
+      "totalStars": 7745,
+      "forks": 6623,
       "starsToday": 21,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 27417,
-      "forks": 4063,
+      "forks": 4064,
       "starsToday": 7,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 36561,
-      "forks": 2061,
+      "forks": 2064,
       "starsToday": 8,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "mGBA Game Boy Advance Emulator",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7746,
+      "totalStars": 7747,
       "forks": 1236,
       "starsToday": 6,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "UNIX-like reverse engineering framework and command-line toolset",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25738,
-      "forks": 3515,
+      "totalStars": 25745,
+      "forks": 3516,
       "starsToday": 10,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Unlock the NVIDIA CMP 40HX on Linux and Windows: RT cores, Tensor/compute, PCIe Gen3 x16, display outputs (DP + DVI-D), +2 SM, 8 GiB ReBAR and a Vulkan slowdown fix. No VBIOS flashing.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 200,
+      "totalStars": 201,
       "forks": 27,
       "starsToday": 6,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "An SDK for PS5 payloads that uses dynamic linking",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 368,
-      "forks": 90,
+      "totalStars": 369,
+      "forks": 91,
       "starsToday": 6,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 22396,
-      "forks": 9148,
+      "totalStars": 22399,
+      "forks": 9149,
       "starsToday": 10,
       "rank": 12
     },

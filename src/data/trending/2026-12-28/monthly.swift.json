@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T00:28:55.128Z",
+  "fetchedAt": "2026-12-28T06:26:00.969Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70770,
+      "totalStars": 70772,
       "forks": 10969,
       "starsToday": 270,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 121911,
-      "forks": 11951,
+      "totalStars": 121925,
+      "forks": 11963,
       "starsToday": 2501,
       "rank": 2
     },
@@ -51,7 +51,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15375,
+      "totalStars": 15377,
       "forks": 810,
       "starsToday": 1118,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "An an app similar to iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3277,
-      "forks": 260,
+      "totalStars": 3283,
+      "forks": 262,
       "starsToday": 1089,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8955,
+      "totalStars": 8966,
       "forks": 513,
       "starsToday": 1001,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9771,
-      "forks": 3670,
+      "totalStars": 9770,
+      "forks": 3672,
       "starsToday": 308,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52833,
+      "totalStars": 52832,
       "forks": 1825,
       "starsToday": 862,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9066,
+      "totalStars": 9067,
       "forks": 931,
       "starsToday": 94,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3478,
+      "totalStars": 3479,
       "forks": 589,
       "starsToday": 144,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16032,
-      "forks": 1526,
+      "totalStars": 16045,
+      "forks": 1531,
       "starsToday": 1369,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30576,
-      "forks": 1085,
+      "totalStars": 30577,
+      "forks": 1086,
       "starsToday": 268,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8574,
-      "forks": 856,
+      "totalStars": 8575,
+      "forks": 858,
       "starsToday": 23,
       "rank": 13
     },
@@ -208,7 +208,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 948,
-      "forks": 150,
+      "forks": 152,
       "starsToday": 241,
       "rank": 16
     }
