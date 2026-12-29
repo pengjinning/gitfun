@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11931,
-      "forks": 411,
+      "totalStars": 12011,
+      "forks": 413,
       "starsToday": 9203,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38159,
-      "forks": 4211,
+      "totalStars": 38183,
+      "forks": 4217,
       "starsToday": 3402,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1731,
-      "forks": 154,
+      "totalStars": 1734,
+      "forks": 153,
       "starsToday": 1251,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1431,
+      "totalStars": 1433,
       "forks": 163,
       "starsToday": 846,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1519,
+      "totalStars": 1520,
       "forks": 127,
       "starsToday": 539,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4409,
+      "totalStars": 4420,
       "forks": 171,
       "starsToday": 1954,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5108,
+      "totalStars": 5111,
       "forks": 196,
       "starsToday": 690,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11922,
-      "forks": 599,
+      "totalStars": 11926,
+      "forks": 598,
       "starsToday": 624,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12594,
-      "forks": 478,
+      "totalStars": 12598,
+      "forks": 477,
       "starsToday": 487,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15294,
-      "forks": 920,
+      "totalStars": 15307,
+      "forks": 921,
       "starsToday": 1376,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12173,
+      "totalStars": 12182,
       "forks": 356,
       "starsToday": 1274,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2328,
+      "totalStars": 2334,
       "forks": 132,
       "starsToday": 433,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 4219,
-      "forks": 166,
+      "forks": 165,
       "starsToday": 2359,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65193,
-      "forks": 20025,
+      "totalStars": 65202,
+      "forks": 20028,
       "starsToday": 947,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8311,
+      "totalStars": 8315,
       "forks": 311,
       "starsToday": 624,
       "rank": 15
@@ -208,7 +208,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2532,
-      "forks": 858,
+      "forks": 860,
       "starsToday": 230,
       "rank": 16
     },
@@ -221,7 +221,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2044,
-      "forks": 114,
+      "forks": 113,
       "starsToday": 933,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1818,
-      "forks": 295,
+      "totalStars": 1823,
+      "forks": 296,
       "starsToday": 1099,
       "rank": 18
     }

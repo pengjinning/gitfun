@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4059,
+      "totalStars": 4062,
       "forks": 430,
       "starsToday": 201,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11922,
-      "forks": 599,
+      "totalStars": 11926,
+      "forks": 598,
       "starsToday": 223,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 14635,
+      "totalStars": 14636,
       "forks": 1362,
       "starsToday": 38,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1431,
+      "totalStars": 1433,
       "forks": 163,
       "starsToday": 176,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 611,
-      "forks": 95,
+      "totalStars": 617,
+      "forks": 99,
       "starsToday": 149,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11931,
-      "forks": 411,
+      "totalStars": 12010,
+      "forks": 413,
       "starsToday": 2246,
       "rank": 6
     },
@@ -103,8 +103,8 @@
       "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5026,
-      "forks": 1951,
+      "totalStars": 5027,
+      "forks": 1950,
       "starsToday": 26,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65193,
-      "forks": 20025,
+      "totalStars": 65202,
+      "forks": 20028,
       "starsToday": 236,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2546,
+      "totalStars": 2548,
       "forks": 404,
       "starsToday": 35,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 396,
+      "totalStars": 399,
       "forks": 97,
       "starsToday": 72,
       "rank": 11
@@ -168,7 +168,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1008,
+      "totalStars": 1009,
       "forks": 109,
       "starsToday": 179,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32103,
-      "forks": 1694,
+      "totalStars": 32115,
+      "forks": 1691,
       "starsToday": 296,
       "rank": 14
     },

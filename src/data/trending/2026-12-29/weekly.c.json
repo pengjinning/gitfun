@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4387,
-      "forks": 394,
+      "totalStars": 4422,
+      "forks": 396,
       "starsToday": 1556,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13866,
-      "forks": 1575,
+      "totalStars": 13870,
+      "forks": 1577,
       "starsToday": 176,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2189,
-      "forks": 337,
+      "totalStars": 2203,
+      "forks": 339,
       "starsToday": 359,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25356,
+      "totalStars": 25358,
       "forks": 2485,
       "starsToday": 190,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28185,
-      "forks": 1638,
+      "totalStars": 28186,
+      "forks": 1639,
       "starsToday": 94,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143178,
-      "forks": 8812,
+      "totalStars": 143194,
+      "forks": 8811,
       "starsToday": 608,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29945,
-      "forks": 13841,
+      "totalStars": 29946,
+      "forks": 13843,
       "starsToday": 175,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51073,
-      "forks": 3140,
+      "totalStars": 51078,
+      "forks": 3139,
       "starsToday": 206,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4189,
-      "forks": 1858,
+      "totalStars": 4190,
+      "forks": 1861,
       "starsToday": 12,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11860,
+      "totalStars": 11865,
       "forks": 653,
       "starsToday": 230,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7756,
-      "forks": 6634,
+      "totalStars": 7761,
+      "forks": 6642,
       "starsToday": 100,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 27421,
-      "forks": 4065,
+      "forks": 4066,
       "starsToday": 27,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11988,
-      "forks": 4255,
+      "totalStars": 11990,
+      "forks": 4257,
       "starsToday": 58,
       "rank": 13
     }

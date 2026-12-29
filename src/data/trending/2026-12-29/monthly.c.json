@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159480,
-      "forks": 14582,
+      "totalStars": 159503,
+      "forks": 14585,
       "starsToday": 3747,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143178,
-      "forks": 8812,
+      "totalStars": 143194,
+      "forks": 8811,
       "starsToday": 2048,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17306,
+      "totalStars": 17308,
       "forks": 3277,
       "starsToday": 263,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4387,
-      "forks": 394,
+      "totalStars": 4422,
+      "forks": 396,
       "starsToday": 2784,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7468,
+      "totalStars": 7469,
       "forks": 2970,
       "starsToday": 210,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1780,
-      "forks": 443,
+      "totalStars": 1781,
+      "forks": 442,
       "starsToday": 269,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28185,
-      "forks": 1638,
+      "totalStars": 28186,
+      "forks": 1639,
       "starsToday": 404,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 65006,
+      "totalStars": 65008,
       "forks": 28793,
       "starsToday": 664,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 836,
+      "totalStars": 842,
       "forks": 119,
       "starsToday": 293,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2189,
-      "forks": 337,
+      "totalStars": 2203,
+      "forks": 339,
       "starsToday": 795,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25356,
+      "totalStars": 25358,
       "forks": 2485,
       "starsToday": 955,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29945,
-      "forks": 13841,
+      "totalStars": 29946,
+      "forks": 13843,
       "starsToday": 616,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11860,
+      "totalStars": 11865,
       "forks": 653,
       "starsToday": 706,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25624,
+      "totalStars": 25631,
       "forks": 1813,
       "starsToday": 522,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11969,
+      "totalStars": 11973,
       "forks": 675,
       "starsToday": 620,
       "rank": 15

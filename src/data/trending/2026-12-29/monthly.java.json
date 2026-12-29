@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34571,
-      "forks": 15823,
+      "totalStars": 34574,
+      "forks": 15826,
       "starsToday": 521,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38791,
-      "forks": 9459,
+      "totalStars": 38800,
+      "forks": 9460,
       "starsToday": 751,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30837,
-      "forks": 11264,
+      "totalStars": 30842,
+      "forks": 11267,
       "starsToday": 449,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 885,
+      "totalStars": 887,
       "forks": 92,
       "starsToday": 462,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 963,
+      "totalStars": 966,
       "forks": 60,
       "starsToday": 507,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5931,
+      "totalStars": 5934,
       "forks": 562,
       "starsToday": 729,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1384,
+      "totalStars": 1385,
       "forks": 110,
       "starsToday": 410,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2591,
-      "forks": 387,
+      "totalStars": 2593,
+      "forks": 386,
       "starsToday": 421,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68126,
-      "forks": 8899,
+      "totalStars": 68147,
+      "forks": 8902,
       "starsToday": 2388,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1221,
-      "forks": 165,
+      "totalStars": 1231,
+      "forks": 167,
       "starsToday": 515,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8467,
-      "forks": 3585,
+      "totalStars": 8476,
+      "forks": 3586,
       "starsToday": 274,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16028,
+      "totalStars": 16034,
       "forks": 3522,
       "starsToday": 557,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4955,
-      "forks": 1098,
+      "totalStars": 4960,
+      "forks": 1099,
       "starsToday": 237,
       "rank": 13
     },
@@ -182,7 +182,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 16072,
-      "forks": 3473,
+      "forks": 3471,
       "starsToday": 103,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41691,
+      "totalStars": 41693,
       "forks": 4174,
       "starsToday": 801,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60396,
-      "forks": 39896,
+      "totalStars": 60395,
+      "forks": 39897,
       "starsToday": 160,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25699,
-      "forks": 6552,
+      "totalStars": 25701,
+      "forks": 6554,
       "starsToday": 177,
       "rank": 17
     },
@@ -246,7 +246,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6507,
+      "totalStars": 6510,
       "forks": 335,
       "starsToday": 403,
       "rank": 19
@@ -259,7 +259,7 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3023,
+      "totalStars": 3025,
       "forks": 1456,
       "starsToday": 188,
       "rank": 20

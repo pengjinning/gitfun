@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123233,
-      "forks": 37590,
+      "totalStars": 123266,
+      "forks": 37597,
       "starsToday": 1335,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 90522,
-      "forks": 5473,
+      "totalStars": 90530,
+      "forks": 5474,
       "starsToday": 403,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 11667,
-      "forks": 723,
+      "totalStars": 11718,
+      "forks": 727,
       "starsToday": 3496,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 99610,
-      "forks": 32467,
+      "totalStars": 99612,
+      "forks": 32469,
       "starsToday": 108,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 66026,
-      "forks": 9513,
+      "totalStars": 66027,
+      "forks": 9515,
       "starsToday": 55,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67929,
-      "forks": 12078,
+      "totalStars": 67930,
+      "forks": 12081,
       "starsToday": 76,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 175699,
-      "forks": 78567,
+      "totalStars": 175700,
+      "forks": 78570,
       "starsToday": 546,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 16093,
-      "forks": 1597,
+      "totalStars": 16194,
+      "forks": 1608,
       "starsToday": 4821,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1430,
+      "totalStars": 1431,
       "forks": 482,
       "starsToday": 263,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33271,
+      "totalStars": 33289,
       "forks": 2716,
       "starsToday": 565,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 144160,
-      "forks": 32188,
+      "totalStars": 144171,
+      "forks": 32190,
       "starsToday": 302,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Fast and low overhead web framework, for Node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 37579,
-      "forks": 3133,
+      "totalStars": 37581,
+      "forks": 3132,
       "starsToday": 70,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 27839,
+      "totalStars": 27840,
       "forks": 5251,
       "starsToday": 135,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12687,
-      "forks": 949,
+      "totalStars": 12690,
+      "forks": 950,
       "starsToday": 241,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 109631,
-      "forks": 12164,
+      "totalStars": 109633,
+      "forks": 12165,
       "starsToday": 195,
       "rank": 15
     }

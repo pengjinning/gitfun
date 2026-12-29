@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:30:48.635Z",
+  "fetchedAt": "2026-12-29T06:18:24.478Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34571,
-      "forks": 15823,
+      "totalStars": 34574,
+      "forks": 15826,
       "starsToday": 220,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38791,
-      "forks": 9459,
+      "totalStars": 38800,
+      "forks": 9460,
       "starsToday": 323,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82160,
+      "totalStars": 82159,
       "forks": 41979,
       "starsToday": 202,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14363,
+      "totalStars": 14365,
       "forks": 1991,
       "starsToday": 146,
       "rank": 4
@@ -65,7 +65,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 774,
-      "forks": 140,
+      "forks": 142,
       "starsToday": 200,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 60396,
-      "forks": 39896,
+      "totalStars": 60395,
+      "forks": 39897,
       "starsToday": 59,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 16072,
-      "forks": 3473,
+      "forks": 3471,
       "starsToday": 37,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9920,
-      "forks": 2529,
+      "totalStars": 9922,
+      "forks": 2530,
       "starsToday": 29,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7689,
+      "totalStars": 7697,
       "forks": 1406,
       "starsToday": 174,
       "rank": 9
@@ -155,7 +155,7 @@
       "description": "Graphs for Everyone",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 17641,
+      "totalStars": 17640,
       "forks": 2766,
       "starsToday": 63,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25699,
-      "forks": 6552,
+      "totalStars": 25701,
+      "forks": 6554,
       "starsToday": 65,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1221,
-      "forks": 165,
+      "totalStars": 1231,
+      "forks": 167,
       "starsToday": 124,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9702,
-      "forks": 4532,
+      "forks": 4533,
       "starsToday": 11,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15432,
-      "forks": 3830,
+      "totalStars": 15433,
+      "forks": 3829,
       "starsToday": 38,
       "rank": 16
     },
@@ -233,7 +233,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6507,
+      "totalStars": 6510,
       "forks": 335,
       "starsToday": 136,
       "rank": 18
@@ -246,8 +246,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30816,
-      "forks": 2950,
+      "totalStars": 30818,
+      "forks": 2949,
       "starsToday": 101,
       "rank": 19
     },
@@ -273,7 +273,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 3480,
-      "forks": 1488,
+      "forks": 1490,
       "starsToday": 4,
       "rank": 21
     }
