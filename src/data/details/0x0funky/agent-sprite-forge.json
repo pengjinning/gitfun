@@ -1,6 +1,6 @@
 {
   "fullName": "0x0funky/agent-sprite-forge",
-  "fetchedAt": "2026-12-28T18:13:51.589Z",
+  "fetchedAt": "2026-12-29T18:14:01.625Z",
   "topics": [
     "agent-skills",
     "antigravity",
@@ -12,7 +12,7 @@
     "pixel-art",
     "sprite-generator"
   ],
-  "openIssues": 12,
+  "openIssues": 36,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-04-23T20:52:52Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "ccch1mneyyy/dsh-Go",
-  "fetchedAt": "2026-12-28T12:19:16.458Z",
+  "fetchedAt": "2026-12-29T18:15:02.981Z",
   "topics": [
     "ai-agent",
     "android",
@@ -14,11 +14,11 @@
     "flutter",
     "llm"
   ],
-  "openIssues": 2204,
+  "openIssues": 2239,
   "homepage": "go.chimneys.ai",
   "license": "AGPL-3.0",
   "createdAt": "2026-10-25T08:09:52Z",
-  "pushedAt": "2026-12-28T08:03:07Z",
+  "pushedAt": "2026-12-29T17:51:29Z",
   "readmeExcerpt": "DSH and your other agents, in one app\n\nCompanion Room, Porch, and Whale Island",
   "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
   "descriptionZh": null

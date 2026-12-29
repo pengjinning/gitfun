@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12064,
-      "forks": 415,
+      "totalStars": 12143,
+      "forks": 419,
       "starsToday": 9203,
       "rank": 1
-    },
-    {
-      "fullName": "ravindu644/Droidspaces-OSS",
-      "owner": "ravindu644",
-      "name": "Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 3855,
-      "forks": 372,
-      "starsToday": 1230,
-      "rank": 2
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -38,10 +25,10 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38200,
-      "forks": 4220,
+      "totalStars": 38230,
+      "forks": 4223,
       "starsToday": 3402,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "justshivv/Opentune",
@@ -51,10 +38,10 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1741,
-      "forks": 153,
+      "totalStars": 1749,
+      "forks": 154,
       "starsToday": 1251,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "Mahmud0808/TeleDrive",
@@ -64,10 +51,10 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1438,
-      "forks": 164,
+      "totalStars": 1440,
+      "forks": 166,
       "starsToday": 846,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "rushiranpise/Shizuku-Next",
@@ -77,10 +64,10 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4432,
-      "forks": 172,
+      "totalStars": 4455,
+      "forks": 171,
       "starsToday": 1954,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "RookieEnough/Orion-Store",
@@ -90,10 +77,10 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5114,
+      "totalStars": 5117,
       "forks": 196,
       "starsToday": 690,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "deniscerri/ytdlnis",
@@ -103,10 +90,10 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11934,
-      "forks": 598,
+      "totalStars": 11939,
+      "forks": 599,
       "starsToday": 624,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "breezy-weather/breezy-weather",
@@ -116,10 +103,10 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12603,
-      "forks": 478,
+      "totalStars": 12610,
+      "forks": 480,
       "starsToday": 487,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "maxrave-dev/SimpMusic",
@@ -129,10 +116,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15313,
+      "totalStars": 15325,
       "forks": 923,
       "starsToday": 1376,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -142,10 +129,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2339,
+      "totalStars": 2341,
       "forks": 132,
       "starsToday": 433,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "pppscn/SmsForwarder",
@@ -155,10 +142,10 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29883,
+      "totalStars": 29889,
       "forks": 3650,
       "starsToday": 860,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "MorpheApp/morphe-manager",
@@ -168,10 +155,10 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12188,
+      "totalStars": 12197,
       "forks": 358,
       "starsToday": 1274,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "recloudstream/cloudstream",
@@ -181,10 +168,10 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11799,
-      "forks": 1342,
+      "totalStars": 11805,
+      "forks": 1344,
       "starsToday": 394,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "JunkFood02/Seal",
@@ -194,10 +181,10 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32121,
+      "totalStars": 32131,
       "forks": 1693,
       "starsToday": 1122,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "LUC4N3X/Levyra-deepsound",
@@ -207,10 +194,10 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4222,
-      "forks": 165,
+      "totalStars": 4223,
+      "forks": 166,
       "starsToday": 2359,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "tiann/KernelSU",
@@ -220,10 +207,10 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22810,
-      "forks": 5846,
+      "totalStars": 22825,
+      "forks": 5854,
       "starsToday": 1707,
-      "rank": 17
+      "rank": 16
     }
   ]
 }

@@ -1,11 +1,12 @@
 {
   "fullName": "opendatalab/MinerU",
-  "fetchedAt": "2026-12-28T12:17:28.812Z",
+  "fetchedAt": "2026-12-29T18:14:07.609Z",
   "topics": [
     "ai4science",
     "document-analysis",
     "docx",
     "extract-data",
+    "iwork",
     "layout-analysis",
     "ocr",
     "parser",
@@ -17,14 +18,15 @@
     "pdf-parser",
     "pptx",
     "python",
+    "wps",
     "xlsx"
   ],
-  "openIssues": 38,
+  "openIssues": 14,
   "homepage": "https://opendatalab.github.io/MinerU/",
   "license": null,
   "createdAt": "2024-02-29T08:52:34Z",
-  "pushedAt": "2026-12-28T09:23:49Z",
-  "readmeExcerpt": "Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.\n\nBroader real-world coverage with stable accuracy: Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%) and 91.85 on Wild-OmniDocBench (-4.03%), surpassing recent SOTA model PaddleOCR-VL-1.8 on both real-world benchmarks (Real5 94.67, Wild 91.18). Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger…",
+  "pushedAt": "2026-12-29T17:17:19Z",
+  "readmeExcerpt": "Turn complex PDF/OFD files, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.\n\nParse Microsoft Office, WPS Office (.wps, .et, .dps), OpenDocument, and Apple iWork files without converting them to PDF first. MinerU also supports RTF, CSV/TSV, LaTeX sources, EPUB e-books, and web documents. See supported formats and limitations.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/97503431?v=4",
   "descriptionZh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"
 }

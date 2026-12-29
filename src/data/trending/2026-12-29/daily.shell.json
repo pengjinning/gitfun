@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 360060,
-      "forks": 30484,
+      "totalStars": 360503,
+      "forks": 30512,
       "starsToday": 1073,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178873,
-      "forks": 29234,
+      "totalStars": 178929,
+      "forks": 29244,
       "starsToday": 327,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 345344,
-      "forks": 30607,
+      "totalStars": 345486,
+      "forks": 30618,
       "starsToday": 562,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4578,
-      "forks": 426,
+      "totalStars": 4621,
+      "forks": 427,
       "starsToday": 184,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44978,
-      "forks": 6004,
+      "totalStars": 45025,
+      "forks": 6014,
       "starsToday": 170,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4924,
-      "forks": 808,
+      "totalStars": 4930,
+      "forks": 809,
       "starsToday": 45,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1407,
+      "totalStars": 1412,
       "forks": 187,
       "starsToday": 17,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27590,
+      "totalStars": 27592,
       "forks": 3172,
       "starsToday": 22,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "M.I.B. - More Incredible Bash - The Army knife for Harman MIB 2.x aka MHI2(Q) units",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1363,
+      "totalStars": 1364,
       "forks": 147,
       "starsToday": 13,
       "rank": 9
@@ -142,7 +142,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3022,
+      "totalStars": 3021,
       "forks": 398,
       "starsToday": 28,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "CarPlay map, turn-by-turn arrows, album art and calls on the Audi Virtual Cockpit, wireless CarPlay, MMI touchpad and keys. MIB2 High (MHI2), A3/S3/RS3 8V and Q2",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 210,
+      "totalStars": 211,
       "forks": 15,
       "starsToday": 4,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 23961,
+      "totalStars": 23964,
       "forks": 2051,
       "starsToday": 24,
       "rank": 13
@@ -181,8 +181,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96834,
-      "forks": 10720,
+      "totalStars": 96824,
+      "forks": 10722,
       "starsToday": 33,
       "rank": 14
     }

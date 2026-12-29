@@ -1,6 +1,6 @@
 {
   "fullName": "anhao/ai-pose-gallery-zh",
-  "fetchedAt": "2026-12-28T18:13:53.147Z",
+  "fetchedAt": "2026-12-29T18:14:04.632Z",
   "topics": [
     "ai-art",
     "character-design",
@@ -25,8 +25,8 @@
   "homepage": "https://ai-pose-gallery.anhao.app",
   "license": "MIT",
   "createdAt": "2026-10-27T12:24:37Z",
-  "pushedAt": "2026-12-24T16:16:03Z",
-  "readmeExcerpt": "原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图，支持 中文 / English / ไทย 三语界面，内置 零安装 Remote MCP 服务（/mcp）、角色卡创作台（/character-studio）、双模式 AI 角色合成工作台 与 原生 ComfyUI 自定义节点插件（customnodes）。\n\n在线演示： Remote MCP 端点（零安装直连）： https://ai-pose-gallery.anhao.app/mcp（详见下方 Remote MCP 接入指南 或网页端 /mcp-guide） 原始站点： 姿势库（白模）： 姿势深度图库（Depth）： 服装库： 人像库：",
+  "pushedAt": "2026-12-29T09:32:45Z",
+  "readmeExcerpt": "原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图，支持 中文 / English / ไทย / 한국어 四语界面，内置 零安装 Remote MCP 服务（/mcp）、角色卡创作台（/character-studio）、双模式 AI 角色合成工作台 与 原生 ComfyUI 自定义节点插件（customnodes）。\n\n在线演示： Remote MCP 端点（零安装直连）： https://ai-pose-gallery.anhao.app/mcp（详见下方 Remote MCP 接入指南 或网页端 /mcp-guide） 原始站点： 姿势库（白模）： 姿势深度图库（Depth）： 服装库： 人像库：",
   "avatarUrl": "https://avatars.githubusercontent.com/u/9844218?v=4",
   "descriptionZh": null
 }

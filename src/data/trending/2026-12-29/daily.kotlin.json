@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1121,
-      "forks": 197,
+      "totalStars": 1163,
+      "forks": 198,
       "starsToday": 30,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 403,
-      "forks": 46,
+      "totalStars": 411,
+      "forks": 47,
       "starsToday": 10,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11799,
-      "forks": 1342,
-      "starsToday": 20,
+      "totalStars": 11805,
+      "forks": 1344,
+      "starsToday": 15,
       "rank": 3
     },
     {
@@ -52,7 +52,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 23801,
-      "forks": 2057,
+      "forks": 2056,
       "starsToday": 13,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5235,
+      "totalStars": 5241,
       "forks": 394,
       "starsToday": 9,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2362,
-      "forks": 155,
+      "totalStars": 2386,
+      "forks": 154,
       "starsToday": 80,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53722,
-      "forks": 6541,
+      "totalStars": 53709,
+      "forks": 6540,
       "starsToday": 8,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "CastBay 映湾投屏: a free, open-source AirPlay, MiPlay and DLNA receiver for Android big screens — TVs, TV boxes, car displays and tablets. Screen mirroring, music with lyrics, video casting.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 299,
-      "forks": 32,
+      "totalStars": 305,
+      "forks": 33,
       "starsToday": 62,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 413,
+      "totalStars": 415,
       "forks": 63,
       "starsToday": 7,
       "rank": 9

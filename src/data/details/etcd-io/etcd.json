@@ -1,6 +1,6 @@
 {
   "fullName": "etcd-io/etcd",
-  "fetchedAt": "2026-12-28T12:18:51.717Z",
+  "fetchedAt": "2026-12-29T18:14:40.304Z",
   "topics": [
     "cncf",
     "consensus",
@@ -13,11 +13,11 @@
     "kubernetes",
     "raft"
   ],
-  "openIssues": 670,
+  "openIssues": 679,
   "homepage": "https://etcd.io",
   "license": "Apache-2.0",
   "createdAt": "2013-07-06T21:57:21Z",
-  "pushedAt": "2026-12-22T17:14:56Z",
+  "pushedAt": "2026-12-28T21:27:23Z",
   "readmeExcerpt": "Note: The main branch may be in an unstable or even broken state during development. For stable versions, see [releases][github-release].\n\netcd is a distributed reliable key-value store for the most critical data of a distributed system, with a focus on being:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/41972792?v=4",
   "descriptionZh": "用于分布式系统最关键数据的分布式可靠键值存储"

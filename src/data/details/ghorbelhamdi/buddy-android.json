@@ -1,6 +1,6 @@
 {
   "fullName": "ghorbelhamdi/buddy-android",
-  "fetchedAt": "2026-12-28T12:18:04.166Z",
+  "fetchedAt": "2026-12-29T18:14:43.181Z",
   "topics": [
     "accessibility",
     "ai-agent",
@@ -23,7 +23,7 @@
     "opencode",
     "phone-automation"
   ],
-  "openIssues": 50,
+  "openIssues": 59,
   "homepage": "https://ghorbelhamdi.github.io/buddy-android/",
   "license": "Apache-2.0",
   "createdAt": "2026-10-07T12:12:13Z",

@@ -1,13 +1,13 @@
 {
   "fullName": "topjohnwu/Magisk",
-  "fetchedAt": "2026-12-28T12:19:14.275Z",
+  "fetchedAt": "2026-12-29T18:15:02.478Z",
   "topics": [],
-  "openIssues": 65,
+  "openIssues": 69,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2016-09-08T12:42:53Z",
   "pushedAt": "2026-12-27T15:39:19Z",
   "readmeExcerpt": "This is not an officially supported Google product\n\nMagisk is a suite of open source software for customizing Android, supporting devices higher than Android 7.0.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7337301?v=4",
-  "descriptionZh": "适用于Android的“神奇面具”"
+  "descriptionZh": "Android 版魔法面具"
 }

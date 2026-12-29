@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16154,
+      "totalStars": 16177,
       "forks": 1554,
-      "starsToday": 83,
+      "starsToday": 81,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15409,
-      "forks": 2019,
-      "starsToday": 26,
+      "totalStars": 15416,
+      "forks": 2033,
+      "starsToday": 21,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 788,
+      "totalStars": 791,
       "forks": 84,
-      "starsToday": 34,
+      "starsToday": 18,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3878,
-      "forks": 175,
-      "starsToday": 35,
+      "totalStars": 3892,
+      "forks": 176,
+      "starsToday": 22,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4770,
-      "forks": 345,
+      "totalStars": 4781,
+      "forks": 348,
       "starsToday": 50,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1745,
-      "forks": 266,
-      "starsToday": 9,
+      "totalStars": 1749,
+      "forks": 267,
+      "starsToday": 7,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2648,
-      "forks": 143,
+      "totalStars": 2650,
+      "forks": 144,
       "starsToday": 34,
       "rank": 7
     },
@@ -116,7 +116,7 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6514,
+      "totalStars": 6517,
       "forks": 893,
       "starsToday": 24,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8502,
-      "forks": 484,
+      "totalStars": 8507,
+      "forks": 485,
       "starsToday": 21,
       "rank": 10
     },
@@ -142,9 +142,9 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122017,
-      "forks": 12046,
-      "starsToday": 85,
+      "totalStars": 122037,
+      "forks": 12056,
+      "starsToday": 84,
       "rank": 11
     },
     {
@@ -155,9 +155,9 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3337,
-      "forks": 265,
-      "starsToday": 34,
+      "totalStars": 3350,
+      "forks": 266,
+      "starsToday": 50,
       "rank": 12
     }
   ]

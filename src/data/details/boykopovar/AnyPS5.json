@@ -1,6 +1,6 @@
 {
   "fullName": "boykopovar/AnyPS5",
-  "fetchedAt": "2026-12-28T12:18:07.845Z",
+  "fetchedAt": "2026-12-29T18:14:17.708Z",
   "topics": [
     "anyps5",
     "dynamic-library",
@@ -10,11 +10,11 @@
     "spir-v",
     "vulkan"
   ],
-  "openIssues": 1149,
+  "openIssues": 1080,
   "homepage": "https://anyps5.gg",
   "license": "GPL-2.0",
   "createdAt": "2026-08-03T21:30:25Z",
-  "pushedAt": "2026-12-28T12:17:43Z",
+  "pushedAt": "2026-12-29T18:01:55Z",
   "readmeExcerpt": "English Português (Brasil) Español Català Français Italiano 简体中文 Русский Bahasa Indonesia Polski 日本語 தமிழ் العربية Ελληνικά Türkçe עברית Deutsch Română\n\nTool for automatic executables porting to Linux and Windows.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/184076081?v=4",
   "descriptionZh": "自动将 PS5 可执行文件移植到 Linux 和 Windows 的工具"

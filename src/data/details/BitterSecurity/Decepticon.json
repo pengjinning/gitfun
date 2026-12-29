@@ -1,6 +1,6 @@
 {
   "fullName": "BitterSecurity/Decepticon",
-  "fetchedAt": "2026-12-28T12:17:26.631Z",
+  "fetchedAt": "2026-12-29T18:14:02.227Z",
   "topics": [
     "agent",
     "ai",
@@ -16,11 +16,11 @@
     "pentest",
     "pentesting"
   ],
-  "openIssues": 106,
+  "openIssues": 110,
   "homepage": "https://decepticon.red",
   "license": "Apache-2.0",
   "createdAt": "2025-06-06T12:55:02Z",
-  "pushedAt": "2026-12-28T12:09:44Z",
+  "pushedAt": "2026-12-29T17:58:12Z",
   "readmeExcerpt": "Decepticon — Autonomous Red Team Agent\n\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
   "descriptionZh": "红队自主黑客代理"

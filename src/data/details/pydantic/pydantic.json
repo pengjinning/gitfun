@@ -1,6 +1,6 @@
 {
   "fullName": "pydantic/pydantic",
-  "fetchedAt": "2026-12-28T18:14:00.171Z",
+  "fetchedAt": "2026-12-29T18:14:33.520Z",
   "topics": [
     "hints",
     "json-schema",
@@ -18,7 +18,7 @@
   "homepage": "https://pydantic.dev/docs/validation",
   "license": "MIT",
   "createdAt": "2017-05-03T21:23:58Z",
-  "pushedAt": "2026-12-27T14:30:01Z",
+  "pushedAt": "2026-12-29T16:44:53Z",
   "readmeExcerpt": "Data validation using Python type hints.\n\nFast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/110818415?v=4",
   "descriptionZh": "使用 Python 类型提示进行数据验证"

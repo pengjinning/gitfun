@@ -1,6 +1,6 @@
 {
   "fullName": "pnpm/pnpm",
-  "fetchedAt": "2026-12-28T12:18:49.070Z",
+  "fetchedAt": "2026-12-29T18:14:36.997Z",
   "topics": [
     "dependency-manager",
     "install",
@@ -11,12 +11,12 @@
     "npm",
     "package-manager"
   ],
-  "openIssues": 31,
+  "openIssues": 33,
   "homepage": "https://pnpm.io",
   "license": "MIT",
   "createdAt": "2016-01-28T07:40:43Z",
-  "pushedAt": "2026-12-28T11:55:03Z",
+  "pushedAt": "2026-12-29T17:57:24Z",
   "readmeExcerpt": "Fast, disk space efficient package manager:\n\nFast. Up to 2x faster than the alternatives (see benchmark). Efficient. Files inside nodemodules are linked from a single content-addressable storage. Great for monorepos. Strict. A package can access only dependencies that are specified in its package.json. Deterministic. Has a lockfile called pnpm-lock.yaml. Manages your toolchain. Installs the Node.js, Bun, Deno, and Rust versions a project declares, and command-line tools from their publishers' releases. Not only npm. One pnpm install can also install a repository's Cargo and Python dependencies (experimental). Works everywhere. Supports Windows, Linux, and macOS. Battle-tested. Used in…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/21320719?v=4",
-  "descriptionZh": "快速、节省磁盘空间的软件包管理器"
+  "descriptionZh": "快速、节省磁盘空间的包管理器"
 }

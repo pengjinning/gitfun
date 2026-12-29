@@ -1,6 +1,6 @@
 {
   "fullName": "recloudstream/cloudstream",
-  "fetchedAt": "2026-12-28T12:18:35.335Z",
+  "fetchedAt": "2026-12-29T18:14:23.668Z",
   "topics": [
     "android",
     "good-first-issue",
@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-27T20:46:15Z",
   "readmeExcerpt": "⚠️ Warning: By default, this app doesn't provide any video sources; you have to install extensions to add functionality to the app.\n\nCloudStream is a media center that prioritizes and emphasizes complete freedom and flexibility for users and developers.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/110591699?v=4",
-  "descriptionZh": "用于流式传输和下载媒体的安卓应用。"
+  "descriptionZh": "用于流式传输和下载媒体的 Android 应用程序。"
 }

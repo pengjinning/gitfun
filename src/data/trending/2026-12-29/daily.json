@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12044,
-      "forks": 996,
+      "totalStars": 12666,
+      "forks": 1052,
       "starsToday": 2028,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 29293,
-      "forks": 5171,
+      "totalStars": 29900,
+      "forks": 5275,
       "starsToday": 2514,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 23273,
-      "forks": 3025,
+      "totalStars": 23578,
+      "forks": 3051,
       "starsToday": 1223,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4731,
-      "forks": 2009,
+      "totalStars": 5024,
+      "forks": 2092,
       "starsToday": 1875,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 7075,
-      "forks": 565,
+      "totalStars": 7448,
+      "forks": 582,
       "starsToday": 222,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 96395,
-      "forks": 11825,
+      "totalStars": 96535,
+      "forks": 11840,
       "starsToday": 273,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 129561,
-      "forks": 11647,
+      "totalStars": 129987,
+      "forks": 11675,
       "starsToday": 1682,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 360060,
-      "forks": 30484,
+      "totalStars": 360502,
+      "forks": 30512,
       "starsToday": 1073,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 132487,
-      "forks": 8127,
+      "totalStars": 132778,
+      "forks": 8140,
       "starsToday": 528,
       "rank": 9
     },
@@ -129,9 +129,9 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 16437,
-      "forks": 1629,
-      "starsToday": 2380,
+      "totalStars": 17026,
+      "forks": 1655,
+      "starsToday": 865,
       "rank": 10
     },
     {
@@ -142,8 +142,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 277156,
-      "forks": 63750,
+      "totalStars": 277348,
+      "forks": 63790,
       "starsToday": 365,
       "rank": 11
     }

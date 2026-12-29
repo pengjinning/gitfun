@@ -1,14 +1,14 @@
 {
   "fullName": "apache/druid",
-  "fetchedAt": "2026-12-28T12:18:02.571Z",
+  "fetchedAt": "2026-12-29T18:14:14.624Z",
   "topics": [
     "druid"
   ],
-  "openIssues": 725,
+  "openIssues": 721,
   "homepage": "https://druid.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2012-10-23T19:08:07Z",
-  "pushedAt": "2026-12-28T08:09:35Z",
+  "pushedAt": "2026-12-29T15:42:49Z",
   "readmeExcerpt": "Druid is a high performance real-time analytics database. Druid's main value add is to reduce time to insight and action.\n\nDruid is designed for workflows where fast queries and ingest really matter. Druid excels at powering UIs, running operational (ad-hoc) queries, or handling high concurrency. Consider Druid as an open source alternative to data warehouses for a variety of use cases. The design documentation explains the key concepts.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "Apache Druid：高性能实时分析数据库。"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T12:15:12.550Z",
+  "fetchedAt": "2026-12-29T18:12:49.595Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 11780,
-      "forks": 732,
+      "totalStars": 11853,
+      "forks": 738,
       "starsToday": 9950,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13515,
-      "forks": 1569,
+      "totalStars": 13538,
+      "forks": 1572,
       "starsToday": 5116,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45125,
-      "forks": 2969,
+      "totalStars": 45173,
+      "forks": 2970,
       "starsToday": 10685,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123299,
-      "forks": 37600,
+      "totalStars": 123344,
+      "forks": 37602,
       "starsToday": 3767,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 34311,
-      "forks": 4555,
+      "totalStars": 34398,
+      "forks": 4568,
       "starsToday": 11910,
       "rank": 5
     },
@@ -77,10 +77,23 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 115223,
-      "forks": 7926,
+      "totalStars": 115332,
+      "forks": 7936,
       "starsToday": 14214,
       "rank": 6
+    },
+    {
+      "fullName": "heydamir/unslop",
+      "owner": "heydamir",
+      "name": "unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 35152,
+      "forks": 2374,
+      "starsToday": 11887,
+      "rank": 7
     },
     {
       "fullName": "jackwener/OpenCLI",
@@ -90,10 +103,10 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33930,
-      "forks": 3314,
+      "totalStars": 33942,
+      "forks": 3315,
       "starsToday": 2661,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "coreyhaines31/marketingskills",
@@ -103,10 +116,10 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 69267,
-      "forks": 10399,
+      "totalStars": 69380,
+      "forks": 10410,
       "starsToday": 6112,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "affaan-m/ECC",
@@ -116,10 +129,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 331405,
-      "forks": 48226,
+      "totalStars": 331606,
+      "forks": 48248,
       "starsToday": 19863,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "citrolabs/ego-lite",
@@ -129,10 +142,10 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 30358,
-      "forks": 1714,
+      "totalStars": 30401,
+      "forks": 1715,
       "starsToday": 5476,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "prettier/prettier",
@@ -142,10 +155,10 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 52879,
-      "forks": 5115,
+      "totalStars": 52871,
+      "forks": 5114,
       "starsToday": 508,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "iart-ai/motion-skills",
@@ -155,10 +168,10 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 3879,
-      "forks": 474,
+      "totalStars": 3894,
+      "forks": 476,
       "starsToday": 1536,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "DietrichGebert/ponytail",
@@ -168,10 +181,10 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 221552,
-      "forks": 13192,
+      "totalStars": 221731,
+      "forks": 13209,
       "starsToday": 21220,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "eslint/eslint",
@@ -181,10 +194,10 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 27841,
+      "totalStars": 27827,
       "forks": 5255,
       "starsToday": 264,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "Anil-matcha/Open-Generative-AI",
@@ -194,10 +207,10 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 40579,
-      "forks": 7782,
+      "totalStars": 40620,
+      "forks": 7792,
       "starsToday": 3969,
-      "rank": 15
+      "rank": 16
     }
   ]
 }

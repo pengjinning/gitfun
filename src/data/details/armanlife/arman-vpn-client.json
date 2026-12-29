@@ -1,6 +1,6 @@
 {
   "fullName": "armanlife/arman-vpn-client",
-  "fetchedAt": "2026-12-28T18:14:02.204Z",
+  "fetchedAt": "2026-12-29T18:14:38.040Z",
   "topics": [
     "android-vpn",
     "fastly",
@@ -11,12 +11,12 @@
     "vpn",
     "vpn-client"
   ],
-  "openIssues": 31,
+  "openIssues": 36,
   "homepage": "https://t.me/ArmanVPNClient",
   "license": "GPL-3.0",
   "createdAt": "2026-10-18T11:20:02Z",
   "pushedAt": "2026-12-22T19:14:34Z",
   "readmeExcerpt": "Arman VPN is a free, open-source VPN that works with a Firefox Account. It carries your internet traffic through Mozilla's servers, on Fastly's infrastructure, over secure HTTP/1.1, HTTP/2, and HTTP/3 tunnels.\n\nFor Android, Windows, macOS, and Linux; completely free, with no ads.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/33343170?v=4",
-  "descriptionZh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与您的 Mozilla 账户配合使用。"
+  "descriptionZh": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。适用于您的 Mozilla 帐户。"
 }

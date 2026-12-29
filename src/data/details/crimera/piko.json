@@ -1,15 +1,15 @@
 {
   "fullName": "crimera/piko",
-  "fetchedAt": "2026-12-28T12:18:01.016Z",
+  "fetchedAt": "2026-12-29T18:14:14.097Z",
   "topics": [
     "morphe",
     "morphe-patches"
   ],
-  "openIssues": 305,
+  "openIssues": 301,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2024-01-30T14:59:56Z",
-  "pushedAt": "2026-12-28T12:06:55Z",
+  "pushedAt": "2026-12-29T12:06:28Z",
   "readmeExcerpt": "Starting with patches v3.0.0, Piko patches use Morphe.\n\nTap the button to add Piko as a patch source in Morphe Manager:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/44558091?v=4",
   "descriptionZh": "Twitter 和 Instagram 的 morphe 补丁"

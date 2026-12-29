@@ -1,6 +1,6 @@
 {
   "fullName": "neo4j/neo4j",
-  "fetchedAt": "2026-12-28T12:18:56.460Z",
+  "fetchedAt": "2026-12-29T18:14:47.076Z",
   "topics": [
     "cypher",
     "database",
@@ -10,7 +10,7 @@
     "neo4j",
     "nosql"
   ],
-  "openIssues": 312,
+  "openIssues": 316,
   "homepage": "http://neo4j.com",
   "license": "GPL-3.0",
   "createdAt": "2012-11-12T08:46:15Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "restic/restic",
-  "fetchedAt": "2026-12-28T12:19:27.766Z",
+  "fetchedAt": "2026-12-29T18:15:12.792Z",
   "topics": [
     "backup",
     "dedupe",
@@ -9,7 +9,7 @@
     "restic",
     "secure-by-default"
   ],
-  "openIssues": 699,
+  "openIssues": 708,
   "homepage": "https://restic.net",
   "license": "BSD-2-Clause",
   "createdAt": "2014-04-27T14:07:58Z",

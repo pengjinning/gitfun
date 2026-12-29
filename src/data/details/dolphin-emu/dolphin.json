@@ -1,6 +1,6 @@
 {
   "fullName": "dolphin-emu/dolphin",
-  "fetchedAt": "2026-12-28T12:18:13.642Z",
+  "fetchedAt": "2026-12-29T18:14:16.749Z",
   "topics": [
     "cpp",
     "emulation",
@@ -8,7 +8,7 @@
     "gamecube",
     "wii"
   ],
-  "openIssues": 490,
+  "openIssues": 492,
   "homepage": "https://dolphin-emu.org",
   "license": null,
   "createdAt": "2013-07-22T09:07:57Z",

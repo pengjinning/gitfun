@@ -1,6 +1,6 @@
 {
   "fullName": "google/filament",
-  "fetchedAt": "2026-12-28T12:18:08.357Z",
+  "fetchedAt": "2026-12-29T18:14:15.672Z",
   "topics": [
     "3d-graphics",
     "android",
@@ -16,7 +16,7 @@
     "wasm",
     "webgl"
   ],
-  "openIssues": 247,
+  "openIssues": 249,
   "homepage": "https://google.github.io/filament/",
   "license": "Apache-2.0",
   "createdAt": "2018-08-03T17:26:00Z",
