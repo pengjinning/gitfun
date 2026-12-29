@@ -19,5 +19,5 @@
   "pushedAt": "2026-12-28T12:02:58Z",
   "readmeExcerpt": "Swift and Objective-C libraries to interact with Datadog on iOS, tvOS, and macOS.\n\nSee the dedicated [Datadog iOS Log Collection][1] documentation to learn how to send logs from your iOS application to Datadog.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/365230?v=4",
-  "descriptionZh": null
+  "descriptionZh": "适用于iOS的Datadog SDK - Swift和Objective-C。"
 }

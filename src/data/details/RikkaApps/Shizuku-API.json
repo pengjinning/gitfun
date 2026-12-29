@@ -12,5 +12,5 @@
   "pushedAt": "2026-11-19T11:30:40Z",
   "readmeExcerpt": "Shizuku API is the API provided by Shizuku and Sui. With Shizuku API, you can call your Java/JNI code with root/shell (ADB) identity.\n\nTo use Shizuku APIs, you need to guide the user to install Shizuku or Sui first. Both of them require Android 6.0+.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4",
-  "descriptionZh": null
+  "descriptionZh": "Shizuku 和 Sui 的 API 和开发人员指南。"
 }

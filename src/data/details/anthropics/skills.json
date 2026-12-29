@@ -1,15 +1,15 @@
 {
   "fullName": "anthropics/skills",
-  "fetchedAt": "2026-12-28T00:31:01.368Z",
+  "fetchedAt": "2026-12-29T00:32:49.514Z",
   "topics": [
     "agent-skills"
   ],
-  "openIssues": 1693,
+  "openIssues": 1694,
   "homepage": null,
   "license": null,
   "createdAt": "2025-09-22T15:53:31Z",
   "pushedAt": "2026-12-22T19:50:01Z",
   "readmeExcerpt": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io.\n\nAbout This Repository",
   "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
-  "descriptionZh": "客服代表技能的公共存储库"
+  "descriptionZh": "代理技能的公共存储库"
 }

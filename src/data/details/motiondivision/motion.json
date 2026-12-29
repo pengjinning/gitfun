@@ -1,6 +1,6 @@
 {
   "fullName": "motiondivision/motion",
-  "fetchedAt": "2026-12-28T00:30:56.388Z",
+  "fetchedAt": "2026-12-29T00:32:45.611Z",
   "topics": [
     "animation",
     "animation-js",
@@ -9,12 +9,12 @@
     "reactanimations",
     "spring"
   ],
-  "openIssues": 36,
+  "openIssues": 37,
   "homepage": "https://motion.dev",
   "license": "MIT",
   "createdAt": "2018-11-16T09:48:38Z",
-  "pushedAt": "2026-12-27T17:22:31Z",
+  "pushedAt": "2026-12-28T23:43:05Z",
   "readmeExcerpt": "for JavaScript, React and Vue\n\nReact / JavaScript npm install motion",
   "avatarUrl": "https://avatars.githubusercontent.com/u/84441432?v=4",
-  "descriptionZh": "适用于 React 和 JavaScript 的现代化动画库"
+  "descriptionZh": "用于 React 和 JavaScript 的现代动画库"
 }

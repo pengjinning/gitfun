@@ -1,6 +1,6 @@
 {
   "fullName": "CapSoftware/Cap",
-  "fetchedAt": "2026-12-28T00:31:08.199Z",
+  "fetchedAt": "2026-12-29T00:32:54.438Z",
   "topics": [
     "app",
     "cap",
@@ -23,12 +23,12 @@
     "typescript",
     "vite"
   ],
-  "openIssues": 1256,
+  "openIssues": 1265,
   "homepage": "https://cap.so",
   "license": null,
   "createdAt": "2023-11-17T20:31:46Z",
-  "pushedAt": "2026-12-28T00:30:40Z",
+  "pushedAt": "2026-12-29T00:28:50Z",
   "readmeExcerpt": "Cap is the open source alternative to Loom. It gives you fast screen recording, polished local editing, instant share links, comments, transcripts, analytics, team workspaces, custom domains, custom S3 storage, and full self-hosting when you need complete control.\n\nUse Cap for product demos, bug reports, onboarding, tutorials, design reviews, engineering walkthroughs, async standups, client updates, and any moment where showing the work is faster than scheduling another call.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/151241629?v=4",
-  "descriptionZh": null
+  "descriptionZh": "开源 Loom 替代方案。精美、可共享的屏幕录制。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "anthropics/sandbox-runtime",
-  "fetchedAt": "2026-12-28T00:30:16.678Z",
+  "fetchedAt": "2026-12-29T00:32:12.741Z",
   "topics": [],
   "openIssues": 439,
   "homepage": null,
@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-23T00:29:25Z",
   "readmeExcerpt": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n\nsrt uses native OS sandboxing primitives (sandbox-exec on macOS, bubblewrap on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
-  "descriptionZh": "一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。"
+  "descriptionZh": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。"
 }

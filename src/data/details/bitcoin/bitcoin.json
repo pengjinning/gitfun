@@ -1,6 +1,6 @@
 {
   "fullName": "bitcoin/bitcoin",
-  "fetchedAt": "2026-12-28T00:31:17.111Z",
+  "fetchedAt": "2026-12-29T00:33:04.023Z",
   "topics": [
     "bitcoin",
     "c-plus-plus",
@@ -8,12 +8,12 @@
     "cryptography",
     "p2p"
   ],
-  "openIssues": 912,
+  "openIssues": 913,
   "homepage": "https://bitcoincore.org/en/download",
   "license": "MIT",
   "createdAt": "2010-12-19T15:16:43Z",
-  "pushedAt": "2026-12-26T23:35:35Z",
+  "pushedAt": "2026-12-28T19:16:00Z",
   "readmeExcerpt": "Bitcoin Core integration/staging tree\n\nhttps://bitcoincore.org",
   "avatarUrl": "https://avatars.githubusercontent.com/u/528860?v=4",
-  "descriptionZh": null
+  "descriptionZh": "比特币核心集成/暂存树"
 }

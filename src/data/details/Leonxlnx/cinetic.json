@@ -1,6 +1,6 @@
 {
   "fullName": "Leonxlnx/cinetic",
-  "fetchedAt": "2026-12-28T00:30:12.285Z",
+  "fetchedAt": "2026-12-29T00:32:03.086Z",
   "topics": [
     "agent-skills",
     "claude-code",
@@ -9,12 +9,12 @@
     "motion-design",
     "remotion"
   ],
-  "openIssues": 73,
+  "openIssues": 76,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-28T22:57:22Z",
   "pushedAt": "2026-12-26T18:28:23Z",
   "readmeExcerpt": "Cinetic Studio is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nNew in 3.1 · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how to build a scene around a single line.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/219127460?v=4",
-  "descriptionZh": "由您的编码代理执导，从代码中衍生出电影级发布影片和动态设计。"
+  "descriptionZh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2026-12-28T00:30:14.523Z",
+  "fetchedAt": "2026-12-29T00:32:04.577Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -13,12 +13,12 @@
     "quantitative-finance",
     "trading"
   ],
-  "openIssues": 127,
+  "openIssues": 135,
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2026-12-27T17:29:53Z",
-  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-28 🧠 Quantamental Research — From Investment Ideas to Testable Strategies. 26 updates to quantitative research and paper trading. Combine qualitative insights with quantitative evidence. Turn investment theses into trading rules, test them against historical data, and bring the results back to challenge your original assumptions. - Connect fundamental and quantitative research. Turn financial statements, earnings calls, analyst expectations and corporate events into testable signals. Start with an investment thesis or a quantitative anomaly, investigate competing explanations and refine your conclusions as new evidence arrives. - Build and…",
+  "pushedAt": "2026-12-28T16:35:32Z",
+  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-29 📊 26 updates to portfolio management and trade review. Your strategy calls for a 35% position, but your portfolio limit is 25% and your ETFs already give you 4% exposure. Your direct position can be at most 21%, including shares you already own. You can now trace a research idea all the way to a feasible share count and review what actually happened. - See what you already own. Combine investment theses and strategy targets, look through disclosed ETF holdings and spot overlapping exposure. Compare ETFs tracking the same benchmark and see which holdings lack data. - Compare ways to rebalance. Keep the portfolio unchanged, invest only new…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"
 }

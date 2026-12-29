@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-28T10:39:23Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5\n\nfframes is a Rust framework for rendering videos from code. You can work with an AI agent, preview changes in real time and export the finished video on the GPU.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16926049?v=4",
-  "descriptionZh": null
+  "descriptionZh": "实际上速度很快的程序化视频渲染框架"
 }
