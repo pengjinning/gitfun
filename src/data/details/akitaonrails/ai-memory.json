@@ -1,0 +1,13 @@
+{
+  "fullName": "akitaonrails/ai-memory",
+  "fetchedAt": "2026-12-29T12:16:39.292Z",
+  "topics": [],
+  "openIssues": 125,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-05-21T23:23:51Z",
+  "pushedAt": "2026-12-27T23:28:36Z",
+  "readmeExcerpt": "Long-term memory for AI coding agents. Quit Claude Code mid-task, start OpenAI Codex in the same directory, continue without re-explaining the architecture, the failed approaches, or the open\n\nYour coding agent probably has a memory feature already. Claude Code takes its own notes, Cursor remembers some things, and every platform is adding more. They all have the same limits: the notes live on one machine, belong to one agent, and drop out of view when you switch tools or hand the work to a teammate.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2840?v=4",
+  "descriptionZh": "用于代理编码 CLI 的长期记忆解决方案，并促进不同代理供应商之间的切换"
+}

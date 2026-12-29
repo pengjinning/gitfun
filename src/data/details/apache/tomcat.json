@@ -1,0 +1,19 @@
+{
+  "fullName": "apache/tomcat",
+  "fetchedAt": "2026-12-29T12:16:49.275Z",
+  "topics": [
+    "http",
+    "java",
+    "javaee",
+    "network-server",
+    "tomcat"
+  ],
+  "openIssues": 65,
+  "homepage": "https://tomcat.apache.org",
+  "license": "Apache-2.0",
+  "createdAt": "2011-10-01T07:00:19Z",
+  "pushedAt": "2026-12-29T08:22:15Z",
+  "readmeExcerpt": "Welcome to Apache Tomcat!\n\nThe Apache Tomcat® software is an open source implementation of the Jakarta Servlet, Jakarta Pages, Jakarta Expression Language and Jakarta WebSocket technologies. The Jakarta Servlet, Jakarta Pages, Jakarta Expression Language and Jakarta WebSocket specifications are developed as part of the Jakarta EE Platform.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "阿帕奇雄猫"
+}

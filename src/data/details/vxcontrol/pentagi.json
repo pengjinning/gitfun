@@ -1,6 +1,6 @@
 {
   "fullName": "vxcontrol/pentagi",
-  "fetchedAt": "2026-12-20T06:17:39.136Z",
+  "fetchedAt": "2026-12-29T12:16:40.350Z",
   "topics": [
     "ai-agents",
     "ai-security-tool",
@@ -21,7 +21,7 @@
     "security-tools",
     "self-hosted"
   ],
-  "openIssues": 96,
+  "openIssues": 92,
   "homepage": "https://pentagi.com",
   "license": "MIT",
   "createdAt": "2025-01-06T22:22:48Z",

@@ -1,0 +1,13 @@
+{
+  "fullName": "espressif/esp-idf",
+  "fetchedAt": "2026-12-29T12:16:56.623Z",
+  "topics": [],
+  "openIssues": 1977,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2016-08-17T10:40:35Z",
+  "pushedAt": "2026-12-29T00:10:24Z",
+  "readmeExcerpt": "ESP-IDF is the development framework for Espressif SoCs supported on Windows, Linux and macOS.\n\nESP-IDF Release Support Schedule",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9460735?v=4",
+  "descriptionZh": "乐鑫物联网开发框架。乐鑫 SoC 的官方开发框架。"
+}

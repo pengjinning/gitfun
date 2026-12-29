@@ -1,6 +1,6 @@
 {
   "fullName": "rawfilejson/awesome-osint-arsenal",
-  "fetchedAt": "2026-12-28T06:27:16.245Z",
+  "fetchedAt": "2026-12-29T12:17:00.254Z",
   "topics": [
     "cybersecurity",
     "data-breach",
@@ -22,7 +22,7 @@
     "reconnaissance",
     "security-tools"
   ],
-  "openIssues": 72,
+  "openIssues": 73,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-04-12T20:32:23Z",

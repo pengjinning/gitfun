@@ -1,0 +1,13 @@
+{
+  "fullName": "JustVugg/colibri",
+  "fetchedAt": "2026-12-29T12:16:55.107Z",
+  "topics": [],
+  "openIssues": 144,
+  "homepage": "https://justvugg.github.io/colibri",
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-01T12:27:49Z",
+  "pushedAt": "2026-12-29T10:33:56Z",
+  "readmeExcerpt": "Very large AI models on the computer you already have.\n\nA mixture-of-experts model of hundreds of billions of parameters uses only a small part of itself for each word. colibri keeps that part in RAM or on the graphics card and reads the rest from the disk when the model asks for it, so models far larger than your memory run on an ordinary computer. Nothing leaves your machine.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13022503?v=4",
+  "descriptionZh": "用于前沿 MoE 模型的分层推理引擎：GPU 上的热门专家（CUDA、Vulkan）、RAM 中的热专家、来自 NVMe 的冷专家。用 C 语言编写，在您已有的硬件上运行。"
+}

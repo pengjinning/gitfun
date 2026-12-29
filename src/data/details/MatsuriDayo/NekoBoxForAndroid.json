@@ -1,0 +1,22 @@
+{
+  "fullName": "MatsuriDayo/NekoBoxForAndroid",
+  "fetchedAt": "2026-12-29T12:17:06.854Z",
+  "topics": [
+    "android",
+    "gfw",
+    "proxy",
+    "shadowsocks",
+    "sing-box",
+    "trojan",
+    "vmess",
+    "vpn"
+  ],
+  "openIssues": 181,
+  "homepage": "https://matsuridayo.github.io/project-archive/",
+  "license": null,
+  "createdAt": "2023-03-04T13:26:16Z",
+  "pushedAt": "2026-02-09T03:54:59Z",
+  "readmeExcerpt": "sing-box / universal proxy toolchain for Android.\n\n一款使用 sing-box 的 Android 通用代理软件.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/95122236?v=4",
+  "descriptionZh": "NekoBox for Android / single-box / Android 通用代理工具链"
+}

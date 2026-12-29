@@ -1,0 +1,13 @@
+{
+  "fullName": "F-e-n-y-x/CarLink",
+  "fetchedAt": "2026-12-29T12:17:09.051Z",
+  "topics": [],
+  "openIssues": 50,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2026-10-08T19:39:22Z",
+  "pushedAt": "2026-12-28T18:00:46Z",
+  "readmeExcerpt": "Knows your phone. An iPhone gets CarPlay. An Android phone gets Android Auto. Works without a router. Wireless uses a direct Wi-Fi link between the phone and the stereo. A cable works too. Connects again by itself. Plug the phone in, or open CarLink, and the last phone connects. Shares the car. Change to another phone from a small button on top of CarPlay or Android Auto. Learns your steering-wheel buttons for calls, music and the voice assistant. Helps when something fails. It says what is wrong, and one button tries the most likely fix. Runs on cheap stereos. Weak hardware gets a lighter look, from 1024×600 screens to very wide ones.\n\nThe screens are the app's own, rendered with sample…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/87976885?v=4",
+  "descriptionZh": "CarPlay 和 Android Auto 合二为一，适用于汽车主机：自动检测 iPhone 或 Android 手机（基于 DiPlay 和 DiAuto）"
+}

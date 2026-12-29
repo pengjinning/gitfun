@@ -1,18 +1,18 @@
 {
   "fullName": "tanujnotes/Supernova",
-  "fetchedAt": "2026-12-27T18:13:19.501Z",
+  "fetchedAt": "2026-12-29T12:17:20.994Z",
   "topics": [
     "android",
     "launcher",
     "nova-launcher",
     "widgets"
   ],
-  "openIssues": 36,
+  "openIssues": 13,
   "homepage": "https://play.google.com/store/apps/details?id=com.supernova.launcher",
   "license": "AGPL-3.0",
   "createdAt": "2026-10-14T11:52:18Z",
-  "pushedAt": "2026-12-26T07:52:18Z",
+  "pushedAt": "2026-12-29T11:29:30Z",
   "readmeExcerpt": "Supernova is now Super Launcher\n\nInfinitely Customizable Android Homescreen.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11060605?v=4",
-  "descriptionZh": "无限可定制的Android启动器。"
+  "descriptionZh": "超新星现在是超级发射器。无限可定制的 Android 主屏幕。 Nova Launcher 的开源替代品。"
 }

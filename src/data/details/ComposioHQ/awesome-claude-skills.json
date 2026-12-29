@@ -1,0 +1,31 @@
+{
+  "fullName": "ComposioHQ/awesome-claude-skills",
+  "fetchedAt": "2026-12-29T12:16:34.571Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "automation",
+    "claude",
+    "claude-code",
+    "codex",
+    "composio",
+    "cursor",
+    "developer-tools",
+    "gemini-cli",
+    "mcp",
+    "openai-codex",
+    "rube",
+    "saas",
+    "skill",
+    "workflow-automation"
+  ],
+  "openIssues": 2017,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2025-10-17T07:15:01Z",
+  "pushedAt": "2026-09-18T07:16:11Z",
+  "readmeExcerpt": "Awesome Claude Skills\n\nA comprehensive and curated list of 1000+ production ready and practical Claude Skills and Plugins for enhancing productivity across usecases on not just Claude.ai, Claude Code, but also across coding agents like Codex, Cursor, Gemini CLI, Antigravity and more.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/128464815?v=4",
+  "descriptionZh": "用于定制 Claude AI 工作流程的精彩 Claude 技能、资源和工具的精选列表"
+}

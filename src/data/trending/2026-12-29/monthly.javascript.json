@@ -1,9 +1,22 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
   "repos": [
+    {
+      "fullName": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 11780,
+      "forks": 732,
+      "starsToday": 9950,
+      "rank": 1
+    },
     {
       "fullName": "openai/plugins",
       "owner": "openai",
@@ -12,10 +25,10 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13489,
-      "forks": 1567,
+      "totalStars": 13515,
+      "forks": 1569,
       "starsToday": 5116,
-      "rank": 1
+      "rank": 2
     },
     {
       "fullName": "mksglu/context-mode",
@@ -25,10 +38,10 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45071,
-      "forks": 2962,
+      "totalStars": 45125,
+      "forks": 2969,
       "starsToday": 10685,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "mrdoob/three.js",
@@ -38,10 +51,10 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123266,
-      "forks": 37597,
+      "totalStars": 123299,
+      "forks": 37600,
       "starsToday": 3767,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "lemomo-ai/lemo-opuscar",
@@ -51,10 +64,10 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 34240,
-      "forks": 4548,
+      "totalStars": 34311,
+      "forks": 4555,
       "starsToday": 11910,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "tt-a1i/archify",
@@ -64,10 +77,10 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 115103,
-      "forks": 7923,
+      "totalStars": 115223,
+      "forks": 7926,
       "starsToday": 14214,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "jackwener/OpenCLI",
@@ -77,22 +90,9 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33908,
-      "forks": 3311,
+      "totalStars": 33930,
+      "forks": 3314,
       "starsToday": 2661,
-      "rank": 6
-    },
-    {
-      "fullName": "affaan-m/ECC",
-      "owner": "affaan-m",
-      "name": "ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 331227,
-      "forks": 48206,
-      "starsToday": 19863,
       "rank": 7
     },
     {
@@ -103,10 +103,23 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 69172,
-      "forks": 10381,
+      "totalStars": 69267,
+      "forks": 10399,
       "starsToday": 6112,
       "rank": 8
+    },
+    {
+      "fullName": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 331405,
+      "forks": 48226,
+      "starsToday": 19863,
+      "rank": 9
     },
     {
       "fullName": "citrolabs/ego-lite",
@@ -116,10 +129,10 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 30265,
-      "forks": 1712,
+      "totalStars": 30358,
+      "forks": 1714,
       "starsToday": 5476,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "prettier/prettier",
@@ -130,22 +143,22 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "totalStars": 52879,
-      "forks": 5110,
+      "forks": 5115,
       "starsToday": 508,
-      "rank": 10
+      "rank": 11
     },
     {
-      "fullName": "eslint/eslint",
-      "owner": "eslint",
-      "name": "eslint",
-      "url": "https://github.com/eslint/eslint",
-      "description": "Find and fix problems in your JavaScript code.",
+      "fullName": "iart-ai/motion-skills",
+      "owner": "iart-ai",
+      "name": "motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 27840,
-      "forks": 5251,
-      "starsToday": 264,
-      "rank": 11
+      "totalStars": 3879,
+      "forks": 474,
+      "starsToday": 1536,
+      "rank": 12
     },
     {
       "fullName": "DietrichGebert/ponytail",
@@ -155,23 +168,23 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 221352,
-      "forks": 13176,
+      "totalStars": 221552,
+      "forks": 13192,
       "starsToday": 21220,
-      "rank": 12
+      "rank": 13
     },
     {
-      "fullName": "google-gemini/demolab",
-      "owner": "google-gemini",
-      "name": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "fullName": "eslint/eslint",
+      "owner": "eslint",
+      "name": "eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 11718,
-      "forks": 727,
-      "starsToday": 9950,
-      "rank": 13
+      "totalStars": 27841,
+      "forks": 5255,
+      "starsToday": 264,
+      "rank": 14
     },
     {
       "fullName": "Anil-matcha/Open-Generative-AI",
@@ -181,10 +194,10 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 40559,
-      "forks": 7780,
+      "totalStars": 40579,
+      "forks": 7782,
       "starsToday": 3969,
-      "rank": 14
+      "rank": 15
     }
   ]
 }

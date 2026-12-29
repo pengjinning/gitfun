@@ -1,0 +1,23 @@
+{
+  "fullName": "chefranov/mhi2-au37x-carplay",
+  "fetchedAt": "2026-12-29T12:17:01.929Z",
+  "topics": [
+    "a3",
+    "altscreen",
+    "audi",
+    "car",
+    "carplay",
+    "fpk",
+    "pdc",
+    "q2",
+    "rgi"
+  ],
+  "openIssues": 22,
+  "homepage": "https://chefranov.github.io/mhi2-au37x-carplay/",
+  "license": null,
+  "createdAt": "2026-08-31T07:15:11Z",
+  "pushedAt": "2026-12-29T10:43:03Z",
+  "readmeExcerpt": "CarPlay additions for Audi MHI2 head units on the MHI2ERAU37x train:\n\nCarPlay map in the Virtual Cockpit — the phone's own navigation map (Apple Maps, Google Maps, Waze) in the cluster in place of the stock one, 30 fps, decoded by the head unit's video hardware. Follows the cluster's large, Sport and Classic views. Route guidance — CarPlay turn-by-turn maneuvers in the cluster's maneuver tile: the arrow, the distance, the street and lane guidance, drawn live in 3D. Cover art — CarPlay album artwork on the cluster's now-playing widget. Touchpad → D-pad — the MMI touchpad navigates CarPlay menus. Maneuver arrow fills blue as the turn gets closer. For the plain arrow: touch…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2775475?v=4",
+  "descriptionZh": "CarPlay 地图、路线导航箭头、专辑封面和奥迪虚拟驾驶舱通话、无线 CarPlay、MMI 触摸板和按键。 MIB2 高 (MHI2)、A3/S3/RS3 8V 和 Q2"
+}

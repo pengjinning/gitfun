@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "monthly",
   "language": null,
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 28732,
-      "forks": 5047,
+      "totalStars": 29298,
+      "forks": 5173,
       "starsToday": 20027,
       "rank": 1
+    },
+    {
+      "fullName": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 11780,
+      "forks": 732,
+      "starsToday": 9950,
+      "rank": 2
     },
     {
       "fullName": "jesdga95/basalt",
@@ -25,10 +38,10 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 10829,
-      "forks": 1881,
+      "totalStars": 10892,
+      "forks": 1890,
       "starsToday": 8430,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "BaaRai/ARTEX",
@@ -38,22 +51,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 56819,
-      "forks": 20346,
+      "totalStars": 57288,
+      "forks": 20516,
       "starsToday": 32080,
-      "rank": 3
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "owner": "langbot-app",
-      "name": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 27756,
-      "forks": 2616,
-      "starsToday": 8515,
       "rank": 4
     },
     {
@@ -64,10 +64,23 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 220958,
-      "forks": 14394,
+      "totalStars": 221908,
+      "forks": 14479,
       "starsToday": 76969,
       "rank": 5
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 27812,
+      "forks": 2623,
+      "starsToday": 8515,
+      "rank": 6
     },
     {
       "fullName": "openai/plugins",
@@ -77,22 +90,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13489,
-      "forks": 1567,
+      "totalStars": 13515,
+      "forks": 1569,
       "starsToday": 5116,
-      "rank": 6
-    },
-    {
-      "fullName": "p-e-w/heretic",
-      "owner": "p-e-w",
-      "name": "heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 50258,
-      "forks": 11536,
-      "starsToday": 6892,
       "rank": 7
     },
     {
@@ -103,8 +103,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
       "languageColor": null,
-      "totalStars": 148134,
-      "forks": 15729,
+      "totalStars": 148398,
+      "forks": 15739,
       "starsToday": 18612,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8585,
-      "forks": 837,
+      "totalStars": 8611,
+      "forks": 840,
       "starsToday": 3743,
       "rank": 9
     },
@@ -129,10 +129,23 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45071,
-      "forks": 2962,
+      "totalStars": 45125,
+      "forks": 2969,
       "starsToday": 10685,
       "rank": 10
+    },
+    {
+      "fullName": "p-e-w/heretic",
+      "owner": "p-e-w",
+      "name": "heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 50296,
+      "forks": 11559,
+      "starsToday": 6892,
+      "rank": 11
     },
     {
       "fullName": "ccch1mneyyy/dsh-Go",
@@ -142,10 +155,10 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "totalStars": 83788,
-      "forks": 3480,
+      "totalStars": 84178,
+      "forks": 3493,
       "starsToday": 51425,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "MengTo/Skills",
@@ -155,10 +168,23 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 14532,
-      "forks": 1485,
+      "totalStars": 14563,
+      "forks": 1486,
       "starsToday": 5983,
-      "rank": 12
+      "rank": 13
+    },
+    {
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 23276,
+      "forks": 3025,
+      "starsToday": 7322,
+      "rank": 14
     },
     {
       "fullName": "thesysdev/openui",
@@ -168,10 +194,10 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 28214,
-      "forks": 1827,
+      "totalStars": 28310,
+      "forks": 1834,
       "starsToday": 12373,
-      "rank": 13
+      "rank": 15
     },
     {
       "fullName": "wondelai/skills",
@@ -181,35 +207,9 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4530,
-      "forks": 424,
+      "totalStars": 4578,
+      "forks": 426,
       "starsToday": 1585,
-      "rank": 14
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "owner": "mvanhorn",
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 88531,
-      "forks": 7862,
-      "starsToday": 12086,
-      "rank": 15
-    },
-    {
-      "fullName": "cursor/plugins",
-      "owner": "cursor",
-      "name": "plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 28515,
-      "forks": 3120,
-      "starsToday": 8325,
       "rank": 16
     },
     {
@@ -220,49 +220,23 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 76752,
-      "forks": 7387,
+      "totalStars": 76813,
+      "forks": 7392,
       "starsToday": 7323,
       "rank": 17
     },
     {
-      "fullName": "unslothai/unsloth",
-      "owner": "unslothai",
-      "name": "unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "fullName": "EL4CTEO/blender-skills",
+      "owner": "EL4CTEO",
+      "name": "blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 85648,
-      "forks": 8037,
-      "starsToday": 5373,
+      "totalStars": 8132,
+      "forks": 694,
+      "starsToday": 5075,
       "rank": 18
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 55813,
-      "forks": 7984,
-      "starsToday": 5319,
-      "rank": 19
-    },
-    {
-      "fullName": "jundot/omlx",
-      "owner": "jundot",
-      "name": "omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 26521,
-      "forks": 2564,
-      "starsToday": 2503,
-      "rank": 20
     },
     {
       "fullName": "Wan-Video/Wan2.2",
@@ -272,10 +246,62 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 21342,
-      "forks": 3069,
+      "totalStars": 21385,
+      "forks": 3075,
       "starsToday": 2261,
+      "rank": 19
+    },
+    {
+      "fullName": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 29121,
+      "forks": 3172,
+      "starsToday": 8325,
+      "rank": 20
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 85680,
+      "forks": 8041,
+      "starsToday": 5373,
       "rank": 21
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 88608,
+      "forks": 7870,
+      "starsToday": 12086,
+      "rank": 22
+    },
+    {
+      "fullName": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 12052,
+      "forks": 996,
+      "starsToday": 4310,
+      "rank": 23
     }
   ]
 }

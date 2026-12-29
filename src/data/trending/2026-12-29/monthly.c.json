@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159503,
-      "forks": 14585,
+      "totalStars": 159536,
+      "forks": 14587,
       "starsToday": 3747,
       "rank": 1
     },
@@ -25,23 +25,10 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143194,
-      "forks": 8811,
+      "totalStars": 143209,
+      "forks": 8812,
       "starsToday": 2048,
       "rank": 2
-    },
-    {
-      "fullName": "libsdl-org/SDL",
-      "owner": "libsdl-org",
-      "name": "SDL",
-      "url": "https://github.com/libsdl-org/SDL",
-      "description": "Simple DirectMedia Layer",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 17308,
-      "forks": 3277,
-      "starsToday": 263,
-      "rank": 3
     },
     {
       "fullName": "Gamer92000/echo-dot-assist",
@@ -51,10 +38,36 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4422,
-      "forks": 396,
+      "totalStars": 4472,
+      "forks": 398,
       "starsToday": 2784,
+      "rank": 3
+    },
+    {
+      "fullName": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 25363,
+      "forks": 2484,
+      "starsToday": 955,
       "rank": 4
+    },
+    {
+      "fullName": "valkey-io/valkey",
+      "owner": "valkey-io",
+      "name": "valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 28194,
+      "forks": 1639,
+      "starsToday": 404,
+      "rank": 5
     },
     {
       "fullName": "madler/zlib",
@@ -64,10 +77,10 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7469,
-      "forks": 2970,
+      "totalStars": 7470,
+      "forks": 2971,
       "starsToday": 210,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "VirtualBox/virtualbox",
@@ -78,48 +91,9 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 1781,
-      "forks": 442,
+      "forks": 443,
       "starsToday": 269,
-      "rank": 6
-    },
-    {
-      "fullName": "valkey-io/valkey",
-      "owner": "valkey-io",
-      "name": "valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 28186,
-      "forks": 1639,
-      "starsToday": 404,
       "rank": 7
-    },
-    {
-      "fullName": "git/git",
-      "owner": "git",
-      "name": "git",
-      "url": "https://github.com/git/git",
-      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 65008,
-      "forks": 28793,
-      "starsToday": 664,
-      "rank": 8
-    },
-    {
-      "fullName": "luka-dev/mib2q-carplay-rgi",
-      "owner": "luka-dev",
-      "name": "mib2q-carplay-rgi",
-      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
-      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 842,
-      "forks": 119,
-      "starsToday": 293,
-      "rank": 9
     },
     {
       "fullName": "ESPARGOS/esp-sdr",
@@ -129,23 +103,36 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2203,
-      "forks": 339,
+      "totalStars": 2211,
+      "forks": 340,
       "starsToday": 795,
-      "rank": 10
+      "rank": 8
     },
     {
-      "fullName": "antirez/ds4",
-      "owner": "antirez",
-      "name": "ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "fullName": "git/git",
+      "owner": "git",
+      "name": "git",
+      "url": "https://github.com/git/git",
+      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25358,
-      "forks": 2485,
-      "starsToday": 955,
-      "rank": 11
+      "totalStars": 65023,
+      "forks": 28797,
+      "starsToday": 664,
+      "rank": 9
+    },
+    {
+      "fullName": "luka-dev/mib2q-carplay-rgi",
+      "owner": "luka-dev",
+      "name": "mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 847,
+      "forks": 119,
+      "starsToday": 293,
+      "rank": 10
     },
     {
       "fullName": "openwrt/openwrt",
@@ -155,10 +142,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29946,
-      "forks": 13843,
+      "totalStars": 29953,
+      "forks": 13851,
       "starsToday": 616,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "Dr-TSNG/ZygiskNext",
@@ -168,9 +155,22 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11865,
+      "totalStars": 11878,
       "forks": 653,
       "starsToday": 706,
+      "rank": 12
+    },
+    {
+      "fullName": "libuv/libuv",
+      "owner": "libuv",
+      "name": "libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 27423,
+      "forks": 4067,
+      "starsToday": 81,
       "rank": 13
     },
     {
@@ -181,10 +181,23 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25631,
+      "totalStars": 25637,
       "forks": 1813,
       "starsToday": 522,
       "rank": 14
+    },
+    {
+      "fullName": "HNGSeries/mfilm-canon-film-simulation",
+      "owner": "HNGSeries",
+      "name": "mfilm-canon-film-simulation",
+      "url": "https://github.com/HNGSeries/mfilm-canon-film-simulation",
+      "description": "M-Film: film simulation for Canon EOS cameras with Magic Lantern. 79 film stocks (Portra, Velvia, Tri-X, CineStill…), a film-camera interface and an in-camera darkroom that develops your RAWs. 5D Mark III, 6D, 600D, 650D, 700D, EOS M and more.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 834,
+      "forks": 72,
+      "starsToday": 425,
+      "rank": 15
     },
     {
       "fullName": "henrypp/memreduct",
@@ -194,10 +207,10 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11973,
+      "totalStars": 11978,
       "forks": 675,
       "starsToday": 620,
-      "rank": 15
+      "rank": 16
     }
   ]
 }

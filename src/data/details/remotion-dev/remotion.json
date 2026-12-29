@@ -1,0 +1,17 @@
+{
+  "fullName": "remotion-dev/remotion",
+  "fetchedAt": "2026-12-29T12:16:27.106Z",
+  "topics": [
+    "javascript",
+    "react",
+    "video"
+  ],
+  "openIssues": 310,
+  "homepage": "https://remotion.dev",
+  "license": null,
+  "createdAt": "2020-06-23T19:49:10Z",
+  "pushedAt": "2026-12-29T12:12:29Z",
+  "readmeExcerpt": "Make videos agentically: Turn your idea into a video using your agent. Make videos interactively: Edit and animate like in a regular video editor. Make videos programmatically: Leverage web technology and own your video as code.\n\nDesign systems: Create a library of animated assets for your organization. Batch rendering: Render millions of videos on your own infrastructure. Applications: Publish a simple tool or a complex video editor.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/85344006?v=4",
+  "descriptionZh": "🎥 使用 React 以编程方式制作视频"
+}

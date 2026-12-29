@@ -1,0 +1,31 @@
+{
+  "fullName": "kholia/OSX-KVM",
+  "fetchedAt": "2026-12-29T12:17:02.488Z",
+  "topics": [
+    "catalina-hackinotsh",
+    "emulation",
+    "hackintosh",
+    "kernel-debugging",
+    "kvm",
+    "macos",
+    "macos-installer",
+    "osx",
+    "qemu",
+    "qemu-kvm",
+    "sonoma",
+    "sonoma-hackintosh",
+    "tahoe",
+    "tahoe-hackintosh",
+    "ventura",
+    "ventura-hackintosh",
+    "virtualization"
+  ],
+  "openIssues": 26,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2015-11-06T12:27:28Z",
+  "pushedAt": "2026-01-26T07:36:59Z",
+  "readmeExcerpt": "This README.md documents the process of creating a Virtual Hackintosh\n\nNote: All blobs and resources included in this repository are re-derivable (all instructions are included!).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/79528?v=4",
+  "descriptionZh": "在 QEMU/KVM 上运行 macOS。现在支持 OpenCore + Monterey + Ventura + Sonoma！现在仅提供商业（付费）支持，以避免垃圾邮件问题。不需要Mac系统。"
+}

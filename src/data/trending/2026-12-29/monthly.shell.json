@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4530,
-      "forks": 424,
+      "totalStars": 4578,
+      "forks": 426,
       "starsToday": 1585,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60182,
-      "forks": 4170,
+      "totalStars": 60208,
+      "forks": 4171,
       "starsToday": 5738,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 345190,
-      "forks": 30592,
+      "totalStars": 345344,
+      "forks": 30607,
       "starsToday": 18337,
       "rank": 3
     },
@@ -51,23 +51,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 359713,
-      "forks": 30450,
+      "totalStars": 360061,
+      "forks": 30484,
       "starsToday": 25753,
       "rank": 4
-    },
-    {
-      "fullName": "rawfilejson/awesome-osint-arsenal",
-      "owner": "rawfilejson",
-      "name": "awesome-osint-arsenal",
-      "url": "https://github.com/rawfilejson/awesome-osint-arsenal",
-      "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 4915,
-      "forks": 805,
-      "starsToday": 803,
-      "rank": 5
     },
     {
       "fullName": "cloudflare/skills",
@@ -77,9 +64,22 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3809,
-      "forks": 409,
+      "totalStars": 3815,
+      "forks": 410,
       "starsToday": 317,
+      "rank": 5
+    },
+    {
+      "fullName": "addyosmani/web-quality-skills",
+      "owner": "addyosmani",
+      "name": "web-quality-skills",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3378,
+      "forks": 286,
+      "starsToday": 238,
       "rank": 6
     },
     {
@@ -96,16 +96,16 @@
       "rank": 7
     },
     {
-      "fullName": "addyosmani/web-quality-skills",
-      "owner": "addyosmani",
-      "name": "web-quality-skills",
-      "url": "https://github.com/addyosmani/web-quality-skills",
-      "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
+      "fullName": "VoltAgent/awesome-claude-code-subagents",
+      "owner": "VoltAgent",
+      "name": "awesome-claude-code-subagents",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3377,
-      "forks": 287,
-      "starsToday": 238,
+      "totalStars": 27590,
+      "forks": 3172,
+      "starsToday": 822,
       "rank": 8
     },
     {
@@ -116,23 +116,10 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17695,
+      "totalStars": 17697,
       "forks": 4681,
       "starsToday": 259,
       "rank": 9
-    },
-    {
-      "fullName": "VoltAgent/awesome-claude-code-subagents",
-      "owner": "VoltAgent",
-      "name": "awesome-claude-code-subagents",
-      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
-      "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 27583,
-      "forks": 3171,
-      "starsToday": 822,
-      "rank": 10
     },
     {
       "fullName": "dockur/macos",
@@ -145,7 +132,46 @@
       "totalStars": 22190,
       "forks": 1165,
       "starsToday": 466,
+      "rank": 10
+    },
+    {
+      "fullName": "rawfilejson/awesome-osint-arsenal",
+      "owner": "rawfilejson",
+      "name": "awesome-osint-arsenal",
+      "url": "https://github.com/rawfilejson/awesome-osint-arsenal",
+      "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 4924,
+      "forks": 808,
+      "starsToday": 803,
       "rank": 11
+    },
+    {
+      "fullName": "InfinityLoop1308/PipePipe",
+      "owner": "InfinityLoop1308",
+      "name": "PipePipe",
+      "url": "https://github.com/InfinityLoop1308/PipePipe",
+      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 7603,
+      "forks": 299,
+      "starsToday": 316,
+      "rank": 12
+    },
+    {
+      "fullName": "a2aproject/A2A",
+      "owner": "a2aproject",
+      "name": "A2A",
+      "url": "https://github.com/a2aproject/A2A",
+      "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 27112,
+      "forks": 2792,
+      "starsToday": 408,
+      "rank": 13
     },
     {
       "fullName": "hq450/fancyss",
@@ -158,7 +184,7 @@
       "totalStars": 13920,
       "forks": 3236,
       "starsToday": 122,
-      "rank": 12
+      "rank": 14
     },
     {
       "fullName": "msitarzewski/agency-agents",
@@ -168,48 +194,22 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 178763,
-      "forks": 29224,
+      "totalStars": 178873,
+      "forks": 29234,
       "starsToday": 8273,
-      "rank": 13
-    },
-    {
-      "fullName": "InfinityLoop1308/PipePipe",
-      "owner": "InfinityLoop1308",
-      "name": "PipePipe",
-      "url": "https://github.com/InfinityLoop1308/PipePipe",
-      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 7602,
-      "forks": 299,
-      "starsToday": 316,
-      "rank": 14
-    },
-    {
-      "fullName": "a2aproject/A2A",
-      "owner": "a2aproject",
-      "name": "A2A",
-      "url": "https://github.com/a2aproject/A2A",
-      "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 27108,
-      "forks": 2790,
-      "starsToday": 408,
       "rank": 15
     },
     {
-      "fullName": "HQarroum/docker-android",
-      "owner": "HQarroum",
-      "name": "docker-android",
-      "url": "https://github.com/HQarroum/docker-android",
-      "description": "🤖 A minimal and customizable Docker image running the Android emulator as a service.",
+      "fullName": "d3/d3",
+      "owner": "d3",
+      "name": "d3",
+      "url": "https://github.com/d3/d3",
+      "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8058,
-      "forks": 646,
-      "starsToday": 604,
+      "totalStars": 114287,
+      "forks": 22637,
+      "starsToday": 373,
       "rank": 16
     }
   ]

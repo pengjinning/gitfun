@@ -1,0 +1,30 @@
+{
+  "fullName": "infiniflow/ragflow",
+  "fetchedAt": "2026-12-29T12:16:24.393Z",
+  "topics": [
+    "agent-harness",
+    "agent-native-database",
+    "agentic-ai",
+    "agentic-retrieval",
+    "agentic-search",
+    "ai",
+    "ai-agents",
+    "context-engine",
+    "context-engineering",
+    "context-management",
+    "harness-engineering",
+    "knowledge-compilation",
+    "rag",
+    "retrieval-augmented-generation",
+    "retrieval-harness",
+    "search-harness"
+  ],
+  "openIssues": 1216,
+  "homepage": "https://ragflow.io",
+  "license": "Apache-2.0",
+  "createdAt": "2023-12-12T06:13:13Z",
+  "pushedAt": "2026-12-29T11:50:31Z",
+  "readmeExcerpt": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform complex data into high-fidelity, production-ready AI systems with exceptional efficiency and precision.\n\nTry our cloud service at https://cloud.ragflow.io.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/69962740?v=4",
+  "descriptionZh": "RAGFlow 是一个代理本机数据库：一个已发展为上下文基础设施的检索增强生成 (RAG) 引擎。"
+}

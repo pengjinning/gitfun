@@ -1,0 +1,21 @@
+{
+  "fullName": "MatthewPDingle/GTOpen",
+  "fetchedAt": "2026-12-29T12:16:35.626Z",
+  "topics": [
+    "cfr",
+    "cuda",
+    "game-theory",
+    "gto",
+    "poker",
+    "poker-solver",
+    "rust"
+  ],
+  "openIssues": 14,
+  "homepage": "gtopen.org",
+  "license": "Apache-2.0",
+  "createdAt": "2026-06-13T02:08:01Z",
+  "pushedAt": "2026-12-29T11:24:50Z",
+  "readmeExcerpt": "gtopen.org: a tour with pictures and a solved flop to try in your browser.\n\nAn open-source GTO solver for no-limit hold'em that runs on your own machine. It solves heads-up postflop trees exactly, with node locking, aggregate flop reports, turn and river reports and a view that shows why each hand bets. It solves preflop for 2 to 9 players with rake, antes, straddles and ICM, and it checks the hands you played against the solve. Player models built from online hand histories cover the exploitative side.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10378017?v=4",
+  "descriptionZh": "GTOpen — 开源 GTO 扑克求解器：单挑翻牌后 CFR (CPU/CUDA)、带跛行和任何规模的多路翻牌前实验室、玩家分析和最大开发。 Rust + 零安装 Web UI。"
+}

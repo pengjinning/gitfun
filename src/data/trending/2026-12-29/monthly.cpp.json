@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "monthly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 10829,
-      "forks": 1881,
+      "totalStars": 10892,
+      "forks": 1890,
       "starsToday": 8430,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 92584,
-      "forks": 39607,
+      "forks": 39611,
       "starsToday": 2007,
       "rank": 2
     },
@@ -38,23 +38,10 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13834,
-      "forks": 1237,
+      "totalStars": 13851,
+      "forks": 1239,
       "starsToday": 1323,
       "rank": 3
-    },
-    {
-      "fullName": "zeux/meshoptimizer",
-      "owner": "zeux",
-      "name": "meshoptimizer",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 9756,
-      "forks": 832,
-      "starsToday": 789,
-      "rank": 4
     },
     {
       "fullName": "incoai/splash",
@@ -64,36 +51,10 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5249,
-      "forks": 588,
+      "totalStars": 5263,
+      "forks": 593,
       "starsToday": 2223,
-      "rank": 5
-    },
-    {
-      "fullName": "ggml-org/whisper.cpp",
-      "owner": "ggml-org",
-      "name": "whisper.cpp",
-      "url": "https://github.com/ggml-org/whisper.cpp",
-      "description": "Port of OpenAI's Whisper model in C/C++",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 56555,
-      "forks": 6481,
-      "starsToday": 1151,
-      "rank": 6
-    },
-    {
-      "fullName": "ClickHouse/ClickHouse",
-      "owner": "ClickHouse",
-      "name": "ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 51820,
-      "forks": 9563,
-      "starsToday": 787,
-      "rank": 7
+      "rank": 4
     },
     {
       "fullName": "Niko1221/Strata",
@@ -103,10 +64,36 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 71060,
-      "forks": 7978,
+      "totalStars": 71208,
+      "forks": 7987,
       "starsToday": 22305,
-      "rank": 8
+      "rank": 5
+    },
+    {
+      "fullName": "ClickHouse/ClickHouse",
+      "owner": "ClickHouse",
+      "name": "ClickHouse",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 51828,
+      "forks": 9565,
+      "starsToday": 787,
+      "rank": 6
+    },
+    {
+      "fullName": "ggml-org/whisper.cpp",
+      "owner": "ggml-org",
+      "name": "whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "description": "Port of OpenAI's Whisper model in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 56563,
+      "forks": 6483,
+      "starsToday": 1151,
+      "rank": 7
     },
     {
       "fullName": "official-stockfish/Stockfish",
@@ -116,23 +103,10 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 18055,
+      "totalStars": 18059,
       "forks": 3319,
       "starsToday": 562,
-      "rank": 9
-    },
-    {
-      "fullName": "qbittorrent/qBittorrent",
-      "owner": "qbittorrent",
-      "name": "qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 43229,
-      "forks": 5138,
-      "starsToday": 1293,
-      "rank": 10
+      "rank": 8
     },
     {
       "fullName": "ggml-org/llama.cpp",
@@ -142,9 +116,35 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 141119,
-      "forks": 28056,
+      "totalStars": 141147,
+      "forks": 28075,
       "starsToday": 5200,
+      "rank": 9
+    },
+    {
+      "fullName": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 16814,
+      "forks": 2809,
+      "starsToday": 1860,
+      "rank": 10
+    },
+    {
+      "fullName": "qbittorrent/qBittorrent",
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 43236,
+      "forks": 5138,
+      "starsToday": 1293,
       "rank": 11
     },
     {
@@ -155,36 +155,10 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 15068,
-      "forks": 1642,
+      "totalStars": 15084,
+      "forks": 1645,
       "starsToday": 6315,
       "rank": 12
-    },
-    {
-      "fullName": "google/or-tools",
-      "owner": "google",
-      "name": "or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 16693,
-      "forks": 2801,
-      "starsToday": 1860,
-      "rank": 13
-    },
-    {
-      "fullName": "throneproj/Throne",
-      "owner": "throneproj",
-      "name": "Throne",
-      "url": "https://github.com/throneproj/Throne",
-      "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 9392,
-      "forks": 699,
-      "starsToday": 1326,
-      "rank": 14
     },
     {
       "fullName": "telegramdesktop/tdesktop",
@@ -194,10 +168,23 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 34067,
-      "forks": 8032,
+      "totalStars": 34068,
+      "forks": 8037,
       "starsToday": 453,
-      "rank": 15
+      "rank": 13
+    },
+    {
+      "fullName": "zeux/meshoptimizer",
+      "owner": "zeux",
+      "name": "meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 9762,
+      "forks": 832,
+      "starsToday": 789,
+      "rank": 14
     },
     {
       "fullName": "godotengine/godot",
@@ -207,10 +194,10 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 123117,
-      "forks": 28184,
+      "totalStars": 123143,
+      "forks": 28192,
       "starsToday": 2503,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "TokisanGames/Terrain3D",
@@ -220,23 +207,10 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5734,
-      "forks": 543,
+      "totalStars": 5750,
+      "forks": 548,
       "starsToday": 827,
-      "rank": 17
-    },
-    {
-      "fullName": "hypery11/flipper-tesla-fsd",
-      "owner": "hypery11",
-      "name": "flipper-tesla-fsd",
-      "url": "https://github.com/hypery11/flipper-tesla-fsd",
-      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 2049,
-      "forks": 583,
-      "starsToday": 577,
-      "rank": 18
+      "rank": 16
     },
     {
       "fullName": "SunshineStream/Sunshine",
@@ -246,23 +220,36 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 45610,
-      "forks": 2646,
+      "totalStars": 45628,
+      "forks": 2647,
       "starsToday": 1705,
-      "rank": 19
+      "rank": 17
     },
     {
-      "fullName": "imputnet/helium",
-      "owner": "imputnet",
-      "name": "helium",
-      "url": "https://github.com/imputnet/helium",
-      "description": "Private, fast, and honest web browser",
+      "fullName": "0xShug0/audio.cpp",
+      "owner": "0xShug0",
+      "name": "audio.cpp",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 24429,
-      "forks": 805,
-      "starsToday": 1405,
-      "rank": 20
+      "totalStars": 5206,
+      "forks": 707,
+      "starsToday": 718,
+      "rank": 18
+    },
+    {
+      "fullName": "hrydgard/ppsspp",
+      "owner": "hrydgard",
+      "name": "ppsspp",
+      "url": "https://github.com/hrydgard/ppsspp",
+      "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 15425,
+      "forks": 2916,
+      "starsToday": 443,
+      "rank": 19
     },
     {
       "fullName": "k2-fsa/sherpa-onnx",
@@ -272,36 +259,23 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16967,
-      "forks": 2094,
+      "totalStars": 16976,
+      "forks": 2097,
       "starsToday": 689,
+      "rank": 20
+    },
+    {
+      "fullName": "imputnet/helium",
+      "owner": "imputnet",
+      "name": "helium",
+      "url": "https://github.com/imputnet/helium",
+      "description": "Private, fast, and honest web browser",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 24440,
+      "forks": 805,
+      "starsToday": 1405,
       "rank": 21
-    },
-    {
-      "fullName": "OrcaSlicer/OrcaSlicer",
-      "owner": "OrcaSlicer",
-      "name": "OrcaSlicer",
-      "url": "https://github.com/OrcaSlicer/OrcaSlicer",
-      "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 17123,
-      "forks": 3794,
-      "starsToday": 465,
-      "rank": 22
-    },
-    {
-      "fullName": "google-ai-edge/LiteRT-LM",
-      "owner": "google-ai-edge",
-      "name": "LiteRT-LM",
-      "url": "https://github.com/google-ai-edge/LiteRT-LM",
-      "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 7301,
-      "forks": 856,
-      "starsToday": 366,
-      "rank": 23
     }
   ]
 }

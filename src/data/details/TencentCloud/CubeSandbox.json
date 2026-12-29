@@ -1,0 +1,17 @@
+{
+  "fullName": "TencentCloud/CubeSandbox",
+  "fetchedAt": "2026-12-29T12:16:39.738Z",
+  "topics": [
+    "agents",
+    "container",
+    "sandbox"
+  ],
+  "openIssues": 263,
+  "homepage": "https://cubesandbox.com",
+  "license": null,
+  "createdAt": "2026-04-10T03:00:31Z",
+  "pushedAt": "2026-12-29T11:11:12Z",
+  "readmeExcerpt": "Cube Sandbox is a high-performance, out-of-the-box secure sandbox service built on RustVMM and KVM. It supports both single-node deployment and easy scaling to multi-node clusters. It is compatible with the E2B SDK and can create a hardware-isolated, fully serviceable sandbox in under 60ms with less than 5MB of memory overhead.\n\nIn the context of AI Agent code execution, CubeSandbox achieves the perfect balance of security and performance:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20101770?v=4",
+  "descriptionZh": "适用于 AI 代理的即时、并发、安全和轻量级沙箱。"
+}

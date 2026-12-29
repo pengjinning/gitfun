@@ -1,0 +1,13 @@
+{
+  "fullName": "EchoStretch/ps5-app-dumper",
+  "fetchedAt": "2026-12-29T12:16:55.617Z",
+  "topics": [],
+  "openIssues": 14,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2025-10-29T01:30:34Z",
+  "pushedAt": "2026-12-27T12:30:22Z",
+  "readmeExcerpt": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device. This project builds into an ELF payload that runs on the PS5 and copies the app files to a mounted USB drive — it does not support network transfers.\n\nSince v1.11 the payload also serves a web interface. Start it once, then drive the dump from your phone or PC: pick the running title, pick the drive, change the settings and watch the progress live. The game keeps running the whole time.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/98502641?v=4",
+  "descriptionZh": null
+}

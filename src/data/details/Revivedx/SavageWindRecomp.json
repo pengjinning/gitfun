@@ -1,0 +1,13 @@
+{
+  "fullName": "Revivedx/SavageWindRecomp",
+  "fetchedAt": "2026-12-29T12:16:57.571Z",
+  "topics": [],
+  "openIssues": 42,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-10-16T17:34:55Z",
+  "pushedAt": "2026-12-29T02:38:40Z",
+  "readmeExcerpt": "Savage Wind Recomp is a work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Nintendo Switch, version 1.9.0) into a native application for Windows, Linux and macOS on Apple Silicon, built from your own copy of the game.\n\nNo game files are included. You need your own legally obtained copy of the game, updated to version 1.9.0 and dumped from your own Nintendo Switch. This project does not provide game files, keys, firmware, dumping or decryption tools, or instructions on how to obtain them. The game code is recompiled locally, on your machine, from your files.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/82332536?v=4",
+  "descriptionZh": "适用于 Windows 和 Linux 的《塞尔达传说：旷野之息》（Switch，v1.9.0）的静态重新编译工作正在进行中。自带转储：不包含游戏文件、密钥或转储工具。"
+}

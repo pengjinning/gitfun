@@ -1,0 +1,13 @@
+{
+  "fullName": "sw33tLie/macshot",
+  "fetchedAt": "2026-12-29T12:17:03.009Z",
+  "topics": [],
+  "openIssues": 200,
+  "homepage": "https://macshot.io",
+  "license": "GPL-3.0",
+  "createdAt": "2026-03-11T17:15:44Z",
+  "pushedAt": "2026-12-20T06:54:25Z",
+  "readmeExcerpt": "Capture & annotate in one flow — select a region, draw arrows/text/shapes/blur, copy to clipboard. One hotkey, zero friction. Screen recording with built-in editor — record any area or full screen as MP4/GIF with system audio + microphone. Audio merge dialog with per-track volume control. Trim and export without leaving the app. Scroll capture — select a region and scroll. macshot stitches it into one seamless tall (or wide) image automatically. Upload anywhere — one-click upload to Google Drive, imgbb, or any S3-compatible service (Cloudflare R2, AWS S3, MinIO, etc.). Link copied to clipboard instantly. Lightweight & native — lives in your menu bar. Built with Swift and AppKit, not a web…\n\nFo…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47645560?v=4",
+  "descriptionZh": "功能丰富的原生 macOS 屏幕截图和录制工具：注释、自动编辑 PII、录制 GIF、OCR + 翻译、滚动捕获、美化等。没有 Electron，就没有订阅。"
+}

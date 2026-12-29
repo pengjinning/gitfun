@@ -1,0 +1,30 @@
+{
+  "fullName": "weenas/castbay",
+  "fetchedAt": "2026-12-29T12:17:08.534Z",
+  "topics": [
+    "airplay",
+    "airplay-receiver",
+    "android",
+    "android-tv",
+    "car-infotainment",
+    "casting",
+    "dlna",
+    "dlna-renderer",
+    "google-tv",
+    "jetpack-compose",
+    "kotlin",
+    "miconnect",
+    "miplay",
+    "screen-mirroring",
+    "tv-box",
+    "uxplay"
+  ],
+  "openIssues": 6,
+  "homepage": "https://castbay.app",
+  "license": "GPL-3.0",
+  "createdAt": "2026-02-10T01:45:57Z",
+  "pushedAt": "2026-12-29T06:53:24Z",
+  "readmeExcerpt": "User guide · All downloads · Releases · How it works · Privacy policy\n\nThe F-Droid build is reviewed before publication and may lag behind the GitHub release. It is signed by F-Droid and cannot update over the website or GitHub build (or vice versa). Uninstall CastBay before switching channels. See the FAQ.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8909330?v=4",
+  "descriptionZh": null
+}

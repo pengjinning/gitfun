@@ -1,0 +1,29 @@
+{
+  "fullName": "turanszkij/WickedEngine",
+  "fetchedAt": "2026-12-29T12:16:54.597Z",
+  "topics": [
+    "audio",
+    "directx12",
+    "entity-component-system",
+    "fbx",
+    "game-engine",
+    "global-illumination",
+    "gltf",
+    "input",
+    "jolt-physics",
+    "lua",
+    "metal",
+    "pbr",
+    "raytracing",
+    "vrm",
+    "vulkan"
+  ],
+  "openIssues": 109,
+  "homepage": "https://wickedengine.net",
+  "license": "MIT",
+  "createdAt": "2015-06-20T13:35:19Z",
+  "pushedAt": "2026-12-29T12:05:10Z",
+  "readmeExcerpt": "Wicked Engine is an open-source 3D engine with modern graphics. Use this as a C++ framework for your graphics projects, a standalone 3D editor, LUA scripting or just for learning.\n\nYou can get the full source code by using Git version control and cloning https://github.com/turanszkij/WickedEngine.git, or downloading it as zip. You can also download nightly packaged builds of the Editor here (requires Github sign in):",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12954849?v=4",
+  "descriptionZh": "具有现代图形的 3D 引擎"
+}

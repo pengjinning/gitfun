@@ -1,6 +1,6 @@
 {
   "fullName": "go-gorm/gorm",
-  "fetchedAt": "2026-12-24T00:28:18.004Z",
+  "fetchedAt": "2026-12-29T12:17:15.752Z",
   "topics": [
     "go",
     "golang",
@@ -8,7 +8,7 @@
     "orm",
     "web"
   ],
-  "openIssues": 590,
+  "openIssues": 609,
   "homepage": "https://gorm.io",
   "license": "MIT",
   "createdAt": "2013-10-25T08:31:38Z",

@@ -1,0 +1,33 @@
+{
+  "fullName": "shinyobjectz/raea",
+  "fetchedAt": "2026-12-29T12:16:23.790Z",
+  "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "linux",
+    "macos",
+    "motion-design",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "openIssues": 12,
+  "homepage": "https://raea.io",
+  "license": null,
+  "createdAt": "2026-10-18T18:08:48Z",
+  "pushedAt": "2026-12-29T12:08:54Z",
+  "readmeExcerpt": "raea releases experimentally and often, so the newest release is always on Releases. The app is unstable for now, especially on Linux and Windows: expect rough edges, and tell us what you hit in an issue, or from your agent with raea bug.\n\nThe raea app is where you make video, 3D and games with your AI. You ask in a chat; your own AI (Claude, ChatGPT, Kimi or a local model) writes the raea code and renders it; what it makes lands in the project's feed, where you watch it, scrub it, mark it up and send it back with notes. Download it from raea.io for the Mac, Windows or Linux. It tells you when a new version is out; on the Mac it updates itself.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?v=4",
+  "descriptionZh": "渲染任何引擎：告诉你的人工智能要做什么。视频、动态图形、3D 和游戏（如 React 和 TypeScript）在您自己的 GPU 上渲染。 Rust + Bevy、macOS、Linux 和 Windows。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "alibaba/nacos",
-  "fetchedAt": "2026-12-25T12:16:11.908Z",
+  "fetchedAt": "2026-12-29T12:16:50.880Z",
   "topics": [
     "a2a-registry",
     "agent",
@@ -19,11 +19,11 @@
     "skills",
     "spring-cloud"
   ],
-  "openIssues": 227,
+  "openIssues": 225,
   "homepage": "https://nacos.io",
   "license": "Apache-2.0",
   "createdAt": "2018-06-15T06:49:27Z",
-  "pushedAt": "2026-12-25T03:51:51Z",
+  "pushedAt": "2026-12-29T11:28:20Z",
   "readmeExcerpt": "Nacos (official site: nacos.io) is an easy-to-use platform designed for dynamic service discovery and configuration and service management. It helps you to build cloud native applications and microservices platform easily.\n\nService is a first-class citizen in Nacos. Nacos supports almost all type of services，for example，Dubbo/gRPC service, Spring Cloud RESTFul service or Kubernetes service.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1961952?v=4",
   "descriptionZh": "一个易于使用的动态服务发现、配置和服务管理平台，用于构建人工智能云原生应用程序。"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 302,
-      "forks": 416,
+      "totalStars": 305,
+      "forks": 418,
       "starsToday": 61,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52844,
-      "forks": 1826,
+      "totalStars": 52846,
+      "forks": 1827,
       "starsToday": 404,
       "rank": 2
     },
@@ -38,10 +38,36 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9002,
-      "forks": 514,
+      "totalStars": 9006,
+      "forks": 515,
       "starsToday": 325,
       "rank": 3
+    },
+    {
+      "fullName": "altstoreio/AltStore",
+      "owner": "altstoreio",
+      "name": "AltStore",
+      "url": "https://github.com/altstoreio/AltStore",
+      "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15409,
+      "forks": 2019,
+      "starsToday": 107,
+      "rank": 4
+    },
+    {
+      "fullName": "LiveContainer/LiveContainer",
+      "owner": "LiveContainer",
+      "name": "LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 16154,
+      "forks": 1554,
+      "starsToday": 411,
+      "rank": 5
     },
     {
       "fullName": "element-hq/element-x-ios",
@@ -52,9 +78,9 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 990,
-      "forks": 439,
+      "forks": 440,
       "starsToday": 5,
-      "rank": 4
+      "rank": 6
     },
     {
       "fullName": "utmapp/UTM",
@@ -64,23 +90,36 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37676,
+      "totalStars": 37680,
       "forks": 1963,
       "starsToday": 260,
-      "rank": 5
+      "rank": 7
     },
     {
-      "fullName": "simular-ai/Agent-S",
-      "owner": "simular-ai",
-      "name": "Agent-S",
-      "url": "https://github.com/simular-ai/Agent-S",
-      "description": "Agent S: the state-of-the-art open source computer use agents",
+      "fullName": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13367,
-      "forks": 1574,
-      "starsToday": 102,
-      "rank": 6
+      "totalStars": 20073,
+      "forks": 1470,
+      "starsToday": 816,
+      "rank": 8
+    },
+    {
+      "fullName": "ProjectClash/Clash-Client",
+      "owner": "ProjectClash",
+      "name": "Clash-Client",
+      "url": "https://github.com/ProjectClash/Clash-Client",
+      "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 788,
+      "forks": 84,
+      "starsToday": 108,
+      "rank": 9
     },
     {
       "fullName": "wuwangzhang1216/congcong-school",
@@ -90,23 +129,10 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2039,
-      "forks": 522,
+      "totalStars": 2047,
+      "forks": 528,
       "starsToday": 474,
-      "rank": 7
-    },
-    {
-      "fullName": "iina/iina",
-      "owner": "iina",
-      "name": "iina",
-      "url": "https://github.com/iina/iina",
-      "description": "The modern video player for macOS.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 47751,
-      "forks": 3051,
-      "starsToday": 129,
-      "rank": 8
+      "rank": 10
     },
     {
       "fullName": "jaywcjlove/awesome-mac",
@@ -116,23 +142,36 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122000,
-      "forks": 12027,
+      "totalStars": 122017,
+      "forks": 12046,
       "starsToday": 603,
-      "rank": 9
+      "rank": 11
     },
     {
-      "fullName": "linearmouse/linearmouse",
-      "owner": "linearmouse",
-      "name": "linearmouse",
-      "url": "https://github.com/linearmouse/linearmouse",
-      "description": "The mouse and trackpad utility for Mac.",
+      "fullName": "altic-dev/FluidVoice",
+      "owner": "altic-dev",
+      "name": "FluidVoice",
+      "url": "https://github.com/altic-dev/FluidVoice",
+      "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 7404,
-      "forks": 227,
-      "starsToday": 43,
-      "rank": 10
+      "totalStars": 13887,
+      "forks": 1078,
+      "starsToday": 174,
+      "rank": 12
+    },
+    {
+      "fullName": "FluidInference/FluidAudio",
+      "owner": "FluidInference",
+      "name": "FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3487,
+      "forks": 591,
+      "starsToday": 44,
+      "rank": 13
     }
   ]
 }

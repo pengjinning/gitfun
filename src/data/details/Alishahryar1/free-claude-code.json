@@ -1,0 +1,13 @@
+{
+  "fullName": "Alishahryar1/free-claude-code",
+  "fetchedAt": "2026-12-29T12:16:32.919Z",
+  "topics": [],
+  "openIssues": 582,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-01-28T19:02:30Z",
+  "pushedAt": "2026-12-28T19:36:18Z",
+  "readmeExcerpt": "Route any supported harness to models from any supported provider. 12 supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. Use any model through any of four APIs: Anthropic Messages (/v1/messages), OpenAI Chat Completions (/v1/chat/completions), OpenAI Responses (/v1/responses), or Gemini (generateContent). See Use The API Directly. 61 supported providers, including free, paid, subscription, and local providers. - 1.3B+ free…\n\nFree-…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20476625?v=4",
+  "descriptionZh": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用"
+}

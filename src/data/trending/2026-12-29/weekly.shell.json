@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96828,
+      "totalStars": 96834,
       "forks": 10720,
       "starsToday": 348,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4530,
-      "forks": 424,
+      "totalStars": 4578,
+      "forks": 426,
       "starsToday": 795,
       "rank": 2
     },
@@ -38,49 +38,10 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 114286,
-      "forks": 22638,
+      "totalStars": 114287,
+      "forks": 22637,
       "starsToday": 131,
       "rank": 3
-    },
-    {
-      "fullName": "pi-hole/pi-hole",
-      "owner": "pi-hole",
-      "name": "pi-hole",
-      "url": "https://github.com/pi-hole/pi-hole",
-      "description": "A black hole for Internet advertisements",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 63146,
-      "forks": 3444,
-      "starsToday": 236,
-      "rank": 4
-    },
-    {
-      "fullName": "ohmyzsh/ohmyzsh",
-      "owner": "ohmyzsh",
-      "name": "ohmyzsh",
-      "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 191792,
-      "forks": 26470,
-      "starsToday": 408,
-      "rank": 5
-    },
-    {
-      "fullName": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
-      "owner": "EpicGames",
-      "name": "unreal-engine-skills-for-claude-code-plugin",
-      "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
-      "description": null,
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 2283,
-      "forks": 263,
-      "starsToday": 79,
-      "rank": 6
     },
     {
       "fullName": "Donchitos/Claude-Code-Game-Studios",
@@ -90,62 +51,36 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 44939,
-      "forks": 5995,
+      "totalStars": 44978,
+      "forks": 6004,
       "starsToday": 1022,
-      "rank": 7
+      "rank": 4
     },
     {
-      "fullName": "community-scripts/ProxmoxVE",
-      "owner": "community-scripts",
-      "name": "ProxmoxVE",
-      "url": "https://github.com/community-scripts/ProxmoxVE",
-      "description": "Proxmox VE Helper-Scripts (Community Edition)",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 30452,
-      "forks": 3011,
-      "starsToday": 69,
-      "rank": 8
-    },
-    {
-      "fullName": "InfinityLoop1308/PipePipe",
-      "owner": "InfinityLoop1308",
-      "name": "PipePipe",
-      "url": "https://github.com/InfinityLoop1308/PipePipe",
-      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 7602,
-      "forks": 299,
-      "starsToday": 87,
-      "rank": 9
-    },
-    {
-      "fullName": "omacom/omarchy-pkgs",
-      "owner": "omacom",
-      "name": "omarchy-pkgs",
-      "url": "https://github.com/omacom/omarchy-pkgs",
+      "fullName": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "owner": "EpicGames",
+      "name": "unreal-engine-skills-for-claude-code-plugin",
+      "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 188,
-      "forks": 800,
-      "starsToday": 6,
-      "rank": 10
+      "totalStars": 2291,
+      "forks": 266,
+      "starsToday": 79,
+      "rank": 5
     },
     {
-      "fullName": "Marker284/yandex-station-extended",
-      "owner": "Marker284",
-      "name": "yandex-station-extended",
-      "url": "https://github.com/Marker284/yandex-station-extended",
-      "description": null,
+      "fullName": "ohmyzsh/ohmyzsh",
+      "owner": "ohmyzsh",
+      "name": "ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1401,
-      "forks": 186,
-      "starsToday": 74,
-      "rank": 11
+      "totalStars": 191800,
+      "forks": 26470,
+      "starsToday": 408,
+      "rank": 6
     },
     {
       "fullName": "Dammyjay93/interface-design",
@@ -158,7 +93,33 @@
       "totalStars": 6271,
       "forks": 403,
       "starsToday": 92,
-      "rank": 12
+      "rank": 7
+    },
+    {
+      "fullName": "Marker284/yandex-station-extended",
+      "owner": "Marker284",
+      "name": "yandex-station-extended",
+      "url": "https://github.com/Marker284/yandex-station-extended",
+      "description": null,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 1407,
+      "forks": 187,
+      "starsToday": 74,
+      "rank": 8
+    },
+    {
+      "fullName": "InfinityLoop1308/PipePipe",
+      "owner": "InfinityLoop1308",
+      "name": "PipePipe",
+      "url": "https://github.com/InfinityLoop1308/PipePipe",
+      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 7603,
+      "forks": 299,
+      "starsToday": 87,
+      "rank": 9
     },
     {
       "fullName": "omacom/omarchy",
@@ -168,23 +129,10 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 49181,
-      "forks": 6873,
+      "totalStars": 49187,
+      "forks": 6877,
       "starsToday": 363,
-      "rank": 13
-    },
-    {
-      "fullName": "termux/termux-packages",
-      "owner": "termux",
-      "name": "termux-packages",
-      "url": "https://github.com/termux/termux-packages",
-      "description": "A package build system for Termux.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 17695,
-      "forks": 4681,
-      "starsToday": 57,
-      "rank": 14
+      "rank": 10
     },
     {
       "fullName": "mattpocock/skills",
@@ -194,10 +142,49 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 359712,
-      "forks": 30450,
+      "totalStars": 360061,
+      "forks": 30484,
       "starsToday": 5058,
-      "rank": 15
+      "rank": 11
+    },
+    {
+      "fullName": "pi-hole/pi-hole",
+      "owner": "pi-hole",
+      "name": "pi-hole",
+      "url": "https://github.com/pi-hole/pi-hole",
+      "description": "A black hole for Internet advertisements",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 63157,
+      "forks": 3444,
+      "starsToday": 236,
+      "rank": 12
+    },
+    {
+      "fullName": "termux/termux-packages",
+      "owner": "termux",
+      "name": "termux-packages",
+      "url": "https://github.com/termux/termux-packages",
+      "description": "A package build system for Termux.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 17697,
+      "forks": 4681,
+      "starsToday": 57,
+      "rank": 13
+    },
+    {
+      "fullName": "omacom/omarchy-pkgs",
+      "owner": "omacom",
+      "name": "omarchy-pkgs",
+      "url": "https://github.com/omacom/omarchy-pkgs",
+      "description": null,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 188,
+      "forks": 800,
+      "starsToday": 6,
+      "rank": 14
     }
   ]
 }

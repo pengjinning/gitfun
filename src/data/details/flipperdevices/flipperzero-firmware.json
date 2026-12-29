@@ -1,6 +1,6 @@
 {
   "fullName": "flipperdevices/flipperzero-firmware",
-  "fetchedAt": "2026-12-27T12:16:01.571Z",
+  "fetchedAt": "2026-12-29T12:16:59.177Z",
   "topics": [
     "armv7m",
     "ble",
@@ -14,7 +14,7 @@
     "stm32",
     "subghz"
   ],
-  "openIssues": 273,
+  "openIssues": 277,
   "homepage": "https://flipper.net",
   "license": "GPL-3.0",
   "createdAt": "2020-07-31T21:43:20Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "addyosmani/agent-skills",
-  "fetchedAt": "2026-12-24T12:16:31.234Z",
+  "fetchedAt": "2026-12-29T12:16:29.715Z",
   "topics": [
     "agent-skills",
     "antigravity",
@@ -9,7 +9,7 @@
     "cursor",
     "skills"
   ],
-  "openIssues": 138,
+  "openIssues": 153,
   "homepage": "https://skills.addy.ie",
   "license": "MIT",
   "createdAt": "2026-02-15T20:20:26Z",

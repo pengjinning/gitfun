@@ -1,0 +1,17 @@
+{
+  "fullName": "jesseduffield/lazygit",
+  "fetchedAt": "2026-12-29T12:16:42.386Z",
+  "topics": [
+    "cli",
+    "git",
+    "terminal"
+  ],
+  "openIssues": 1057,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2018-05-19T00:53:06Z",
+  "pushedAt": "2026-12-29T12:02:55Z",
+  "readmeExcerpt": "I (Jesse) co-founded Subble to save your company time and money by finding unused and over-provisioned SaaS licences. Check it out!\n\nRant time: You've heard it before, git is powerful, but what good is that power when everything is so damn hard to do? Interactive rebasing requires you to edit a goddamn TODO file in your editor? Are you kidding me? To stage part of a file you need to use a command line program to step through each hunk and if a hunk can't be split down any further but contains code you don't want to stage, you have to edit an arcane patch file by hand? Are you KIDDING me?! Sometimes you get asked to stash your changes when switching branches only to realise that after you…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8456633?v=4",
+  "descriptionZh": "git 命令的简单终端 UI"
+}

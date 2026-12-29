@@ -1,6 +1,6 @@
 {
   "fullName": "evanw/esbuild",
-  "fetchedAt": "2026-12-25T12:16:01.457Z",
+  "fetchedAt": "2026-12-29T12:17:16.270Z",
   "topics": [
     "bundler",
     "commonjs",
@@ -14,7 +14,7 @@
     "tsx",
     "typescript"
   ],
-  "openIssues": 775,
+  "openIssues": 783,
   "homepage": "https://esbuild.github.io/",
   "license": "MIT",
   "createdAt": "2016-06-14T16:08:50Z",

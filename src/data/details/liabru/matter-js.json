@@ -1,0 +1,20 @@
+{
+  "fullName": "liabru/matter-js",
+  "fetchedAt": "2026-12-29T12:16:31.819Z",
+  "topics": [
+    "canvas",
+    "javascript",
+    "physics",
+    "physics-engine",
+    "rigid-bodies",
+    "web"
+  ],
+  "openIssues": 287,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2014-02-19T14:16:17Z",
+  "pushedAt": "2026-09-30T17:14:46Z",
+  "readmeExcerpt": "Matter.js is a JavaScript 2D rigid body physics engine for the web\n\nDemos ・ Gallery ・ Features ・ Plugins ・ Install ・ Usage ・ Examples ・ Docs ・ Wiki ・ References ・ License",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/654420?v=4",
+  "descriptionZh": "用于网络的 2D 刚体物理引擎▲● ■"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "gnachman/iTerm2",
+  "fetchedAt": "2026-12-29T12:17:04.020Z",
+  "topics": [],
+  "openIssues": 114,
+  "homepage": "https://iterm2.com/",
+  "license": "GPL-2.0",
+  "createdAt": "2011-04-07T00:46:28Z",
+  "pushedAt": "2026-12-29T09:04:20Z",
+  "readmeExcerpt": "iTerm2 is a powerful terminal emulator for macOS that brings the terminal into the modern age with features you never knew you always wanted.\n\ntmux Integration - Native iTerm2 windows/tabs replace tmux's text-based interface. Run tmux -CC and tmux windows become real macOS windows. Sessions persist through crashes, SSH disconnects, and even app upgrades. Collaborate by having two people attach to the same session. Shell Integration - Deep shell awareness that tracks commands, directories, hostnames, and usernames. Enables click-to-download files via SCP, drag-and-drop uploads, command history per host, recent directories by \"frecency,\" and marks at each prompt. AI Chat - Built-in LLM chat…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/427546?v=4",
+  "descriptionZh": "iTerm2 是 Mac OS X 的终端仿真器，可以做一些令人惊奇的事情。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "vsouza/awesome-ios",
-  "fetchedAt": "2026-12-26T12:16:14.727Z",
+  "fetchedAt": "2026-12-29T12:17:27.871Z",
   "topics": [
     "apple-swift",
     "arkit",
@@ -16,7 +16,7 @@
     "swift-library",
     "swift-programming"
   ],
-  "openIssues": 39,
+  "openIssues": 41,
   "homepage": "http://awesomeios.dev",
   "license": "MIT",
   "createdAt": "2014-07-10T16:03:45Z",

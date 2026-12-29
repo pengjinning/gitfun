@@ -1,0 +1,32 @@
+{
+  "fullName": "ionic-team/ionic-framework",
+  "fetchedAt": "2026-12-29T12:17:10.077Z",
+  "topics": [
+    "angular",
+    "capacitor",
+    "framework",
+    "frontend",
+    "ionic",
+    "ios",
+    "javascript",
+    "material-design",
+    "mobile",
+    "pwa",
+    "react",
+    "stencil",
+    "stenciljs",
+    "typescript",
+    "ui-components",
+    "vue",
+    "web",
+    "webcomponents"
+  ],
+  "openIssues": 429,
+  "homepage": "https://ionicframework.com",
+  "license": "MIT",
+  "createdAt": "2013-08-20T23:06:02Z",
+  "pushedAt": "2026-12-29T03:18:40Z",
+  "readmeExcerpt": "Project Package Version Downloads Links Core @ionic/core README.md Angular @ionic/angular README.md Vue @ionic/vue README.md React @ionic/react README.md\n\nLooking for the ionic-angular package? Ionic 3 has been moved to the ionic-v3 repo. See Earlier Versions.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3171503?v=4",
+  "descriptionZh": "一个强大的跨平台 UI 工具包，用于使用 HTML、CSS 和 JavaScript 构建原生质量的 iOS、Android 和渐进式 Web 应用程序。"
+}

@@ -1,0 +1,29 @@
+{
+  "fullName": "komikku-app/komikku",
+  "fetchedAt": "2026-12-29T12:17:07.415Z",
+  "topics": [
+    "android",
+    "j2k",
+    "komga",
+    "kotlin",
+    "manga",
+    "manga-downloader",
+    "manga-reader",
+    "mangadex",
+    "mangadex-downloader",
+    "mangadownloader",
+    "mangareader",
+    "mihon",
+    "neko",
+    "tachiyomi",
+    "tachiyomisy"
+  ],
+  "openIssues": 516,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2024-01-14T16:25:54Z",
+  "pushedAt": "2026-12-28T06:14:01Z",
+  "readmeExcerpt": "Requires Android 8.0 or higher.\n\nRequires Android 8.0 or higher.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/160299335?v=4",
+  "descriptionZh": "适用于 Android 的免费开源漫画阅读器"
+}

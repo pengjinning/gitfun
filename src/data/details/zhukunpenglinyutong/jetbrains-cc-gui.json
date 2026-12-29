@@ -1,0 +1,13 @@
+{
+  "fullName": "zhukunpenglinyutong/jetbrains-cc-gui",
+  "fetchedAt": "2026-12-29T12:16:48.186Z",
+  "topics": [],
+  "openIssues": 536,
+  "homepage": "https://plugins.jetbrains.com/plugin/29342-cc-gui-claude-or-codex-",
+  "license": "MIT",
+  "createdAt": "2025-11-20T03:41:05Z",
+  "pushedAt": "2026-12-29T08:55:26Z",
+  "readmeExcerpt": "A powerful IntelliJ IDEA plugin that provides a visual interface for Claude Code, OpenAI Codex and more AI coding CLIs, making AI-assisted programming more efficient and intuitive.\n\nThe CC GUI project and community fully endorse MITNC (MIT + NO CLAUDE). We’re holding off on adopting it so developers who use Claude Code can continue contributing without disruption. CC GUI remains under the MIT License.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?v=4",
+  "descriptionZh": "Jetbrains Claude Code 和 Codex GUI 插件"
+}

@@ -1,0 +1,17 @@
+{
+  "fullName": "jgraph/drawio",
+  "fetchedAt": "2026-12-29T12:16:31.293Z",
+  "topics": [
+    "diagram",
+    "javascript",
+    "whiteboard"
+  ],
+  "openIssues": 30,
+  "homepage": "https://www.drawio.com",
+  "license": "Apache-2.0",
+  "createdAt": "2016-09-06T12:59:15Z",
+  "pushedAt": "2026-12-29T09:52:25Z",
+  "readmeExcerpt": "draw.io is a configurable diagramming and whiteboarding application, jointly owned and developed by draw.io Ltd (previously named JGraph) and draw.io AG. We also run a production deployment at https://app.diagrams.net.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1769238?v=4",
+  "descriptionZh": "draw.io 是一个用于一般图表绘制的 JavaScript 客户端编辑器。"
+}

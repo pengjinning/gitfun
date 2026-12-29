@@ -1,0 +1,13 @@
+{
+  "fullName": "herdrdev/herdr-app",
+  "fetchedAt": "2026-12-29T12:16:38.241Z",
+  "topics": [],
+  "openIssues": 1309,
+  "homepage": "https://herdr.dev",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-16T20:36:36Z",
+  "pushedAt": "2026-12-28T21:20:51Z",
+  "readmeExcerpt": "Herdr is a desktop app for terminals and coding agents. Keep work in spaces, see which agents need you, and leave terminals running when you close the window.\n\nLinux needs a desktop session and a working Vulkan driver. macOS builds are available for Apple Silicon; Intel Mac users can build from source. Linux builds are x86-64 and ARM64.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/309108654?v=4",
+  "descriptionZh": "牧民桌面应用程序"
+}

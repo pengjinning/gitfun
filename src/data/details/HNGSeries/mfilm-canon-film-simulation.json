@@ -1,0 +1,33 @@
+{
+  "fullName": "HNGSeries/mfilm-canon-film-simulation",
+  "fetchedAt": "2026-12-29T12:17:27.333Z",
+  "topics": [
+    "analog-photography",
+    "camera-firmware",
+    "canon",
+    "canon-5dmark2",
+    "canon-6d",
+    "canon-eos",
+    "cr2",
+    "darkroom",
+    "eos-m",
+    "film-emulation",
+    "film-look",
+    "film-photography",
+    "film-simulation",
+    "fujifilm-recipes",
+    "kodak-portra",
+    "lut",
+    "magic-lantern",
+    "photography",
+    "raw"
+  ],
+  "openIssues": 41,
+  "homepage": "https://mfilm.app",
+  "license": "GPL-2.0",
+  "createdAt": "2026-10-29T06:33:10Z",
+  "pushedAt": "2026-12-29T06:19:24Z",
+  "readmeExcerpt": "A film camera, inside your camera\n\nM-Film replaces the camera's menus with a film camera drawn from scratch, with Magic Lantern running underneath. There is no picture on the screen after each shot and no going back through them: you shoot the roll, then develop it and see what you got.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/139279100?v=4",
+  "descriptionZh": "M-Film：带有 Magic Lantern 的佳能 EOS 相机的胶片模拟。 79 种胶片库存（Portra、Velvia、Tri-X、CineStill...）、胶片相机界面和用于冲洗 RAW 的相机内暗室。 5D Mark III、6D、600D、650D、700D、EOS M 等。"
+}

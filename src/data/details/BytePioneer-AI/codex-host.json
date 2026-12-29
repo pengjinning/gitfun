@@ -1,0 +1,26 @@
+{
+  "fullName": "BytePioneer-AI/codex-host",
+  "fetchedAt": "2026-12-29T12:16:27.589Z",
+  "topics": [
+    "agent-orchestration",
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "codex-desktop",
+    "codex-host",
+    "codexhost",
+    "coding-agent",
+    "group-chat",
+    "multi-agent",
+    "pi-agent"
+  ],
+  "openIssues": 118,
+  "homepage": "https://chost.dev",
+  "license": "LGPL-3.0",
+  "createdAt": "2026-07-24T08:06:43Z",
+  "pushedAt": "2026-12-29T12:15:07Z",
+  "readmeExcerpt": "Multi-Agent Collaboration: Group Chats, Parallel Delegation & Handoff\n\nAssign each task to the agent that does it best—pull multiple agents and custom roles into one Group Chat with shared memory and @mention relays, type # in any composer to spin up parallel native child sessions that report back automatically, or use Cross-Harness Handoff to transfer full conversation context cleanly mid-thread.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/61337845?v=4",
+  "descriptionZh": null
+}

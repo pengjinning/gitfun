@@ -1,0 +1,22 @@
+{
+  "fullName": "codeforreal1/compressO",
+  "fetchedAt": "2026-12-29T12:16:29.228Z",
+  "topics": [
+    "ffmpeg",
+    "image-processing",
+    "rust",
+    "tauri",
+    "typescript",
+    "v",
+    "video",
+    "vite"
+  ],
+  "openIssues": 14,
+  "homepage": "http://compresso.codeforreal.com/",
+  "license": "AGPL-3.0",
+  "createdAt": "2023-11-11T16:28:48Z",
+  "pushedAt": "2026-12-26T15:40:48Z",
+  "readmeExcerpt": "Download installers📦 for the specific platform can be accessed from the releases page.\n\nCompressOamd64.deb: Debian derivative of Linux like Ubuntu CompressOamd64.AppImage: Universal package for all Linux distros CompressOaarch64.dmg : For Macbooks with Apple Silicon Chips CompressOx64.dmg : For Macbooks with Intel Chip CompressOx64.msi: Windows 64 bit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/112261845?v=4",
+  "descriptionZh": "将任何视频/图像/音频转换为小尺寸。 100% 免费和开源。适用于 Mac、Windows 和 Linux。"
+}

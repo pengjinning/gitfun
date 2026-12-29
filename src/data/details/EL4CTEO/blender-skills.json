@@ -1,0 +1,32 @@
+{
+  "fullName": "EL4CTEO/blender-skills",
+  "fetchedAt": "2026-12-29T12:17:21.507Z",
+  "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "blender-python",
+    "bpy",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "game-assets",
+    "gemini-cli",
+    "godot",
+    "mcp",
+    "pbr",
+    "rigging",
+    "roblox",
+    "unity",
+    "unreal-engine"
+  ],
+  "openIssues": 5,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-14T19:08:14Z",
+  "pushedAt": "2026-12-26T20:33:30Z",
+  "readmeExcerpt": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3.\n\nEach skill teaches the agent how to approach a Blender task, which tools to run and how to check the result. Work on a saved .blend in the background or connect a live Blender session to include unsaved edits.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
+  "descriptionZh": "专业 Blender 5.3 工作流程作为 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 的代理技能：建模、UV、PBR、烘焙、绑定、动画、导出和 QA。"
+}

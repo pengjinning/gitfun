@@ -1,0 +1,13 @@
+{
+  "fullName": "orailnoor/cross-platform-llm-client",
+  "fetchedAt": "2026-12-29T12:16:52.502Z",
+  "topics": [],
+  "openIssues": 56,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-04-25T14:37:00Z",
+  "pushedAt": "2026-11-04T15:05:41Z",
+  "readmeExcerpt": "A production-ready, cross-platform AI chat client built with Flutter. It unifies local on-device LLM inference (Android) with cloud API access, giving users full control over how their models run.\n\nImage generation tested on Moto G71 (Snapdragon), Oneplus 10r (Mediatek), Pixel 6A (Tensor), Poco F1 (Snapdragon), Samsung s23 (Snapdragon) 4 steps fast",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34442749?v=4",
+  "descriptionZh": "统一的跨平台人工智能客户端，支持标准云 API 与设备上、离线执行自定义和未经审查的语言模型之间的无缝转换。"
+}

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T06:18:24.478Z",
+  "fetchedAt": "2026-12-29T12:15:12.550Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34574,
-      "forks": 15826,
+      "totalStars": 34575,
+      "forks": 15825,
       "starsToday": 220,
       "rank": 1
-    },
-    {
-      "fullName": "keycloak/keycloak",
-      "owner": "keycloak",
-      "name": "keycloak",
-      "url": "https://github.com/keycloak/keycloak",
-      "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 38800,
-      "forks": 9460,
-      "starsToday": 323,
-      "rank": 2
     },
     {
       "fullName": "spring-projects/spring-boot",
@@ -38,9 +25,22 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 82159,
-      "forks": 41979,
+      "totalStars": 82162,
+      "forks": 41980,
       "starsToday": 202,
+      "rank": 2
+    },
+    {
+      "fullName": "keycloak/keycloak",
+      "owner": "keycloak",
+      "name": "keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 38807,
+      "forks": 9464,
+      "starsToday": 323,
       "rank": 3
     },
     {
@@ -51,8 +51,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14365,
-      "forks": 1991,
+      "totalStars": 14364,
+      "forks": 1990,
       "starsToday": 146,
       "rank": 4
     },
@@ -64,23 +64,10 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 774,
+      "totalStars": 776,
       "forks": 142,
       "starsToday": 200,
       "rank": 5
-    },
-    {
-      "fullName": "spring-projects/spring-framework",
-      "owner": "spring-projects",
-      "name": "spring-framework",
-      "url": "https://github.com/spring-projects/spring-framework",
-      "description": "Spring Framework",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 60395,
-      "forks": 39897,
-      "starsToday": 59,
-      "rank": 6
     },
     {
       "fullName": "quarkusio/quarkus",
@@ -93,7 +80,7 @@
       "totalStars": 16072,
       "forks": 3471,
       "starsToday": 37,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "apache/seatunnel",
@@ -104,8 +91,21 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9922,
-      "forks": 2530,
+      "forks": 2534,
       "starsToday": 29,
+      "rank": 7
+    },
+    {
+      "fullName": "spring-projects/spring-framework",
+      "owner": "spring-projects",
+      "name": "spring-framework",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "description": "Spring Framework",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 60395,
+      "forks": 39898,
+      "starsToday": 59,
       "rank": 8
     },
     {
@@ -116,8 +116,8 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7697,
-      "forks": 1406,
+      "totalStars": 7703,
+      "forks": 1407,
       "starsToday": 174,
       "rank": 9
     },
@@ -135,30 +135,17 @@
       "rank": 10
     },
     {
-      "fullName": "apache/skywalking",
-      "owner": "apache",
-      "name": "skywalking",
-      "url": "https://github.com/apache/skywalking",
-      "description": "APM, Application Performance Monitoring System",
+      "fullName": "checkstyle/checkstyle",
+      "owner": "checkstyle",
+      "name": "checkstyle",
+      "url": "https://github.com/checkstyle/checkstyle",
+      "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25054,
-      "forks": 6640,
-      "starsToday": 10,
+      "totalStars": 9702,
+      "forks": 4537,
+      "starsToday": 11,
       "rank": 11
-    },
-    {
-      "fullName": "neo4j/neo4j",
-      "owner": "neo4j",
-      "name": "neo4j",
-      "url": "https://github.com/neo4j/neo4j",
-      "description": "Graphs for Everyone",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 17640,
-      "forks": 2766,
-      "starsToday": 63,
-      "rank": 12
     },
     {
       "fullName": "libgdx/libgdx",
@@ -168,88 +155,10 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25701,
+      "totalStars": 25702,
       "forks": 6554,
       "starsToday": 65,
-      "rank": 13
-    },
-    {
-      "fullName": "AbdurazaaqMohammed/MP-Manager",
-      "owner": "AbdurazaaqMohammed",
-      "name": "MP-Manager",
-      "url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
-      "description": "Dual pane Android file manager with focus on APKs",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 1231,
-      "forks": 167,
-      "starsToday": 124,
-      "rank": 14
-    },
-    {
-      "fullName": "checkstyle/checkstyle",
-      "owner": "checkstyle",
-      "name": "checkstyle",
-      "url": "https://github.com/checkstyle/checkstyle",
-      "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 9702,
-      "forks": 4533,
-      "starsToday": 11,
-      "rank": 15
-    },
-    {
-      "fullName": "apache/pulsar",
-      "owner": "apache",
-      "name": "pulsar",
-      "url": "https://github.com/apache/pulsar",
-      "description": "Apache Pulsar - distributed pub-sub messaging system",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 15433,
-      "forks": 3829,
-      "starsToday": 38,
-      "rank": 16
-    },
-    {
-      "fullName": "apache/druid",
-      "owner": "apache",
-      "name": "druid",
-      "url": "https://github.com/apache/druid",
-      "description": "Apache Druid: a high performance real-time analytics database.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 14112,
-      "forks": 3863,
-      "starsToday": 8,
-      "rank": 17
-    },
-    {
-      "fullName": "crimera/piko",
-      "owner": "crimera",
-      "name": "piko",
-      "url": "https://github.com/crimera/piko",
-      "description": "morphe patches for twitter and instagram",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 6510,
-      "forks": 335,
-      "starsToday": 136,
-      "rank": 18
-    },
-    {
-      "fullName": "opendataloader-project/opendataloader-pdf",
-      "owner": "opendataloader-project",
-      "name": "opendataloader-pdf",
-      "url": "https://github.com/opendataloader-project/opendataloader-pdf",
-      "description": "PDF Parser for AI-ready data. Open-source.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 30818,
-      "forks": 2949,
-      "starsToday": 101,
-      "rank": 19
+      "rank": 12
     },
     {
       "fullName": "DIGI-UW/OpenELIS-Global-2",
@@ -260,9 +169,35 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 328,
-      "forks": 768,
+      "forks": 770,
       "starsToday": 11,
-      "rank": 20
+      "rank": 13
+    },
+    {
+      "fullName": "apache/skywalking",
+      "owner": "apache",
+      "name": "skywalking",
+      "url": "https://github.com/apache/skywalking",
+      "description": "APM, Application Performance Monitoring System",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 25056,
+      "forks": 6640,
+      "starsToday": 10,
+      "rank": 14
+    },
+    {
+      "fullName": "apache/druid",
+      "owner": "apache",
+      "name": "druid",
+      "url": "https://github.com/apache/druid",
+      "description": "Apache Druid: a high performance real-time analytics database.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 14112,
+      "forks": 3864,
+      "starsToday": 8,
+      "rank": 15
     },
     {
       "fullName": "apache/paimon",
@@ -272,10 +207,62 @@
       "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3480,
+      "totalStars": 3479,
       "forks": 1490,
       "starsToday": 4,
-      "rank": 21
+      "rank": 16
+    },
+    {
+      "fullName": "apache/pulsar",
+      "owner": "apache",
+      "name": "pulsar",
+      "url": "https://github.com/apache/pulsar",
+      "description": "Apache Pulsar - distributed pub-sub messaging system",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 15432,
+      "forks": 3829,
+      "starsToday": 38,
+      "rank": 17
+    },
+    {
+      "fullName": "crimera/piko",
+      "owner": "crimera",
+      "name": "piko",
+      "url": "https://github.com/crimera/piko",
+      "description": "morphe patches for twitter and instagram",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 6513,
+      "forks": 335,
+      "starsToday": 136,
+      "rank": 18
+    },
+    {
+      "fullName": "openhab/openhab-addons",
+      "owner": "openhab",
+      "name": "openhab-addons",
+      "url": "https://github.com/openhab/openhab-addons",
+      "description": "Add-ons for openHAB",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 2066,
+      "forks": 3744,
+      "starsToday": 2,
+      "rank": 19
+    },
+    {
+      "fullName": "neo4j/neo4j",
+      "owner": "neo4j",
+      "name": "neo4j",
+      "url": "https://github.com/neo4j/neo4j",
+      "description": "Graphs for Everyone",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 17641,
+      "forks": 2766,
+      "starsToday": 63,
+      "rank": 20
     }
   ]
 }

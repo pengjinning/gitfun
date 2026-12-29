@@ -1,6 +1,6 @@
 {
   "fullName": "jaisurya-dev-art/rigby2d",
-  "fetchedAt": "2026-12-27T12:15:23.164Z",
+  "fetchedAt": "2026-12-29T12:17:12.152Z",
   "topics": [
     "2d-animation",
     "ai",
@@ -23,12 +23,12 @@
     "unity-runtime",
     "unity2d"
   ],
-  "openIssues": 16,
+  "openIssues": 19,
   "homepage": "https://rigby2d.com",
   "license": "Apache-2.0",
   "createdAt": "2026-10-13T07:54:59Z",
-  "pushedAt": "2026-12-24T15:20:07Z",
+  "pushedAt": "2026-12-28T13:30:29Z",
   "readmeExcerpt": "Open-source 2D skeletal animation for games and film.\n\nPlays in the engine you already use",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72857308?v=4",
-  "descriptionZh": "适用于游戏和电影的开源 2D 骨骼动画编辑器。AutoRig 分层 PSD，使用网格、IK 和物理引擎制作动画，根据音频进行唇形同步，渲染视频，导出 JSON/.skel。JavaScript、Rust、Godot、Unity 等运行时。内置 MCP 服务器，用于 AI 助手。文档：rigby2d.com/docs"
+  "descriptionZh": "适用于游戏和电影的开源 2D 骨骼动画编辑器。 AutoRig 分层 PSD、使用网格、IK 和物理进行动画处理、音频口型同步、渲染视频、导出 JSON/.skel。 JavaScript、Rust、Godot、Unity 和更多运行时。内置MCP服务器，供AI助手使用。文档：rigby2d.com/docs"
 }

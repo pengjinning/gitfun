@@ -1,0 +1,30 @@
+{
+  "fullName": "chakra-ui/chakra-ui",
+  "fetchedAt": "2026-12-29T12:17:10.547Z",
+  "topics": [
+    "a11y",
+    "accessible",
+    "ark-ui",
+    "chakra-ui",
+    "component",
+    "css-in-js",
+    "dark-mode",
+    "design-system",
+    "react",
+    "react-components",
+    "reactjs",
+    "styled",
+    "ui-components",
+    "ui-library",
+    "uikit",
+    "wai-aria"
+  ],
+  "openIssues": 23,
+  "homepage": "https://chakra-ui.com",
+  "license": "MIT",
+  "createdAt": "2019-08-17T14:27:54Z",
+  "pushedAt": "2026-12-29T11:02:53Z",
+  "readmeExcerpt": "Build Accessible React Apps with Speed ⚡️\n\nChakra UI is a component system for building products with speed. Accessible React components for building high-quality web apps and design systems. Works with Next.js RSC",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54212428?v=4",
+  "descriptionZh": "Chakra UI 是一个用于快速构建 SaaS 产品的组件系统⚡️"
+}
