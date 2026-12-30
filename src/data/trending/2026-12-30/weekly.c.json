@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4609,
-      "forks": 416,
+      "totalStars": 4655,
+      "forks": 418,
       "starsToday": 1641,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13883,
-      "forks": 1577,
+      "totalStars": 13884,
+      "forks": 1578,
       "starsToday": 140,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2112,
-      "forks": 523,
+      "totalStars": 2123,
+      "forks": 528,
       "starsToday": 308,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2249,
+      "totalStars": 2262,
       "forks": 347,
       "starsToday": 332,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3568,
-      "forks": 891,
+      "totalStars": 3574,
+      "forks": 895,
       "starsToday": 163,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7793,
-      "forks": 6658,
+      "totalStars": 7806,
+      "forks": 6660,
       "starsToday": 113,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 4191,
-      "forks": 1867,
+      "forks": 1869,
       "starsToday": 8,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10164,
+      "totalStars": 10166,
       "forks": 448,
       "starsToday": 122,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 7765,
-      "forks": 1240,
+      "forks": 1241,
       "starsToday": 65,
       "rank": 9
     },
@@ -142,7 +142,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1180,
+      "totalStars": 1183,
       "forks": 111,
       "starsToday": 107,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29968,
-      "forks": 13860,
+      "totalStars": 29977,
+      "forks": 13865,
       "starsToday": 158,
       "rank": 12
     }

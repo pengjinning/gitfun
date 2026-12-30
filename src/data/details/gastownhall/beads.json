@@ -1,16 +1,16 @@
 {
   "fullName": "gastownhall/beads",
-  "fetchedAt": "2026-12-29T12:16:43.407Z",
+  "fetchedAt": "2026-12-30T18:14:03.527Z",
   "topics": [
     "agents",
     "claude-code",
     "coding"
   ],
-  "openIssues": 1950,
+  "openIssues": 1981,
   "homepage": "https://beads.gascity.com",
   "license": "MIT",
   "createdAt": "2025-10-12T03:09:46Z",
-  "pushedAt": "2026-12-29T10:39:11Z",
+  "pushedAt": "2026-12-30T18:08:17Z",
   "readmeExcerpt": "Distributed graph issue tracker for AI agents, powered by Dolt.\n\nPlatforms: macOS, Linux, Windows, FreeBSD",
   "avatarUrl": "https://avatars.githubusercontent.com/u/255961667?v=4",
   "descriptionZh": "Beads - 编码代理的内存升级"

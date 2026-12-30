@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7709,
+      "totalStars": 7711,
       "forks": 1409,
       "starsToday": 168,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14378,
-      "forks": 1997,
+      "totalStars": 14379,
+      "forks": 2000,
       "starsToday": 142,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9924,
+      "totalStars": 9928,
       "forks": 2539,
       "starsToday": 34,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 795,
+      "totalStars": 799,
       "forks": 144,
       "starsToday": 195,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9706,
+      "totalStars": 9708,
       "forks": 4542,
       "starsToday": 13,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34567,
-      "forks": 15828,
+      "totalStars": 34568,
+      "forks": 15830,
       "starsToday": 193,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8499,
-      "forks": 3592,
+      "totalStars": 8502,
+      "forks": 3595,
       "starsToday": 112,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41715,
+      "totalStars": 41726,
       "forks": 4178,
       "starsToday": 167,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 331,
-      "forks": 777,
+      "forks": 778,
       "starsToday": 12,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2786,
-      "forks": 3210,
+      "forks": 3212,
       "starsToday": 36,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6522,
+      "totalStars": 6524,
       "forks": 336,
       "starsToday": 137,
       "rank": 11
@@ -156,7 +156,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 14110,
-      "forks": 3866,
+      "forks": 3867,
       "starsToday": 8,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3481,
-      "forks": 1493,
+      "totalStars": 3482,
+      "forks": 1494,
       "starsToday": 4,
       "rank": 13
     },
@@ -207,8 +207,8 @@
       "description": "Apache IoTDB",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6457,
-      "forks": 1202,
+      "totalStars": 6456,
+      "forks": 1201,
       "starsToday": 7,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38810,
-      "forks": 9466,
+      "totalStars": 38816,
+      "forks": 9468,
       "starsToday": 295,
       "rank": 17
     }

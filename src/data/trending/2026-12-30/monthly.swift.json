@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122088,
-      "forks": 12104,
+      "totalStars": 122109,
+      "forks": 12120,
       "starsToday": 2472,
       "rank": 1
     },
@@ -38,8 +38,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9779,
-      "forks": 3697,
+      "totalStars": 9780,
+      "forks": 3699,
       "starsToday": 308,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70758,
-      "forks": 10961,
+      "totalStars": 70757,
+      "forks": 10962,
       "starsToday": 251,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9044,
+      "totalStars": 9058,
       "forks": 518,
       "starsToday": 1039,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15403,
+      "totalStars": 15405,
       "forks": 813,
       "starsToday": 1132,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3385,
-      "forks": 267,
+      "totalStars": 3394,
+      "forks": 268,
       "starsToday": 1013,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16218,
+      "totalStars": 16234,
       "forks": 1563,
       "starsToday": 1403,
       "rank": 8
@@ -129,8 +129,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 20154,
-      "forks": 1479,
+      "totalStars": 20177,
+      "forks": 1482,
       "starsToday": 4013,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 799,
-      "forks": 85,
+      "totalStars": 802,
+      "forks": 86,
       "starsToday": 291,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52845,
+      "totalStars": 52847,
       "forks": 1828,
       "starsToday": 824,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 9070,
-      "forks": 934,
+      "forks": 935,
       "starsToday": 90,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15436,
-      "forks": 2050,
+      "totalStars": 15444,
+      "forks": 2054,
       "starsToday": 364,
       "rank": 14
     },
@@ -195,7 +195,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 3493,
-      "forks": 594,
+      "forks": 595,
       "starsToday": 157,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8520,
+      "totalStars": 8522,
       "forks": 486,
       "starsToday": 457,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30592,
-      "forks": 1087,
+      "totalStars": 30593,
+      "forks": 1086,
       "starsToday": 267,
       "rank": 17
     }

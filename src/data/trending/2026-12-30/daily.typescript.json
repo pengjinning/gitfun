@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 31614,
-      "forks": 3360,
+      "totalStars": 32326,
+      "forks": 3415,
       "starsToday": 2631,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 225791,
-      "forks": 11781,
+      "totalStars": 226132,
+      "forks": 11791,
       "starsToday": 504,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 17136,
-      "forks": 2197,
+      "totalStars": 17155,
+      "forks": 2202,
       "starsToday": 179,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 1629,
+      "totalStars": 1641,
       "forks": 234,
       "starsToday": 66,
       "rank": 4
@@ -64,9 +64,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 8630,
-      "forks": 635,
-      "starsToday": 295,
+      "totalStars": 8715,
+      "forks": 642,
+      "starsToday": 1575,
       "rank": 5
     },
     {
@@ -77,8 +77,8 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 516536,
-      "forks": 122155,
+      "totalStars": 516915,
+      "forks": 122213,
       "starsToday": 1615,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 45755,
-      "forks": 4214,
+      "totalStars": 45792,
+      "forks": 4220,
       "starsToday": 141,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 37868,
-      "forks": 1859,
+      "totalStars": 37896,
+      "forks": 1864,
       "starsToday": 210,
       "rank": 8
     },
@@ -116,9 +116,9 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 116705,
-      "forks": 11327,
-      "starsToday": 722,
+      "totalStars": 116919,
+      "forks": 11366,
+      "starsToday": 708,
       "rank": 9
     },
     {
@@ -129,9 +129,9 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 2966,
-      "forks": 682,
-      "starsToday": 179,
+      "totalStars": 3023,
+      "forks": 692,
+      "starsToday": 170,
       "rank": 10
     },
     {
@@ -142,8 +142,8 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 97889,
-      "forks": 15735,
+      "totalStars": 98014,
+      "forks": 15755,
       "starsToday": 372,
       "rank": 11
     },
@@ -155,9 +155,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 117786,
-      "forks": 19186,
-      "starsToday": 1526,
+      "totalStars": 118143,
+      "forks": 19227,
+      "starsToday": 1464,
       "rank": 12
     },
     {
@@ -168,8 +168,8 @@
       "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 26585,
-      "forks": 2028,
+      "totalStars": 26587,
+      "forks": 2029,
       "starsToday": 6,
       "rank": 13
     },
@@ -181,9 +181,9 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 13255,
-      "forks": 3379,
-      "starsToday": 377,
+      "totalStars": 13327,
+      "forks": 3390,
+      "starsToday": 306,
       "rank": 14
     },
     {
@@ -194,8 +194,8 @@
       "description": "Apple's Liquid Glass effect for React",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 7239,
-      "forks": 482,
+      "totalStars": 7258,
+      "forks": 483,
       "starsToday": 132,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 18089,
-      "forks": 1818,
+      "totalStars": 18123,
+      "forks": 1825,
       "starsToday": 258,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 96520,
-      "forks": 14786,
+      "totalStars": 96551,
+      "forks": 14787,
       "starsToday": 118,
       "rank": 17
     }

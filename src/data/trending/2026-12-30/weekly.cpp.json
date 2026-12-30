@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16953,
-      "forks": 2813,
+      "totalStars": 16966,
+      "forks": 2817,
       "starsToday": 2132,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13921,
-      "forks": 1259,
+      "totalStars": 13935,
+      "forks": 1267,
       "starsToday": 444,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 21489,
+      "totalStars": 21502,
       "forks": 2394,
       "starsToday": 533,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5795,
-      "forks": 563,
+      "totalStars": 5802,
+      "forks": 565,
       "starsToday": 312,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13095,
-      "forks": 1377,
+      "totalStars": 13101,
+      "forks": 1379,
       "starsToday": 1095,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5341,
-      "forks": 600,
+      "totalStars": 5361,
+      "forks": 608,
       "starsToday": 569,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 35415,
-      "forks": 8731,
+      "totalStars": 35437,
+      "forks": 8737,
       "starsToday": 461,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17023,
-      "forks": 2103,
+      "totalStars": 17031,
+      "forks": 2106,
       "starsToday": 199,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 363,
-      "forks": 235,
+      "totalStars": 367,
+      "forks": 239,
       "starsToday": 94,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 507,
+      "totalStars": 512,
       "forks": 67,
       "starsToday": 227,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 888,
-      "forks": 80,
+      "totalStars": 895,
+      "forks": 82,
       "starsToday": 252,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 2594,
-      "forks": 332,
+      "forks": 333,
       "starsToday": 59,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 123220,
-      "forks": 28208,
+      "totalStars": 123235,
+      "forks": 28219,
       "starsToday": 670,
       "rank": 13
     }

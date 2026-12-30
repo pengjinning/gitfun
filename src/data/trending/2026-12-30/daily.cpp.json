@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 35415,
-      "forks": 8731,
+      "totalStars": 35437,
+      "forks": 8737,
       "starsToday": 82,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5795,
-      "forks": 563,
-      "starsToday": 57,
+      "totalStars": 5802,
+      "forks": 565,
+      "starsToday": 47,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13921,
-      "forks": 1259,
+      "totalStars": 13934,
+      "forks": 1267,
       "starsToday": 79,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Super Repository for Coding Interview Preperation",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5476,
+      "totalStars": 5482,
       "forks": 2198,
       "starsToday": 10,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 898,
+      "totalStars": 901,
       "forks": 60,
       "starsToday": 28,
       "rank": 5
@@ -78,8 +78,8 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 64127,
-      "forks": 6216,
-      "starsToday": 41,
+      "forks": 6215,
+      "starsToday": 36,
       "rank": 6
     },
     {
@@ -103,7 +103,7 @@
       "description": "A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 2718,
+      "totalStars": 2739,
       "forks": 246,
       "starsToday": 51,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3184,
+      "totalStars": 3185,
       "forks": 558,
       "starsToday": 10,
       "rank": 9

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4806,
-      "forks": 352,
+      "totalStars": 4810,
+      "forks": 353,
       "starsToday": 49,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15436,
-      "forks": 2050,
+      "totalStars": 15444,
+      "forks": 2054,
       "starsToday": 19,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15827,
-      "forks": 865,
+      "totalStars": 15837,
+      "forks": 866,
       "starsToday": 46,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3922,
+      "totalStars": 3933,
       "forks": 177,
       "starsToday": 39,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 11224,
-      "forks": 1315,
+      "totalStars": 11232,
+      "forks": 1317,
       "starsToday": 60,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16218,
+      "totalStars": 16234,
       "forks": 1563,
       "starsToday": 87,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "An iOS library to natively render After Effects vector animations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 27000,
-      "forks": 3857,
+      "totalStars": 26999,
+      "forks": 3858,
       "starsToday": 4,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1755,
+      "totalStars": 1759,
       "forks": 269,
       "starsToday": 12,
       "rank": 8
@@ -129,7 +129,7 @@
       "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2667,
+      "totalStars": 2669,
       "forks": 144,
       "starsToday": 30,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Native Jellyfin Client for iOS and tvOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4362,
+      "totalStars": 4363,
       "forks": 719,
       "starsToday": 3,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "A Gecko-based web browser for iOS 13+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2200,
+      "totalStars": 2204,
       "forks": 218,
       "starsToday": 5,
       "rank": 12

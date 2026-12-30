@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44271,
-      "forks": 9050,
+      "totalStars": 44286,
+      "forks": 9052,
       "starsToday": 104,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16378,
-      "forks": 4085,
+      "totalStars": 16379,
+      "forks": 4086,
       "starsToday": 8,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13580,
+      "totalStars": 13581,
       "forks": 2806,
-      "starsToday": 9,
+      "starsToday": 5,
       "rank": 3
     },
     {
@@ -52,7 +52,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 26880,
-      "forks": 9903,
+      "forks": 9907,
       "starsToday": 6,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "JDK main-line development https://openjdk.org/projects/jdk",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 23652,
-      "forks": 6566,
+      "totalStars": 23653,
+      "forks": 6565,
       "starsToday": 8,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3936,
+      "totalStars": 3937,
       "forks": 311,
-      "starsToday": 22,
+      "starsToday": 15,
       "rank": 6
     },
     {
@@ -90,7 +90,7 @@
       "description": "Apache Iceberg",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9534,
+      "totalStars": 9535,
       "forks": 3813,
       "starsToday": 6,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 52851,
-      "forks": 4532,
+      "totalStars": 52858,
+      "forks": 4531,
       "starsToday": 17,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker or Kubernetes.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5636,
-      "forks": 784,
+      "totalStars": 5638,
+      "forks": 783,
       "starsToday": 8,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 26550,
-      "forks": 14140,
+      "forks": 14138,
       "starsToday": 2,
       "rank": 10
     },
@@ -155,8 +155,8 @@
       "description": "GameStream client for Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7972,
-      "forks": 2097,
+      "totalStars": 7974,
+      "forks": 2098,
       "starsToday": 10,
       "rank": 12
     },
@@ -169,8 +169,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2786,
-      "forks": 3210,
-      "starsToday": 3,
+      "forks": 3212,
+      "starsToday": 7,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32763,
-      "forks": 3701,
-      "starsToday": 18,
+      "totalStars": 32768,
+      "forks": 3705,
+      "starsToday": 14,
       "rank": 14
     },
     {
@@ -194,8 +194,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30871,
-      "forks": 11298,
+      "totalStars": 30880,
+      "forks": 11310,
       "starsToday": 27,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1651,
+      "totalStars": 1653,
       "forks": 122,
       "starsToday": 15,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Google core libraries for Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 51940,
-      "forks": 11253,
+      "totalStars": 51941,
+      "forks": 11254,
       "starsToday": 3,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8499,
-      "forks": 3592,
+      "totalStars": 8502,
+      "forks": 3595,
       "starsToday": 15,
       "rank": 18
     }

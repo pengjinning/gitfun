@@ -1,6 +1,6 @@
 {
   "fullName": "langchain4j/langchain4j",
-  "fetchedAt": "2026-12-29T12:16:48.746Z",
+  "fetchedAt": "2026-12-30T18:14:04.089Z",
   "topics": [
     "agentic-ai",
     "agents",
@@ -23,12 +23,12 @@
     "tool-calling",
     "vector-database"
   ],
-  "openIssues": 1499,
+  "openIssues": 1509,
   "homepage": "https://docs.langchain4j.dev",
   "license": "Apache-2.0",
   "createdAt": "2023-06-20T15:30:29Z",
-  "pushedAt": "2026-12-29T11:52:56Z",
+  "pushedAt": "2026-12-30T16:38:24Z",
   "readmeExcerpt": "LangChain4j is an open-source Java library for building applications and agents powered by large language models\n\nQuarkus, Helidon, Micronaut, Apache Camel, Camunda, Kestra and WildFly build on LangChain4j. · A new release about every three weeks.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/132277850?v=4",
-  "descriptionZh": "LangChain4j 是一个惯用的开源 Java 库，用于在 JVM 上构建由 LLM 驱动的应用程序。它通过流行的 LLM 提供商和矢量存储提供统一的 API，并使工具调用（包括 MCP 支持）、代理和 RAG 的实现变得容易。它与 Quarkus 和 Spring Boot 等企业 Java 框架无缝集成。"
+  "descriptionZh": "LangChain4j 是一个惯用的开源 Java 库，用于在 JVM 上构建 LLM 支持的应用程序。它通过流行的 LLM 提供商和矢量存储提供统一的 API，并使工具调用（包括 MCP 支持）、代理和 RAG 的实现变得容易。它与 Quarkus 和 Spring Boot 等企业 Java 框架无缝集成。"
 }

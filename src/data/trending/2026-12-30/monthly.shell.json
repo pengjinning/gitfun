@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4728,
-      "forks": 434,
+      "totalStars": 4774,
+      "forks": 435,
       "starsToday": 1782,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60280,
-      "forks": 4177,
+      "totalStars": 60294,
+      "forks": 4179,
       "starsToday": 5418,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 361706,
-      "forks": 30597,
+      "totalStars": 362108,
+      "forks": 30621,
       "starsToday": 26360,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 345826,
-      "forks": 30645,
+      "totalStars": 345988,
+      "forks": 30655,
       "starsToday": 18136,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3822,
-      "forks": 410,
+      "totalStars": 3824,
+      "forks": 411,
       "starsToday": 315,
       "rank": 5
     },
@@ -90,8 +90,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27606,
-      "forks": 3174,
+      "totalStars": 27614,
+      "forks": 3173,
       "starsToday": 811,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 421,
-      "forks": 104,
+      "totalStars": 422,
+      "forks": 105,
       "starsToday": 134,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17709,
-      "forks": 4685,
+      "totalStars": 17710,
+      "forks": 4684,
       "starsToday": 262,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3382,
+      "totalStars": 3383,
       "forks": 286,
       "starsToday": 240,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22194,
-      "forks": 1164,
+      "totalStars": 22197,
+      "forks": 1166,
       "starsToday": 470,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27129,
-      "forks": 2797,
+      "totalStars": 27131,
+      "forks": 2799,
       "starsToday": 410,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7618,
+      "totalStars": 7619,
       "forks": 300,
       "starsToday": 312,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63174,
+      "totalStars": 63177,
       "forks": 3445,
       "starsToday": 990,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13926,
+      "totalStars": 13930,
       "forks": 3240,
       "starsToday": 127,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 179076,
-      "forks": 29265,
+      "totalStars": 179118,
+      "forks": 29266,
       "starsToday": 7779,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5634,
+      "totalStars": 5636,
       "forks": 3350,
       "starsToday": 74,
       "rank": 17

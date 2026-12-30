@@ -1,6 +1,6 @@
 {
   "fullName": "playcanvas/engine",
-  "fetchedAt": "2026-12-29T12:17:11.673Z",
+  "fetchedAt": "2026-12-30T18:14:12.218Z",
   "topics": [
     "3d-gaussian-splatting",
     "3dgs",
@@ -20,7 +20,7 @@
     "webgpu",
     "webxr"
   ],
-  "openIssues": 561,
+  "openIssues": 566,
   "homepage": "https://playcanvas.com",
   "license": "MIT",
   "createdAt": "2014-05-12T11:24:30Z",

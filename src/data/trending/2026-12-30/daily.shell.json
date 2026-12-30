@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 361706,
-      "forks": 30597,
-      "starsToday": 1134,
+      "totalStars": 362107,
+      "forks": 30621,
+      "starsToday": 1703,
       "rank": 1
     },
     {
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 345826,
-      "forks": 30645,
+      "totalStars": 345988,
+      "forks": 30655,
       "starsToday": 584,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4942,
-      "forks": 813,
+      "totalStars": 4945,
+      "forks": 812,
       "starsToday": 29,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45136,
-      "forks": 6034,
+      "totalStars": 45174,
+      "forks": 6042,
       "starsToday": 159,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2291,
+      "totalStars": 2292,
       "forks": 267,
       "starsToday": 4,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96828,
-      "forks": 10718,
+      "totalStars": 96839,
+      "forks": 10720,
       "starsToday": 18,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4728,
-      "forks": 434,
+      "totalStars": 4774,
+      "forks": 435,
       "starsToday": 179,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 179076,
-      "forks": 29265,
+      "totalStars": 179118,
+      "forks": 29266,
       "starsToday": 315,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 23971,
-      "forks": 2051,
+      "totalStars": 23973,
+      "forks": 2052,
       "starsToday": 22,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1416,
-      "forks": 189,
+      "totalStars": 1420,
+      "forks": 190,
       "starsToday": 14,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 734,
+      "totalStars": 737,
       "forks": 29,
       "starsToday": 11,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 9848,
+      "totalStars": 9852,
       "forks": 2931,
       "starsToday": 14,
       "rank": 12
@@ -181,7 +181,7 @@
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3564,
+      "totalStars": 3566,
       "forks": 236,
       "starsToday": 4,
       "rank": 14

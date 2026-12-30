@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 31612,
-      "forks": 3360,
+      "totalStars": 32326,
+      "forks": 3415,
       "starsToday": 2631,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14272,
-      "forks": 1150,
-      "starsToday": 2086,
+      "totalStars": 14586,
+      "forks": 1175,
+      "starsToday": 2252,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 361703,
-      "forks": 30597,
-      "starsToday": 1134,
+      "totalStars": 362107,
+      "forks": 30621,
+      "starsToday": 1703,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 46350,
-      "forks": 5253,
-      "starsToday": 864,
+      "totalStars": 46534,
+      "forks": 5271,
+      "starsToday": 487,
       "rank": 4
     },
     {
@@ -64,9 +64,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 133529,
-      "forks": 8175,
-      "starsToday": 561,
+      "totalStars": 133794,
+      "forks": 8189,
+      "starsToday": 1077,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 31293,
-      "forks": 5492,
-      "starsToday": 2508,
+      "totalStars": 31736,
+      "forks": 5573,
+      "starsToday": 2028,
       "rank": 6
     },
     {
@@ -90,9 +90,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 97000,
-      "forks": 11890,
-      "starsToday": 280,
+      "totalStars": 97113,
+      "forks": 11908,
+      "starsToday": 626,
       "rank": 7
     },
     {
@@ -103,9 +103,9 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 5695,
-      "forks": 2288,
-      "starsToday": 1877,
+      "totalStars": 5762,
+      "forks": 2324,
+      "starsToday": 978,
       "rank": 8
     },
     {
@@ -116,9 +116,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 69593,
-      "forks": 10445,
-      "starsToday": 375,
+      "totalStars": 69782,
+      "forks": 10471,
+      "starsToday": 409,
       "rank": 9
     },
     {
@@ -129,9 +129,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 89282,
-      "forks": 7207,
-      "starsToday": 1025,
+      "totalStars": 89515,
+      "forks": 7215,
+      "starsToday": 487,
       "rank": 10
     },
     {
@@ -142,8 +142,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 225791,
-      "forks": 11781,
+      "totalStars": 226132,
+      "forks": 11791,
       "starsToday": 504,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 345826,
-      "forks": 30645,
+      "totalStars": 345988,
+      "forks": 30655,
       "starsToday": 584,
       "rank": 12
     },
@@ -168,9 +168,9 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5115,
-      "forks": 411,
-      "starsToday": 541,
+      "totalStars": 5569,
+      "forks": 439,
+      "starsToday": 1217,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 2529,
-      "forks": 401,
-      "starsToday": 480,
+      "totalStars": 2696,
+      "forks": 419,
+      "starsToday": 600,
       "rank": 14
     },
     {
@@ -194,9 +194,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 277877,
-      "forks": 63887,
-      "starsToday": 390,
+      "totalStars": 278050,
+      "forks": 63922,
+      "starsToday": 779,
       "rank": 15
     },
     {
@@ -207,8 +207,8 @@
       "description": "LIST OF ALL MY JAILBREAKS",
       "language": null,
       "languageColor": null,
-      "totalStars": 32259,
-      "forks": 6698,
+      "totalStars": 32704,
+      "forks": 6784,
       "starsToday": 1158,
       "rank": 16
     }

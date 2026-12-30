@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16218,
+      "totalStars": 16234,
       "forks": 1563,
       "starsToday": 427,
       "rank": 1
@@ -38,8 +38,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15436,
-      "forks": 2050,
+      "totalStars": 15444,
+      "forks": 2054,
       "starsToday": 110,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9044,
+      "totalStars": 9058,
       "forks": 518,
       "starsToday": 305,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122088,
-      "forks": 12104,
+      "totalStars": 122109,
+      "forks": 12120,
       "starsToday": 596,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9779,
-      "forks": 3697,
+      "totalStars": 9780,
+      "forks": 3699,
       "starsToday": 105,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 799,
-      "forks": 85,
+      "totalStars": 802,
+      "forks": 86,
       "starsToday": 108,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 488,
+      "totalStars": 489,
       "forks": 41,
       "starsToday": 121,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13910,
-      "forks": 1080,
+      "totalStars": 13914,
+      "forks": 1081,
       "starsToday": 177,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37692,
-      "forks": 1963,
+      "totalStars": 37698,
+      "forks": 1964,
       "starsToday": 260,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44339,
-      "forks": 1744,
+      "totalStars": 44343,
+      "forks": 1745,
       "starsToday": 179,
       "rank": 12
     }

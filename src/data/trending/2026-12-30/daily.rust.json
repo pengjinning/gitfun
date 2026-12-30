@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 133529,
-      "forks": 8175,
-      "starsToday": 561,
+      "totalStars": 133794,
+      "forks": 8189,
+      "starsToday": 1077,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 5695,
-      "forks": 2289,
-      "starsToday": 1877,
+      "totalStars": 5762,
+      "forks": 2324,
+      "starsToday": 978,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5118,
-      "forks": 411,
-      "starsToday": 541,
+      "totalStars": 5569,
+      "forks": 439,
+      "starsToday": 1217,
       "rank": 3
     },
     {
@@ -51,7 +51,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8400,
+      "totalStars": 8441,
       "forks": 352,
       "starsToday": 246,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 7149,
+      "totalStars": 7189,
       "forks": 388,
       "starsToday": 139,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "A Datacenter Scale Distributed Inference Serving Framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8794,
+      "totalStars": 8798,
       "forks": 2099,
       "starsToday": 8,
       "rank": 6
@@ -90,9 +90,9 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6059,
-      "forks": 390,
-      "starsToday": 187,
+      "totalStars": 6097,
+      "forks": 392,
+      "starsToday": 137,
       "rank": 7
     },
     {
@@ -103,8 +103,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 30597,
-      "forks": 3732,
+      "totalStars": 30695,
+      "forks": 3745,
       "starsToday": 302,
       "rank": 8
     },
@@ -116,9 +116,9 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 44426,
-      "forks": 2013,
-      "starsToday": 68,
+      "totalStars": 44447,
+      "forks": 2014,
+      "starsToday": 70,
       "rank": 9
     },
     {
@@ -129,9 +129,9 @@
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 35219,
-      "forks": 3156,
-      "starsToday": 186,
+      "totalStars": 35283,
+      "forks": 3162,
+      "starsToday": 249,
       "rank": 10
     },
     {
@@ -142,8 +142,8 @@
       "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 11390,
-      "forks": 883,
+      "totalStars": 11427,
+      "forks": 884,
       "starsToday": 137,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 2585,
+      "totalStars": 2608,
       "forks": 156,
       "starsToday": 122,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6024,
-      "forks": 528,
+      "totalStars": 6049,
+      "forks": 532,
       "starsToday": 140,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 2229,
+      "totalStars": 2248,
       "forks": 149,
       "starsToday": 86,
       "rank": 14

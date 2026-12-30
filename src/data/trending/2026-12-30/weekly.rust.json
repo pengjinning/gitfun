@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15412,
-      "forks": 1117,
+      "totalStars": 15441,
+      "forks": 1120,
       "starsToday": 2379,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10516,
+      "totalStars": 10521,
       "forks": 634,
       "starsToday": 1132,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 44729,
-      "forks": 1419,
+      "totalStars": 45162,
+      "forks": 1428,
       "starsToday": 10896,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 36862,
+      "totalStars": 36877,
       "forks": 1348,
       "starsToday": 364,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 9593,
-      "forks": 708,
+      "totalStars": 9628,
+      "forks": 713,
       "starsToday": 621,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 32995,
-      "forks": 4605,
+      "totalStars": 33003,
+      "forks": 4610,
       "starsToday": 432,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 3821,
-      "forks": 585,
+      "totalStars": 3828,
+      "forks": 586,
       "starsToday": 374,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 5695,
-      "forks": 2289,
+      "totalStars": 5762,
+      "forks": 2324,
       "starsToday": 4352,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5118,
-      "forks": 411,
+      "totalStars": 5569,
+      "forks": 439,
       "starsToday": 1667,
       "rank": 9
     }

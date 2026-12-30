@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2417,
-      "forks": 155,
+      "totalStars": 2421,
+      "forks": 157,
       "starsToday": 108,
       "rank": 1
-    },
-    {
-      "fullName": "weenas/castbay",
-      "owner": "weenas",
-      "name": "castbay",
-      "url": "https://github.com/weenas/castbay",
-      "description": "CastBay 映湾投屏: a free, open-source AirPlay, MiPlay and DLNA receiver for Android big screens — TVs, TV boxes, car displays and tablets. Screen mirroring, music with lyrics, video casting.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 309,
-      "forks": 37,
-      "starsToday": 71,
-      "rank": 2
     },
     {
       "fullName": "benbishop028-arch/Horizon-Maps",
@@ -38,10 +25,10 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 426,
+      "totalStars": 429,
       "forks": 47,
       "starsToday": 17,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "cwuom/NeriPlayer",
@@ -51,10 +38,10 @@
       "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5356,
-      "forks": 216,
+      "totalStars": 5363,
+      "forks": 215,
       "starsToday": 33,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "fahadalijaved/OneOS",
@@ -64,10 +51,10 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1214,
-      "forks": 204,
+      "totalStars": 1298,
+      "forks": 210,
       "starsToday": 71,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "shiaho777/web-to-app",
@@ -77,10 +64,10 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7749,
+      "totalStars": 7756,
       "forks": 1195,
       "starsToday": 17,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "AbrahamPaulJ/nightmare-mobile",
@@ -90,10 +77,10 @@
       "description": "Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 585,
+      "totalStars": 588,
       "forks": 61,
       "starsToday": 14,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "PimpinPumpkin/Vela",
@@ -103,10 +90,10 @@
       "description": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3215,
-      "forks": 195,
+      "totalStars": 3221,
+      "forks": 196,
       "starsToday": 18,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "Davidona/StreamVault-IPTV",
@@ -116,10 +103,10 @@
       "description": "StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1205,
-      "forks": 199,
+      "totalStars": 1208,
+      "forks": 200,
       "starsToday": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "ModinMobileSTS/SlayTheAmethystModded",
@@ -129,10 +116,10 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 719,
+      "totalStars": 724,
       "forks": 19,
       "starsToday": 27,
-      "rank": 10
+      "rank": 9
     }
   ]
 }

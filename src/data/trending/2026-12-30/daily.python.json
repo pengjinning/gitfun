@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14276,
-      "forks": 1150,
-      "starsToday": 2086,
+      "totalStars": 14586,
+      "forks": 1175,
+      "starsToday": 2252,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 46351,
-      "forks": 5253,
-      "starsToday": 864,
+      "totalStars": 46535,
+      "forks": 5271,
+      "starsToday": 487,
       "rank": 2
     },
     {
@@ -38,9 +38,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 31295,
-      "forks": 5492,
-      "starsToday": 2508,
+      "totalStars": 31736,
+      "forks": 5573,
+      "starsToday": 2028,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 89284,
-      "forks": 7207,
-      "starsToday": 1025,
+      "totalStars": 89515,
+      "forks": 7215,
+      "starsToday": 487,
       "rank": 4
     },
     {
@@ -64,9 +64,9 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 2529,
-      "forks": 401,
-      "starsToday": 480,
+      "totalStars": 2696,
+      "forks": 419,
+      "starsToday": 600,
       "rank": 5
     },
     {
@@ -77,9 +77,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 277877,
-      "forks": 63887,
-      "starsToday": 390,
+      "totalStars": 278050,
+      "forks": 63922,
+      "starsToday": 779,
       "rank": 6
     },
     {
@@ -90,9 +90,9 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 87638,
-      "forks": 12553,
-      "starsToday": 401,
+      "totalStars": 87760,
+      "forks": 12577,
+      "starsToday": 335,
       "rank": 7
     },
     {
@@ -103,9 +103,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 17407,
-      "forks": 3513,
-      "starsToday": 161,
+      "totalStars": 17462,
+      "forks": 3531,
+      "starsToday": 201,
       "rank": 8
     },
     {
@@ -116,9 +116,9 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 130986,
-      "forks": 11744,
-      "starsToday": 1676,
+      "totalStars": 131136,
+      "forks": 11758,
+      "starsToday": 1464,
       "rank": 9
     },
     {
@@ -129,8 +129,8 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11449,
-      "forks": 1599,
+      "totalStars": 11466,
+      "forks": 1600,
       "starsToday": 67,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 3888,
-      "forks": 407,
+      "totalStars": 3911,
+      "forks": 409,
       "starsToday": 126,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 85818,
-      "forks": 8062,
+      "totalStars": 85925,
+      "forks": 8069,
       "starsToday": 154,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Design physical products with AI",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 29607,
-      "forks": 2837,
+      "totalStars": 29621,
+      "forks": 2838,
       "starsToday": 73,
       "rank": 13
     },
@@ -181,23 +181,10 @@
       "description": "The uncompromising Python code formatter",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 42363,
-      "forks": 3171,
+      "totalStars": 42365,
+      "forks": 3175,
       "starsToday": 8,
       "rank": 14
-    },
-    {
-      "fullName": "EL4CTEO/blender-skills",
-      "owner": "EL4CTEO",
-      "name": "blender-skills",
-      "url": "https://github.com/EL4CTEO/blender-skills",
-      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "totalStars": 8436,
-      "forks": 714,
-      "starsToday": 313,
-      "rank": 15
     },
     {
       "fullName": "NVIDIA/SkillSpector",
@@ -207,10 +194,10 @@
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 31211,
-      "forks": 2876,
+      "totalStars": 31237,
+      "forks": 2879,
       "starsToday": 121,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "rlaope/oh-my-hermes",
@@ -220,10 +207,10 @@
       "description": "⚚ The engineering intelligence packages built for hermes-agent",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6957,
+      "totalStars": 6970,
       "forks": 598,
       "starsToday": 25,
-      "rank": 17
+      "rank": 16
     }
   ]
 }

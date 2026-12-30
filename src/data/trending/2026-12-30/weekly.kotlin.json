@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:14:47.822Z",
+  "fetchedAt": "2026-12-30T18:12:44.627Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4096,
-      "forks": 435,
+      "totalStars": 4106,
+      "forks": 436,
       "starsToday": 188,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11946,
-      "forks": 601,
+      "totalStars": 11950,
+      "forks": 604,
       "starsToday": 233,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12329,
-      "forks": 424,
+      "totalStars": 12411,
+      "forks": 428,
       "starsToday": 2251,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 641,
-      "forks": 103,
+      "totalStars": 650,
+      "forks": 107,
       "starsToday": 153,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11816,
-      "forks": 1350,
+      "totalStars": 11822,
+      "forks": 1352,
       "starsToday": 113,
       "rank": 5
     },
@@ -77,10 +77,23 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1214,
-      "forks": 204,
+      "totalStars": 1298,
+      "forks": 210,
       "starsToday": 163,
       "rank": 6
+    },
+    {
+      "fullName": "ahXN00/OwnTV",
+      "owner": "ahXN00",
+      "name": "OwnTV",
+      "url": "https://github.com/ahXN00/OwnTV",
+      "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 1168,
+      "forks": 258,
+      "starsToday": 175,
+      "rank": 7
     },
     {
       "fullName": "prototux/AARE",
@@ -90,10 +103,10 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1023,
+      "totalStars": 1024,
       "forks": 110,
       "starsToday": 181,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "shihabal3amri/DiPlay",
@@ -103,10 +116,10 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15116,
+      "totalStars": 15121,
       "forks": 1952,
       "starsToday": 234,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "Fate-Grand-Automata/FGA",
@@ -116,10 +129,10 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2550,
+      "totalStars": 2551,
       "forks": 405,
       "starsToday": 35,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "topjohnwu/Magisk",
@@ -129,10 +142,10 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65227,
-      "forks": 20047,
+      "totalStars": 65239,
+      "forks": 20048,
       "starsToday": 230,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "capcom6/android-sms-gateway",
@@ -142,10 +155,10 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 6327,
+      "totalStars": 6328,
       "forks": 1137,
       "starsToday": 155,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "keiyoushi/extensions-source",
@@ -156,9 +169,9 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 5032,
-      "forks": 1955,
+      "forks": 1956,
       "starsToday": 28,
-      "rank": 12
+      "rank": 13
     }
   ]
 }
