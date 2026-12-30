@@ -1,6 +1,6 @@
 {
   "fullName": "ethanplusai/sellbird",
-  "fetchedAt": "2026-12-29T00:32:50.474Z",
+  "fetchedAt": "2026-12-30T06:20:19.132Z",
   "topics": [
     "ai-agent",
     "autonomous-agent",
@@ -20,7 +20,7 @@
     "sales-automation",
     "sellbird"
   ],
-  "openIssues": 208,
+  "openIssues": 211,
   "homepage": "https://sellbird.ai",
   "license": "AGPL-3.0",
   "createdAt": "2026-03-12T01:24:50Z",

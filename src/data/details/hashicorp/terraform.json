@@ -1,6 +1,6 @@
 {
   "fullName": "hashicorp/terraform",
-  "fetchedAt": "2026-12-29T00:32:19.280Z",
+  "fetchedAt": "2026-12-30T06:19:51.692Z",
   "topics": [
     "cloud",
     "cloud-management",
@@ -8,11 +8,11 @@
     "infrastructure-as-code",
     "terraform"
   ],
-  "openIssues": 1965,
+  "openIssues": 1976,
   "homepage": "http://developer.hashicorp.com/terraform",
   "license": null,
   "createdAt": "2014-03-13T22:25:48Z",
-  "pushedAt": "2026-12-23T18:10:09Z",
+  "pushedAt": "2026-12-30T00:05:24Z",
   "readmeExcerpt": "Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing and popular service providers as well as custom in-house solutions.\n\nThe key features of Terraform are:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/761456?v=4",
   "descriptionZh": "Terraform 使您能够安全且可预测地创建、更改和改进基础设施。它是一个源可用的工具，可将 API 编码为声明性配置文件，这些文件可以在团队成员之间共享、视为代码、进行编辑、审查和版本控制。"

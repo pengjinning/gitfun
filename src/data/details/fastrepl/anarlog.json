@@ -1,6 +1,6 @@
 {
   "fullName": "fastrepl/anarlog",
-  "fetchedAt": "2026-12-29T00:32:04.068Z",
+  "fetchedAt": "2026-12-30T06:19:38.258Z",
   "topics": [
     "ai-notetaker",
     "byok",
@@ -16,11 +16,11 @@
     "typescript",
     "whisper"
   ],
-  "openIssues": 45,
+  "openIssues": 58,
   "homepage": "https://anarlog.so",
   "license": "MIT",
   "createdAt": "2024-12-09T02:51:21Z",
-  "pushedAt": "2026-12-29T00:21:44Z",
+  "pushedAt": "2026-12-30T06:13:18Z",
   "readmeExcerpt": "On macOS 15 or later:\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
   "descriptionZh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。"

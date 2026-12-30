@@ -1,6 +1,6 @@
 {
   "fullName": "sickn33/agentic-awesome-skills",
-  "fetchedAt": "2026-12-29T00:32:06.230Z",
+  "fetchedAt": "2026-12-30T06:19:47.080Z",
   "topics": [
     "agent-skills",
     "agentic-skills",
@@ -23,12 +23,12 @@
     "mcp",
     "skill-library"
   ],
-  "openIssues": 14,
+  "openIssues": 17,
   "homepage": "https://aaskills.tech/",
   "license": "MIT",
   "createdAt": "2026-01-14T17:48:09Z",
-  "pushedAt": "2026-12-28T23:43:13Z",
-  "readmeExcerpt": "Agentic Awesome Skills is a library of 4,028+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nBrowse the catalog by topic or explore the full index on GitHub. Install individual skills with GitHub CLI and pin them to a release. Choose skills for a project or compare writing and marketing workflows. Connect a remote MCP client in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog. Run AAS Core locally with Codex or Claude Code.",
+  "pushedAt": "2026-12-29T20:42:09Z",
+  "readmeExcerpt": "Agentic Awesome Skills is a library of 4,039+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nBrowse the catalog by topic or explore the full index on GitHub. Install individual skills with GitHub CLI and pin them to a release. Choose skills for a project or compare writing and marketing workflows. Connect a remote MCP client in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog. Run AAS Core locally with Codex or Claude Code.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
-  "descriptionZh": "4,028 多个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
+  "descriptionZh": "超过 4,039 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。"
 }

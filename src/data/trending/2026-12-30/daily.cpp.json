@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16892,
+      "totalStars": 16927,
       "forks": 2812,
       "starsToday": 478,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 21464,
-      "forks": 2392,
+      "totalStars": 21474,
+      "forks": 2393,
       "starsToday": 82,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13888,
-      "forks": 1251,
+      "totalStars": 13908,
+      "forks": 1255,
       "starsToday": 74,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 24948,
+      "totalStars": 24949,
       "forks": 1381,
       "starsToday": 8,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": null,
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11457,
+      "totalStars": 11461,
       "forks": 4931,
       "starsToday": 7,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5773,
-      "forks": 559,
+      "totalStars": 5782,
+      "forks": 560,
       "starsToday": 57,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16048,
-      "forks": 3497,
+      "totalStars": 16052,
+      "forks": 3499,
       "starsToday": 15,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Universal Scene Description",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 7845,
+      "totalStars": 7846,
       "forks": 1508,
       "starsToday": 17,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3027,
-      "forks": 573,
+      "totalStars": 3029,
+      "forks": 575,
       "starsToday": 16,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9063,
-      "forks": 2011,
+      "totalStars": 9069,
+      "forks": 2013,
       "starsToday": 33,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "JSON for Modern C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51198,
-      "forks": 7645,
+      "totalStars": 51200,
+      "forks": 7644,
       "starsToday": 9,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 43162,
-      "forks": 4098,
+      "totalStars": 43174,
+      "forks": 4101,
       "starsToday": 55,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 64121,
-      "forks": 6218,
+      "totalStars": 64122,
+      "forks": 6217,
       "starsToday": 41,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "3D engine with modern graphics",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 7577,
-      "forks": 857,
+      "totalStars": 7580,
+      "forks": 858,
       "starsToday": 11,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 71500,
-      "forks": 8016,
+      "totalStars": 71631,
+      "forks": 8027,
       "starsToday": 567,
       "rank": 15
     }

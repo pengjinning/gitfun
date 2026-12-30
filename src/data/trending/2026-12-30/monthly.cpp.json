@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "monthly",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11012,
-      "forks": 1919,
+      "totalStars": 11066,
+      "forks": 1930,
       "starsToday": 8607,
       "rank": 1
     },
@@ -38,8 +38,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13888,
-      "forks": 1251,
+      "totalStars": 13908,
+      "forks": 1255,
       "starsToday": 1373,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5321,
-      "forks": 596,
+      "totalStars": 5330,
+      "forks": 597,
       "starsToday": 2292,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 71500,
-      "forks": 8016,
+      "totalStars": 71631,
+      "forks": 8027,
       "starsToday": 22742,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51822,
+      "totalStars": 51825,
       "forks": 9564,
       "starsToday": 787,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 56576,
-      "forks": 6479,
+      "totalStars": 56582,
+      "forks": 6482,
       "starsToday": 1127,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 18070,
-      "forks": 3321,
+      "totalStars": 18074,
+      "forks": 3322,
       "starsToday": 562,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 141216,
-      "forks": 28109,
+      "totalStars": 141238,
+      "forks": 28121,
       "starsToday": 5214,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16892,
+      "totalStars": 16927,
       "forks": 2812,
       "starsToday": 2446,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 43255,
-      "forks": 5139,
+      "totalStars": 43262,
+      "forks": 5138,
       "starsToday": 1299,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 15091,
-      "forks": 1647,
+      "totalStars": 15103,
+      "forks": 1650,
       "starsToday": 6010,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 34069,
-      "forks": 8036,
+      "totalStars": 34075,
+      "forks": 8038,
       "starsToday": 450,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9768,
+      "totalStars": 9770,
       "forks": 837,
       "starsToday": 808,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9431,
+      "totalStars": 9444,
       "forks": 701,
       "starsToday": 1352,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 123174,
-      "forks": 28196,
+      "totalStars": 123197,
+      "forks": 28205,
       "starsToday": 2456,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5774,
-      "forks": 559,
+      "totalStars": 5782,
+      "forks": 560,
       "starsToday": 886,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 45648,
-      "forks": 2648,
+      "totalStars": 45661,
+      "forks": 2650,
       "starsToday": 1698,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5222,
-      "forks": 713,
+      "totalStars": 5226,
+      "forks": 714,
       "starsToday": 722,
       "rank": 19
     },
@@ -272,8 +272,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17003,
-      "forks": 2097,
+      "totalStars": 17010,
+      "forks": 2101,
       "starsToday": 712,
       "rank": 21
     },
@@ -285,8 +285,8 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 24456,
-      "forks": 805,
+      "totalStars": 24467,
+      "forks": 806,
       "starsToday": 1407,
       "rank": 22
     }

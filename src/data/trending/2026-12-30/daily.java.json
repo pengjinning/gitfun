@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32762,
-      "forks": 3695,
+      "totalStars": 32764,
+      "forks": 3697,
       "starsToday": 18,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9705,
-      "forks": 4540,
+      "forks": 4542,
       "starsToday": 4,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2781,
-      "forks": 3200,
+      "totalStars": 2783,
+      "forks": 3203,
       "starsToday": 3,
       "rank": 3
     },
@@ -65,7 +65,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 26879,
-      "forks": 9903,
+      "forks": 9905,
       "starsToday": 6,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15433,
-      "forks": 3830,
+      "totalStars": 15432,
+      "forks": 3831,
       "starsToday": 6,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67671,
-      "forks": 21585,
+      "totalStars": 67675,
+      "forks": 21582,
       "starsToday": 7,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6760,
+      "totalStars": 6764,
       "forks": 1786,
       "starsToday": 5,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11340,
+      "totalStars": 11341,
       "forks": 1322,
       "starsToday": 10,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Jetbrains Claude Code and Codex GUI Plugin",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8136,
-      "forks": 736,
+      "totalStars": 8139,
+      "forks": 738,
       "starsToday": 11,
       "rank": 10
     },
@@ -155,8 +155,8 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13579,
-      "forks": 2808,
+      "totalStars": 13581,
+      "forks": 2806,
       "starsToday": 9,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 8301,
-      "forks": 7324,
+      "forks": 7323,
       "starsToday": 2,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3929,
+      "totalStars": 3935,
       "forks": 312,
       "starsToday": 22,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 48927,
-      "forks": 16209,
+      "totalStars": 48932,
+      "forks": 16206,
       "starsToday": 28,
       "rank": 15
     },
@@ -220,7 +220,7 @@
       "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 33620,
+      "totalStars": 33623,
       "forks": 13279,
       "starsToday": 8,
       "rank": 17
@@ -247,7 +247,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 6517,
-      "forks": 335,
+      "forks": 336,
       "starsToday": 19,
       "rank": 19
     },
@@ -260,7 +260,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 14111,
-      "forks": 3865,
+      "forks": 3866,
       "starsToday": 1,
       "rank": 20
     }

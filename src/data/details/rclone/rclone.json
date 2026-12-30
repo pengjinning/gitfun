@@ -1,6 +1,6 @@
 {
   "fullName": "rclone/rclone",
-  "fetchedAt": "2026-12-29T00:32:21.142Z",
+  "fetchedAt": "2026-12-30T06:20:27.034Z",
   "topics": [
     "azure-blob",
     "azure-blob-storage",
@@ -23,7 +23,7 @@
     "sync",
     "webdav"
   ],
-  "openIssues": 1655,
+  "openIssues": 1668,
   "homepage": "https://rclone.org",
   "license": "MIT",
   "createdAt": "2014-03-16T16:19:57Z",

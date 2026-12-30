@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4556,
-      "forks": 409,
+      "totalStars": 4584,
+      "forks": 413,
       "starsToday": 1641,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13880,
+      "totalStars": 13882,
       "forks": 1577,
       "starsToday": 140,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2097,
+      "totalStars": 2107,
       "forks": 520,
       "starsToday": 308,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2239,
-      "forks": 343,
+      "totalStars": 2246,
+      "forks": 346,
       "starsToday": 332,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28194,
-      "forks": 1639,
+      "totalStars": 28197,
+      "forks": 1638,
       "starsToday": 70,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29959,
-      "forks": 13858,
+      "totalStars": 29965,
+      "forks": 13857,
       "starsToday": 158,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7777,
-      "forks": 6654,
+      "totalStars": 7782,
+      "forks": 6656,
       "starsToday": 113,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143230,
+      "totalStars": 143243,
       "forks": 8811,
       "starsToday": 592,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51082,
-      "forks": 3133,
+      "totalStars": 51085,
+      "forks": 3136,
       "starsToday": 177,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Command-line JSON processor",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 36567,
-      "forks": 2069,
+      "totalStars": 36569,
+      "forks": 2072,
       "starsToday": 64,
       "rank": 10
     },
@@ -168,7 +168,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1168,
+      "totalStars": 1173,
       "forks": 111,
       "starsToday": 107,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 78187,
+      "totalStars": 78193,
       "forks": 25003,
       "starsToday": 262,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 11899,
+      "totalStars": 11910,
       "forks": 654,
       "starsToday": 226,
       "rank": 15

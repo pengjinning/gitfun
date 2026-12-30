@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1182,
-      "forks": 198,
+      "totalStars": 1197,
+      "forks": 200,
       "starsToday": 71,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 419,
+      "totalStars": 421,
       "forks": 47,
       "starsToday": 17,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11809,
-      "forks": 1348,
+      "totalStars": 11811,
+      "forks": 1349,
       "starsToday": 17,
       "rank": 3
     },
@@ -51,10 +51,23 @@
       "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 23803,
-      "forks": 2057,
+      "totalStars": 23801,
+      "forks": 2058,
       "starsToday": 9,
       "rank": 4
+    },
+    {
+      "fullName": "AbrahamPaulJ/nightmare-mobile",
+      "owner": "AbrahamPaulJ",
+      "name": "nightmare-mobile",
+      "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+      "description": "Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 583,
+      "forks": 61,
+      "starsToday": 14,
+      "rank": 5
     },
     {
       "fullName": "komikku-app/komikku",
@@ -64,10 +77,10 @@
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5242,
+      "totalStars": 5244,
       "forks": 394,
       "starsToday": 13,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "Akshayykadam/PixelBoard",
@@ -77,10 +90,10 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2399,
+      "totalStars": 2410,
       "forks": 154,
       "starsToday": 108,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "JetBrains/kotlin",
@@ -90,10 +103,10 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53709,
+      "totalStars": 53710,
       "forks": 6538,
       "starsToday": 6,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "weenas/castbay",
@@ -103,10 +116,10 @@
       "description": "CastBay 映湾投屏: a free, open-source AirPlay, MiPlay and DLNA receiver for Android big screens — TVs, TV boxes, car displays and tablets. Screen mirroring, music with lyrics, video casting.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 305,
+      "totalStars": 306,
       "forks": 33,
       "starsToday": 71,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "F-e-n-y-x/CarLink",
@@ -116,10 +129,10 @@
       "description": "CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 415,
-      "forks": 63,
+      "totalStars": 416,
+      "forks": 64,
       "starsToday": 4,
-      "rank": 9
+      "rank": 10
     }
   ]
 }

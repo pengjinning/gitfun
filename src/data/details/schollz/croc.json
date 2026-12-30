@@ -1,0 +1,21 @@
+{
+  "fullName": "schollz/croc",
+  "fetchedAt": "2026-12-30T06:19:30.185Z",
+  "topics": [
+    "data-transfer",
+    "file-sharing",
+    "golang",
+    "pake",
+    "peer-to-peer",
+    "tcp",
+    "transfer"
+  ],
+  "openIssues": 5,
+  "homepage": "https://getcroc.com",
+  "license": "MIT",
+  "createdAt": "2017-10-17T15:20:18Z",
+  "pushedAt": "2026-12-28T10:49:26Z",
+  "readmeExcerpt": "croc is a tool that allows any two computers to simply and securely transfer files and folders. AFAIK, croc is the only CLI file-transfer tool that does all of the following:\n\nAllows multiple file transfers Allows resuming transfers that are interrupted No need for local server or port-forwarding IPv6-first with IPv4 fallback Can use a proxy, like Tor",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6550035?v=4",
+  "descriptionZh": "轻松安全地将内容从一台计算机发送到另一台计算机🐊📦"
+}

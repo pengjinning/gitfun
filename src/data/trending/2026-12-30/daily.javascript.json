@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17468,
-      "forks": 1685,
+      "totalStars": 18002,
+      "forks": 1722,
       "starsToday": 692,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 127432,
-      "forks": 13264,
+      "totalStars": 127471,
+      "forks": 13272,
       "starsToday": 256,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 23063,
-      "forks": 6529,
+      "totalStars": 23156,
+      "forks": 6545,
       "starsToday": 331,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 69435,
-      "forks": 10415,
+      "totalStars": 69487,
+      "forks": 10430,
       "starsToday": 375,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1470,
+      "totalStars": 1473,
       "forks": 209,
       "starsToday": 46,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 91145,
-      "forks": 6303,
+      "totalStars": 91209,
+      "forks": 6311,
       "starsToday": 293,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 331737,
-      "forks": 48262,
+      "totalStars": 331851,
+      "forks": 48278,
       "starsToday": 774,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 10112,
-      "forks": 1460,
+      "totalStars": 10118,
+      "forks": 1463,
       "starsToday": 21,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "a 2D rigid body physics engine for the web ▲● ■",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 18896,
-      "forks": 2044,
+      "totalStars": 18903,
+      "forks": 2045,
       "starsToday": 14,
       "rank": 9
     }

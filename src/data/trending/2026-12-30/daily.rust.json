@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 5118,
-      "forks": 2118,
+      "totalStars": 5439,
+      "forks": 2218,
       "starsToday": 1877,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 132999,
-      "forks": 8149,
+      "totalStars": 133260,
+      "forks": 8163,
       "starsToday": 561,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8046,
-      "forks": 538,
+      "totalStars": 8076,
+      "forks": 540,
       "starsToday": 155,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4424,
-      "forks": 373,
+      "totalStars": 4751,
+      "forks": 399,
       "starsToday": 541,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 35016,
-      "forks": 3150,
+      "totalStars": 35093,
+      "forks": 3153,
       "starsToday": 186,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6008,
-      "forks": 379,
+      "totalStars": 6025,
+      "forks": 386,
       "starsToday": 187,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 621,
-      "forks": 177,
+      "totalStars": 654,
+      "forks": 188,
       "starsToday": 94,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "herdr desktop app",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4452,
-      "forks": 1116,
+      "totalStars": 4468,
+      "forks": 1117,
       "starsToday": 29,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 28021,
+      "totalStars": 28048,
       "forks": 1160,
       "starsToday": 114,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 17435,
+      "totalStars": 17442,
       "forks": 1399,
       "starsToday": 35,
       "rank": 10

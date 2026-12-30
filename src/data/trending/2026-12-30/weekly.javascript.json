@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 11894,
+      "totalStars": 11945,
       "forks": 742,
       "starsToday": 3593,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123371,
-      "forks": 37606,
+      "totalStars": 123412,
+      "forks": 37618,
       "starsToday": 1310,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 90550,
-      "forks": 5478,
+      "totalStars": 90551,
+      "forks": 5476,
       "starsToday": 393,
       "rank": 3
     },
@@ -64,8 +64,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 99612,
-      "forks": 32462,
+      "totalStars": 99615,
+      "forks": 32464,
       "starsToday": 95,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17468,
-      "forks": 1685,
+      "totalStars": 18003,
+      "forks": 1722,
       "starsToday": 5631,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 67925,
-      "forks": 12100,
+      "totalStars": 67930,
+      "forks": 12108,
       "starsToday": 46,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 144188,
-      "forks": 32181,
+      "totalStars": 144190,
+      "forks": 32179,
       "starsToday": 287,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 109625,
-      "forks": 12166,
+      "totalStars": 109629,
+      "forks": 12165,
       "starsToday": 174,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12708,
+      "totalStars": 12712,
       "forks": 951,
       "starsToday": 236,
       "rank": 10
@@ -155,8 +155,8 @@
       "description": "Open-source web graphics engine built on WebGPU and WebGL2",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17649,
-      "forks": 2126,
+      "totalStars": 17650,
+      "forks": 2127,
       "starsToday": 101,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 819,
-      "forks": 96,
+      "totalStars": 823,
+      "forks": 97,
       "starsToday": 152,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33368,
-      "forks": 2717,
+      "totalStars": 33393,
+      "forks": 2719,
       "starsToday": 554,
       "rank": 14
     }

@@ -1,6 +1,6 @@
 {
   "fullName": "thesysdev/openui",
-  "fetchedAt": "2026-12-29T00:31:57.325Z",
+  "fetchedAt": "2026-12-30T06:19:25.899Z",
   "topics": [
     "ag-ui",
     "agent",
@@ -13,7 +13,7 @@
     "mastra",
     "react"
   ],
-  "openIssues": 334,
+  "openIssues": 337,
   "homepage": "https://www.openui.com",
   "license": "MIT",
   "createdAt": "2024-12-02T10:40:06Z",

@@ -1,11 +1,11 @@
 {
   "fullName": "ESPARGOS/esp-sdr",
-  "fetchedAt": "2026-12-29T00:32:25.672Z",
+  "fetchedAt": "2026-12-30T06:19:58.726Z",
   "topics": [
     "esp32",
     "sdr"
   ],
-  "openIssues": 9,
+  "openIssues": 11,
   "homepage": "https://espargos.net/espsdr/",
   "license": "GPL-3.0",
   "createdAt": "2026-09-28T08:50:16Z",

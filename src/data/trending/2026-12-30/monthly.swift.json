@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122050,
-      "forks": 12072,
+      "totalStars": 122066,
+      "forks": 12091,
       "starsToday": 2472,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 306,
-      "forks": 419,
+      "totalStars": 307,
+      "forks": 422,
       "starsToday": 180,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70762,
-      "forks": 10966,
+      "totalStars": 70759,
+      "forks": 10965,
       "starsToday": 251,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9776,
+      "totalStars": 9778,
       "forks": 3692,
       "starsToday": 308,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9017,
+      "totalStars": 9028,
       "forks": 515,
       "starsToday": 1039,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15400,
+      "totalStars": 15401,
       "forks": 813,
       "starsToday": 1132,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3358,
-      "forks": 265,
+      "totalStars": 3370,
+      "forks": 266,
       "starsToday": 1013,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52845,
+      "totalStars": 52843,
       "forks": 1828,
       "starsToday": 824,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 20111,
-      "forks": 1474,
+      "totalStars": 20128,
+      "forks": 1475,
       "starsToday": 4013,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8577,
+      "totalStars": 8579,
       "forks": 866,
       "starsToday": 24,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16186,
-      "forks": 1555,
+      "totalStars": 16200,
+      "forks": 1561,
       "starsToday": 1403,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9070,
+      "totalStars": 9071,
       "forks": 934,
       "starsToday": 90,
       "rank": 12
@@ -169,7 +169,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 3491,
-      "forks": 593,
+      "forks": 594,
       "starsToday": 157,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30587,
+      "totalStars": 30588,
       "forks": 1087,
       "starsToday": 267,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 54468,
+      "totalStars": 54472,
       "forks": 7033,
       "starsToday": 380,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8357,
-      "forks": 519,
+      "totalStars": 8358,
+      "forks": 518,
       "starsToday": 167,
       "rank": 16
     }

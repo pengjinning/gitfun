@@ -1,11 +1,11 @@
 {
   "fullName": "k3s-io/k3s",
-  "fetchedAt": "2026-12-29T00:32:57.553Z",
+  "fetchedAt": "2026-12-30T06:20:25.966Z",
   "topics": [
     "k8s",
     "kubernetes"
   ],
-  "openIssues": 124,
+  "openIssues": 126,
   "homepage": "https://k3s.io",
   "license": "Apache-2.0",
   "createdAt": "2018-05-31T01:37:46Z",

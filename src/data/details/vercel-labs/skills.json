@@ -1,12 +1,12 @@
 {
   "fullName": "vercel-labs/skills",
-  "fetchedAt": "2026-12-29T00:32:45.091Z",
+  "fetchedAt": "2026-12-30T06:20:14.015Z",
   "topics": [],
-  "openIssues": 840,
+  "openIssues": 848,
   "homepage": "https://skills.sh",
   "license": "MIT",
   "createdAt": "2026-01-14T21:31:18Z",
-  "pushedAt": "2026-12-23T06:25:26Z",
+  "pushedAt": "2026-12-29T10:14:17Z",
   "readmeExcerpt": "CLI for the open agent skills ecosystem. Discover reusable agent instructions at skills.sh.\n\nSupports OpenCode, Claude Code, Codex, Cursor, and 74 more.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4",
   "descriptionZh": "开放代理技能工具——npx技能"

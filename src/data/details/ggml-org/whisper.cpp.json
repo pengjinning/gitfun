@@ -1,6 +1,6 @@
 {
   "fullName": "ggml-org/whisper.cpp",
-  "fetchedAt": "2026-12-29T00:33:04.558Z",
+  "fetchedAt": "2026-12-30T06:20:33.796Z",
   "topics": [
     "inference",
     "openai",
@@ -9,7 +9,7 @@
     "transformer",
     "whisper"
   ],
-  "openIssues": 405,
+  "openIssues": 409,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2022-09-25T18:26:37Z",

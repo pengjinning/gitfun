@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "weekly",
   "language": "C++",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16892,
+      "totalStars": 16927,
       "forks": 2812,
       "starsToday": 2132,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13083,
-      "forks": 1374,
+      "totalStars": 13089,
+      "forks": 1376,
       "starsToday": 1095,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 123174,
-      "forks": 28196,
+      "totalStars": 123197,
+      "forks": 28205,
       "starsToday": 670,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 124700,
-      "forks": 18022,
+      "totalStars": 124706,
+      "forks": 18021,
       "starsToday": 271,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13888,
-      "forks": 1251,
+      "totalStars": 13908,
+      "forks": 1255,
       "starsToday": 444,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 21464,
-      "forks": 2392,
+      "totalStars": 21474,
+      "forks": 2393,
       "starsToday": 533,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "The MongoDB Database",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 28853,
+      "totalStars": 28856,
       "forks": 5877,
       "starsToday": 127,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5222,
-      "forks": 713,
+      "totalStars": 5226,
+      "forks": 714,
       "starsToday": 258,
       "rank": 8
     },
@@ -117,7 +117,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "totalStars": 29258,
-      "forks": 9067,
+      "forks": 9069,
       "starsToday": 136,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1397,
-      "forks": 154,
+      "totalStars": 1424,
+      "forks": 156,
       "starsToday": 496,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "A framework for building native applications using React",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 127265,
-      "forks": 25539,
+      "totalStars": 127262,
+      "forks": 25538,
       "starsToday": 77,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51822,
+      "totalStars": 51825,
       "forks": 9564,
       "starsToday": 156,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 356,
-      "forks": 232,
+      "totalStars": 360,
+      "forks": 234,
       "starsToday": 94,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5321,
-      "forks": 596,
+      "totalStars": 5330,
+      "forks": 597,
       "starsToday": 569,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17003,
-      "forks": 2097,
+      "totalStars": 17010,
+      "forks": 2101,
       "starsToday": 199,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 34069,
-      "forks": 8036,
+      "totalStars": 34075,
+      "forks": 8038,
       "starsToday": 94,
       "rank": 16
     }

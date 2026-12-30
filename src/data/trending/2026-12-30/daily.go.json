@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T00:26:33.653Z",
+  "fetchedAt": "2026-12-30T06:18:15.584Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 96661,
-      "forks": 11855,
+      "totalStars": 96835,
+      "forks": 11875,
       "starsToday": 280,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 58222,
-      "forks": 20887,
+      "totalStars": 58591,
+      "forks": 21036,
       "starsToday": 1666,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 13773,
-      "forks": 1292,
+      "totalStars": 13777,
+      "forks": 1293,
       "starsToday": 9,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 37227,
-      "forks": 6227,
+      "totalStars": 37236,
+      "forks": 6229,
       "starsToday": 92,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4561,
-      "forks": 2621,
+      "totalStars": 4590,
+      "forks": 2635,
       "starsToday": 71,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5998,
-      "forks": 568,
+      "totalStars": 6075,
+      "forks": 575,
       "starsToday": 151,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Generate type-safe code from SQL",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 18699,
-      "forks": 1166,
+      "totalStars": 18700,
+      "forks": 1167,
       "starsToday": 4,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3902,
-      "forks": 291,
+      "totalStars": 3906,
+      "forks": 292,
       "starsToday": 12,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12781,
-      "forks": 4714,
+      "totalStars": 12785,
+      "forks": 4715,
       "starsToday": 43,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36432,
-      "forks": 1855,
+      "totalStars": 36441,
+      "forks": 1854,
       "starsToday": 37,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "simple terminal UI for git commands",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 84817,
-      "forks": 3263,
+      "totalStars": 84827,
+      "forks": 3262,
       "starsToday": 35,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40246,
-      "forks": 5808,
+      "totalStars": 40271,
+      "forks": 5814,
       "starsToday": 54,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29954,
-      "forks": 2021,
+      "totalStars": 29956,
+      "forks": 2023,
       "starsToday": 28,
       "rank": 13
     },
@@ -181,10 +181,23 @@
       "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 34123,
-      "forks": 4126,
+      "totalStars": 34132,
+      "forks": 4128,
       "starsToday": 29,
       "rank": 14
+    },
+    {
+      "fullName": "schollz/croc",
+      "owner": "schollz",
+      "name": "croc",
+      "url": "https://github.com/schollz/croc",
+      "description": "Easily and securely send things from one computer to another 🐊 📦",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 41298,
+      "forks": 1700,
+      "starsToday": 5,
+      "rank": 15
     },
     {
       "fullName": "netbirdio/netbird",
@@ -194,10 +207,10 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32333,
-      "forks": 1992,
+      "totalStars": 32344,
+      "forks": 1994,
       "starsToday": 45,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "egoist/mygo",
@@ -207,10 +220,10 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 9084,
-      "forks": 685,
+      "totalStars": 9097,
+      "forks": 688,
       "starsToday": 65,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "chu0119/Pojun",
@@ -220,10 +233,10 @@
       "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1017,
+      "totalStars": 1018,
       "forks": 555,
       "starsToday": 12,
-      "rank": 17
+      "rank": 18
     }
   ]
 }
