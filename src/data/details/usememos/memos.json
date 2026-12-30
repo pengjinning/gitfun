@@ -1,0 +1,28 @@
+{
+  "fullName": "usememos/memos",
+  "fetchedAt": "2026-12-30T12:16:17.475Z",
+  "topics": [
+    "docker",
+    "foss",
+    "go",
+    "markdown",
+    "memo",
+    "microblog",
+    "note-taking",
+    "notes",
+    "open-source",
+    "own-your-data",
+    "react",
+    "self-hosted",
+    "sqlite",
+    "timeline"
+  ],
+  "openIssues": 91,
+  "homepage": "https://usememos.com",
+  "license": "MIT",
+  "createdAt": "2021-12-08T15:30:18Z",
+  "pushedAt": "2026-12-30T01:51:16Z",
+  "readmeExcerpt": "✨ Featured sponsor: CodeRabbit — Industry-leading AI code reviews.\n\nSimple note-taking for your everyday thoughts.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/95764151?v=4",
+  "descriptionZh": "Memos 是一款开源、自托管的笔记应用程序，可将您的日常想法汇集到个人时间轴中。您的数据归您所有，您可以选择保密或共享哪些内容。"
+}

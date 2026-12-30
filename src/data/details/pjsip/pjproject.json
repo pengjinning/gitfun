@@ -1,0 +1,22 @@
+{
+  "fullName": "pjsip/pjproject",
+  "fetchedAt": "2026-12-30T12:16:32.648Z",
+  "topics": [
+    "android",
+    "android-ndk",
+    "ios",
+    "nat-traversal",
+    "pjsip",
+    "rtp",
+    "sip",
+    "voip"
+  ],
+  "openIssues": 14,
+  "homepage": "http://www.pjsip.org",
+  "license": "GPL-2.0",
+  "createdAt": "2016-01-24T05:00:33Z",
+  "pushedAt": "2026-12-30T10:40:16Z",
+  "readmeExcerpt": "PJSIP is a free and open source multimedia communication library written in C with high level API in C, C++, Java, C#, and Python languages. It implements standard based protocols such as SIP, SDP, RTP, STUN, TURN, and ICE. It combines signaling protocol (SIP) with rich multimedia framework and NAT traversal functionality into high level API that is portable and suitable for almost any type of systems ranging from desktops, embedded systems, to mobile handsets.\n\nMain repository: https://github.com/pjsip/pjproject Releases: https://github.com/pjsip/pjproject/releases Latest security fixes: on master and on the latest release's .x branch (e.g. 2.18.x for 2.18).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6085234?v=4",
+  "descriptionZh": "PJSIP项目"
+}

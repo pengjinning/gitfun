@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:18:15.584Z",
+  "fetchedAt": "2026-12-30T12:14:47.822Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122066,
-      "forks": 12091,
+      "totalStars": 122088,
+      "forks": 12104,
       "starsToday": 2472,
       "rank": 1
     },
@@ -31,19 +31,6 @@
       "rank": 2
     },
     {
-      "fullName": "swiftlang/swift",
-      "owner": "swiftlang",
-      "name": "swift",
-      "url": "https://github.com/swiftlang/swift",
-      "description": "The Swift Programming Language",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 70759,
-      "forks": 10965,
-      "starsToday": 251,
-      "rank": 3
-    },
-    {
       "fullName": "TelegramMessenger/Telegram-iOS",
       "owner": "TelegramMessenger",
       "name": "Telegram-iOS",
@@ -51,9 +38,22 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9778,
-      "forks": 3692,
+      "totalStars": 9779,
+      "forks": 3697,
       "starsToday": 308,
+      "rank": 3
+    },
+    {
+      "fullName": "swiftlang/swift",
+      "owner": "swiftlang",
+      "name": "swift",
+      "url": "https://github.com/swiftlang/swift",
+      "description": "The Swift Programming Language",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 70758,
+      "forks": 10961,
+      "starsToday": 251,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9028,
-      "forks": 515,
+      "totalStars": 9044,
+      "forks": 518,
       "starsToday": 1039,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15401,
+      "totalStars": 15403,
       "forks": 813,
       "starsToday": 1132,
       "rank": 6
@@ -90,49 +90,10 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3370,
-      "forks": 266,
+      "totalStars": 3385,
+      "forks": 267,
       "starsToday": 1013,
       "rank": 7
-    },
-    {
-      "fullName": "apple/container",
-      "owner": "apple",
-      "name": "container",
-      "url": "https://github.com/apple/container",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 52843,
-      "forks": 1828,
-      "starsToday": 824,
-      "rank": 8
-    },
-    {
-      "fullName": "xtool-org/xtool",
-      "owner": "xtool-org",
-      "name": "xtool",
-      "url": "https://github.com/xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 20128,
-      "forks": 1475,
-      "starsToday": 4013,
-      "rank": 9
-    },
-    {
-      "fullName": "apple/swift-nio",
-      "owner": "apple",
-      "name": "swift-nio",
-      "url": "https://github.com/apple/swift-nio",
-      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 8579,
-      "forks": 866,
-      "starsToday": 24,
-      "rank": 10
     },
     {
       "fullName": "LiveContainer/LiveContainer",
@@ -142,10 +103,62 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16200,
-      "forks": 1561,
+      "totalStars": 16218,
+      "forks": 1563,
       "starsToday": 1403,
+      "rank": 8
+    },
+    {
+      "fullName": "apple/swift-nio",
+      "owner": "apple",
+      "name": "swift-nio",
+      "url": "https://github.com/apple/swift-nio",
+      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 8580,
+      "forks": 867,
+      "starsToday": 24,
+      "rank": 9
+    },
+    {
+      "fullName": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 20154,
+      "forks": 1479,
+      "starsToday": 4013,
+      "rank": 10
+    },
+    {
+      "fullName": "ProjectClash/Clash-Client",
+      "owner": "ProjectClash",
+      "name": "Clash-Client",
+      "url": "https://github.com/ProjectClash/Clash-Client",
+      "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 799,
+      "forks": 85,
+      "starsToday": 291,
       "rank": 11
+    },
+    {
+      "fullName": "apple/container",
+      "owner": "apple",
+      "name": "container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 52845,
+      "forks": 1828,
+      "starsToday": 824,
+      "rank": 12
     },
     {
       "fullName": "yonaskolb/XcodeGen",
@@ -155,10 +168,23 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9071,
+      "totalStars": 9070,
       "forks": 934,
       "starsToday": 90,
-      "rank": 12
+      "rank": 13
+    },
+    {
+      "fullName": "altstoreio/AltStore",
+      "owner": "altstoreio",
+      "name": "AltStore",
+      "url": "https://github.com/altstoreio/AltStore",
+      "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15436,
+      "forks": 2050,
+      "starsToday": 364,
+      "rank": 14
     },
     {
       "fullName": "FluidInference/FluidAudio",
@@ -168,10 +194,23 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3491,
+      "totalStars": 3493,
       "forks": 594,
       "starsToday": 157,
-      "rank": 13
+      "rank": 15
+    },
+    {
+      "fullName": "openai/tart",
+      "owner": "openai",
+      "name": "tart",
+      "url": "https://github.com/openai/tart",
+      "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 8520,
+      "forks": 486,
+      "starsToday": 457,
+      "rank": 16
     },
     {
       "fullName": "rxhanson/Rectangle",
@@ -181,36 +220,10 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30588,
+      "totalStars": 30592,
       "forks": 1087,
       "starsToday": 267,
-      "rank": 14
-    },
-    {
-      "fullName": "vsouza/awesome-ios",
-      "owner": "vsouza",
-      "name": "awesome-ios",
-      "url": "https://github.com/vsouza/awesome-ios",
-      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 54472,
-      "forks": 7033,
-      "starsToday": 380,
-      "rank": 15
-    },
-    {
-      "fullName": "osaurus-ai/osaurus",
-      "owner": "osaurus-ai",
-      "name": "osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 8358,
-      "forks": 518,
-      "starsToday": 167,
-      "rank": 16
+      "rank": 17
     }
   ]
 }

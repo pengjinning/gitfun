@@ -1,6 +1,6 @@
 {
   "fullName": "qeude/Defi",
-  "fetchedAt": "2026-12-24T00:29:02.874Z",
+  "fetchedAt": "2026-12-30T12:16:57.225Z",
   "topics": [
     "accessibility",
     "aerospace-alternative",
@@ -23,12 +23,12 @@
     "workspace-manager",
     "yabai-alternative"
   ],
-  "openIssues": 5,
+  "openIssues": 6,
   "homepage": "https://getdefi.app/",
   "license": "MIT",
   "createdAt": "2026-08-01T22:50:20Z",
-  "pushedAt": "2026-12-24T00:08:06Z",
+  "pushedAt": "2026-12-30T11:29:43Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/ce335897-177a-43e8-939f-a1378979e509\n\nDefi lays out your windows as columns on a strip that scrolls sideways. Each new window adds a column, and focusing one off screen scrolls it into view. Clicks, the Dock, and Command-Tab work as usual.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/19294297?v=4",
-  "descriptionZh": "受 Niri 启发，适用于 macOS 的快速、原生可滚动平铺窗口管理器。"
+  "descriptionZh": "适用于 macOS 的滚动式平铺窗口管理器，灵感源自 Niri 和 PaperWM。免费、原生，保持 SIP 开启。"
 }

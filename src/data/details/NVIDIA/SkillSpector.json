@@ -1,0 +1,25 @@
+{
+  "fullName": "NVIDIA/SkillSpector",
+  "fetchedAt": "2026-12-30T12:16:07.508Z",
+  "topics": [
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-security",
+    "claude-code",
+    "mcp",
+    "prompt-injection",
+    "security-scanner",
+    "security-tools",
+    "security-workflow",
+    "supply-chain-security"
+  ],
+  "openIssues": 388,
+  "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
+  "license": "Apache-2.0",
+  "createdAt": "2026-03-21T00:28:43Z",
+  "pushedAt": "2026-12-29T19:33:14Z",
+  "readmeExcerpt": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks before installing agent skills.\n\nAI agent skills (used by Claude Code, Codex CLI, Gemini CLI, etc.) execute with implicit trust and minimal vetting. In the 31,132-skill analyzed subset of the research dataset, 26.1% of skills contain vulnerabilities and 5.2% show likely malicious intent.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "descriptionZh": "AI 代理技能的安全扫描器。在安装之前检测 Claude Code、Codex 和 MCP 技能中的漏洞、恶意模式、安全风险、提示注入、数据泄露和供应链风险。"
+}

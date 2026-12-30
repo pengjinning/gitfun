@@ -1,6 +1,6 @@
 {
   "fullName": "CarterPerez-dev/Cybersecurity-Projects",
-  "fetchedAt": "2026-12-28T12:18:53.887Z",
+  "fetchedAt": "2026-12-30T12:16:50.344Z",
   "topics": [
     "ai",
     "certification",
@@ -23,12 +23,12 @@
     "projetcs",
     "python"
   ],
-  "openIssues": 33,
+  "openIssues": 35,
   "homepage": "https://angelamos.com",
   "license": "AGPL-3.0",
   "createdAt": "2025-11-08T02:16:49Z",
-  "pushedAt": "2026-12-27T22:53:22Z",
+  "pushedAt": "2026-12-30T11:51:55Z",
   "readmeExcerpt": "View Complete Projects:\n\nHands-on cybersecurity projects with full source code, organized in four tiers — Foundations (pre-beginner, first-time programmers), Beginner, Intermediate, and Advanced.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/188120068?v=4",
-  "descriptionZh": "构建70个项目，从入门级到高级不等，任何人都可以从中学习、在此基础上进行构建、用作参考，甚至直接复制。归属我的网络安全公司 👇"
+  "descriptionZh": "构建 70 个从初级到高级的项目，以便任何人都可以学习、构建、用作参考，甚至直接复制。属于我的网络安全公司👇"
 }

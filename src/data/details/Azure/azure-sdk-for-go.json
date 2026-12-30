@@ -1,0 +1,22 @@
+{
+  "fullName": "Azure/azure-sdk-for-go",
+  "fetchedAt": "2026-12-30T12:16:18.635Z",
+  "topics": [
+    "azure",
+    "azure-sdk",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "microsoft",
+    "rest",
+    "sdk"
+  ],
+  "openIssues": 352,
+  "homepage": "https://docs.microsoft.com/azure/developer/go/",
+  "license": "MIT",
+  "createdAt": "2014-08-11T21:18:43Z",
+  "pushedAt": "2026-12-30T09:56:18Z",
+  "readmeExcerpt": "To get started with a module, see the README.md file located in the module's project folder. You can find these module folders grouped by service in the /sdk directory.\n\nProjects are highly encouraged to use the latest version of Go. This ensures your product has all the latest security fixes and is included in Go's support lifecycle.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6844498?v=4",
+  "descriptionZh": "此存储库用于积极开发 Azure SDK for Go。对于 SDK 的使用者，我们建议访问我们的公共开发人员文档："
+}

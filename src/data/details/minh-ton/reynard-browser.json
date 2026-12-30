@@ -1,0 +1,18 @@
+{
+  "fullName": "minh-ton/reynard-browser",
+  "fetchedAt": "2026-12-30T12:16:38.452Z",
+  "topics": [
+    "gecko",
+    "ios",
+    "swift",
+    "web-browser"
+  ],
+  "openIssues": 14,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-02-01T06:20:12Z",
+  "pushedAt": "2026-12-24T11:33:09Z",
+  "readmeExcerpt": "Reynard is a Gecko-based web browser for iOS 13+.\n\nUnlike other browsers on iOS that are forced to use Apple's WebKit engine (including Safari and all third-party browsers), Reynard uses Gecko. This is the same engine that powers the Firefox browser on desktop and Android devices.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/37860569?v=4",
+  "descriptionZh": "适用于 iOS 13+ 的基于 Gecko 的 Web 浏览器。"
+}

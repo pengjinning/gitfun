@@ -1,0 +1,26 @@
+{
+  "fullName": "trufflesecurity/trufflehog",
+  "fetchedAt": "2026-12-30T12:16:16.363Z",
+  "topics": [
+    "credentials",
+    "devsecops",
+    "dynamic-analysis",
+    "precommit",
+    "scanning",
+    "secret",
+    "secret-management",
+    "secrets",
+    "security",
+    "security-tools",
+    "trufflehog",
+    "verification"
+  ],
+  "openIssues": 714,
+  "homepage": "https://trufflesecurity.com",
+  "license": "AGPL-3.0",
+  "createdAt": "2016-12-31T05:08:12Z",
+  "pushedAt": "2026-12-29T08:19:19Z",
+  "readmeExcerpt": ":globewithmeridians: TruffleHog Enterprise\n\nAre you interested in continuously monitoring Git, Jira, Slack, Confluence, Microsoft Teams, Sharepoint (and more) for credentials? We have an enterprise product that can help! Learn more at .",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/79229934?v=4",
+  "descriptionZh": "查找、验证和分析泄露的凭据"
+}

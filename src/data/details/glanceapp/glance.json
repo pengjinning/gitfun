@@ -1,0 +1,28 @@
+{
+  "fullName": "glanceapp/glance",
+  "fetchedAt": "2026-12-30T12:16:49.766Z",
+  "topics": [
+    "aggregator",
+    "dashboard",
+    "docker",
+    "feed-reader",
+    "go",
+    "homelab",
+    "homepage",
+    "monitoring",
+    "reddit",
+    "rss",
+    "rss-reader",
+    "self-hosted",
+    "startpage",
+    "youtube"
+  ],
+  "openIssues": 367,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2024-04-27T18:55:38Z",
+  "pushedAt": "2026-12-25T15:17:33Z",
+  "readmeExcerpt": "Various widgets RSS feeds Subreddit posts Hacker News posts Weather forecasts YouTube channel uploads Twitch channels Market prices Docker containers status Server stats Custom widgets\n\nFast and lightweight Low memory usage Few dependencies Minimal vanilla JS Single <20mb binary available for multiple OSs & architectures and just as small Docker container",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/159397742?v=4",
+  "descriptionZh": "一个自托管仪表板，将您的所有提要放在一个地方"
+}

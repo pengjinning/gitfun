@@ -1,6 +1,6 @@
 {
   "fullName": "mgba-emu/mgba",
-  "fetchedAt": "2026-12-27T12:16:04.692Z",
+  "fetchedAt": "2026-12-30T12:16:55.495Z",
   "topics": [
     "emulator",
     "game-boy",
@@ -15,12 +15,12 @@
     "gba",
     "mgba"
   ],
-  "openIssues": 878,
+  "openIssues": 875,
   "homepage": "https://mgba.io/",
   "license": "MPL-2.0",
   "createdAt": "2014-12-09T21:37:23Z",
-  "pushedAt": "2026-12-27T06:47:57Z",
+  "pushedAt": "2026-12-30T07:51:58Z",
   "readmeExcerpt": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\n\nUp-to-date news and downloads can be found at mgba.io.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/10085927?v=4",
-  "descriptionZh": "GBA 模拟器"
+  "descriptionZh": "mGBA Game Boy Advance 模拟器"
 }

@@ -1,17 +1,17 @@
 {
   "fullName": "shiaho777/web-to-app",
-  "fetchedAt": "2026-12-23T06:19:12.374Z",
+  "fetchedAt": "2026-12-30T12:16:39.580Z",
   "topics": [
     "android",
     "app",
     "web"
   ],
-  "openIssues": 5,
+  "openIssues": 11,
   "homepage": "https://shiaho777.github.io/web-to-app/",
   "license": "Unlicense",
   "createdAt": "2025-11-26T04:45:16Z",
-  "pushedAt": "2026-12-23T04:40:15Z",
-  "readmeExcerpt": "What makes WebToApp different\n\nBuild on your phone. Import a project, preview it, choose permissions, sign the APK and install it without a remote build server. Package a runtime. Projects that need a local server can use Node.js, PHP, Python, Go or WordPress. The builder downloads the required components on demand. Configure each website. Choose its browser engine, DNS, proxy, filters and plugins. Userscripts and compatible Chrome MV3 extensions are supported. Choose an output. Build an APK to install, export source to develop or restore a single project, or back up your workspace to migrate devices.",
+  "pushedAt": "2026-12-30T07:33:03Z",
+  "readmeExcerpt": "Install WebToApp on Android 7.0 (API 24) or newer. On GitHub, open the latest release and download the file ending in .apk under Assets.\n\nThe GitHub and Google Play editions store projects separately. Back up your projects before switching.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?v=4",
   "descriptionZh": "Android 上功能最齐全的 Web 到应用程序工具包，完全在您的手机上运行的完整 APK 研讨会"
 }

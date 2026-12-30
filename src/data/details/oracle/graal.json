@@ -1,0 +1,18 @@
+{
+  "fullName": "oracle/graal",
+  "fetchedAt": "2026-12-30T12:16:24.664Z",
+  "topics": [
+    "aot",
+    "compiler",
+    "graalvm",
+    "java"
+  ],
+  "openIssues": 1032,
+  "homepage": "https://www.graalvm.org",
+  "license": null,
+  "createdAt": "2016-01-14T17:11:35Z",
+  "pushedAt": "2026-12-29T20:46:34Z",
+  "readmeExcerpt": "[![GraalVM downloads][badge-dl]][downloads] [![GraalVM docs][badge-docs]][docs] [![GraalVM on Slack][badge-slack]][slack] [![GraalVM Gate][badge-gate]][gate] [![License][badge-license]](#license) [![GraalVM on LinkedIn][badge-linkedin]][social-linkedin] [![GraalVM on X][badge-x]][social-x] [![GraalVM on Bluesky][badge-bluesky]][social-bluesky] [![GraalVM on Medium][badge-medium]][social-medium] [![GraalVM on YouTube][badge-yt]][social-youtube]\n\nGraalVM compiles applications ahead of time into standalone binaries that start instantly, provide peak performance with no warmup, and use fewer resources. You can use GraalVM just like any other Java Development Kit in your IDE.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4430336?v=4",
+  "descriptionZh": "GraalVM 将应用程序编译为本机可执行文件，可立即启动、快速扩展并使用更少的计算资源🚀"
+}

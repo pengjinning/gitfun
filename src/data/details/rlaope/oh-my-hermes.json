@@ -1,0 +1,30 @@
+{
+  "fullName": "rlaope/oh-my-hermes",
+  "fetchedAt": "2026-12-30T12:16:08.093Z",
+  "topics": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "deepseek",
+    "desktop-app",
+    "hermes-agent",
+    "hermes-skill",
+    "multi-agent",
+    "ollama",
+    "qwen",
+    "skills",
+    "tauri"
+  ],
+  "openIssues": 85,
+  "homepage": "https://omher.app/",
+  "license": "MIT",
+  "createdAt": "2026-06-03T13:00:34Z",
+  "pushedAt": "2026-12-30T07:34:45Z",
+  "readmeExcerpt": "curl -fsSL https://omher.app/install sh omh setup\n\nThe right model for every lane.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/105429536?v=4",
+  "descriptionZh": "⚚ 为 Hermes-agent 构建的工程智能包"
+}

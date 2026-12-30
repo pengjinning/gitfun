@@ -1,0 +1,13 @@
+{
+  "fullName": "noctalia-dev/umbriel",
+  "fetchedAt": "2026-12-30T12:16:29.219Z",
+  "topics": [],
+  "openIssues": 351,
+  "homepage": "https://docs.noctalia.dev",
+  "license": "MIT",
+  "createdAt": "2026-08-02T15:25:51Z",
+  "pushedAt": "2026-12-29T23:37:30Z",
+  "readmeExcerpt": "A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations.\n\nIt runs independently and pairs with Noctalia, which provides a first-class desktop shell on top. Under the hood: C++23, wlroots, and umbrielfx, an in-tree hard fork of SceneFX.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/226512811?v=4",
+  "descriptionZh": "专为日常使用而设计的 Wayland 合成器，具有滚动、缩小、主布局和堆叠布局、每个输出工作区、窗口规则、模糊、阴影和流体动画。"
+}

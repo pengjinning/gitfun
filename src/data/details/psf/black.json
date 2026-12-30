@@ -1,0 +1,23 @@
+{
+  "fullName": "psf/black",
+  "fetchedAt": "2026-12-30T12:16:06.981Z",
+  "topics": [
+    "autopep8",
+    "code",
+    "codeformatter",
+    "formatter",
+    "gofmt",
+    "hacktoberfest",
+    "pre-commit-hook",
+    "python",
+    "yapf"
+  ],
+  "openIssues": 310,
+  "homepage": "https://black.readthedocs.io/en/stable/",
+  "license": "MIT",
+  "createdAt": "2018-03-14T19:54:45Z",
+  "pushedAt": "2026-12-30T06:32:01Z",
+  "readmeExcerpt": "The Uncompromising Code Formatter\n\n“Any color you like.”",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/50630501?v=4",
+  "descriptionZh": "毫不妥协的 Python 代码格式化程序"
+}

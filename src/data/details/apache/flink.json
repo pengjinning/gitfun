@@ -1,0 +1,20 @@
+{
+  "fullName": "apache/flink",
+  "fetchedAt": "2026-12-30T12:16:24.080Z",
+  "topics": [
+    "big-data",
+    "flink",
+    "java",
+    "python",
+    "scala",
+    "sql"
+  ],
+  "openIssues": 517,
+  "homepage": "https://flink.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2014-06-07T07:00:10Z",
+  "pushedAt": "2026-12-30T07:35:35Z",
+  "readmeExcerpt": "Apache Flink is an open source stream processing framework with powerful stream- and batch-processing capabilities.\n\nA streaming-first runtime that supports both batch processing and data streaming programs",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "阿帕奇弗林克"
+}

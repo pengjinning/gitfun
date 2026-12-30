@@ -1,6 +1,6 @@
 {
   "fullName": "keiyoushi/extensions-source",
-  "fetchedAt": "2026-12-28T12:19:13.808Z",
+  "fetchedAt": "2026-12-30T12:16:59.523Z",
   "topics": [
     "android",
     "hacktoberfest",
@@ -8,11 +8,11 @@
     "mihon",
     "tachiyomi"
   ],
-  "openIssues": 93,
+  "openIssues": 110,
   "homepage": "https://keiyoushi.github.io/",
   "license": "Apache-2.0",
   "createdAt": "2024-01-08T22:47:46Z",
-  "pushedAt": "2026-12-28T09:41:46Z",
+  "pushedAt": "2026-12-30T05:29:44Z",
   "readmeExcerpt": "Please give the repo a :star:\n\nIf you are new to repository/extensions, please read the Keiyoushi Getting Started guide first.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/113362897?v=4",
   "descriptionZh": "扩展程序的源代码位于 https://github.com/keiyoushi/extensions"

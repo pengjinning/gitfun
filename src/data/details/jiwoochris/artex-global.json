@@ -1,0 +1,28 @@
+{
+  "fullName": "jiwoochris/artex-global",
+  "fetchedAt": "2026-12-30T12:16:16.922Z",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "i18n",
+    "korean",
+    "llm",
+    "penetration-testing",
+    "security",
+    "security-research",
+    "security-tools",
+    "sigma-rules",
+    "threat-detection"
+  ],
+  "openIssues": 19,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2026-10-03T14:49:48Z",
+  "pushedAt": "2026-11-19T15:55:08Z",
+  "readmeExcerpt": "## 🚨 Security & misuse warning — read this first This repository is published for use only within authorized environments, and only to build defensive and detection capabilities. ARTEX is an autonomous offensive tool powerful enough to carry an attack from reconnaissance through intrusion to data exfiltration with little human involvement, so the harm from misuse is correspondingly large. In October 2026, several Korean news outlets reported that investigators had found indications the upstream ARTEX was used in personal-data breaches targeting Korean financial institutions; the related investigation is ongoing. This global edition is not published to help attackers. Its purpose is to help…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83687471?v=4",
+  "descriptionZh": "ARTEX 全球版——LLM 多代理自主渗透测试框架。默认英语，可切换为韩语/中文/西班牙语/日语。仅供授权、防御和检测用途。 （上游：Autumn-27/ARTEX、AGPL-3.0）"
+}

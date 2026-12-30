@@ -1,0 +1,20 @@
+{
+  "fullName": "markedjs/marked",
+  "fetchedAt": "2026-12-30T12:16:05.211Z",
+  "topics": [
+    "commonmark",
+    "compiler",
+    "gfm",
+    "hacktoberfest",
+    "markdown",
+    "parser"
+  ],
+  "openIssues": 100,
+  "homepage": "https://marked.js.org",
+  "license": null,
+  "createdAt": "2011-07-24T13:15:51Z",
+  "pushedAt": "2026-12-30T06:32:46Z",
+  "readmeExcerpt": "⚡ built for speed ⬇️ low-level compiler for parsing markdown without caching or blocking for long periods of time ⚖️ light-weight while implementing all markdown features from the supported flavors & specifications\n\nCheck out the demo page to see Marked in action ⛹️",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19886934?v=4",
+  "descriptionZh": "Markdown 解析器和编译器。专为速度而打造。"
+}

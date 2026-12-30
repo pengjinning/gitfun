@@ -1,0 +1,24 @@
+{
+  "fullName": "ai-dynamo/dynamo",
+  "fetchedAt": "2026-12-30T12:16:09.820Z",
+  "topics": [
+    "diffusion",
+    "disaggregated-serving",
+    "kubernetes",
+    "llm-inference",
+    "omni",
+    "routing-engine",
+    "rust",
+    "sglang",
+    "tensorrt-llm",
+    "vllm"
+  ],
+  "openIssues": 2266,
+  "homepage": "https://docs.nvidia.com/dynamo/latest",
+  "license": null,
+  "createdAt": "2025-03-03T18:40:07Z",
+  "pushedAt": "2026-12-30T12:14:21Z",
+  "readmeExcerpt": "Docs Roadmap Recipes Examples Containers Digest Design Proposals How to Contribute Slack\n\nThe open-source, datacenter-scale inference stack. Dynamo is the orchestration layer above inference engines — it doesn't replace SGLang, TensorRT-LLM, or vLLM, it turns them into a coordinated multi-node inference system. Disaggregated serving, intelligent routing, multi-tier KV caching, and automatic scaling work together to maximize throughput and minimize latency for LLM, reasoning, multimodal, and video generation workloads.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/201626793?v=4",
+  "descriptionZh": "数据中心规模的分布式推理服务框架"
+}

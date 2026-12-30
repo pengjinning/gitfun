@@ -1,0 +1,23 @@
+{
+  "fullName": "earthtojake/text-to-cad",
+  "fetchedAt": "2026-12-30T12:16:06.441Z",
+  "topics": [
+    "agents",
+    "ai-agents",
+    "cad",
+    "mechanical-engineering",
+    "robotics",
+    "step",
+    "stl",
+    "stp",
+    "text-to-cad"
+  ],
+  "openIssues": 57,
+  "homepage": "https://www.texttocad.dev",
+  "license": "MIT",
+  "createdAt": "2026-04-22T01:09:45Z",
+  "pushedAt": "2026-12-29T05:46:15Z",
+  "readmeExcerpt": "Windows, in PowerShell:\n\nIt installs uv if it is missing, then cad, the command text-to-cad runs on, then the plugin in each agent app it finds on your computer, with that app's own command (Kimi Code you install by hand), and turns on automatic updates.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10742417?v=4",
+  "descriptionZh": "利用人工智能设计实体产品"
+}

@@ -1,13 +1,13 @@
 {
   "fullName": "keepvaibin/nebula",
-  "fetchedAt": "2026-12-27T12:15:52.673Z",
+  "fetchedAt": "2026-12-30T12:16:28.068Z",
   "topics": [],
-  "openIssues": 83,
+  "openIssues": 102,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2026-10-06T08:38:48Z",
-  "pushedAt": "2026-12-27T06:58:16Z",
-  "readmeExcerpt": "Nebula is an unofficial native PC port of Super Mario Galaxy for Windows, Linux, macOS and Android. You need your own copy of the game.\n\nThe current release is Nebula 2.0.0 (Windows, Linux, macOS, Android). Nebula 1.0.2 (Windows) stays available. This branch (main) is Nebula 2.",
+  "pushedAt": "2026-12-30T07:10:09Z",
+  "readmeExcerpt": "Nebula is an unofficial native PC port of Super Mario Galaxy for Windows, Linux, macOS and Android. You need your own copy of the game.\n\nThe current release is Nebula 2.0.2 (Windows, Linux, macOS, Android). Nebula 1.0.2 (Windows) stays available. This branch (main) is Nebula 2.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/122556909?v=4",
-  "descriptionZh": "《超级马里奥银河》的逆向工程 PC 版，旨在在 Windows、Linux、MacOS、Android 和 iOS/iPadOS 上运行。"
+  "descriptionZh": "《超级马里奥银河》的反编译 PC 端口，旨在在 Windows、Linux、MacOS、Android 和 iOS/iPadOS 上运行。"
 }

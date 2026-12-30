@@ -1,0 +1,23 @@
+{
+  "fullName": "airbnb/lottie-ios",
+  "fetchedAt": "2026-12-30T12:16:36.713Z",
+  "topics": [
+    "animation",
+    "bodymovin",
+    "custom-transitions",
+    "ios",
+    "ios-animation",
+    "ios-transition",
+    "keyframes",
+    "swift",
+    "transition-animation"
+  ],
+  "openIssues": 46,
+  "homepage": "https://lottie.airbnb.tech",
+  "license": "Apache-2.0",
+  "createdAt": "2016-10-06T22:38:38Z",
+  "pushedAt": "2026-12-29T23:46:21Z",
+  "readmeExcerpt": "View documentation, FAQ, help, examples, and more at airbnb.io/lottie\n\nLottie is a cross-platform library for iOS, macOS, tvOS, visionOS, Android, and Web that natively renders vector-based animations and art in realtime with minimal code.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/698437?v=4",
+  "descriptionZh": "用于原生渲染 After Effects 矢量动画的 iOS 库"
+}

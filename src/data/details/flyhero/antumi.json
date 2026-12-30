@@ -1,0 +1,27 @@
+{
+  "fullName": "flyhero/antumi",
+  "fetchedAt": "2026-12-30T12:15:59.895Z",
+  "topics": [
+    "acp",
+    "agent-orchestration",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-assistant",
+    "cursor",
+    "desktop-app",
+    "developer-tools",
+    "electron",
+    "git-worktree",
+    "mcp",
+    "multi-agent"
+  ],
+  "openIssues": 100,
+  "homepage": "https://antumi.top",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-09-25T08:18:28Z",
+  "pushedAt": "2026-12-30T09:07:32Z",
+  "readmeExcerpt": "Platform Install macOS Choose macos-arm64.dmg for Apple silicon or macos-x64.dmg for Intel. Drag Antumi to Applications and follow the first launch instructions. Windows windows-x64.exe. Agents can also run in WSL. Linux x64 .deb or .AppImage. Web Turn on Settings → Web access in the desktop app, then use Antumi in a browser. Needs 0.23.4 or later.\n\nPick up where you left off",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/18030804?v=4",
+  "descriptionZh": null
+}

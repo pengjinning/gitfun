@@ -1,6 +1,6 @@
 {
   "fullName": "GyulyVGC/sniffnet",
-  "fetchedAt": "2026-12-20T06:17:33.925Z",
+  "fetchedAt": "2026-12-30T12:16:11.002Z",
   "topics": [
     "app",
     "application",
@@ -23,11 +23,11 @@
     "utility",
     "windows"
   ],
-  "openIssues": 58,
+  "openIssues": 55,
   "homepage": "https://sniffnet.app",
   "license": "Apache-2.0",
   "createdAt": "2022-07-31T21:55:56Z",
-  "pushedAt": "2026-12-19T03:12:06Z",
+  "pushedAt": "2026-12-30T11:30:02Z",
   "readmeExcerpt": "Support Sniffnet's development 💖\n\nSniffnet is completely free, open-source software which needs lots of effort and time to develop and maintain.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/100347457?v=4",
   "descriptionZh": "轻松监控您的网络流量🕵️‍♂️"

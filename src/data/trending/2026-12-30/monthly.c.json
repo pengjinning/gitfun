@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:18:15.584Z",
+  "fetchedAt": "2026-12-30T12:14:47.822Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,36 +12,10 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159626,
-      "forks": 14592,
+      "totalStars": 159652,
+      "forks": 14594,
       "starsToday": 3755,
       "rank": 1
-    },
-    {
-      "fullName": "microsoft/PowerToys",
-      "owner": "microsoft",
-      "name": "PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 143243,
-      "forks": 8811,
-      "starsToday": 2077,
-      "rank": 2
-    },
-    {
-      "fullName": "Gamer92000/echo-dot-assist",
-      "owner": "Gamer92000",
-      "name": "echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 4584,
-      "forks": 413,
-      "starsToday": 2954,
-      "rank": 3
     },
     {
       "fullName": "antirez/ds4",
@@ -51,10 +25,49 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25376,
+      "totalStars": 25378,
       "forks": 2485,
       "starsToday": 967,
+      "rank": 2
+    },
+    {
+      "fullName": "libsdl-org/SDL",
+      "owner": "libsdl-org",
+      "name": "SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "description": "Simple DirectMedia Layer",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 17322,
+      "forks": 3282,
+      "starsToday": 265,
+      "rank": 3
+    },
+    {
+      "fullName": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 4609,
+      "forks": 416,
+      "starsToday": 2954,
       "rank": 4
+    },
+    {
+      "fullName": "microsoft/PowerToys",
+      "owner": "microsoft",
+      "name": "PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 143261,
+      "forks": 8810,
+      "starsToday": 2077,
+      "rank": 5
     },
     {
       "fullName": "valkey-io/valkey",
@@ -64,22 +77,9 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28197,
-      "forks": 1638,
+      "totalStars": 28195,
+      "forks": 1643,
       "starsToday": 413,
-      "rank": 5
-    },
-    {
-      "fullName": "madler/zlib",
-      "owner": "madler",
-      "name": "zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7473,
-      "forks": 2971,
-      "starsToday": 208,
       "rank": 6
     },
     {
@@ -103,10 +103,23 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2246,
-      "forks": 346,
+      "totalStars": 2249,
+      "forks": 347,
       "starsToday": 844,
       "rank": 8
+    },
+    {
+      "fullName": "madler/zlib",
+      "owner": "madler",
+      "name": "zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 7475,
+      "forks": 2972,
+      "starsToday": 208,
+      "rank": 9
     },
     {
       "fullName": "git/git",
@@ -116,10 +129,10 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 65030,
-      "forks": 28801,
+      "totalStars": 65031,
+      "forks": 28804,
       "starsToday": 670,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "luka-dev/mib2q-carplay-rgi",
@@ -129,10 +142,10 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 857,
+      "totalStars": 860,
       "forks": 120,
       "starsToday": 312,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "openwrt/openwrt",
@@ -142,49 +155,10 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29965,
-      "forks": 13857,
+      "totalStars": 29968,
+      "forks": 13860,
       "starsToday": 613,
-      "rank": 11
-    },
-    {
-      "fullName": "tr4m0ryp/tr4mpass",
-      "owner": "tr4m0ryp",
-      "name": "tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 2107,
-      "forks": 520,
-      "starsToday": 520,
       "rank": 12
-    },
-    {
-      "fullName": "Dr-TSNG/ZygiskNext",
-      "owner": "Dr-TSNG",
-      "name": "ZygiskNext",
-      "url": "https://github.com/Dr-TSNG/ZygiskNext",
-      "description": "Standalone implementation of Zygisk",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 11910,
-      "forks": 654,
-      "starsToday": 732,
-      "rank": 13
-    },
-    {
-      "fullName": "bol-van/zapret2",
-      "owner": "bol-van",
-      "name": "zapret2",
-      "url": "https://github.com/bol-van/zapret2",
-      "description": "anti-dpi software",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7131,
-      "forks": 354,
-      "starsToday": 663,
-      "rank": 14
     },
     {
       "fullName": "libuv/libuv",
@@ -194,10 +168,49 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27426,
-      "forks": 4066,
+      "totalStars": 27425,
+      "forks": 4067,
       "starsToday": 80,
+      "rank": 13
+    },
+    {
+      "fullName": "tr4m0ryp/tr4mpass",
+      "owner": "tr4m0ryp",
+      "name": "tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 2112,
+      "forks": 523,
+      "starsToday": 520,
+      "rank": 14
+    },
+    {
+      "fullName": "Dr-TSNG/ZygiskNext",
+      "owner": "Dr-TSNG",
+      "name": "ZygiskNext",
+      "url": "https://github.com/Dr-TSNG/ZygiskNext",
+      "description": "Standalone implementation of Zygisk",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 11920,
+      "forks": 654,
+      "starsToday": 732,
       "rank": 15
+    },
+    {
+      "fullName": "meta/zstd",
+      "owner": "meta",
+      "name": "zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 28602,
+      "forks": 2801,
+      "starsToday": 338,
+      "rank": 16
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -207,36 +220,10 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25653,
+      "totalStars": 25656,
       "forks": 1814,
       "starsToday": 534,
-      "rank": 16
-    },
-    {
-      "fullName": "HNGSeries/mfilm-canon-film-simulation",
-      "owner": "HNGSeries",
-      "name": "mfilm-canon-film-simulation",
-      "url": "https://github.com/HNGSeries/mfilm-canon-film-simulation",
-      "description": "M-Film: film simulation for Canon EOS cameras with Magic Lantern. 79 film stocks (Portra, Velvia, Tri-X, CineStill…), a film-camera interface and an in-camera darkroom that develops your RAWs. 5D Mark III, 6D, 600D, 650D, 700D, EOS M and more.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 840,
-      "forks": 72,
-      "starsToday": 419,
       "rank": 17
-    },
-    {
-      "fullName": "henrypp/memreduct",
-      "owner": "henrypp",
-      "name": "memreduct",
-      "url": "https://github.com/henrypp/memreduct",
-      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 11989,
-      "forks": 672,
-      "starsToday": 629,
-      "rank": 18
     }
   ]
 }

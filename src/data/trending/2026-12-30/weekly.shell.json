@@ -1,22 +1,9 @@
 {
-  "fetchedAt": "2026-12-30T06:18:15.584Z",
+  "fetchedAt": "2026-12-30T12:14:47.822Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
   "repos": [
-    {
-      "fullName": "nvm-sh/nvm",
-      "owner": "nvm-sh",
-      "name": "nvm",
-      "url": "https://github.com/nvm-sh/nvm",
-      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 96826,
-      "forks": 10719,
-      "starsToday": 331,
-      "rank": 1
-    },
     {
       "fullName": "wondelai/skills",
       "owner": "wondelai",
@@ -25,23 +12,10 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4685,
-      "forks": 433,
+      "totalStars": 4728,
+      "forks": 434,
       "starsToday": 875,
-      "rank": 2
-    },
-    {
-      "fullName": "d3/d3",
-      "owner": "d3",
-      "name": "d3",
-      "url": "https://github.com/d3/d3",
-      "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 114285,
-      "forks": 22633,
-      "starsToday": 90,
-      "rank": 3
+      "rank": 1
     },
     {
       "fullName": "Donchitos/Claude-Code-Game-Studios",
@@ -51,10 +25,10 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45103,
-      "forks": 6028,
+      "totalStars": 45136,
+      "forks": 6034,
       "starsToday": 1052,
-      "rank": 4
+      "rank": 2
     },
     {
       "fullName": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
@@ -64,88 +38,10 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2290,
+      "totalStars": 2291,
       "forks": 267,
       "starsToday": 88,
-      "rank": 5
-    },
-    {
-      "fullName": "ohmyzsh/ohmyzsh",
-      "owner": "ohmyzsh",
-      "name": "ohmyzsh",
-      "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 191820,
-      "forks": 26470,
-      "starsToday": 393,
-      "rank": 6
-    },
-    {
-      "fullName": "Dammyjay93/interface-design",
-      "owner": "Dammyjay93",
-      "name": "interface-design",
-      "url": "https://github.com/Dammyjay93/interface-design",
-      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 6277,
-      "forks": 402,
-      "starsToday": 61,
-      "rank": 7
-    },
-    {
-      "fullName": "Marker284/yandex-station-extended",
-      "owner": "Marker284",
-      "name": "yandex-station-extended",
-      "url": "https://github.com/Marker284/yandex-station-extended",
-      "description": null,
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 1414,
-      "forks": 189,
-      "starsToday": 79,
-      "rank": 8
-    },
-    {
-      "fullName": "InfinityLoop1308/PipePipe",
-      "owner": "InfinityLoop1308",
-      "name": "PipePipe",
-      "url": "https://github.com/InfinityLoop1308/PipePipe",
-      "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 7616,
-      "forks": 299,
-      "starsToday": 78,
-      "rank": 9
-    },
-    {
-      "fullName": "omacom/omarchy",
-      "owner": "omacom",
-      "name": "omarchy",
-      "url": "https://github.com/omacom/omarchy",
-      "description": "Beautiful, Modern & Opinionated Linux",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 49205,
-      "forks": 6880,
-      "starsToday": 363,
-      "rank": 10
-    },
-    {
-      "fullName": "mattpocock/skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 361244,
-      "forks": 30564,
-      "starsToday": 5361,
-      "rank": 11
+      "rank": 3
     },
     {
       "fullName": "pi-hole/pi-hole",
@@ -155,10 +51,36 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63172,
+      "totalStars": 63174,
       "forks": 3445,
       "starsToday": 232,
-      "rank": 12
+      "rank": 4
+    },
+    {
+      "fullName": "nvm-sh/nvm",
+      "owner": "nvm-sh",
+      "name": "nvm",
+      "url": "https://github.com/nvm-sh/nvm",
+      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 96828,
+      "forks": 10718,
+      "starsToday": 331,
+      "rank": 5
+    },
+    {
+      "fullName": "Marker284/yandex-station-extended",
+      "owner": "Marker284",
+      "name": "yandex-station-extended",
+      "url": "https://github.com/Marker284/yandex-station-extended",
+      "description": null,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 1416,
+      "forks": 189,
+      "starsToday": 79,
+      "rank": 6
     },
     {
       "fullName": "termux/termux-packages",
@@ -168,23 +90,75 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17703,
-      "forks": 4684,
+      "totalStars": 17709,
+      "forks": 4685,
       "starsToday": 57,
-      "rank": 13
+      "rank": 7
     },
     {
-      "fullName": "omacom/omarchy-pkgs",
-      "owner": "omacom",
-      "name": "omarchy-pkgs",
-      "url": "https://github.com/omacom/omarchy-pkgs",
-      "description": null,
+      "fullName": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 188,
-      "forks": 801,
-      "starsToday": 6,
-      "rank": 14
+      "totalStars": 361706,
+      "forks": 30597,
+      "starsToday": 5361,
+      "rank": 8
+    },
+    {
+      "fullName": "RROrg/rr",
+      "owner": "RROrg",
+      "name": "rr",
+      "url": "https://github.com/RROrg/rr",
+      "description": "Redpill Recovery (arpl-i18n)",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 8900,
+      "forks": 1408,
+      "starsToday": 12,
+      "rank": 9
+    },
+    {
+      "fullName": "Mr-MIBonk/M.I.B._More-Incredible-Bash",
+      "owner": "Mr-MIBonk",
+      "name": "M.I.B._More-Incredible-Bash",
+      "url": "https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash",
+      "description": "M.I.B. - More Incredible Bash - The Army knife for Harman MIB 2.x aka MHI2(Q) units",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 1365,
+      "forks": 147,
+      "starsToday": 31,
+      "rank": 10
+    },
+    {
+      "fullName": "wolfi-dev/os",
+      "owner": "wolfi-dev",
+      "name": "os",
+      "url": "https://github.com/wolfi-dev/os",
+      "description": "Main package repository for production Wolfi images",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 1330,
+      "forks": 465,
+      "starsToday": 1,
+      "rank": 11
+    },
+    {
+      "fullName": "cloudflare/skills",
+      "owner": "cloudflare",
+      "name": "skills",
+      "url": "https://github.com/cloudflare/skills",
+      "description": "Skills for teaching agents how to build on Cloudflare.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3822,
+      "forks": 410,
+      "starsToday": 61,
+      "rank": 12
     }
   ]
 }

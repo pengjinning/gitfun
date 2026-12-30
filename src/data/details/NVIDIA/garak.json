@@ -1,6 +1,6 @@
 {
   "fullName": "NVIDIA/garak",
-  "fetchedAt": "2026-12-28T12:18:40.169Z",
+  "fetchedAt": "2026-12-30T12:17:01.191Z",
   "topics": [
     "ai",
     "llm-evaluation",
@@ -8,11 +8,11 @@
     "security-scanners",
     "vulnerability-assessment"
   ],
-  "openIssues": 767,
+  "openIssues": 775,
   "homepage": "https://discord.gg/uVch4puUCs",
   "license": "Apache-2.0",
   "createdAt": "2023-05-10T18:52:16Z",
-  "pushedAt": "2026-12-22T20:49:28Z",
+  "pushedAt": "2026-12-29T21:33:18Z",
   "readmeExcerpt": "Generative AI Red-teaming & Assessment Kit\n\ngarak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
   "descriptionZh": "LLM 漏洞扫描器"

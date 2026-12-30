@@ -1,0 +1,25 @@
+{
+  "fullName": "thtbee/nectarlink",
+  "fetchedAt": "2026-12-30T12:16:11.554Z",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "linux",
+    "localsend",
+    "macos",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows"
+  ],
+  "openIssues": 76,
+  "homepage": "https://nectarlink.org",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-04T21:12:31Z",
+  "pushedAt": "2026-12-30T12:02:38Z",
+  "readmeExcerpt": "NectarLink came out of my own frustration. I kept juggling Phone Link for notifications and messages, KDE Connect for the clipboard and LocalSend for files, and always wanted one app that did all of it. So I made one.\n\nIt covers what those three did for me, with one app on each side, plus a lot of new features I wanted that I think you'll enjoy having too.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/302257494?v=4",
+  "descriptionZh": "您的 Android 手机和 PC 合二为一。 Windows、Mac 和 Linux。本地优先、端到端加密、无账户。"
+}

@@ -1,0 +1,18 @@
+{
+  "fullName": "nab138/iloader",
+  "fetchedAt": "2026-12-30T12:16:42.442Z",
+  "topics": [
+    "idevice",
+    "ios",
+    "sideloading",
+    "sidestore"
+  ],
+  "openIssues": 760,
+  "homepage": "https://iloader.app",
+  "license": "MIT",
+  "createdAt": "2025-11-02T04:21:23Z",
+  "pushedAt": "2026-12-26T21:15:43Z",
+  "readmeExcerpt": "Install SideStore (or other apps) and import your pairing file with ease\n\nThis repository and iloader.app are the only official ways to download iloader. There is also an unofficial Homebrew cask, an unofficial AUR package, and an unofficial Fedora COPR repository maintained by the community. Do not download from any other sources or websites.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/56705177?v=4",
+  "descriptionZh": "用户友好的侧装载机"
+}

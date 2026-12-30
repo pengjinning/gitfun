@@ -1,0 +1,15 @@
+{
+  "fullName": "Gentleman-Programming/engram",
+  "fetchedAt": "2026-12-30T12:16:15.785Z",
+  "topics": [
+    "gentle-shell-package"
+  ],
+  "openIssues": 114,
+  "homepage": "https://gentlemanprogramming.com/engram/",
+  "license": "MIT",
+  "createdAt": "2026-02-16T13:38:41Z",
+  "pushedAt": "2026-12-29T21:16:20Z",
+  "readmeExcerpt": "Codex mutating Engram tools require the running core's /health response to advertise capabilities.runtimesessionresolution: true before resolving the host session. rootsessionresume alone is not sufficient. If the core is incompatible, upgrade it to match the CLI, manually restart the running Engram server, and start a new Codex session. Hooks never restart the server automatically. Unregistered sessions and connection or invalid-response failures remain safely blocked with distinct diagnostics; read-only and non-Engram calls are unaffected.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97131605?v=4",
+  "descriptionZh": "AI 编码代理的持久内存系统。与代理无关的 Go 二进制文件，包含 SQLite + FTS5、MCP 服务器、HTTP API、CLI 和 TUI。"
+}

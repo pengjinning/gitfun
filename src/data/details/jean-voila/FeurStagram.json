@@ -1,0 +1,32 @@
+{
+  "fullName": "jean-voila/FeurStagram",
+  "fetchedAt": "2026-12-30T12:16:25.843Z",
+  "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "digital-minimalism",
+    "digital-wellbeing",
+    "distraction-blocker",
+    "distraction-free",
+    "doomscrolling",
+    "dopamine-detox",
+    "focus",
+    "instagram",
+    "instagram-client",
+    "instagram-mod",
+    "instagram-patch",
+    "mental-health",
+    "no-reels",
+    "reels-blocker",
+    "screen-time"
+  ],
+  "openIssues": 67,
+  "homepage": "https://jean-voila.github.io/FeurStagram/",
+  "license": "GPL-3.0",
+  "createdAt": "2025-12-30T15:11:35Z",
+  "pushedAt": "2026-12-11T20:20:07Z",
+  "readmeExcerpt": "What it keeps and blocks\n\nKeep using Instagram for Remove or block Direct Messages Endless Home feed Stories Reels surfaces Search and profiles Explore and suggested-account recommendations Notifications Ads and suggested content",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47366872?v=4",
+  "descriptionZh": "没有卷轴、提要或广告的 Instagram：一款适用于 Android 的开源、可更新的 Instagram 应用程序，可保留 DM 和故事。"
+}

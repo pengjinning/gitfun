@@ -1,6 +1,6 @@
 {
   "fullName": "openai/tart",
-  "fetchedAt": "2026-12-29T12:17:05.111Z",
+  "fetchedAt": "2026-12-30T12:17:05.864Z",
   "topics": [
     "apple-silicon",
     "automation",
@@ -11,12 +11,12 @@
     "virtualization",
     "virtualization-framework"
   ],
-  "openIssues": 147,
+  "openIssues": 150,
   "homepage": "https://tart.run",
   "license": null,
   "createdAt": "2022-02-01T11:22:40Z",
   "pushedAt": "2026-12-10T19:04:45Z",
   "readmeExcerpt": "Tart is a virtualization toolset to build, run and manage macOS and Linux virtual machines (VMs) on Apple Silicon. Built by CI engineers for your automation needs. Here are some highlights of Tart:\n\nTart uses Apple's own Virtualization.Framework for near-native performance. Push/Pull virtual machines from any OCI-compatible container registry. Use Tart Packer Plugin to automate VM creation. Easily integrates with any CI system.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-  "descriptionZh": "Apple Silicon 上的 macOS 和 Linux 虚拟机可用于 CI 和其他自动化"
+  "descriptionZh": "基于 Apple Silicon 的 macOS 和 Linux VM，可用于 CI 和其他自动化"
 }

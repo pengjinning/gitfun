@@ -1,0 +1,21 @@
+{
+  "fullName": "CopilotKit/OpenBot",
+  "fetchedAt": "2026-12-30T12:15:59.324Z",
+  "topics": [
+    "ag-ui",
+    "agent-governance",
+    "ai-agents",
+    "browser-automation",
+    "copilotkit",
+    "generative-ui",
+    "mcp"
+  ],
+  "openIssues": 488,
+  "homepage": "https://open.bot",
+  "license": "MIT",
+  "createdAt": "2026-08-17T00:44:59Z",
+  "pushedAt": "2026-12-30T06:59:45Z",
+  "readmeExcerpt": "https://github.com/user-attachments/assets/6a82c300-4be5-4866-99d1-4671ca165231\n\nThe easiest way to get started is with the fully self-contained app that runs on your laptop, combining the OpenBot frontend and Docker-based backend in one application.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131273140?v=4",
+  "descriptionZh": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。"
+}

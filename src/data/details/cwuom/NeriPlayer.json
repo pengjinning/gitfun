@@ -1,0 +1,31 @@
+{
+  "fullName": "cwuom/NeriPlayer",
+  "fetchedAt": "2026-12-30T12:16:39.019Z",
+  "topics": [
+    "android",
+    "equalizer",
+    "exoplayer",
+    "glsl",
+    "jetpack-compose",
+    "karaoke-lyrics",
+    "listen-together",
+    "media3",
+    "music",
+    "native-apps",
+    "player",
+    "privacy-focused",
+    "self-hosted",
+    "shaders",
+    "usb-exclusive",
+    "webdav",
+    "websocket"
+  ],
+  "openIssues": 179,
+  "homepage": "https://neri.kano.kim",
+  "license": "GPL-3.0",
+  "createdAt": "2025-08-08T15:57:42Z",
+  "pushedAt": "2026-12-30T10:27:17Z",
+  "readmeExcerpt": "研究文档与引用 / For Researchers\n\nNeriPlayer 里和研究有关的部分都有独立的技术文档，中英双语，采用 CC BY 4.0。各篇写明方法、参数来源、实验结果、失败的尝试和局限，每个数字都标了出处。建议从索引页读起。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/74239856?v=4",
+  "descriptionZh": null
+}

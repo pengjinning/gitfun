@@ -1,0 +1,13 @@
+{
+  "fullName": "nothings/stb",
+  "fetchedAt": "2026-12-30T12:16:31.035Z",
+  "topics": [],
+  "openIssues": 24,
+  "homepage": "https://nothings.org",
+  "license": null,
+  "createdAt": "2014-05-25T16:51:23Z",
+  "pushedAt": "2026-12-20T21:07:51Z",
+  "readmeExcerpt": "single-file public domain (or MIT licensed) libraries for C/C++\n\nMost libraries by stb, except: stbdxt by Fabian \"ryg\" Giesen",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/7525026?v=4",
+  "descriptionZh": "stb 用于 C/C++ 的单文件公共域库"
+}

@@ -1,0 +1,16 @@
+{
+  "fullName": "EveryInc/compound-engineering-plugin",
+  "fetchedAt": "2026-12-30T12:16:01.717Z",
+  "topics": [
+    "compound",
+    "engineering"
+  ],
+  "openIssues": 91,
+  "homepage": "https://every.to/compound-engineering",
+  "license": "MIT",
+  "createdAt": "2025-10-09T19:43:46Z",
+  "pushedAt": "2026-12-30T06:40:25Z",
+  "readmeExcerpt": "Compound Engineering is a plugin of 34 skills for AI coding agents. It structures the work around a loop — brainstorm, plan, build, review, then capture what you learned — so the knowledge from each change is written down where the next change can read it.\n\nIt runs on 14 agent hosts, including Claude Code, Cursor, and Codex.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76073155?v=4",
+  "descriptionZh": "适用于 Claude Code、Codex、Cursor 等的官方复合工程插件"
+}

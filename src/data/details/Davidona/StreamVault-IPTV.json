@@ -1,0 +1,15 @@
+{
+  "fullName": "Davidona/StreamVault-IPTV",
+  "fetchedAt": "2026-12-30T12:16:40.708Z",
+  "topics": [
+    "iptv-player"
+  ],
+  "openIssues": 51,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2026-03-21T18:17:43Z",
+  "pushedAt": "2026-12-29T20:32:33Z",
+  "readmeExcerpt": "StreamVault is a TV-first media player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.\n\nIt is designed for large playlists, remote-friendly browsing, fast provider switching, and a polished living-room playback experience. StreamVault supports M3U playlists, Xtream Codes, Stalker Portal, and Jellyfin providers, plus Stremio-compatible add-ons, with dedicated flows for Live TV, Movies, and Series.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/81252480?v=4",
+  "descriptionZh": "StreamVault 是一款适用于 Android TV 的电视优先免费 IPTV 播放器，使用 Kotlin、Jetpack Compose、Room、Hilt 和 Media3 构建。"
+}

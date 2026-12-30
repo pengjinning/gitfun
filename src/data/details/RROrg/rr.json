@@ -1,13 +1,13 @@
 {
   "fullName": "RROrg/rr",
-  "fetchedAt": "2026-12-26T12:15:18.662Z",
+  "fetchedAt": "2026-12-30T12:16:56.039Z",
   "topics": [
     "bootloader",
     "dsm",
     "redpill",
     "synology"
   ],
-  "openIssues": 110,
+  "openIssues": 111,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2023-04-08T10:16:33Z",

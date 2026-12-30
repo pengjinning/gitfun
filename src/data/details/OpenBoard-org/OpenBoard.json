@@ -1,0 +1,13 @@
+{
+  "fullName": "OpenBoard-org/OpenBoard",
+  "fetchedAt": "2026-12-30T12:16:29.831Z",
+  "topics": [],
+  "openIssues": 490,
+  "homepage": "https://openboard.ch/",
+  "license": "GPL-3.0",
+  "createdAt": "2015-10-12T16:43:03Z",
+  "pushedAt": "2026-12-09T10:09:03Z",
+  "readmeExcerpt": "OpenBoard is an open-source cross-platform interactive white board application designed primarily for use in schools. It was originally forked from Open-Sankoré, which was itself based on Uniboard.\n\n1.7.7 installers are available for Windows, macOS and Debian on the Downloads page.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19806012?v=4",
+  "descriptionZh": "OpenBoard 是一款跨平台交互式白板应用程序，旨在在课堂环境中使用。"
+}

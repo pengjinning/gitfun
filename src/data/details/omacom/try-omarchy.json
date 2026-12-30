@@ -1,0 +1,25 @@
+{
+  "fullName": "omacom/try-omarchy",
+  "fetchedAt": "2026-12-30T12:16:37.267Z",
+  "topics": [
+    "aarch64",
+    "apple-silicon",
+    "archlinux",
+    "arm",
+    "arm64",
+    "community",
+    "linux",
+    "macos",
+    "omarchy",
+    "qemu",
+    "virtualization"
+  ],
+  "openIssues": 54,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-08-23T21:55:30Z",
+  "pushedAt": "2026-12-30T05:36:26Z",
+  "readmeExcerpt": "Omarchy inside Apple's Ecosystem.\n\nTry Omarchy is a Mac app that runs stock Omarchy in a fast virtual machine deeply integrated with macOS. Use it as your daily driver, or give Omarchy a try and migrate to a native install. Integrations include Apple's universal clipboard, AirPods, Touch ID, the Retina display, Super shortcuts, Mac clipboard, audio, camera, battery, and a shared folder. The official Omarchy Mac image is used, so it behaves and updates like any other Omarchy install.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/219015873?v=4",
+  "descriptionZh": "无需任何设置即可在 MacOS 上运行 Omarchy。"
+}
