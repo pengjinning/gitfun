@@ -1,13 +1,13 @@
 {
   "fullName": "kalil0321/reverse-api-engineer",
-  "fetchedAt": "2026-12-29T18:14:24.159Z",
+  "fetchedAt": "2026-12-31T00:27:30.062Z",
   "topics": [],
-  "openIssues": 19,
+  "openIssues": 22,
   "homepage": "https://reverseapi.dev",
   "license": "MIT",
   "createdAt": "2025-12-23T14:04:45Z",
   "pushedAt": "2026-12-28T15:27:28Z",
   "readmeExcerpt": "uv tool install reverse-api-engineer reverse-api-engineer\n\nrae hides recognized credentials from the model by default. Use purge to remove saved recordings and conversations.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?v=4",
-  "descriptionZh": "将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
+  "descriptionZh": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。"
 }

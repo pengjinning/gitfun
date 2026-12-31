@@ -1,6 +1,6 @@
 {
   "fullName": "opendatalab/MinerU",
-  "fetchedAt": "2026-12-29T18:14:07.609Z",
+  "fetchedAt": "2026-12-31T00:27:19.651Z",
   "topics": [
     "ai4science",
     "document-analysis",
@@ -21,11 +21,11 @@
     "wps",
     "xlsx"
   ],
-  "openIssues": 14,
+  "openIssues": 11,
   "homepage": "https://opendatalab.github.io/MinerU/",
   "license": null,
   "createdAt": "2024-02-29T08:52:34Z",
-  "pushedAt": "2026-12-29T17:17:19Z",
+  "pushedAt": "2026-12-30T21:19:39Z",
   "readmeExcerpt": "Turn complex PDF/OFD files, images, and office documents into AI-ready Markdown and structured data. Try the web demo or run MinerU locally.\n\nParse Microsoft Office, WPS Office (.wps, .et, .dps), OpenDocument, and Apple iWork files without converting them to PDF first. MinerU also supports RTF, CSV/TSV, LaTeX sources, EPUB e-books, and web documents. See supported formats and limitations.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/97503431?v=4",
   "descriptionZh": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。"

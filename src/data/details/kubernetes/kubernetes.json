@@ -1,17 +1,17 @@
 {
   "fullName": "kubernetes/kubernetes",
-  "fetchedAt": "2026-12-29T18:14:37.593Z",
+  "fetchedAt": "2026-12-31T00:27:35.973Z",
   "topics": [
     "cncf",
     "containers",
     "go",
     "kubernetes"
   ],
-  "openIssues": 3386,
+  "openIssues": 3414,
   "homepage": "https://kubernetes.io",
   "license": "Apache-2.0",
   "createdAt": "2014-06-06T22:56:04Z",
-  "pushedAt": "2026-12-29T15:38:18Z",
+  "pushedAt": "2026-12-30T21:28:30Z",
   "readmeExcerpt": "Kubernetes, also known as K8s, is an open source system for managing [containerized applications] across multiple hosts. It provides basic mechanisms for the deployment, maintenance, and scaling of applications.\n\nKubernetes builds upon a decade and a half of experience at Google running production workloads at scale using a system called [Borg], combined with best-of-breed ideas and practices from the community.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/13629408?v=4",
   "descriptionZh": "生产级容器调度和管理"

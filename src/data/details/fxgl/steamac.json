@@ -1,6 +1,6 @@
 {
   "fullName": "fxgl/steamac",
-  "fetchedAt": "2026-12-29T18:14:21.862Z",
+  "fetchedAt": "2026-12-31T00:27:29.163Z",
   "topics": [
     "apple-silicon",
     "libkrun",
@@ -9,11 +9,11 @@
     "proton",
     "steamos"
   ],
-  "openIssues": 80,
+  "openIssues": 98,
   "homepage": "https://fxgl.github.io/steamac/",
   "license": "Apache-2.0",
   "createdAt": "2026-10-04T10:23:35Z",
-  "pushedAt": "2026-12-29T16:13:57Z",
+  "pushedAt": "2026-12-29T23:24:15Z",
   "readmeExcerpt": "FX Steam Launcher is a macOS app that downloads Valve's signed SteamOS image and runs it, unmodified, in a virtual machine on Hypervisor.framework. The Mac's GPU reaches SteamOS through Vulkan on Metal. Steam, Proton and FEX run inside SteamOS as they do on Valve's hardware; the launcher provides the VM, the window, controllers, sound and its own updates.\n\nA Mac with Apple silicon and macOS 15 or later. The KosmicKrisp Vulkan driver needs macOS 26. About 27 GB free while the disk is created; the launcher checks the space first. The disk is sparse and grows as you install games. A Steam account.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4425268?v=4",
   "descriptionZh": "Apple Silicon 上轻量级虚拟机中的 Valve 官方 ARM64 SteamOS：libkrun + Venus + MoltenVK、控制器、CoreAudio 声音"

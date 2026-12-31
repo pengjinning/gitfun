@@ -1,6 +1,6 @@
 {
   "fullName": "obsidianmd/obsidian-skills",
-  "fetchedAt": "2026-12-29T18:15:20.641Z",
+  "fetchedAt": "2026-12-31T00:27:58.990Z",
   "topics": [
     "agents",
     "agentskills",
@@ -23,7 +23,7 @@
     "opencode",
     "skills"
   ],
-  "openIssues": 9,
+  "openIssues": 11,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-01-02T21:45:11Z",

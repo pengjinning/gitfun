@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "period": "daily",
+  "language": "Kotlin",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "Akshayykadam/PixelBoard",
+      "owner": "Akshayykadam",
+      "name": "PixelBoard",
+      "url": "https://github.com/Akshayykadam/PixelBoard",
+      "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 2437,
+      "forks": 161,
+      "starsToday": 50,
+      "rank": 1
+    },
+    {
+      "fullName": "benbishop028-arch/Horizon-Maps",
+      "owner": "benbishop028-arch",
+      "name": "Horizon-Maps",
+      "url": "https://github.com/benbishop028-arch/Horizon-Maps",
+      "description": null,
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 433,
+      "forks": 47,
+      "starsToday": 22,
+      "rank": 2
+    },
+    {
+      "fullName": "cwuom/NeriPlayer",
+      "owner": "cwuom",
+      "name": "NeriPlayer",
+      "url": "https://github.com/cwuom/NeriPlayer",
+      "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 5366,
+      "forks": 216,
+      "starsToday": 27,
+      "rank": 3
+    },
+    {
+      "fullName": "fahadalijaved/OneOS",
+      "owner": "fahadalijaved",
+      "name": "OneOS",
+      "url": "https://github.com/fahadalijaved/OneOS",
+      "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 1328,
+      "forks": 213,
+      "starsToday": 101,
+      "rank": 4
+    },
+    {
+      "fullName": "shiaho777/web-to-app",
+      "owner": "shiaho777",
+      "name": "web-to-app",
+      "url": "https://github.com/shiaho777/web-to-app",
+      "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 7758,
+      "forks": 1195,
+      "starsToday": 21,
+      "rank": 5
+    },
+    {
+      "fullName": "PimpinPumpkin/Vela",
+      "owner": "PimpinPumpkin",
+      "name": "Vela",
+      "url": "https://github.com/PimpinPumpkin/Vela",
+      "description": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 3226,
+      "forks": 197,
+      "starsToday": 15,
+      "rank": 6
+    },
+    {
+      "fullName": "Davidona/StreamVault-IPTV",
+      "owner": "Davidona",
+      "name": "StreamVault-IPTV",
+      "url": "https://github.com/Davidona/StreamVault-IPTV",
+      "description": "StreamVault is a TV-first free IPTV player for Android TV built with Kotlin, Jetpack Compose, Room, Hilt, and Media3.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 1209,
+      "forks": 201,
+      "starsToday": 5,
+      "rank": 7
+    },
+    {
+      "fullName": "ModinMobileSTS/SlayTheAmethystModded",
+      "owner": "ModinMobileSTS",
+      "name": "SlayTheAmethystModded",
+      "url": "https://github.com/ModinMobileSTS/SlayTheAmethystModded",
+      "description": "A modded Slay the Spire I/II experience on Android.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 726,
+      "forks": 19,
+      "starsToday": 26,
+      "rank": 8
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "traccar/traccar",
-  "fetchedAt": "2026-12-29T18:15:15.027Z",
+  "fetchedAt": "2026-12-31T00:27:25.048Z",
   "topics": [
     "docker",
     "fleet-management",
@@ -16,7 +16,7 @@
     "traccar",
     "vehicle-tracking"
   ],
-  "openIssues": 414,
+  "openIssues": 419,
   "homepage": "https://www.traccar.org",
   "license": "Apache-2.0",
   "createdAt": "2012-04-16T08:33:49Z",

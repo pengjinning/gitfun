@@ -1,12 +1,12 @@
 {
   "fullName": "altstoreio/AltStore",
-  "fetchedAt": "2026-12-29T18:14:20.800Z",
+  "fetchedAt": "2026-12-31T00:27:28.703Z",
   "topics": [],
   "openIssues": 784,
   "homepage": "https://altstore.io",
   "license": "AGPL-3.0",
   "createdAt": "2019-05-10T18:29:53Z",
-  "pushedAt": "2026-11-25T21:10:55Z",
+  "pushedAt": "2026-12-30T01:21:24Z",
   "readmeExcerpt": "AltStore is an alternative app store for non-jailbroken iOS devices.\n\nAltStore is an iOS application that allows you to sideload other apps (.ipa files) onto your iOS device with just your Apple ID. AltStore resigns apps with your personal development certificate and sends them to a desktop app, AltServer, which installs the resigned apps back to your device using iTunes WiFi sync. To prevent apps from expiring, AltStore will also periodically refresh your apps in the background when on the same WiFi as AltServer.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/83258927?v=4",
   "descriptionZh": "AltStore 是非越狱 iOS 设备的替代应用程序商店。"

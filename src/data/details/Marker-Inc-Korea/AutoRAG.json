@@ -1,6 +1,6 @@
 {
   "fullName": "Marker-Inc-Korea/AutoRAG",
-  "fetchedAt": "2026-12-29T18:15:04.718Z",
+  "fetchedAt": "2026-12-31T00:27:48.094Z",
   "topics": [
     "agentic-rag",
     "ai-agents",
@@ -23,12 +23,12 @@
     "semantic-search",
     "windows"
   ],
-  "openIssues": 114,
+  "openIssues": 119,
   "homepage": "https://dazziapp.com",
   "license": "Apache-2.0",
   "createdAt": "2024-01-10T12:25:00Z",
-  "pushedAt": "2026-12-29T16:46:23Z",
+  "pushedAt": "2026-12-30T19:07:14Z",
   "readmeExcerpt": "Most local search and \"second-brain\" tools treat every user's laptop the same: one frozen generic embedding model and one hand-tuned ranking formula that never learns from how you work. Meanwhile, coding agents brute-force binary folders with ls and grep, burning time and tokens.\n\nAutoRAG is self-evolving RAG built to intentionally overfit retrieval to your documents and your queries. As you search across PDFs, Office/HWP docs, audio, video, emails, chats, and coding sessions, it learns from your own usage and fine-tunes lightweight models directly on your machine — so retrieval keeps getting sharper on your terms, files, and habits over time.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
-  "descriptionZh": "本地 RAG 通过设备上的小模型微调（LTR + Query-LoRA）过度适应您的文件、电子邮件和聊天。搜索 PDF、Office/HWP、音频、Slack、Discord 和编码会话 — 无需 Docker。"
+  "descriptionZh": "本地 RAG 通过设备上的小模型微调（LTR + Query-LoRA）过度拟合您的文件、电子邮件和聊天记录。搜索 PDF、Office/HWP、音频、Slack、Discord 和编程会话——无需 Docker。"
 }
