@@ -1,13 +1,13 @@
 {
   "fullName": "pydantic/monty",
-  "fetchedAt": "2026-12-30T06:19:47.618Z",
+  "fetchedAt": "2026-12-31T06:19:52.667Z",
   "topics": [
     "python",
     "rust",
     "sandbox",
     "sandboxing"
   ],
-  "openIssues": 388,
+  "openIssues": 395,
   "homepage": "https://pydantic.dev/docs/monty/",
   "license": "MIT",
   "createdAt": "2023-05-28T11:13:38Z",

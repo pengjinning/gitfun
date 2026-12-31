@@ -1,16 +1,16 @@
 {
   "fullName": "keycloak/keycloak",
-  "fetchedAt": "2026-12-30T06:19:53.807Z",
+  "fetchedAt": "2026-12-31T06:19:56.711Z",
   "topics": [
     "keycloak",
     "oidc",
     "saml"
   ],
-  "openIssues": 3910,
+  "openIssues": 3932,
   "homepage": "https://www.keycloak.org",
   "license": "Apache-2.0",
   "createdAt": "2013-07-02T13:38:51Z",
-  "pushedAt": "2026-12-30T05:35:55Z",
+  "pushedAt": "2026-12-31T05:37:49Z",
   "readmeExcerpt": "Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users.\n\nKeycloak provides user federation, strong authentication, user management, fine-grained authorization, and more.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4921466?v=4",
   "descriptionZh": "现代应用程序和服务的开源身份和访问管理"

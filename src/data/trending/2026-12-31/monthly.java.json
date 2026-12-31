@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34571,
-      "forks": 15832,
+      "totalStars": 34574,
+      "forks": 15833,
       "starsToday": 461,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38821,
-      "forks": 9468,
+      "totalStars": 38826,
+      "forks": 9469,
       "starsToday": 776,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30886,
-      "forks": 11315,
+      "totalStars": 30895,
+      "forks": 11318,
       "starsToday": 486,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68258,
-      "forks": 8927,
+      "totalStars": 68290,
+      "forks": 8934,
       "starsToday": 2447,
       "rank": 4
     },
@@ -77,8 +77,8 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 949,
-      "forks": 94,
+      "totalStars": 951,
+      "forks": 95,
       "starsToday": 509,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2607,
-      "forks": 389,
+      "totalStars": 2609,
+      "forks": 390,
       "starsToday": 435,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5974,
+      "totalStars": 5980,
       "forks": 569,
       "starsToday": 756,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8503,
+      "totalStars": 8504,
       "forks": 3596,
       "starsToday": 312,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16061,
-      "forks": 3526,
+      "totalStars": 16063,
+      "forks": 3528,
       "starsToday": 583,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41729,
-      "forks": 4179,
+      "totalStars": 41728,
+      "forks": 4181,
       "starsToday": 817,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25696,
+      "totalStars": 25698,
       "forks": 6551,
       "starsToday": 182,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4500,
-      "forks": 821,
+      "totalStars": 4503,
+      "forks": 822,
       "starsToday": 919,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12920,
-      "forks": 3588,
+      "totalStars": 12921,
+      "forks": 3587,
       "starsToday": 107,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1262,
+      "totalStars": 1269,
       "forks": 171,
       "starsToday": 546,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3037,
-      "forks": 1465,
+      "totalStars": 3041,
+      "forks": 1467,
       "starsToday": 196,
       "rank": 16
     },
@@ -221,7 +221,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 60387,
-      "forks": 39925,
+      "forks": 39924,
       "starsToday": 165,
       "rank": 17
     },
@@ -233,7 +233,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 807,
+      "totalStars": 811,
       "forks": 148,
       "starsToday": 455,
       "rank": 18

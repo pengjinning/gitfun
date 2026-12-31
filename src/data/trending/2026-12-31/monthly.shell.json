@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4807,
-      "forks": 440,
+      "totalStars": 4838,
+      "forks": 441,
       "starsToday": 1922,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60303,
-      "forks": 4180,
+      "totalStars": 60319,
+      "forks": 4184,
       "starsToday": 5475,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 362371,
-      "forks": 30642,
+      "totalStars": 362727,
+      "forks": 30671,
       "starsToday": 28011,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 346119,
-      "forks": 30664,
+      "totalStars": 346277,
+      "forks": 30679,
       "starsToday": 18717,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3824,
+      "totalStars": 3827,
       "forks": 411,
       "starsToday": 320,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6281,
+      "totalStars": 6282,
       "forks": 404,
       "starsToday": 242,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27616,
+      "totalStars": 27619,
       "forks": 3174,
       "starsToday": 834,
       "rank": 7
@@ -116,8 +116,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17712,
-      "forks": 4684,
+      "totalStars": 17714,
+      "forks": 4685,
       "starsToday": 272,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3384,
+      "totalStars": 3385,
       "forks": 287,
       "starsToday": 245,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22198,
+      "totalStars": 22197,
       "forks": 1166,
       "starsToday": 477,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27132,
-      "forks": 2800,
+      "totalStars": 27140,
+      "forks": 2801,
       "starsToday": 424,
       "rank": 12
     },
@@ -181,8 +181,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63187,
-      "forks": 3446,
+      "totalStars": 63188,
+      "forks": 3445,
       "starsToday": 1017,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13931,
+      "totalStars": 13929,
       "forks": 3239,
       "starsToday": 137,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 179159,
-      "forks": 29268,
+      "totalStars": 179210,
+      "forks": 29277,
       "starsToday": 7992,
       "rank": 16
     },
@@ -221,7 +221,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 5636,
-      "forks": 3350,
+      "forks": 3351,
       "starsToday": 80,
       "rank": 17
     }

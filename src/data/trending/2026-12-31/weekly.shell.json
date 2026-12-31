@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4807,
-      "forks": 440,
+      "totalStars": 4837,
+      "forks": 441,
       "starsToday": 1028,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45206,
-      "forks": 6047,
+      "totalStars": 45239,
+      "forks": 6052,
       "starsToday": 1056,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2295,
-      "forks": 268,
+      "totalStars": 2298,
+      "forks": 270,
       "starsToday": 61,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63187,
-      "forks": 3446,
+      "totalStars": 63188,
+      "forks": 3445,
       "starsToday": 216,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96843,
+      "totalStars": 96844,
       "forks": 10722,
       "starsToday": 306,
       "rank": 5
@@ -90,8 +90,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17712,
-      "forks": 4684,
+      "totalStars": 17714,
+      "forks": 4685,
       "starsToday": 55,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 362369,
-      "forks": 30642,
+      "totalStars": 362727,
+      "forks": 30671,
       "starsToday": 6480,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Redpill Recovery (arpl-i18n)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8902,
+      "totalStars": 8903,
       "forks": 1409,
       "starsToday": 12,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "M.I.B. - More Incredible Bash - The Army knife for Harman MIB 2.x aka MHI2(Q) units",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1368,
+      "totalStars": 1369,
       "forks": 147,
       "starsToday": 33,
       "rank": 10
@@ -155,7 +155,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3824,
+      "totalStars": 3827,
       "forks": 411,
       "starsToday": 59,
       "rank": 12

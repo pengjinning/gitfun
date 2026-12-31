@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4701,
-      "forks": 422,
+      "totalStars": 4726,
+      "forks": 424,
       "starsToday": 1662,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13889,
-      "forks": 1578,
+      "totalStars": 13892,
+      "forks": 1577,
       "starsToday": 115,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2127,
+      "totalStars": 2134,
       "forks": 530,
       "starsToday": 324,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2268,
+      "totalStars": 2272,
       "forks": 348,
       "starsToday": 277,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3579,
-      "forks": 898,
+      "totalStars": 3580,
+      "forks": 900,
       "starsToday": 171,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7814,
-      "forks": 6661,
+      "totalStars": 7818,
+      "forks": 6663,
       "starsToday": 139,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4191,
+      "totalStars": 4195,
       "forks": 1869,
       "starsToday": 11,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10170,
+      "totalStars": 10171,
       "forks": 448,
       "starsToday": 107,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 7766,
-      "forks": 1241,
+      "forks": 1242,
       "starsToday": 65,
       "rank": 9
     },
@@ -130,7 +130,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 27425,
-      "forks": 4068,
+      "forks": 4069,
       "starsToday": 31,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1186,
+      "totalStars": 1190,
       "forks": 112,
       "starsToday": 96,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 29979,
+      "totalStars": 29980,
       "forks": 13870,
       "starsToday": 149,
       "rank": 12

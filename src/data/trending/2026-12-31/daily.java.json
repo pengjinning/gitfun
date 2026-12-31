@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44294,
+      "totalStars": 44300,
       "forks": 9051,
       "starsToday": 117,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16382,
-      "forks": 4086,
+      "totalStars": 16387,
+      "forks": 4087,
       "starsToday": 4,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13581,
-      "forks": 2808,
+      "totalStars": 13582,
+      "forks": 2809,
       "starsToday": 6,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26883,
-      "forks": 9909,
+      "totalStars": 26885,
+      "forks": 9910,
       "starsToday": 6,
       "rank": 4
     },
@@ -77,7 +77,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3941,
+      "totalStars": 3946,
       "forks": 311,
       "starsToday": 15,
       "rank": 6
@@ -103,7 +103,7 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 52861,
+      "totalStars": 52864,
       "forks": 4531,
       "starsToday": 15,
       "rank": 8
@@ -117,7 +117,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 5639,
-      "forks": 783,
+      "forks": 784,
       "starsToday": 8,
       "rank": 9
     },
@@ -155,8 +155,8 @@
       "description": "GameStream client for Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7973,
-      "forks": 2101,
+      "totalStars": 7975,
+      "forks": 2106,
       "starsToday": 8,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2787,
-      "forks": 3215,
+      "forks": 3216,
       "starsToday": 7,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32769,
-      "forks": 3711,
+      "totalStars": 32774,
+      "forks": 3712,
       "starsToday": 14,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30886,
-      "forks": 11315,
+      "totalStars": 30895,
+      "forks": 11318,
       "starsToday": 28,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1656,
-      "forks": 121,
+      "totalStars": 1658,
+      "forks": 122,
       "starsToday": 11,
       "rank": 16
     },
@@ -233,7 +233,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8503,
+      "totalStars": 8504,
       "forks": 3596,
       "starsToday": 14,
       "rank": 18

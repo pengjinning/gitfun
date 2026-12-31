@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2437,
+      "totalStars": 2445,
       "forks": 161,
       "starsToday": 50,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 433,
+      "totalStars": 436,
       "forks": 47,
       "starsToday": 22,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5366,
-      "forks": 216,
+      "totalStars": 5369,
+      "forks": 217,
       "starsToday": 27,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1328,
-      "forks": 213,
+      "totalStars": 1358,
+      "forks": 220,
       "starsToday": 101,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7758,
-      "forks": 1195,
+      "totalStars": 7762,
+      "forks": 1197,
       "starsToday": 21,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3226,
+      "totalStars": 3229,
       "forks": 197,
       "starsToday": 15,
       "rank": 6
@@ -91,7 +91,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 1209,
-      "forks": 201,
+      "forks": 202,
       "starsToday": 5,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 726,
+      "totalStars": 731,
       "forks": 19,
       "starsToday": 26,
       "rank": 8

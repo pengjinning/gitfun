@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4811,
-      "forks": 353,
+      "totalStars": 4815,
+      "forks": 354,
       "starsToday": 34,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15448,
+      "totalStars": 15453,
       "forks": 2058,
       "starsToday": 34,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15838,
+      "totalStars": 15845,
       "forks": 866,
       "starsToday": 41,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3941,
+      "totalStars": 3947,
       "forks": 178,
       "starsToday": 48,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 11235,
-      "forks": 1318,
+      "totalStars": 11249,
+      "forks": 1319,
       "starsToday": 55,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16245,
+      "totalStars": 16263,
       "forks": 1564,
       "starsToday": 59,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "An iOS library to natively render After Effects vector animations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 26999,
+      "totalStars": 26998,
       "forks": 3858,
       "starsToday": 1,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1760,
+      "totalStars": 1761,
       "forks": 269,
       "starsToday": 11,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Run Omarchy on MacOS without any setup.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3137,
+      "totalStars": 3136,
       "forks": 193,
       "starsToday": 6,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2668,
+      "totalStars": 2670,
       "forks": 144,
       "starsToday": 20,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Native Jellyfin Client for iOS and tvOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4363,
+      "totalStars": 4365,
       "forks": 721,
       "starsToday": 3,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "A Gecko-based web browser for iOS 13+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2205,
-      "forks": 219,
+      "totalStars": 2207,
+      "forks": 220,
       "starsToday": 7,
       "rank": 12
     }

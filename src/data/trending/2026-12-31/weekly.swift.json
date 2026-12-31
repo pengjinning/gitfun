@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16245,
+      "totalStars": 16263,
       "forks": 1564,
       "starsToday": 438,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 309,
+      "totalStars": 312,
       "forks": 422,
       "starsToday": 38,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15448,
+      "totalStars": 15453,
       "forks": 2058,
       "starsToday": 136,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9062,
+      "totalStars": 9080,
       "forks": 518,
       "starsToday": 313,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122122,
-      "forks": 12133,
+      "totalStars": 122136,
+      "forks": 12147,
       "starsToday": 604,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9784,
-      "forks": 3699,
+      "totalStars": 9785,
+      "forks": 3701,
       "starsToday": 103,
       "rank": 6
     },
@@ -90,10 +90,23 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 802,
+      "totalStars": 806,
       "forks": 86,
       "starsToday": 110,
       "rank": 7
+    },
+    {
+      "fullName": "qeude/Defi",
+      "owner": "qeude",
+      "name": "Defi",
+      "url": "https://github.com/qeude/Defi",
+      "description": "Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 491,
+      "forks": 41,
+      "starsToday": 112,
+      "rank": 8
     },
     {
       "fullName": "altic-dev/FluidVoice",
@@ -103,10 +116,10 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 13920,
+      "totalStars": 13924,
       "forks": 1082,
       "starsToday": 179,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "element-hq/element-x-ios",
@@ -119,7 +132,7 @@
       "totalStars": 991,
       "forks": 441,
       "starsToday": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "utmapp/UTM",
@@ -129,10 +142,10 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 37700,
+      "totalStars": 37704,
       "forks": 1965,
       "starsToday": 157,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "exelban/stats",
@@ -142,10 +155,10 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44353,
-      "forks": 1747,
+      "totalStars": 44361,
+      "forks": 1748,
       "starsToday": 187,
-      "rank": 11
+      "rank": 12
     }
   ]
 }

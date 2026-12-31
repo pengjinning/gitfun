@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:26:11.055Z",
+  "fetchedAt": "2026-12-31T06:18:26.079Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 97204,
-      "forks": 11916,
+      "totalStars": 97348,
+      "forks": 11925,
       "starsToday": 635,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 59773,
-      "forks": 21506,
+      "totalStars": 60128,
+      "forks": 21645,
       "starsToday": 1678,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Open source workflow engine for building your software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11195,
+      "totalStars": 11209,
       "forks": 795,
       "starsToday": 167,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3929,
-      "forks": 297,
+      "totalStars": 3941,
+      "forks": 300,
       "starsToday": 30,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7360,
-      "forks": 1070,
+      "totalStars": 7387,
+      "forks": 1076,
       "starsToday": 48,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 9134,
-      "forks": 693,
+      "totalStars": 9159,
+      "forks": 695,
       "starsToday": 57,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4632,
-      "forks": 2669,
+      "totalStars": 4652,
+      "forks": 2679,
       "starsToday": 75,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Style definitions for nice terminal layouts 👄",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12181,
+      "totalStars": 12185,
       "forks": 497,
       "starsToday": 4,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Contrib repository for the OpenTelemetry Collector",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 5127,
-      "forks": 4301,
+      "totalStars": 5128,
+      "forks": 4302,
       "starsToday": 4,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8766,
+      "totalStars": 8771,
       "forks": 864,
       "starsToday": 19,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Find, verify, and analyze leaked credentials",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 30445,
-      "forks": 2931,
+      "totalStars": 30451,
+      "forks": 2933,
       "starsToday": 17,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7039,
-      "forks": 4947,
+      "totalStars": 7046,
+      "forks": 4949,
       "starsToday": 82,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62481,
-      "forks": 8206,
+      "totalStars": 62525,
+      "forks": 8209,
       "starsToday": 213,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 65391,
+      "totalStars": 65398,
       "forks": 5152,
       "starsToday": 25,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 129613,
-      "forks": 7608,
+      "totalStars": 129658,
+      "forks": 7610,
       "starsToday": 197,
       "rank": 15
     },
@@ -220,7 +220,7 @@
       "description": "GO Simple Tunnel - a simple tunnel written in golang",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8140,
+      "totalStars": 8142,
       "forks": 882,
       "starsToday": 10,
       "rank": 17
@@ -233,8 +233,8 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 29971,
-      "forks": 2026,
+      "totalStars": 29974,
+      "forks": 2028,
       "starsToday": 32,
       "rank": 18
     },
@@ -246,8 +246,8 @@
       "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4601,
-      "forks": 315,
+      "totalStars": 4603,
+      "forks": 316,
       "starsToday": 15,
       "rank": 19
     }
