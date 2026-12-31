@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 6563,
+      "totalStars": 6567,
       "forks": 620,
       "starsToday": 14,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Open Source Computer Vision Library",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 92374,
-      "forks": 57249,
+      "totalStars": 92391,
+      "forks": 57255,
       "starsToday": 59,
       "rank": 2
     },
@@ -51,8 +51,8 @@
       "description": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16888,
-      "forks": 2620,
+      "totalStars": 16891,
+      "forks": 2621,
       "starsToday": 10,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17159,
-      "forks": 3821,
+      "totalStars": 17164,
+      "forks": 3824,
       "starsToday": 16,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "JSON for Modern C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51209,
-      "forks": 7644,
+      "totalStars": 51210,
+      "forks": 7646,
       "starsToday": 14,
       "rank": 6
     },
@@ -90,9 +90,9 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 35496,
-      "forks": 8756,
-      "starsToday": 81,
+      "totalStars": 35511,
+      "forks": 8759,
+      "starsToday": 83,
       "rank": 7
     },
     {
@@ -103,7 +103,7 @@
       "description": "Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. For CTFs, labs and authorized testing.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3164,
+      "totalStars": 3168,
       "forks": 293,
       "starsToday": 13,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3043,
-      "forks": 579,
+      "totalStars": 3047,
+      "forks": 578,
       "starsToday": 11,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Easy to use device for connecting \"old\" measuring units (water, power, gas, ...) to the digital world",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9140,
+      "totalStars": 9141,
       "forks": 989,
       "starsToday": 10,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13651,
+      "totalStars": 13653,
       "forks": 1669,
       "starsToday": 18,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11338,
-      "forks": 1989,
+      "totalStars": 11409,
+      "forks": 1998,
       "starsToday": 219,
       "rank": 12
     }

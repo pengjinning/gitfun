@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "weekly",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62426,
-      "forks": 4863,
+      "totalStars": 62433,
+      "forks": 4868,
       "starsToday": 2204,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2539,
-      "forks": 302,
+      "totalStars": 2556,
+      "forks": 305,
       "starsToday": 574,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3220,
-      "forks": 184,
+      "totalStars": 3259,
+      "forks": 186,
       "starsToday": 1496,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 97434,
-      "forks": 11943,
+      "totalStars": 97454,
+      "forks": 11952,
       "starsToday": 1363,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1318,
-      "forks": 251,
+      "totalStars": 1335,
+      "forks": 257,
       "starsToday": 646,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36483,
-      "forks": 1862,
+      "totalStars": 36502,
+      "forks": 1863,
       "starsToday": 174,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 2562,
-      "forks": 620,
+      "totalStars": 2568,
+      "forks": 624,
       "starsToday": 315,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 60474,
-      "forks": 21809,
+      "totalStars": 60778,
+      "forks": 21935,
       "starsToday": 8999,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12819,
-      "forks": 4741,
+      "totalStars": 12823,
+      "forks": 4744,
       "starsToday": 164,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7069,
-      "forks": 1310,
+      "totalStars": 7073,
+      "forks": 1311,
       "starsToday": 183,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 13402,
+      "totalStars": 13404,
       "forks": 585,
       "starsToday": 214,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 32450,
-      "forks": 2002,
+      "totalStars": 32462,
+      "forks": 2003,
       "starsToday": 372,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 16463,
+      "totalStars": 16468,
       "forks": 833,
       "starsToday": 156,
       "rank": 13
@@ -182,7 +182,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "totalStars": 51526,
-      "forks": 22102,
+      "forks": 22103,
       "starsToday": 34,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1649,
+      "totalStars": 1655,
       "forks": 167,
       "starsToday": 112,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 45048,
-      "forks": 4479,
+      "totalStars": 45051,
+      "forks": 4478,
       "starsToday": 70,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "Create beautiful applications using Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 37475,
-      "forks": 2007,
+      "totalStars": 37477,
+      "forks": 2008,
       "starsToday": 91,
       "rank": 17
     },
@@ -239,6 +239,19 @@
       "rank": 18
     },
     {
+      "fullName": "bex-co/bex",
+      "owner": "bex-co",
+      "name": "bex",
+      "url": "https://github.com/bex-co/bex",
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "totalStars": 3065,
+      "forks": 223,
+      "starsToday": 918,
+      "rank": 19
+    },
+    {
       "fullName": "kubernetes/kubernetes",
       "owner": "kubernetes",
       "name": "kubernetes",
@@ -246,10 +259,10 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 128062,
-      "forks": 44660,
+      "totalStars": 128068,
+      "forks": 44661,
       "starsToday": 329,
-      "rank": 19
+      "rank": 20
     }
   ]
 }

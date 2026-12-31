@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44305,
-      "forks": 9050,
-      "starsToday": 117,
+      "totalStars": 44308,
+      "forks": 9048,
+      "starsToday": 26,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30898,
-      "forks": 11324,
-      "starsToday": 28,
+      "totalStars": 30902,
+      "forks": 11330,
+      "starsToday": 26,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67719,
-      "forks": 21588,
+      "totalStars": 67720,
+      "forks": 21589,
       "starsToday": 30,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 13465,
-      "forks": 3187,
+      "totalStars": 13466,
+      "forks": 3188,
       "starsToday": 4,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Apache Commons Lang",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3017,
-      "forks": 2116,
+      "totalStars": 3018,
+      "forks": 2115,
       "starsToday": 0,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32775,
-      "forks": 3715,
-      "starsToday": 14,
+      "totalStars": 32776,
+      "forks": 3718,
+      "starsToday": 11,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6411,
-      "forks": 1285,
+      "totalStars": 6412,
+      "forks": 1286,
       "starsToday": 8,
       "rank": 7
     },
@@ -129,7 +129,7 @@
       "description": "World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3535,
+      "totalStars": 3536,
       "forks": 1046,
       "starsToday": 1,
       "rank": 10
@@ -142,9 +142,9 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2788,
-      "forks": 3216,
-      "starsToday": 7,
+      "totalStars": 2789,
+      "forks": 3218,
+      "starsToday": 2,
       "rank": 11
     },
     {
@@ -155,8 +155,8 @@
       "description": "A Minecraft: Java Edition launcher, based on PojavLauncher",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1171,
-      "forks": 807,
+      "totalStars": 1172,
+      "forks": 810,
       "starsToday": 6,
       "rank": 12
     },
@@ -181,7 +181,7 @@
       "description": "Apache CloudStack is an opensource Infrastructure as a Service (IaaS) cloud computing platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3172,
+      "totalStars": 3175,
       "forks": 1458,
       "starsToday": 1,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 104480,
-      "forks": 12037,
+      "totalStars": 104520,
+      "forks": 12039,
       "starsToday": 109,
       "rank": 15
     },
@@ -207,7 +207,7 @@
       "description": "Apache Beam is a unified programming model for Batch and Streaming data processing.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8763,
+      "totalStars": 8764,
       "forks": 4838,
       "starsToday": 4,
       "rank": 16
@@ -220,8 +220,8 @@
       "description": "Agentic AI Framework for Java Developers",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 11300,
-      "forks": 2539,
+      "totalStars": 11301,
+      "forks": 2541,
       "starsToday": 2,
       "rank": 17
     }

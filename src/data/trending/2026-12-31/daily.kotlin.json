@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1391,
-      "forks": 222,
-      "starsToday": 101,
+      "totalStars": 1433,
+      "forks": 225,
+      "starsToday": 178,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2455,
-      "forks": 164,
-      "starsToday": 50,
+      "totalStars": 2473,
+      "forks": 166,
+      "starsToday": 49,
       "rank": 2
     },
     {
@@ -38,7 +38,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53715,
+      "totalStars": 53725,
       "forks": 6536,
       "starsToday": 6,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1189,
+      "totalStars": 1196,
       "forks": 84,
       "starsToday": 13,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8395,
-      "forks": 315,
+      "totalStars": 8405,
+      "forks": 318,
       "starsToday": 50,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4600,
-      "forks": 171,
+      "totalStars": 4612,
+      "forks": 172,
       "starsToday": 105,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1567,
-      "forks": 127,
+      "totalStars": 1573,
+      "forks": 128,
       "starsToday": 14,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 3004,
-      "forks": 304,
+      "totalStars": 3005,
+      "forks": 305,
       "starsToday": 6,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15868,
-      "forks": 1361,
+      "totalStars": 15904,
+      "forks": 1362,
       "starsToday": 138,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "DroidDeck: Valve's native ARM64 Linux Steam client on Android - gamescope + proot + in-app Wayland compositor",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 136,
-      "forks": 12,
+      "totalStars": 148,
+      "forks": 13,
       "starsToday": 38,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Essential tools and mods for Android nerds",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4412,
+      "totalStars": 4418,
       "forks": 143,
       "starsToday": 17,
       "rank": 12

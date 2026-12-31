@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6641,
-      "forks": 911,
+      "totalStars": 6664,
+      "forks": 916,
       "starsToday": 106,
       "rank": 1
     },
@@ -25,9 +25,9 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15456,
-      "forks": 2066,
-      "starsToday": 34,
+      "totalStars": 15460,
+      "forks": 2071,
+      "starsToday": 20,
       "rank": 2
     },
     {
@@ -51,9 +51,9 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4823,
+      "totalStars": 4825,
       "forks": 355,
-      "starsToday": 34,
+      "starsToday": 17,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Lightweight clipboard manager for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 22840,
-      "forks": 1381,
+      "totalStars": 22843,
+      "forks": 1383,
       "starsToday": 14,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15856,
-      "forks": 866,
-      "starsToday": 41,
+      "totalStars": 15862,
+      "forks": 865,
+      "starsToday": 25,
       "rank": 6
     },
     {
@@ -90,10 +90,23 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70761,
+      "totalStars": 70763,
       "forks": 10964,
       "starsToday": 6,
       "rank": 7
+    },
+    {
+      "fullName": "laogou717/dogsc",
+      "owner": "laogou717",
+      "name": "dogsc",
+      "url": "https://github.com/laogou717/dogsc",
+      "description": "DogSC — Smooth screen capture and lightweight editing for macOS.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1348,
+      "forks": 157,
+      "starsToday": 38,
+      "rank": 8
     }
   ]
 }

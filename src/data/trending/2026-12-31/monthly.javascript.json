@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12205,
-      "forks": 755,
+      "totalStars": 12251,
+      "forks": 760,
       "starsToday": 9640,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13702,
-      "forks": 1585,
+      "totalStars": 13720,
+      "forks": 1586,
       "starsToday": 5336,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45416,
-      "forks": 2985,
+      "totalStars": 45445,
+      "forks": 2989,
       "starsToday": 11002,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123614,
-      "forks": 37662,
+      "totalStars": 123660,
+      "forks": 37673,
       "starsToday": 3973,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33994,
-      "forks": 3327,
+      "totalStars": 33998,
+      "forks": 3330,
       "starsToday": 2715,
       "rank": 5
     },
@@ -77,23 +77,10 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 116147,
-      "forks": 7979,
+      "totalStars": 116234,
+      "forks": 7985,
       "starsToday": 14886,
       "rank": 6
-    },
-    {
-      "fullName": "lemomo-ai/lemo-opuscar",
-      "owner": "lemomo-ai",
-      "name": "lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 34826,
-      "forks": 4626,
-      "starsToday": 12110,
-      "rank": 7
     },
     {
       "fullName": "coreyhaines31/marketingskills",
@@ -103,10 +90,10 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 70276,
-      "forks": 10519,
+      "totalStars": 70344,
+      "forks": 10528,
       "starsToday": 6625,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "heydamir/unslop",
@@ -116,10 +103,10 @@
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 35844,
-      "forks": 2420,
+      "totalStars": 35941,
+      "forks": 2426,
       "starsToday": 12287,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "iart-ai/motion-skills",
@@ -129,10 +116,10 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 3973,
-      "forks": 496,
+      "totalStars": 3989,
+      "forks": 497,
       "starsToday": 1576,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "affaan-m/ECC",
@@ -142,10 +129,10 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 332477,
-      "forks": 48355,
+      "totalStars": 332608,
+      "forks": 48377,
       "starsToday": 20591,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "DietrichGebert/ponytail",
@@ -155,10 +142,10 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 222977,
-      "forks": 13304,
+      "totalStars": 223140,
+      "forks": 13319,
       "starsToday": 22112,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "prettier/prettier",
@@ -169,9 +156,9 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "totalStars": 52874,
-      "forks": 5123,
+      "forks": 5129,
       "starsToday": 511,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "citrolabs/ego-lite",
@@ -181,10 +168,10 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 30739,
-      "forks": 1732,
+      "totalStars": 30770,
+      "forks": 1734,
       "starsToday": 5864,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "HeyPuter/everything",
@@ -194,10 +181,10 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 19082,
-      "forks": 1815,
+      "totalStars": 19195,
+      "forks": 1825,
       "starsToday": 9093,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "greensock/GSAP",
@@ -207,10 +194,10 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33483,
-      "forks": 2726,
+      "totalStars": 33499,
+      "forks": 2728,
       "starsToday": 2046,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "serhii-londar/open-source-mac-os-apps",
@@ -220,10 +207,10 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 52726,
+      "totalStars": 52727,
       "forks": 4087,
       "starsToday": 1204,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "projectdiscovery/nuclei-templates",
@@ -234,9 +221,9 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "totalStars": 13643,
-      "forks": 3912,
+      "forks": 3913,
       "starsToday": 232,
-      "rank": 18
+      "rank": 17
     }
   ]
 }

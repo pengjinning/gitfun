@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122148,
-      "forks": 12165,
+      "totalStars": 122166,
+      "forks": 12172,
       "starsToday": 2561,
       "rank": 1
     },
@@ -38,8 +38,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9786,
-      "forks": 3704,
+      "totalStars": 9787,
+      "forks": 3709,
       "starsToday": 314,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70761,
+      "totalStars": 70763,
       "forks": 10964,
       "starsToday": 257,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9089,
-      "forks": 519,
+      "totalStars": 9091,
+      "forks": 520,
       "starsToday": 1086,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15414,
+      "totalStars": 15418,
       "forks": 813,
       "starsToday": 1142,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16276,
-      "forks": 1565,
+      "totalStars": 16289,
+      "forks": 1569,
       "starsToday": 1468,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3417,
+      "totalStars": 3425,
       "forks": 269,
       "starsToday": 1055,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15456,
-      "forks": 2066,
+      "totalStars": 15460,
+      "forks": 2071,
       "starsToday": 387,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 20231,
-      "forks": 1485,
+      "totalStars": 20249,
+      "forks": 1487,
       "starsToday": 4109,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 809,
+      "totalStars": 814,
       "forks": 86,
       "starsToday": 302,
       "rank": 12
@@ -181,8 +181,8 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9073,
-      "forks": 937,
+      "totalStars": 9072,
+      "forks": 938,
       "starsToday": 93,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3494,
+      "totalStars": 3497,
       "forks": 597,
       "starsToday": 160,
       "rank": 15
@@ -207,8 +207,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 52856,
-      "forks": 1831,
+      "totalStars": 52860,
+      "forks": 1832,
       "starsToday": 826,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1762,
+      "totalStars": 1763,
       "forks": 269,
       "starsToday": 108,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30594,
+      "totalStars": 30597,
       "forks": 1089,
       "starsToday": 279,
       "rank": 18

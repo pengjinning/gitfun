@@ -1,0 +1,13 @@
+{
+  "fullName": "laogou717/dogsc",
+  "fetchedAt": "2026-12-31T18:13:35.086Z",
+  "topics": [],
+  "openIssues": 17,
+  "homepage": "https://laogou717.github.io/dogsc/",
+  "license": "MIT",
+  "createdAt": "2026-08-23T13:00:39Z",
+  "pushedAt": "2026-12-31T16:40:36Z",
+  "readmeExcerpt": "第一次打开时遇到「无法验证开发者」？先看首次打开图解。进入录制条后，可以对照五种录制模式选择录制范围。\n\n直接剪已有素材 从欢迎页或录制条打开「项目库」，点「新建项目」或按 ⌘N 。选好画面比例和帧率，把视频或图片拖进剪辑台。DogSC 会将素材复制进项目，按顺序放到主轨。空项目也可以关掉后再继续。",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/128354383?v=4",
+  "descriptionZh": "DogSC — 适用于 macOS 的流畅屏幕捕获和轻量级编辑。"
+}

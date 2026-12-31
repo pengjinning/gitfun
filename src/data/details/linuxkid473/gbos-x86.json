@@ -16,5 +16,5 @@
   "pushedAt": "2026-12-31T09:39:06Z",
   "readmeExcerpt": "Welcome. gbOS86 puts Googlebook OS, Google's Android desktop, on ordinary Intel and AMD laptops. You get the desktop, the Play Store and your apps, with Wi-Fi, Bluetooth, sound and touchpad drivers picked for your machine at every start. You can try it from a USB stick without touching your disk, and install it once you're happy.\n\nOne program that checks your computer, builds the image and writes it to a USB stick.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/207131026?v=4",
-  "descriptionZh": null
+  "descriptionZh": "gbOS86：运行在普通英特尔笔记本电脑（第6代及以上）上的Googlebook操作系统：CPU指令仿真、已修补的库、开机时硬件检测、实时/安装程序U盘。"
 }

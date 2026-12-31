@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -25,8 +25,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28209,
-      "forks": 1651,
+      "totalStars": 28210,
+      "forks": 1653,
       "starsToday": 15,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "3D Graphics Creation Tools",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5663,
+      "totalStars": 5664,
       "forks": 698,
       "starsToday": 26,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 82058,
-      "forks": 11779,
+      "totalStars": 82069,
+      "forks": 11785,
       "starsToday": 90,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7826,
+      "totalStars": 7834,
       "forks": 6662,
       "starsToday": 31,
       "rank": 5
@@ -79,7 +79,7 @@
       "languageColor": "#555555",
       "totalStars": 4445,
       "forks": 1752,
-      "starsToday": 1,
+      "starsToday": 2,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51119,
-      "forks": 3141,
+      "totalStars": 51128,
+      "forks": 3142,
       "starsToday": 32,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 78216,
+      "totalStars": 78224,
       "forks": 25010,
       "starsToday": 32,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7481,
+      "totalStars": 7483,
       "forks": 2974,
       "starsToday": 5,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159792,
-      "forks": 14610,
+      "totalStars": 159811,
+      "forks": 14614,
       "starsToday": 147,
       "rank": 10
     }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1391,
-      "forks": 222,
+      "totalStars": 1434,
+      "forks": 226,
       "starsToday": 249,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11968,
+      "totalStars": 11975,
       "forks": 605,
       "starsToday": 227,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11833,
-      "forks": 1355,
+      "totalStars": 11840,
+      "forks": 1356,
       "starsToday": 116,
       "rank": 3
     },
@@ -57,19 +57,6 @@
       "rank": 4
     },
     {
-      "fullName": "ahXN00/OwnTV",
-      "owner": "ahXN00",
-      "name": "OwnTV",
-      "url": "https://github.com/ahXN00/OwnTV",
-      "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1174,
-      "forks": 262,
-      "starsToday": 176,
-      "rank": 5
-    },
-    {
       "fullName": "LegadoTeam/legado",
       "owner": "LegadoTeam",
       "name": "legado",
@@ -77,10 +64,10 @@
       "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2439,
-      "forks": 552,
+      "totalStars": 2442,
+      "forks": 553,
       "starsToday": 120,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "fw867/hypercar",
@@ -90,10 +77,10 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 668,
+      "totalStars": 673,
       "forks": 109,
       "starsToday": 151,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "cx342662/CatTV",
@@ -103,10 +90,10 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 965,
+      "totalStars": 979,
       "forks": 91,
       "starsToday": 275,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "prototux/AARE",
@@ -116,10 +103,10 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1029,
+      "totalStars": 1031,
       "forks": 111,
       "starsToday": 174,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "keiyoushi/extensions-source",
@@ -129,10 +116,10 @@
       "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5036,
-      "forks": 1956,
+      "totalStars": 5037,
+      "forks": 1957,
       "starsToday": 28,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "realidkroo/Mochy-Music",
@@ -142,10 +129,10 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12598,
-      "forks": 433,
+      "totalStars": 12663,
+      "forks": 435,
       "starsToday": 2204,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "Varun7009/Obsidian-Music",
@@ -155,10 +142,10 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 669,
+      "totalStars": 671,
       "forks": 40,
       "starsToday": 72,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "Fate-Grand-Automata/FGA",
@@ -171,7 +158,7 @@
       "totalStars": 2552,
       "forks": 406,
       "starsToday": 31,
-      "rank": 13
+      "rank": 12
     }
   ]
 }

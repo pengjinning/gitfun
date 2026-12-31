@@ -18,5 +18,5 @@
   "pushedAt": "2026-12-31T06:48:37Z",
   "readmeExcerpt": "Проект нацелен прежде всего на маломощные embedded устройства - роутеры, работающие под OpenWrt. Поддерживаются традиционные Linux-системы, FreeBSD, OpenBSD, Windows. MacOS не поддерживается и вряд ли будет по техническим причинам.\n\nIf you find this project useful and wish to donate here are crypto wallets :",
   "avatarUrl": "https://avatars.githubusercontent.com/u/9076680?v=4",
-  "descriptionZh": null
+  "descriptionZh": "反 DPI 软件"
 }

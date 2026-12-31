@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:14:52.795Z",
+  "fetchedAt": "2026-12-31T18:12:25.917Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9934,
-      "forks": 2544,
+      "forks": 2545,
       "starsToday": 32,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 7715,
-      "forks": 1410,
+      "forks": 1411,
       "starsToday": 142,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 819,
+      "totalStars": 826,
       "forks": 149,
       "starsToday": 205,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8504,
-      "forks": 3597,
+      "totalStars": 8509,
+      "forks": 3599,
       "starsToday": 114,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 34578,
-      "forks": 15833,
+      "totalStars": 34585,
+      "forks": 15832,
       "starsToday": 186,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14388,
-      "forks": 2002,
+      "totalStars": 14391,
+      "forks": 2004,
       "starsToday": 136,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41734,
-      "forks": 4181,
+      "totalStars": 41737,
+      "forks": 4186,
       "starsToday": 170,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2788,
-      "forks": 3216,
+      "totalStars": 2789,
+      "forks": 3218,
       "starsToday": 38,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 332,
+      "totalStars": 335,
       "forks": 783,
       "starsToday": 11,
       "rank": 9
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 9713,
-      "forks": 4544,
+      "forks": 4546,
       "starsToday": 18,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Style and Grammar Checker for 25+ Languages",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15435,
-      "forks": 1637,
+      "totalStars": 15436,
+      "forks": 1638,
       "starsToday": 40,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26886,
+      "totalStars": 26887,
       "forks": 9911,
       "starsToday": 39,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25057,
-      "forks": 6640,
+      "totalStars": 25058,
+      "forks": 6642,
       "starsToday": 10,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6534,
-      "forks": 338,
+      "totalStars": 6536,
+      "forks": 337,
       "starsToday": 137,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 44305,
-      "forks": 9050,
+      "totalStars": 44308,
+      "forks": 9048,
       "starsToday": 245,
       "rank": 15
     },
