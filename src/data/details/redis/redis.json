@@ -1,6 +1,6 @@
 {
   "fullName": "redis/redis",
-  "fetchedAt": "2026-12-29T12:17:20.478Z",
+  "fetchedAt": "2026-12-31T12:16:42.535Z",
   "topics": [
     "cache",
     "caching",
@@ -23,12 +23,12 @@
     "vector-databases",
     "vector-search"
   ],
-  "openIssues": 3249,
+  "openIssues": 3263,
   "homepage": "http://redis.io",
   "license": null,
   "createdAt": "2009-03-21T22:32:25Z",
-  "pushedAt": "2026-12-29T08:51:48Z",
+  "pushedAt": "2026-12-30T11:47:26Z",
   "readmeExcerpt": "This document serves as both a quick start guide to Redis and a detailed resource for building it from source.\n\nFor developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1529926?v=4",
-  "descriptionZh": "对于构建实时数据驱动应用程序的开发人员来说，Redis 是首选、速度最快且功能最丰富的缓存、数据结构服务器以及文档和向量查询引擎。"
+  "descriptionZh": "对于正在构建实时数据驱动型应用程序的开发人员来说，Redis 是首选的、最快且功能最丰富的缓存、数据结构服务器以及文档和向量查询引擎。"
 }

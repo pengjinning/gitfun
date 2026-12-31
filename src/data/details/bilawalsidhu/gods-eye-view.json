@@ -1,0 +1,26 @@
+{
+  "fullName": "bilawalsidhu/gods-eye-view",
+  "fetchedAt": "2026-12-31T12:16:11.616Z",
+  "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry",
+    "satellite-tracking",
+    "spatial-intelligence",
+    "webgl",
+    "worldview"
+  ],
+  "openIssues": 414,
+  "homepage": "https://godseyeview.ai/",
+  "license": null,
+  "createdAt": "2026-06-22T23:37:22Z",
+  "pushedAt": "2026-12-31T09:34:59Z",
+  "readmeExcerpt": "God's Eye View brings public signals into one explorable globe. Track the world live. Talk to it. Break it. Extend it.\n\nFlight transponders, ship beacons, orbital elements, seismographs, and public cameras already tell us a lot about the world. God's Eye View puts them in the same place, so you can move between a global picture and an individual aircraft, ship, or street. It runs locally in your browser, with source code you can inspect and extend.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/106619546?v=4",
+  "descriptionZh": "God's Eye View：浏览器中的间谍卫星模拟器，只不过数据是真实的。在逼真的 3D 地球仪上实时呈现开源空间智能。官方网站：godseyeview.ai"
+}

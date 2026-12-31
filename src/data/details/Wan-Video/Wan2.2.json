@@ -1,11 +1,11 @@
 {
   "fullName": "Wan-Video/Wan2.2",
-  "fetchedAt": "2026-12-30T06:20:10.753Z",
+  "fetchedAt": "2026-12-31T12:17:23.950Z",
   "topics": [
     "aigc",
     "video-generation"
   ],
-  "openIssues": 407,
+  "openIssues": 408,
   "homepage": "https://wan.video",
   "license": "Apache-2.0",
   "createdAt": "2025-07-28T08:17:01Z",

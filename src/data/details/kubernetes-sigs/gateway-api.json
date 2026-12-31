@@ -1,0 +1,19 @@
+{
+  "fullName": "kubernetes-sigs/gateway-api",
+  "fetchedAt": "2026-12-31T12:16:24.248Z",
+  "topics": [
+    "gateway-api",
+    "k8s-sig-network",
+    "kubernetes",
+    "networking",
+    "sig-network"
+  ],
+  "openIssues": 191,
+  "homepage": "https://gateway-api.sigs.k8s.io",
+  "license": "Apache-2.0",
+  "createdAt": "2019-11-01T20:33:32Z",
+  "pushedAt": "2026-12-30T08:02:20Z",
+  "readmeExcerpt": "The Gateway API is a part of [SIG Network][sn], and this repository contains the specification and Custom Resource Definitions (CRDs).\n\nThe latest supported version is v1 as released by the [v1.7.1 release][ghrelease] of this project.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/36015203?v=4",
+  "descriptionZh": "复合服务（例如 Ingress）和负载均衡 API 下一版本的存储库。"
+}

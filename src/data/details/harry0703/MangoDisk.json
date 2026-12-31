@@ -1,6 +1,6 @@
 {
   "fullName": "harry0703/MangoDisk",
-  "fetchedAt": "2026-12-29T12:16:36.187Z",
+  "fetchedAt": "2026-12-31T12:16:19.338Z",
   "topics": [
     "app-uninstaller",
     "cache-cleaner",
@@ -23,7 +23,7 @@
     "uninstaller",
     "windows"
   ],
-  "openIssues": 24,
+  "openIssues": 26,
   "homepage": "https://mangodisk.app",
   "license": "GPL-3.0",
   "createdAt": "2026-08-01T03:00:29Z",

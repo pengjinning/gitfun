@@ -1,0 +1,28 @@
+{
+  "fullName": "gogs/gogs",
+  "fetchedAt": "2026-12-31T12:16:24.806Z",
+  "topics": [
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "docker",
+    "git",
+    "go",
+    "gogs",
+    "kubernetes",
+    "mysql",
+    "postgresql",
+    "self-hosted",
+    "source-code-management",
+    "sqlite3",
+    "version-control"
+  ],
+  "openIssues": 784,
+  "homepage": "https://gogs.io",
+  "license": "MIT",
+  "createdAt": "2014-02-12T01:57:08Z",
+  "pushedAt": "2026-12-30T01:54:26Z",
+  "readmeExcerpt": "The Gogs (/gɑgz/) project aims to build a simple, stable and extensible self-hosted Git service that can be set up in the most painless way. With Go, this can be done with an independent binary distribution across all platforms that Go supports, including Linux, macOS, Windows and ARM-based systems.\n\nPlease visit our home page for user documentation. Please refer to CHANGELOG.md for list of changes in each releases. Want to try it before doing anything else? Do it online! Having trouble? Help yourself with troubleshooting or ask questions in Discussions. Want to help with localization? Check out the localization documentation. Ready to get hands dirty? Read our contributing guide. Hmm... What…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6656686?v=4",
+  "descriptionZh": "轻松托管您自己的 Git 服务"
+}

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:18:26.079Z",
+  "fetchedAt": "2026-12-31T12:14:52.795Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4726,
-      "forks": 424,
+      "totalStars": 4766,
+      "forks": 426,
       "starsToday": 1662,
       "rank": 1
-    },
-    {
-      "fullName": "darktable-org/darktable",
-      "owner": "darktable-org",
-      "name": "darktable",
-      "url": "https://github.com/darktable-org/darktable",
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 13892,
-      "forks": 1577,
-      "starsToday": 115,
-      "rank": 2
     },
     {
       "fullName": "tr4m0ryp/tr4mpass",
@@ -38,10 +25,10 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2134,
-      "forks": 530,
+      "totalStars": 2137,
+      "forks": 531,
       "starsToday": 324,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "ESPARGOS/esp-sdr",
@@ -51,23 +38,10 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2272,
-      "forks": 348,
+      "totalStars": 2278,
+      "forks": 349,
       "starsToday": 277,
-      "rank": 4
-    },
-    {
-      "fullName": "meta/muse-gadget-sdk",
-      "owner": "meta",
-      "name": "muse-gadget-sdk",
-      "url": "https://github.com/meta/muse-gadget-sdk",
-      "description": "Open source SDK to build Muse gadgets",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 3580,
-      "forks": 900,
-      "starsToday": 171,
-      "rank": 5
+      "rank": 3
     },
     {
       "fullName": "opa334/Dopamine",
@@ -77,10 +51,10 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7818,
-      "forks": 6663,
+      "totalStars": 7826,
+      "forks": 6662,
       "starsToday": 139,
-      "rank": 6
+      "rank": 4
     },
     {
       "fullName": "apache/nuttx",
@@ -91,35 +65,22 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 4195,
-      "forks": 1869,
+      "forks": 1871,
       "starsToday": 11,
-      "rank": 7
+      "rank": 5
     },
     {
-      "fullName": "containers/bubblewrap",
-      "owner": "containers",
-      "name": "bubblewrap",
-      "url": "https://github.com/containers/bubblewrap",
-      "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
+      "fullName": "darktable-org/darktable",
+      "owner": "darktable-org",
+      "name": "darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 10171,
-      "forks": 448,
-      "starsToday": 107,
-      "rank": 8
-    },
-    {
-      "fullName": "mgba-emu/mgba",
-      "owner": "mgba-emu",
-      "name": "mgba",
-      "url": "https://github.com/mgba-emu/mgba",
-      "description": "mGBA Game Boy Advance Emulator",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 7766,
-      "forks": 1242,
-      "starsToday": 65,
-      "rank": 9
+      "totalStars": 13897,
+      "forks": 1577,
+      "starsToday": 115,
+      "rank": 6
     },
     {
       "fullName": "libuv/libuv",
@@ -129,10 +90,36 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27425,
+      "totalStars": 27426,
       "forks": 4069,
       "starsToday": 31,
-      "rank": 10
+      "rank": 7
+    },
+    {
+      "fullName": "HandBrake/HandBrake",
+      "owner": "HandBrake",
+      "name": "HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description": "HandBrake's development repository",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 25692,
+      "forks": 1821,
+      "starsToday": 175,
+      "rank": 8
+    },
+    {
+      "fullName": "drakmor/nanoDNS",
+      "owner": "drakmor",
+      "name": "nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 954,
+      "forks": 45,
+      "starsToday": 189,
+      "rank": 9
     },
     {
       "fullName": "itsPLK/ps5-payload-manager",
@@ -142,23 +129,10 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1190,
-      "forks": 112,
+      "totalStars": 1195,
+      "forks": 113,
       "starsToday": 96,
-      "rank": 11
-    },
-    {
-      "fullName": "openwrt/openwrt",
-      "owner": "openwrt",
-      "name": "openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 29980,
-      "forks": 13870,
-      "starsToday": 149,
-      "rank": 12
+      "rank": 10
     }
   ]
 }

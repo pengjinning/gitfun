@@ -1,6 +1,6 @@
 {
   "fullName": "89luca89/distrobox",
-  "fetchedAt": "2026-12-27T12:15:39.050Z",
+  "fetchedAt": "2026-12-31T12:17:03.391Z",
   "topics": [
     "almalinux",
     "alpine",
@@ -23,11 +23,11 @@
     "tools",
     "ubuntu"
   ],
-  "openIssues": 164,
+  "openIssues": 116,
   "homepage": "https://distrobox.it/",
   "license": "GPL-3.0",
   "createdAt": "2021-11-18T15:41:03Z",
-  "pushedAt": "2026-12-27T11:19:53Z",
+  "pushedAt": "2026-12-31T09:53:31Z",
   "readmeExcerpt": "current logo credits David Lapshin\n\nUse any Linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Distrobox uses podman, docker or lilipod to create containers using the Linux distribution of your choice. The created container will be tightly integrated with the host, allowing sharing of the HOME directory of the user, external storage, external USB devices and graphical apps (X11/Wayland), and audio.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/598882?v=4",
   "descriptionZh": "在终端中使用任何Linux发行版。实现与软件的向后和向前兼容性，并可自由使用您更习惯的任何发行版。镜像地址：https://gitlab.com/89luca89/distrobox"

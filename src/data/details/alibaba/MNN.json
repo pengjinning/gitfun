@@ -1,0 +1,25 @@
+{
+  "fullName": "alibaba/MNN",
+  "fetchedAt": "2026-12-31T12:16:35.839Z",
+  "topics": [
+    "arm",
+    "convolution",
+    "deep-learning",
+    "embedded-devices",
+    "llm",
+    "machine-learning",
+    "ml",
+    "mnn",
+    "transformer",
+    "vulkan",
+    "winograd-algorithm"
+  ],
+  "openIssues": 184,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2019-04-15T07:40:18Z",
+  "pushedAt": "2026-12-31T02:15:25Z",
+  "readmeExcerpt": "[2026/11/04] We released MNN-Pocket-0.3B, a 300M-parameter mobile-app-native language model for Chinese/English instruction following. The MNN team co-designed its architecture, training methods, and inference engine around smartphone apps' task requirements and resource budgets. It supports 32K context; the INT4 (W4A16) QAT MNN build occupies only 173 MB and achieves 350 tok/s decode throughput in tests on iPhone 18 Pro. Released under Apache 2.0.\n\nMNN is a highly efficient and lightweight deep learning framework. It supports inference and training of deep learning models and has industry-leading performance for inference and training on-device. At present, MNN has been integrated into more…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1961952?v=4",
+  "descriptionZh": "MNN：一款超快、轻量级的推理引擎，经过阿里巴巴的实战检验，为高性能的端上大语言模型和边缘 AI 提供支持。"
+}

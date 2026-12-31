@@ -1,0 +1,29 @@
+{
+  "fullName": "karma9874/AndroRAT",
+  "fetchedAt": "2026-12-31T12:17:07.302Z",
+  "topics": [
+    "android",
+    "android-application",
+    "android-rat",
+    "androrat",
+    "apk",
+    "backdoor",
+    "exploit",
+    "hacktoberfest",
+    "interpreter",
+    "interpreter-commands",
+    "java",
+    "python",
+    "rat",
+    "reverse-shell",
+    "sockets"
+  ],
+  "openIssues": 50,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2020-03-22T09:31:28Z",
+  "pushedAt": "2024-07-17T17:22:43Z",
+  "readmeExcerpt": "Disclaimer : This software is meant for educational purposes only. I'm not responsible for any malicious use of the app.\n\nAndroRAT is a tool designed to give the control of the android system remotely and retrieve informations from it. Androrat is a client/server application developed in Java Android for the client side and the Server is in Python.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/33444666?v=4",
+  "descriptionZh": "一款使用套接字的简单Android远程管理工具。它在客户端使用Java，在服务端使用Python。"
+}

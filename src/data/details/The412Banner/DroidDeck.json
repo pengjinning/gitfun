@@ -1,0 +1,13 @@
+{
+  "fullName": "The412Banner/DroidDeck",
+  "fetchedAt": "2026-12-31T12:16:55.095Z",
+  "topics": [],
+  "openIssues": 7,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-19T17:39:22Z",
+  "pushedAt": "2026-12-28T23:04:53Z",
+  "readmeExcerpt": "DroidDeck brings the SteamOS experience to Android: Steam Gaming Mode, full Linux desktop, integration with GOG, Epic Games, Xbox, and other storefronts, Steam VR, and more!\n\nThe official website is droid-deck.dev. Only download DroidDeck from this repository's Releases.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/205237651?v=4",
+  "descriptionZh": "DroidDeck：Valve的Android原生ARM64 Linux Steam客户端 - gamescope + proot + 应用内Wayland合成器"
+}

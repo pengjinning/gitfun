@@ -1,6 +1,6 @@
 {
   "fullName": "shanraisshan/claude-code-best-practice",
-  "fetchedAt": "2026-12-30T06:20:10.293Z",
+  "fetchedAt": "2026-12-31T12:17:23.454Z",
   "topics": [
     "agentic-ai",
     "agentic-coding",
@@ -23,12 +23,12 @@
     "pakistani-developer",
     "vibe-coding"
   ],
-  "openIssues": 90,
+  "openIssues": 92,
   "homepage": "https://linkedin.com/in/shanraisshan",
   "license": "MIT",
   "createdAt": "2025-10-31T14:15:28Z",
-  "pushedAt": "2026-12-30T06:04:26Z",
+  "pushedAt": "2026-12-31T06:32:33Z",
   "readmeExcerpt": "= Agents · = Commands · = Skills\n\nVisit the How to Use section to take full advantage of this repo.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/11731897?v=4",
-  "descriptionZh": "从氛围编码到代理工程 - 实践使克劳德变得完美"
+  "descriptionZh": "从氛围编码到代理工程——实践出真知，让Claude臻于完美"
 }

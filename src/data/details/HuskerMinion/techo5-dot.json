@@ -1,6 +1,6 @@
 {
   "fullName": "HuskerMinion/techo5-dot",
-  "fetchedAt": "2026-12-30T12:16:44.667Z",
+  "fetchedAt": "2026-12-31T12:17:00.807Z",
   "topics": [
     "alexa-alternative",
     "alpine-linux",
@@ -17,12 +17,12 @@
     "voice-assistant",
     "wake-word"
   ],
-  "openIssues": 42,
+  "openIssues": 48,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-09-16T15:54:17Z",
-  "pushedAt": "2026-12-30T11:34:49Z",
+  "pushedAt": "2026-12-31T12:10:51Z",
   "readmeExcerpt": "Your Echo Dot, minus Amazon's cloud. Linux inside, Home Assistant in charge.\n\nTECHO5 Dot replaces Fire OS and Alexa on eleven Amazon Echo speakers (Dots, Echos, the Echo Plus, the Input and the Pop) with a small Alpine Linux system and one daemon, echod. Each becomes a local Home Assistant voice satellite: it hears the wake word on the device, talks to Home Assistant over its encrypted native API, and sends nothing to Amazon. It uses the internet only to check this repo for ed25519-signed updates and set its clock. It's a sibling of TECHO5, which does the same for the Echo Show 5; both run the same daemon source, built per device.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4",
-  "descriptionZh": "适用于 Echo Dot 第 2 代至第 5 代、Echo 第 2 代和第 4 代、Echo 输入和 Echo Pop 的 Linux 固件：无 Fire 操作系统，无 Alexa。本地 Home Assistant 语音卫星，具有设备唤醒词、蓝牙扬声器模式和签名 A/B 更新。"
+  "descriptionZh": "适用于 Echo Dot 第 2 代至第 5 代、Echo 第 2 代和第 4 代、Echo Input 和 Echo Pop 的 Linux 固件：无 Fire OS，无 Alexa。一款本地 Home Assistant 语音卫星，具备设备内置唤醒词、蓝牙扬声器模式和签名 A/B 更新。"
 }

@@ -1,0 +1,18 @@
+{
+  "fullName": "OpenBMB/MiniCPM-o",
+  "fetchedAt": "2026-12-31T12:16:02.831Z",
+  "topics": [
+    "minicpm",
+    "minicpm-o",
+    "minicpm-v",
+    "multi-modal"
+  ],
+  "openIssues": 80,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2024-01-29T05:30:33Z",
+  "pushedAt": "2026-12-31T01:27:37Z",
+  "readmeExcerpt": "2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. The blog, model weights, and deployment guides are now available! See released resources. 2026-12-23 📢📢📢 We release MiniCPM-o 5.5 API, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application.\n\nMiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends full-duplex interaction from conversation to autonomous action. It continuously processes live video and audio while speaking, reasoning, and calling tools.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/89920203?v=4",
+  "descriptionZh": "在思考和行动时看、听、说。"
+}

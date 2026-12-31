@@ -1,0 +1,20 @@
+{
+  "fullName": "schlagmichdoch/PairDrop",
+  "fetchedAt": "2026-12-31T12:16:10.589Z",
+  "topics": [
+    "file-sharing",
+    "indexeddb",
+    "nodejs",
+    "pwa",
+    "webrtc",
+    "websockets"
+  ],
+  "openIssues": 130,
+  "homepage": "https://pairdrop.net",
+  "license": "GPL-3.0",
+  "createdAt": "2023-01-07T13:25:11Z",
+  "pushedAt": "2026-12-21T18:59:21Z",
+  "readmeExcerpt": "File sharing on your local network that works on all platforms.\n\nA multi-platform AirDrop-like solution that works. - Send images, documents or text via peer-to-peer connection to devices on the same local network. Internet transfers - Join temporary public rooms to transfer files easily over the Internet. Web-app - Works on all devices with a modern web-browser.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52242352?v=4",
+  "descriptionZh": "PairDrop：跨平台传输文件。无需设置，无需注册。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "obsproject/obs-studio",
-  "fetchedAt": "2026-12-26T18:13:03.559Z",
+  "fetchedAt": "2026-12-31T12:16:41.042Z",
   "topics": [
     "c",
     "c-plus-plus",
@@ -14,11 +14,11 @@
     "video-recording",
     "youtube-live"
   ],
-  "openIssues": 1222,
+  "openIssues": 1226,
   "homepage": "https://obsproject.com",
   "license": "GPL-2.0",
   "createdAt": "2013-10-01T02:40:31Z",
-  "pushedAt": "2026-12-24T23:48:12Z",
+  "pushedAt": "2026-12-30T00:41:23Z",
   "readmeExcerpt": ".. image:: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml/badge.svg?branch=master :alt: OBS Studio Build Status - GitHub Actions :target: https://github.com/obsproject/obs-studio/actions/workflows/push.yaml?query=branch%3Amaster\n\n.. image:: https://badges.crowdin.net/obs-studio/localized.svg :alt: OBS Studio Translation Project Progress :target: https://crowdin.com/project/obs-studio",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7725691?v=4",
   "descriptionZh": "OBS Studio - 用于直播和屏幕录制的免费开源软件"

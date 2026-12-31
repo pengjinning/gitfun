@@ -1,0 +1,27 @@
+{
+  "fullName": "mastra-ai/mastra",
+  "fetchedAt": "2026-12-31T12:16:07.543Z",
+  "topics": [
+    "agents",
+    "ai",
+    "chatbots",
+    "evals",
+    "javascript",
+    "llm",
+    "mcp",
+    "nextjs",
+    "nodejs",
+    "reactjs",
+    "tts",
+    "typescript",
+    "workflows"
+  ],
+  "openIssues": 922,
+  "homepage": "https://mastra.ai",
+  "license": null,
+  "createdAt": "2024-08-06T20:44:31Z",
+  "pushedAt": "2026-12-31T08:08:40Z",
+  "readmeExcerpt": "Mastra is a framework for building AI-powered applications and agents with a modern TypeScript stack.\n\nIt includes everything you need to go from early prototypes to production-ready applications. Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, or you can deploy it anywhere as a standalone server. It's the easiest way to build, tune, and scale reliable AI products.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/149120496?v=4",
+  "descriptionZh": "Mastra 是用于人工智能驱动的应用程序和代理的现代 TypeScript 框架。"
+}

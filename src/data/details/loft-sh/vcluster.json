@@ -1,0 +1,24 @@
+{
+  "fullName": "loft-sh/vcluster",
+  "fetchedAt": "2026-12-31T12:16:25.281Z",
+  "topics": [
+    "cloud-native",
+    "helm",
+    "k3s",
+    "k8s",
+    "kubectl",
+    "kubernetes",
+    "multi-tenancy",
+    "platform-engineering",
+    "vcluster",
+    "virtual-clusters"
+  ],
+  "openIssues": 232,
+  "homepage": "https://www.vcluster.com",
+  "license": "Apache-2.0",
+  "createdAt": "2021-04-08T14:47:46Z",
+  "pushedAt": "2026-12-29T12:41:34Z",
+  "readmeExcerpt": "vCluster creates Tenant Clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.\n\nEvery cluster becomes a product you can ship. Sell it to customers or serve it to internal teams from the same platform, with each tenant seeing only their own cluster and nothing else. The control plane stays invisible to tenants: no shared control plane nodes, no in-cluster agent pods, and no lateral path between environments.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65466868?v=4",
+  "descriptionZh": "vCluster创建租户集群：以托管Kubernetes的形式提供完全隔离的环境，或作为Slurm、Ray、Run:ai和推理集群的基础。每个集群都有自己的API服务器、CRD和RBAC，并运行在现有集群上或独立运行在裸机上。CNCF认证的Kubernetes。"
+}

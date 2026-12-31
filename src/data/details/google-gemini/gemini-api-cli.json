@@ -1,11 +1,11 @@
 {
   "fullName": "google-gemini/gemini-api-cli",
-  "fetchedAt": "2026-12-24T18:15:13.281Z",
+  "fetchedAt": "2026-12-31T12:16:20.809Z",
   "topics": [
     "gemini",
     "gemini-api"
   ],
-  "openIssues": 69,
+  "openIssues": 71,
   "homepage": "https://ai.google.dev/gemini-api/docs",
   "license": "Apache-2.0",
   "createdAt": "2026-04-29T14:54:25Z",

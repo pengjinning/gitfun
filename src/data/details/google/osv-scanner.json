@@ -1,0 +1,21 @@
+{
+  "fullName": "google/osv-scanner",
+  "fetchedAt": "2026-12-31T12:16:21.284Z",
+  "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools",
+    "vulnerability-scanner"
+  ],
+  "openIssues": 122,
+  "homepage": "https://google.github.io/osv-scanner/",
+  "license": "Apache-2.0",
+  "createdAt": "2022-11-14T01:05:20Z",
+  "pushedAt": "2026-12-30T20:57:02Z",
+  "readmeExcerpt": "Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list of dependencies with the vulnerabilities that affect them.\n\nOSV-Scanner supports a wide range of project types, package managers and features, including but not limited to:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据"
+}

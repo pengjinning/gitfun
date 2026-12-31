@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:18:26.079Z",
+  "fetchedAt": "2026-12-31T12:14:52.795Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4838,
-      "forks": 441,
+      "totalStars": 4870,
+      "forks": 445,
       "starsToday": 1922,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60319,
+      "totalStars": 60342,
       "forks": 4184,
       "starsToday": 5475,
       "rank": 2
@@ -38,49 +38,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 362727,
-      "forks": 30671,
+      "totalStars": 363091,
+      "forks": 30694,
       "starsToday": 28011,
       "rank": 3
-    },
-    {
-      "fullName": "obra/superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 346277,
-      "forks": 30679,
-      "starsToday": 18717,
-      "rank": 4
-    },
-    {
-      "fullName": "cloudflare/skills",
-      "owner": "cloudflare",
-      "name": "skills",
-      "url": "https://github.com/cloudflare/skills",
-      "description": "Skills for teaching agents how to build on Cloudflare.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 3827,
-      "forks": 411,
-      "starsToday": 320,
-      "rank": 5
-    },
-    {
-      "fullName": "Dammyjay93/interface-design",
-      "owner": "Dammyjay93",
-      "name": "interface-design",
-      "url": "https://github.com/Dammyjay93/interface-design",
-      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 6282,
-      "forks": 404,
-      "starsToday": 242,
-      "rank": 6
     },
     {
       "fullName": "VoltAgent/awesome-claude-code-subagents",
@@ -90,36 +51,23 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27619,
-      "forks": 3174,
+      "totalStars": 27623,
+      "forks": 3173,
       "starsToday": 834,
-      "rank": 7
+      "rank": 4
     },
     {
-      "fullName": "linuxkid473/gbos-x86",
-      "owner": "linuxkid473",
-      "name": "gbos-x86",
-      "url": "https://github.com/linuxkid473/gbos-x86",
-      "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
+      "fullName": "Dammyjay93/interface-design",
+      "owner": "Dammyjay93",
+      "name": "interface-design",
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 425,
-      "forks": 106,
-      "starsToday": 141,
-      "rank": 8
-    },
-    {
-      "fullName": "termux/termux-packages",
-      "owner": "termux",
-      "name": "termux-packages",
-      "url": "https://github.com/termux/termux-packages",
-      "description": "A package build system for Termux.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 17714,
-      "forks": 4685,
-      "starsToday": 272,
-      "rank": 9
+      "totalStars": 6283,
+      "forks": 404,
+      "starsToday": 242,
+      "rank": 5
     },
     {
       "fullName": "addyosmani/web-quality-skills",
@@ -132,7 +80,46 @@
       "totalStars": 3385,
       "forks": 287,
       "starsToday": 245,
-      "rank": 10
+      "rank": 6
+    },
+    {
+      "fullName": "cloudflare/skills",
+      "owner": "cloudflare",
+      "name": "skills",
+      "url": "https://github.com/cloudflare/skills",
+      "description": "Skills for teaching agents how to build on Cloudflare.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 3829,
+      "forks": 411,
+      "starsToday": 320,
+      "rank": 7
+    },
+    {
+      "fullName": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 346422,
+      "forks": 30684,
+      "starsToday": 18717,
+      "rank": 8
+    },
+    {
+      "fullName": "termux/termux-packages",
+      "owner": "termux",
+      "name": "termux-packages",
+      "url": "https://github.com/termux/termux-packages",
+      "description": "A package build system for Termux.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 17717,
+      "forks": 4685,
+      "starsToday": 272,
+      "rank": 9
     },
     {
       "fullName": "dockur/macos",
@@ -142,10 +129,10 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22197,
+      "totalStars": 22201,
       "forks": 1166,
       "starsToday": 477,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "a2aproject/A2A",
@@ -155,9 +142,22 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27140,
-      "forks": 2801,
+      "totalStars": 27142,
+      "forks": 2803,
       "starsToday": 424,
+      "rank": 11
+    },
+    {
+      "fullName": "linuxkid473/gbos-x86",
+      "owner": "linuxkid473",
+      "name": "gbos-x86",
+      "url": "https://github.com/linuxkid473/gbos-x86",
+      "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "totalStars": 425,
+      "forks": 107,
+      "starsToday": 141,
       "rank": 12
     },
     {
@@ -168,8 +168,8 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 7621,
-      "forks": 300,
+      "totalStars": 7622,
+      "forks": 301,
       "starsToday": 323,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63188,
+      "totalStars": 63191,
       "forks": 3445,
       "starsToday": 1017,
       "rank": 14
@@ -194,36 +194,23 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13929,
-      "forks": 3239,
+      "totalStars": 13930,
+      "forks": 3242,
       "starsToday": 137,
       "rank": 15
     },
     {
-      "fullName": "msitarzewski/agency-agents",
-      "owner": "msitarzewski",
-      "name": "agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "fullName": "d3/d3",
+      "owner": "d3",
+      "name": "d3",
+      "url": "https://github.com/d3/d3",
+      "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 179210,
-      "forks": 29277,
-      "starsToday": 7992,
+      "totalStars": 114294,
+      "forks": 22634,
+      "starsToday": 383,
       "rank": 16
-    },
-    {
-      "fullName": "armbian/build",
-      "owner": "armbian",
-      "name": "build",
-      "url": "https://github.com/armbian/build",
-      "description": "The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "totalStars": 5636,
-      "forks": 3351,
-      "starsToday": 80,
-      "rank": 17
     }
   ]
 }

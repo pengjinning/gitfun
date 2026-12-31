@@ -1,6 +1,6 @@
 {
   "fullName": "78/xiaozhi-esp32",
-  "fetchedAt": "2026-12-30T12:16:26.908Z",
+  "fetchedAt": "2026-12-31T12:16:37.342Z",
   "topics": [
     "aec",
     "ai-companion",
@@ -20,11 +20,11 @@
     "voice-assistant",
     "wake-word"
   ],
-  "openIssues": 734,
+  "openIssues": 735,
   "homepage": "https://xiaozhi.me",
   "license": "MIT",
   "createdAt": "2024-08-31T10:08:16Z",
-  "pushedAt": "2026-12-30T09:54:55Z",
+  "pushedAt": "2026-12-31T07:46:52Z",
   "readmeExcerpt": "👉 Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】\n\nXiaoZhi AI is a real-time voice and multimodal AI interaction system for smart hardware, uniting hardware terminals, open communication protocols, the xiaozhi.me cloud agent platform, and device/cloud MCP tooling. Through standardized open protocols (MQTT + UDP encrypted audio streaming by default for production, and WebSocket for development), devices connect to cloud real-time voice conversation, emotion-aware personas, speaker recognition, voice cloning, long-term memory, knowledge bases, and vision understanding—powering smart toys, desktop companion robots, smart home appliances,…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4488133?v=4",
   "descriptionZh": null

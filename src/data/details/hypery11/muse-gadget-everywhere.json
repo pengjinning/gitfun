@@ -1,0 +1,29 @@
+{
+  "fullName": "hypery11/muse-gadget-everywhere",
+  "fetchedAt": "2026-12-31T12:16:54.632Z",
+  "topics": [
+    "alarm-clock",
+    "android",
+    "android-tv",
+    "ble",
+    "chaquopy",
+    "chromecast",
+    "home-automation",
+    "kotlin",
+    "muse-ai",
+    "muse-gadget",
+    "old-tablet",
+    "python",
+    "smart-display",
+    "smart-home",
+    "voice-assistant"
+  ],
+  "openIssues": 11,
+  "homepage": "https://github.com/hypery11/muse-gadget-everywhere#get-it",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-04T09:19:10Z",
+  "pushedAt": "2026-12-31T02:11:35Z",
+  "readmeExcerpt": "Turn the Android you already own into a gadget for Muse, Meta's personal assistant. The tablet in the drawer, last year's phone, the TV in the living room: install one app, pair it with Muse, and it has a new job. No root. Free and open source.\n\nDownload · 繁體中文 · What it can do · Ask a question",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4160414?v=4",
+  "descriptionZh": "将您已拥有的安卓设备变成 Meta 个人助理 Muse 的小工具：手机、平板电脑和电视可以唤醒您，显示卡片，并在 Muse 呼叫时响起。无需 Root。独立社区项目。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "hxreborn/morphe-patches",
-  "fetchedAt": "2026-12-29T18:15:13.938Z",
+  "fetchedAt": "2026-12-31T12:17:40.063Z",
   "topics": [
     "adblock",
     "amoled",
@@ -17,12 +17,12 @@
     "terabox",
     "viber"
   ],
-  "openIssues": 23,
+  "openIssues": 33,
   "homepage": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
   "license": "GPL-3.0",
   "createdAt": "2026-07-17T07:16:52Z",
-  "pushedAt": "2026-12-29T17:10:48Z",
-  "readmeExcerpt": "v1.117.0&nbsp;&nbsp;&middot;&nbsp;&nbsp;main&nbsp;&nbsp;&middot;&nbsp;&nbsp;1002 patches&nbsp;&nbsp;&middot;&nbsp;&nbsp;Full details\n\nClick the button below, or manually add this repo URL to Morphe Manager: https://github.com/hxreborn/morphe-patches",
+  "pushedAt": "2026-12-31T11:48:26Z",
+  "readmeExcerpt": "v1.118.1&nbsp;&nbsp;&middot;&nbsp;&nbsp;main&nbsp;&nbsp;&middot;&nbsp;&nbsp;1008 patches&nbsp;&nbsp;&middot;&nbsp;&nbsp;Full details\n\nClick the button below, or manually add this repo URL to Morphe Manager: https://github.com/hxreborn/morphe-patches",
   "avatarUrl": "https://avatars.githubusercontent.com/u/32096750?v=4",
-  "descriptionZh": "🧩 Viber、BeReal、MovieBox、Proton Mail、Proton VPN、TeraBox 等的 Android 补丁。 Morphe 提供 250 多个应用程序的 AMOLED 主题、广告去除和高级解锁。"
+  "descriptionZh": null
 }

@@ -1,0 +1,13 @@
+{
+  "fullName": "storytold/gridcraft",
+  "fetchedAt": "2026-12-31T12:16:19.851Z",
+  "topics": [],
+  "openIssues": 2994,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-07T05:18:16Z",
+  "pushedAt": "2026-12-31T11:07:45Z",
+  "readmeExcerpt": "ArtCraft is a community of artists from all walks of life. Painters, photographers, filmmakers, illustrators, designers, animators, hobbyists, and people who picked up a pencil last week. If you make things, you're one of us. Come say hi on Discord.\n\nFamiliar. Ribbon, formula bar, Name Box, sheet tabs, keyboard shortcuts, fill handle, point-mode formula entry with coloured references, Format Cells, Paste Special, conditional formatting, tables, charts and more. Everything is right where you expect it. Compatible. XLSX is the native format: styles, themes, formulas (including dynamic arrays), tables, conditional formats, validation, comments, hyperlinks, charts, pictures, sparklines, pivot…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "GridCraft：一个使用纯 Rust 编写的开源、洁净室电子表格。由艺术工艺。"
+}

@@ -1,13 +1,13 @@
 {
   "fullName": "omacom/omarchy",
-  "fetchedAt": "2026-12-29T18:14:56.665Z",
+  "fetchedAt": "2026-12-31T12:16:45.446Z",
   "topics": [],
-  "openIssues": 8861,
+  "openIssues": 8551,
   "homepage": "https://omarchy.org",
   "license": "MIT",
   "createdAt": "2025-06-01T07:26:22Z",
-  "pushedAt": "2026-12-29T16:50:30Z",
+  "pushedAt": "2026-12-31T09:02:39Z",
   "readmeExcerpt": "Omarchy is a beautiful, fun & agentic Linux distribution by DHH.\n\nRead more at omarchy.org.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/219015873?v=4",
-  "descriptionZh": "美丽、现代、有主见的 Linux"
+  "descriptionZh": "美观、现代且独具特色的 Linux"
 }

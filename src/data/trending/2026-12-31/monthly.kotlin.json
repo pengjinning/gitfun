@@ -1,9 +1,22 @@
 {
-  "fetchedAt": "2026-12-31T06:18:26.079Z",
+  "fetchedAt": "2026-12-31T12:14:52.795Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
   "repos": [
+    {
+      "fullName": "sudiptacmd/homedroid",
+      "owner": "sudiptacmd",
+      "name": "homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 5607,
+      "forks": 543,
+      "starsToday": 5372,
+      "rank": 1
+    },
     {
       "fullName": "realidkroo/Mochy-Music",
       "owner": "realidkroo",
@@ -12,10 +25,10 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12544,
-      "forks": 432,
+      "totalStars": 12598,
+      "forks": 433,
       "starsToday": 9599,
-      "rank": 1
+      "rank": 2
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -25,22 +38,9 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38385,
-      "forks": 4239,
+      "totalStars": 38415,
+      "forks": 4240,
       "starsToday": 3493,
-      "rank": 2
-    },
-    {
-      "fullName": "justshivv/Opentune",
-      "owner": "justshivv",
-      "name": "Opentune",
-      "url": "https://github.com/justshivv/Opentune",
-      "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1782,
-      "forks": 156,
-      "starsToday": 1273,
       "rank": 3
     },
     {
@@ -51,10 +51,23 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1458,
+      "totalStars": 1463,
       "forks": 169,
       "starsToday": 863,
       "rank": 4
+    },
+    {
+      "fullName": "justshivv/Opentune",
+      "owner": "justshivv",
+      "name": "Opentune",
+      "url": "https://github.com/justshivv/Opentune",
+      "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 1790,
+      "forks": 156,
+      "starsToday": 1273,
+      "rank": 5
     },
     {
       "fullName": "SimonSchubert/omalauncher",
@@ -64,10 +77,10 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1874,
-      "forks": 299,
+      "totalStars": 1876,
+      "forks": 301,
       "starsToday": 1142,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "rushiranpise/Shizuku-Next",
@@ -77,10 +90,23 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4581,
-      "forks": 170,
+      "totalStars": 4600,
+      "forks": 171,
       "starsToday": 2006,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "fullName": "ktorio/ktor",
+      "owner": "ktorio",
+      "name": "ktor",
+      "url": "https://github.com/ktorio/ktor",
+      "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 14631,
+      "forks": 1357,
+      "starsToday": 82,
+      "rank": 8
     },
     {
       "fullName": "deniscerri/ytdlnis",
@@ -90,35 +116,9 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11963,
-      "forks": 604,
+      "totalStars": 11968,
+      "forks": 605,
       "starsToday": 648,
-      "rank": 7
-    },
-    {
-      "fullName": "tiann/KernelSU",
-      "owner": "tiann",
-      "name": "KernelSU",
-      "url": "https://github.com/tiann/KernelSU",
-      "description": "A Kernel based root solution for Android",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 22881,
-      "forks": 5873,
-      "starsToday": 1752,
-      "rank": 8
-    },
-    {
-      "fullName": "RookieEnough/Orion-Store",
-      "owner": "RookieEnough",
-      "name": "Orion-Store",
-      "url": "https://github.com/RookieEnough/Orion-Store",
-      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 5152,
-      "forks": 198,
-      "starsToday": 698,
       "rank": 9
     },
     {
@@ -129,10 +129,23 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12635,
+      "totalStars": 12638,
       "forks": 480,
       "starsToday": 513,
       "rank": 10
+    },
+    {
+      "fullName": "RookieEnough/Orion-Store",
+      "owner": "RookieEnough",
+      "name": "Orion-Store",
+      "url": "https://github.com/RookieEnough/Orion-Store",
+      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 5157,
+      "forks": 197,
+      "starsToday": 698,
+      "rank": 11
     },
     {
       "fullName": "maxrave-dev/SimpMusic",
@@ -142,10 +155,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15382,
-      "forks": 930,
+      "totalStars": 15391,
+      "forks": 932,
       "starsToday": 1425,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -155,22 +168,9 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2355,
-      "forks": 133,
+      "totalStars": 2359,
+      "forks": 134,
       "starsToday": 436,
-      "rank": 12
-    },
-    {
-      "fullName": "sudiptacmd/homedroid",
-      "owner": "sudiptacmd",
-      "name": "homedroid",
-      "url": "https://github.com/sudiptacmd/homedroid",
-      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 5588,
-      "forks": 541,
-      "starsToday": 5372,
       "rank": 13
     },
     {
@@ -181,22 +181,22 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29918,
+      "totalStars": 29924,
       "forks": 3652,
       "starsToday": 888,
       "rank": 14
     },
     {
-      "fullName": "recloudstream/cloudstream",
-      "owner": "recloudstream",
-      "name": "cloudstream",
-      "url": "https://github.com/recloudstream/cloudstream",
-      "description": "Android app for streaming and downloading media.",
+      "fullName": "tiann/KernelSU",
+      "owner": "tiann",
+      "name": "KernelSU",
+      "url": "https://github.com/tiann/KernelSU",
+      "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11827,
-      "forks": 1354,
-      "starsToday": 413,
+      "totalStars": 22892,
+      "forks": 5878,
+      "starsToday": 1752,
       "rank": 15
     },
     {
@@ -207,10 +207,23 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32172,
-      "forks": 1700,
+      "totalStars": 32182,
+      "forks": 1701,
       "starsToday": 1153,
       "rank": 16
+    },
+    {
+      "fullName": "fw867/hypercar",
+      "owner": "fw867",
+      "name": "hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 668,
+      "forks": 109,
+      "starsToday": 507,
+      "rank": 17
     },
     {
       "fullName": "MorpheApp/morphe-manager",
@@ -220,10 +233,23 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12267,
+      "totalStars": 12278,
       "forks": 361,
       "starsToday": 1324,
-      "rank": 17
+      "rank": 18
+    },
+    {
+      "fullName": "recloudstream/cloudstream",
+      "owner": "recloudstream",
+      "name": "cloudstream",
+      "url": "https://github.com/recloudstream/cloudstream",
+      "description": "Android app for streaming and downloading media.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 11833,
+      "forks": 1355,
+      "starsToday": 413,
+      "rank": 19
     }
   ]
 }

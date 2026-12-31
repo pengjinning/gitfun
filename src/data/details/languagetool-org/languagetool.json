@@ -1,6 +1,6 @@
 {
   "fullName": "languagetool-org/languagetool",
-  "fetchedAt": "2026-12-27T12:15:45.139Z",
+  "fetchedAt": "2026-12-31T12:17:06.785Z",
   "topics": [
     "grammar",
     "natural-language",
@@ -9,11 +9,11 @@
     "spellcheck",
     "style-checker"
   ],
-  "openIssues": 2195,
+  "openIssues": 2205,
   "homepage": "https://languagetool.org",
   "license": "LGPL-2.1",
   "createdAt": "2013-08-08T16:37:22Z",
-  "pushedAt": "2026-12-27T10:51:30Z",
+  "pushedAt": "2026-12-31T09:25:49Z",
   "readmeExcerpt": "LanguageTool is open-source proofreading software for English, Spanish, French, German, Portuguese, Polish, Dutch, and more than 20 other languages. It finds many errors that a simple spell checker cannot detect.\n\nFor more information, please see our homepage, at languagetool.org, this README, and CHANGES.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/5187764?v=4",
   "descriptionZh": "适用于 25 余种语言的文风和语法检查工具"

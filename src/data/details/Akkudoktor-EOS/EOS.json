@@ -1,0 +1,13 @@
+{
+  "fullName": "Akkudoktor-EOS/EOS",
+  "fetchedAt": "2026-12-31T12:16:15.916Z",
+  "topics": [],
+  "openIssues": 37,
+  "homepage": "https://eos.akkudoktor.net",
+  "license": null,
+  "createdAt": "2024-02-16T11:13:56Z",
+  "pushedAt": "2026-12-31T11:55:35Z",
+  "readmeExcerpt": "EOS plans when your battery charges, your car charges and your heat pump runs: based on your PV forecast, your consumption and the electricity price. EOS does not switch anything itself. Your home automation with Home Assistant or Node-RED does that.\n\nDeutsch: EOS plant, wann dein Akku lädt, dein E-Auto lädt und deine Wärmepumpe läuft: nach PV-Prognose, Verbrauch und Strompreis. Neu hier? Starte auf eos.akkudoktor.net. Nach etwa 30 Minuten siehst du einen Plan für dein Haus, geschaltet wird nichts.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/157137710?v=4",
+  "descriptionZh": "该存储库具有能源优化系统（EOS），可优化能源分配以及电池、热泵和家用设备的使用。它包括电价预测模型（计划）、负荷预测和动态优化，以最大限度地提高能源效率并最大限度地降低成本。创始人 Andreas Schmitz 博士 (YouTube @akkudoktor)"
+}

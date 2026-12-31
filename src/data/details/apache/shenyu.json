@@ -1,6 +1,6 @@
 {
   "fullName": "apache/shenyu",
-  "fetchedAt": "2026-12-29T18:14:13.529Z",
+  "fetchedAt": "2026-12-31T12:16:31.800Z",
   "topics": [
     "api-gateway",
     "dubbo-proxy",
@@ -10,11 +10,11 @@
     "sofa-proxy",
     "spring-cloud-proxy"
   ],
-  "openIssues": 381,
+  "openIssues": 387,
   "homepage": "https://shenyu.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2018-07-11T08:17:45Z",
-  "pushedAt": "2026-12-29T12:32:19Z",
+  "pushedAt": "2026-12-31T04:34:23Z",
   "readmeExcerpt": "Apache ShenYu is a Java-based gateway for service proxying, protocol conversion, and API governance. An extensible plugin chain processes requests, while ShenYu Admin manages and distributes configuration to gateway replicas.\n\nArea What ShenYu provides Plugin routing and extensions An ordered plugin chain for HTTP requests, with selector and rule matching where applicable. Spring Boot starters select plugins; custom Java plugins, SPI implementations, and WASM plugin APIs extend the gateway. Protocols and upstreams HTTP and Spring Cloud services, WebSocket connections, and Apache Dubbo and gRPC backends. Optional TCP and MQTT listeners provide additional ingress; SOFA and Tars gateway plugins…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "Apache ShenYu 是一个 Java 原生 API 网关，用于服务代理、协议转换和 API 治理。"

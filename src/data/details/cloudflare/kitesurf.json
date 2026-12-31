@@ -1,0 +1,16 @@
+{
+  "fullName": "cloudflare/kitesurf",
+  "fetchedAt": "2026-12-31T12:16:06.560Z",
+  "topics": [
+    "agents",
+    "browser-automation"
+  ],
+  "openIssues": 63,
+  "homepage": "https://kitesurf.dev/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-09-30T08:51:43Z",
+  "pushedAt": "2026-12-31T11:59:57Z",
+  "readmeExcerpt": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers. It parses HTML, applies CSS, runs page JavaScript, and renders screenshots without Chrome or a browser container.\n\nKitesurf speaks the Chrome DevTools Protocol (CDP), so you can use it with CDP clients such as Puppeteer.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4",
+  "descriptionZh": "Kitesurf 是一个在 Cloudflare Workers 上运行的实验性浏览器引擎。"
+}

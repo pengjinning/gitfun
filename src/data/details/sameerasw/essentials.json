@@ -1,0 +1,22 @@
+{
+  "fullName": "sameerasw/essentials",
+  "fetchedAt": "2026-12-31T12:16:55.607Z",
+  "topics": [
+    "android",
+    "google-pixel",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-android",
+    "material-expressive",
+    "pixel",
+    "shizuku"
+  ],
+  "openIssues": 318,
+  "homepage": "https://sameerasw.com/essentials",
+  "license": "MIT",
+  "createdAt": "2025-12-04T10:51:08Z",
+  "pushedAt": "2026-12-31T12:16:08Z",
+  "readmeExcerpt": "Essential tools, mods and workarounds for Pixels and other Androids\n\nDuring the installation, you probably will see a warning similar to this claiming that the app is blocked during installation with no way to continue at all.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/68902530?v=4",
+  "descriptionZh": "Android极客必备工具和MOD"
+}

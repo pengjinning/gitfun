@@ -1,6 +1,6 @@
 {
   "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
-  "fetchedAt": "2026-12-29T18:14:34.098Z",
+  "fetchedAt": "2026-12-31T12:16:59.850Z",
   "topics": [
     "agent-skills",
     "archives",
@@ -11,12 +11,12 @@
     "genealogy",
     "ussr"
   ],
-  "openIssues": 21,
+  "openIssues": 7,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-10-25T10:05:56Z",
-  "pushedAt": "2026-12-28T21:27:14Z",
+  "pushedAt": "2026-12-30T21:30:11Z",
   "readmeExcerpt": "Languages: English / Русский / Беларуская / Қазақша / Українська / Polski / Deutsch / Română / Eesti / Latviešu / Lietuvių / ქართული / Հայերեն / Azərbaycanca / Кыргызча / Тоҷикӣ / Türkmençe / O‘zbekcha / 日本語 / Türkçe\n\nAn evidence-first genealogy skill for AI agents (Codex, Claude Code and other Agent Skills runtimes). It turns an agent into a careful family-history researcher for the former USSR, the Soviet Union and the Russian Empire. The agent reads church books and civil records, military, deportation and repression files, and unindexed archive scans. It keeps every find traceable, separates records from interpretation and says plainly what is proven and what is not.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/2140110?v=4",
-  "descriptionZh": "AI 特工的证据优先谱系技能（Codex、Claude Code）：前苏联各地的教堂书籍、民事、军事、驱逐和镇压记录。用您的语言回复。"
+  "descriptionZh": "面向 AI 代理（Codex、Claude Code）的“证据优先”族谱技能：涵盖前苏联各地的教会档案、民事档案、军事档案、驱逐档案和镇压档案。以您的语言回复。"
 }

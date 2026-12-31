@@ -1,0 +1,25 @@
+{
+  "fullName": "withastro/astro",
+  "fetchedAt": "2026-12-31T12:16:04.329Z",
+  "topics": [
+    "astro",
+    "blog",
+    "browser",
+    "components",
+    "hybrid",
+    "islands",
+    "node",
+    "server",
+    "static",
+    "static-site-generator",
+    "universal"
+  ],
+  "openIssues": 177,
+  "homepage": "https://astro.build",
+  "license": null,
+  "createdAt": "2021-03-15T17:19:47Z",
+  "pushedAt": "2026-12-31T11:45:59Z",
+  "readmeExcerpt": "The recommended way to install the latest version of Astro is by running the command below:\n\nYou can also install Astro manually by running this command instead:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44914786?v=4",
+  "descriptionZh": "内容驱动网站的网络框架。"
+}

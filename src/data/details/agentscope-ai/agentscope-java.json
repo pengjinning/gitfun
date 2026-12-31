@@ -1,6 +1,6 @@
 {
   "fullName": "agentscope-ai/agentscope-java",
-  "fetchedAt": "2026-12-29T12:16:47.187Z",
+  "fetchedAt": "2026-12-31T12:16:30.231Z",
   "topics": [
     "adk",
     "agent",
@@ -16,8 +16,8 @@
   "homepage": "https://java.agentscope.io/",
   "license": "Apache-2.0",
   "createdAt": "2025-09-23T04:37:43Z",
-  "pushedAt": "2026-12-29T08:24:36Z",
+  "pushedAt": "2026-12-31T11:20:33Z",
   "readmeExcerpt": "What is AgentScope Java 2.0?\n\nAgentScope Java 2.0 is a production-ready framework for building distributed, enterprise-grade agents, providing essential abstractions that work with rising model capability and built-in support for long-running, safely-controlled agent execution.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211762292?v=4",
-  "descriptionZh": "构建分布式、生产级、长期运行的代理。"
+  "descriptionZh": "构建分布式、生产级、长时间运行的代理。"
 }

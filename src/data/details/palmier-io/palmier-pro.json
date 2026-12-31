@@ -1,0 +1,21 @@
+{
+  "fullName": "palmier-io/palmier-pro",
+  "fetchedAt": "2026-12-31T12:17:16.762Z",
+  "topics": [
+    "ai-video",
+    "claude",
+    "macos",
+    "mcp",
+    "seedance2",
+    "swift",
+    "video-editor"
+  ],
+  "openIssues": 108,
+  "homepage": "https://palmier.io",
+  "license": "GPL-3.0",
+  "createdAt": "2026-04-07T04:15:51Z",
+  "pushedAt": "2026-12-22T06:33:09Z",
+  "readmeExcerpt": "Palmier Pro releases through v0.7.6, and source code through last-gpl-source, were published under GPLv3. Later binary releases are proprietary, and their corresponding source is not published. This repository preserves the historical source and hosts current binary releases and update metadata.\n\nPalmier Pro is a macOS video editor with built-in AI generation and MCP support, allowing agents to create and edit directly on the timeline.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/173962009?v=4",
+  "descriptionZh": "专为 AI 设计的 macOS 视频编辑器"
+}

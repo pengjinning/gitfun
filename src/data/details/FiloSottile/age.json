@@ -1,6 +1,6 @@
 {
   "fullName": "FiloSottile/age",
-  "fetchedAt": "2026-12-30T12:17:02.421Z",
+  "fetchedAt": "2026-12-31T12:17:37.119Z",
   "topics": [
     "age-encryption",
     "built-at-rc"
@@ -12,5 +12,5 @@
   "pushedAt": "2026-12-01T14:22:08Z",
   "readmeExcerpt": "age is a simple, modern and secure file encryption tool, format, and Go library.\n\nIt features explicit keys, post-quantum security, no config options, and UNIX-style composability.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1225294?v=4",
-  "descriptionZh": "一款简单、现代化且安全的加密工具（以及Go库），具有小型的显式密钥、无配置选项以及UNIX风格的可组合性。"
+  "descriptionZh": "一款简单、现代化且安全的加密工具（以及Go库），具有较小的显式密钥、无配置选项以及UNIX风格的可组合性。"
 }

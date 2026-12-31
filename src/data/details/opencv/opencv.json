@@ -1,0 +1,19 @@
+{
+  "fullName": "opencv/opencv",
+  "fetchedAt": "2026-12-31T12:16:34.798Z",
+  "topics": [
+    "c-plus-plus",
+    "computer-vision",
+    "deep-learning",
+    "image-processing",
+    "opencv"
+  ],
+  "openIssues": 3232,
+  "homepage": "https://opencv.org",
+  "license": "Apache-2.0",
+  "createdAt": "2012-07-19T09:40:17Z",
+  "pushedAt": "2026-12-30T13:34:11Z",
+  "readmeExcerpt": "OpenCV: Open Source Computer Vision Library\n\nprevious forum (read only): Issue tracking: Additional OpenCV functionality: Donate to OpenCV:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5009934?v=4",
+  "descriptionZh": "开源计算机视觉库"
+}

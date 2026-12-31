@@ -1,6 +1,6 @@
 {
   "fullName": "ethereum/go-ethereum",
-  "fetchedAt": "2026-12-30T12:16:46.298Z",
+  "fetchedAt": "2026-12-31T12:17:04.848Z",
   "topics": [
     "blockchain",
     "ethereum",
@@ -8,12 +8,12 @@
     "go",
     "p2p"
   ],
-  "openIssues": 596,
+  "openIssues": 600,
   "homepage": "https://geth.ethereum.org",
   "license": "LGPL-3.0",
   "createdAt": "2013-12-26T13:05:46Z",
-  "pushedAt": "2026-12-30T03:56:32Z",
+  "pushedAt": "2026-12-30T14:13:47Z",
   "readmeExcerpt": "Golang execution layer implementation of the Ethereum protocol.\n\nAutomated builds are available for stable releases and the unstable master branch. Binary archives are published at https://geth.ethereum.org/downloads/.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/6250754?v=4",
-  "descriptionZh": "Go 实现以太坊协议"
+  "descriptionZh": "以太坊协议的Go语言实现"
 }

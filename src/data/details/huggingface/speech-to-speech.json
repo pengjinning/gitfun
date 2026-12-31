@@ -1,0 +1,23 @@
+{
+  "fullName": "huggingface/speech-to-speech",
+  "fetchedAt": "2026-12-31T12:16:14.021Z",
+  "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+  ],
+  "openIssues": 129,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2024-08-07T15:32:09Z",
+  "pushedAt": "2026-12-26T22:36:05Z",
+  "readmeExcerpt": "A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service.\n\nThe default pipeline is Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS, and every stage is swappable. The server speaks the OpenAI Realtime protocol over WebSocket and WebRTC, so apps built for OpenAI's Realtime API can point at your own machine instead.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?v=4",
+  "descriptionZh": "使用开源模型构建语音代理"
+}

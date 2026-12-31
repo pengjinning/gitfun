@@ -1,6 +1,6 @@
 {
   "fullName": "louislam/uptime-kuma",
-  "fetchedAt": "2026-12-24T00:27:58.761Z",
+  "fetchedAt": "2026-12-31T12:16:12.550Z",
   "topics": [
     "docker",
     "monitor",
@@ -15,11 +15,11 @@
     "webapp",
     "websocket"
   ],
-  "openIssues": 889,
+  "openIssues": 915,
   "homepage": "https://uptime.kuma.pet",
   "license": "MIT",
   "createdAt": "2021-07-03T01:02:42Z",
-  "pushedAt": "2026-12-24T00:04:56Z",
+  "pushedAt": "2026-12-31T00:04:33Z",
   "readmeExcerpt": "Uptime Kuma is an easy-to-use self-hosted monitoring tool.\n\nDemo Server (Location: Frankfurt - Germany):",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1336778?v=4",
   "descriptionZh": "一个精美的自托管监控工具"

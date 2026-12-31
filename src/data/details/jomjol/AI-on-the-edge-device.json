@@ -1,0 +1,13 @@
+{
+  "fullName": "jomjol/AI-on-the-edge-device",
+  "fetchedAt": "2026-12-31T12:16:38.736Z",
+  "topics": [],
+  "openIssues": 224,
+  "homepage": "https://jomjol.github.io/AI-on-the-edge-device-docs/",
+  "license": null,
+  "createdAt": "2020-07-28T17:20:33Z",
+  "pushedAt": "2026-12-21T21:25:07Z",
+  "readmeExcerpt": "AI on the Edge Device: Digitizing Your non-digital meters with an ESP32-CAM\n\nArtificial intelligence is everywhere, from speech to image recognition. While most AI systems rely on powerful processors or cloud computing, edge computing brings AI closer to the end user by utilizing the capabilities of modern processors. This project demonstrates edge computing using the ESP32, a low-cost, AI-capable device, to digitize your analog meters—whether water, gas, or electricity. With affordable hardware and simple instructions, you can turn any standard meter into a smart device.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30766535?v=4",
+  "descriptionZh": "易于使用的设备，用于将“旧式”计量仪表（水、电、燃气……）连接到数字世界"
+}

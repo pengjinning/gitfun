@@ -1,0 +1,16 @@
+{
+  "fullName": "assafdori/bypass-mdm",
+  "fetchedAt": "2026-12-31T12:16:46.942Z",
+  "topics": [
+    "bypass",
+    "mdm"
+  ],
+  "openIssues": 153,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2024-02-29T20:58:17Z",
+  "pushedAt": "2026-02-08T16:37:42Z",
+  "readmeExcerpt": "A script to bypass Mobile Device Management (MDM) enrollment during macOS setup.\n\n🚨 Update: February 3, 2026",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/83507910?v=4",
+  "descriptionZh": "绕过 MacOS 的 MDM 设置，最高支持 MacOS Golden Gate。"
+}

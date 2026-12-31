@@ -1,0 +1,30 @@
+{
+  "fullName": "apache/cloudstack",
+  "fetchedAt": "2026-12-31T12:16:32.349Z",
+  "topics": [
+    "cloud",
+    "cloudstack",
+    "iaas",
+    "infrastructure",
+    "java",
+    "kubernetes",
+    "kvm",
+    "libvirt",
+    "orchestration",
+    "python",
+    "virtual-machine",
+    "virtualization",
+    "vmware",
+    "vsphere",
+    "xcp-ng",
+    "xenserver"
+  ],
+  "openIssues": 1379,
+  "homepage": "https://cloudstack.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2013-04-29T22:27:12Z",
+  "pushedAt": "2026-12-31T12:15:26Z",
+  "readmeExcerpt": "Apache CloudStack is open source software designed to deploy and manage large networks of virtual machines, as a highly available, highly scalable Infrastructure as a Service (IaaS) cloud computing platform. CloudStack is used by a number of service providers to offer public cloud services, and by many companies to provide an on-premises (private) cloud offering, or as part of a hybrid cloud solution.\n\nCloudStack is a turnkey solution that includes the entire \"stack\" of features most organizations want with an IaaS cloud: compute orchestration, Network-as-a-Service, user and account management, a full and open native API, resource accounting, and a first-class User Interface (UI).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache CloudStack是一个开源的“基础设施即服务”（IaaS）云计算平台"
+}

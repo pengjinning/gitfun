@@ -1,6 +1,6 @@
 {
   "fullName": "go-gost/gost",
-  "fetchedAt": "2026-12-30T12:16:19.288Z",
+  "fetchedAt": "2026-12-31T12:16:26.333Z",
   "topics": [
     "dns",
     "dtls",
@@ -27,8 +27,8 @@
   "homepage": "https://gost.run",
   "license": "MIT",
   "createdAt": "2020-02-12T14:58:08Z",
-  "pushedAt": "2026-12-19T15:02:38Z",
+  "pushedAt": "2026-12-30T15:02:40Z",
   "readmeExcerpt": "多端口监听 多级转发链 多协议支持 TCP/UDP端口转发 反向代理和隧道 TCP/UDP透明代理 DNS解析和代理 TUN/TAP设备与TUN2SOCKS 负载均衡 路由控制 准入控制 限速限流 插件系统 Prometheus监控指标 动态配置 Web API GUI/WebUI\n\n作为代理服务访问网络，可以组合使用多种协议组成转发链进行转发。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/33850973?v=4",
-  "descriptionZh": "GO Simple Tunnel - 用 golang 编写的简单隧道"
+  "descriptionZh": "GO Simple Tunnel - 用 Go 语言编写的简单隧道"
 }

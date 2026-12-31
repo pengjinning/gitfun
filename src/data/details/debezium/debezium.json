@@ -1,0 +1,25 @@
+{
+  "fullName": "debezium/debezium",
+  "fetchedAt": "2026-12-31T12:16:28.332Z",
+  "topics": [
+    "apache-kafka",
+    "cdc",
+    "change-data-capture",
+    "data-pipeline",
+    "database",
+    "debezium",
+    "event-streaming",
+    "hacktoberfest",
+    "kafka",
+    "kafka-connect",
+    "kafka-producer"
+  ],
+  "openIssues": 195,
+  "homepage": "https://debezium.io",
+  "license": "Apache-2.0",
+  "createdAt": "2016-01-22T20:17:05Z",
+  "pushedAt": "2026-12-31T11:43:30Z",
+  "readmeExcerpt": "Copyright Debezium Authors. Licensed under the Apache License, Version 2.0. The Antlr grammars within the debezium-ddl-parser module are licensed under the MIT License.\n\nEnglish Chinese Japanese Korean",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/11964329?v=4",
+  "descriptionZh": "针对各种数据库的变更数据捕获。请在 https://github.com/debezium/dbz/issues 记录问题。"
+}

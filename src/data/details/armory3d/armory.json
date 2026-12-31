@@ -1,0 +1,22 @@
+{
+  "fullName": "armory3d/armory",
+  "fetchedAt": "2026-12-31T12:16:40.597Z",
+  "topics": [
+    "3d",
+    "animation",
+    "armorpaint",
+    "modeling",
+    "painting",
+    "pbr",
+    "texturing",
+    "tool"
+  ],
+  "openIssues": 92,
+  "homepage": "https://armory3d.com",
+  "license": null,
+  "createdAt": "2017-02-06T23:03:08Z",
+  "pushedAt": "2026-12-30T09:39:50Z",
+  "readmeExcerpt": "3D Graphics Creation Tools\n\n/editor - 3D editor /paint - 3D texture painting",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20436620?v=4",
+  "descriptionZh": "3D 图形创作工具"
+}

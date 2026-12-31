@@ -1,12 +1,12 @@
 {
   "fullName": "alphaXiv/OpenResearch",
-  "fetchedAt": "2026-12-30T12:16:45.766Z",
+  "fetchedAt": "2026-12-31T12:17:02.375Z",
   "topics": [],
-  "openIssues": 140,
+  "openIssues": 118,
   "homepage": "https://openresearch.sh/",
   "license": "MIT",
   "createdAt": "2026-06-07T01:51:39Z",
-  "pushedAt": "2026-12-30T06:43:19Z",
+  "pushedAt": "2026-12-31T09:07:05Z",
   "readmeExcerpt": "We recommend using the OpenResearch desktop app. Download it for your platform:\n\nCreate an account at openresearch.sh to receive email updates and use managed OpenResearch compute.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/153782766?v=4",
   "descriptionZh": "将您的编码代理转变为研究代理"

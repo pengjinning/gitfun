@@ -1,0 +1,22 @@
+{
+  "fullName": "apache/beam",
+  "fetchedAt": "2026-12-31T12:16:33.286Z",
+  "topics": [
+    "batch",
+    "beam",
+    "big-data",
+    "golang",
+    "java",
+    "python",
+    "sql",
+    "streaming"
+  ],
+  "openIssues": 3748,
+  "homepage": "https://beam.apache.org/",
+  "license": "Apache-2.0",
+  "createdAt": "2016-02-02T08:00:06Z",
+  "pushedAt": "2026-12-31T12:13:06Z",
+  "readmeExcerpt": "Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines, as well as a set of language-specific SDKs for constructing pipelines and Runners for executing them on distributed processing backends, including Apache Flink, Apache Spark, Google Cloud Dataflow, and Hazelcast Jet.\n\nIf you're new to Apache Beam, start here:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "descriptionZh": "Apache Beam 是一种用于批处理和流式数据处理的统一编程模型。"
+}
