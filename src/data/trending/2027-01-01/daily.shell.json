@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 363594,
-      "forks": 30739,
+      "totalStars": 363799,
+      "forks": 30764,
       "starsToday": 1489,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 346572,
-      "forks": 30706,
+      "totalStars": 346642,
+      "forks": 30711,
       "starsToday": 528,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3088,
+      "totalStars": 3089,
       "forks": 412,
       "starsToday": 22,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6892,
+      "totalStars": 6896,
       "forks": 1123,
       "starsToday": 11,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 9875,
-      "forks": 2930,
+      "totalStars": 9878,
+      "forks": 2931,
       "starsToday": 15,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96862,
-      "forks": 10724,
+      "totalStars": 96875,
+      "forks": 10723,
       "starsToday": 23,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 49276,
-      "forks": 6908,
+      "totalStars": 49285,
+      "forks": 6915,
       "starsToday": 47,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "一键DD/重装脚本 (One-click reinstall OS on VPS)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 14695,
-      "forks": 2315,
+      "totalStars": 14700,
+      "forks": 2316,
       "starsToday": 24,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Simple Python version management",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45198,
+      "totalStars": 45199,
       "forks": 3321,
       "starsToday": 2,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Bypass MDM Setup for MacOS, up to MacOS Golden Gate.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2833,
+      "totalStars": 2838,
       "forks": 646,
       "starsToday": 18,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27142,
+      "totalStars": 27144,
       "forks": 2805,
       "starsToday": 13,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 10516,
+      "totalStars": 10518,
       "forks": 3337,
       "starsToday": 10,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45326,
-      "forks": 6070,
+      "totalStars": 45339,
+      "forks": 6071,
       "starsToday": 128,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 79564,
-      "forks": 2941,
+      "totalStars": 79582,
+      "forks": 2942,
       "starsToday": 65,
       "rank": 14
     }

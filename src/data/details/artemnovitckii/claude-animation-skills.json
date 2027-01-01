@@ -1,0 +1,23 @@
+{
+  "fullName": "artemnovitckii/claude-animation-skills",
+  "fetchedAt": "2027-01-01T06:20:21.101Z",
+  "topics": [
+    "animation",
+    "claude-code",
+    "claude-skills",
+    "hyperframes",
+    "low-poly",
+    "motion-graphics",
+    "reels",
+    "threejs",
+    "voxel"
+  ],
+  "openIssues": 16,
+  "homepage": "https://novitckii.com/resources/animation-skills/",
+  "license": "MIT",
+  "createdAt": "2026-11-01T02:53:31Z",
+  "pushedAt": "2026-12-14T01:59:55Z",
+  "readmeExcerpt": "Type /ps2 grandma outruns the cops in Claude Code and get a finished vertical animation. No footage, no editing app, and everything renders on your own computer.\n\nSkill What it makes Try it with /ps2 new A PlayStation-2-era game scene with a radar, wanted stars and MISSION PASSED grandma outruns the cops /sims new A 2004 life-sim: cut-away house, floating crystal, need bars my Sim tries to make toast /roblox new A blocky game-world story with one-word captions the floor is lava, at school /anthropic new A quiet launch film: one locked horizon, whole worlds cutting around it every horizon humans have crossed /vox new A paper-collage explainer: pop-up map, red yarn, highlighter why planes avoid…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/52527600?v=4",
+  "descriptionZh": "十六种 Claude Code 技能，可用于制作 Reels 动画，无需素材：PS2、模拟人生、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名称和您的创意。"
+}

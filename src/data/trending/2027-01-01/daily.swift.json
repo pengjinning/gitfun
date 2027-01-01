@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6681,
-      "forks": 921,
+      "totalStars": 6693,
+      "forks": 923,
       "starsToday": 117,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15464,
-      "forks": 2072,
+      "totalStars": 15470,
+      "forks": 2077,
       "starsToday": 20,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 873,
+      "totalStars": 874,
       "forks": 159,
       "starsToday": 26,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4826,
+      "totalStars": 4834,
       "forks": 356,
       "starsToday": 17,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Lightweight clipboard manager for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 22844,
+      "totalStars": 22846,
       "forks": 1385,
       "starsToday": 11,
       "rank": 5
@@ -91,7 +91,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 70764,
-      "forks": 10964,
+      "forks": 10966,
       "starsToday": 4,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "DogSC — Smooth screen capture and lightweight editing for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1354,
-      "forks": 157,
+      "totalStars": 1364,
+      "forks": 158,
       "starsToday": 36,
       "rank": 8
     }

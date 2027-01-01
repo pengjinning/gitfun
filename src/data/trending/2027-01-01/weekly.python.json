@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "weekly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 24972,
-      "forks": 3201,
+      "totalStars": 25043,
+      "forks": 3205,
       "starsToday": 8402,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15935,
-      "forks": 1290,
+      "totalStars": 16155,
+      "forks": 1311,
       "starsToday": 8531,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 17301,
-      "forks": 1595,
+      "totalStars": 17519,
+      "forks": 1620,
       "starsToday": 7424,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 90576,
-      "forks": 7270,
+      "totalStars": 90734,
+      "forks": 7283,
       "starsToday": 4706,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 131773,
-      "forks": 11822,
+      "totalStars": 131864,
+      "forks": 11838,
       "starsToday": 8475,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 33169,
-      "forks": 5854,
+      "totalStars": 33351,
+      "forks": 5897,
       "starsToday": 9499,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 177358,
-      "forks": 18309,
+      "totalStars": 177489,
+      "forks": 18319,
       "starsToday": 8164,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9787,
-      "forks": 1242,
+      "totalStars": 9823,
+      "forks": 1243,
       "starsToday": 2947,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15257,
-      "forks": 1395,
+      "totalStars": 15293,
+      "forks": 1403,
       "starsToday": 3393,
       "rank": 9
     },
@@ -129,10 +129,23 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 88278,
-      "forks": 12642,
+      "totalStars": 88396,
+      "forks": 12664,
       "starsToday": 1368,
       "rank": 10
+    },
+    {
+      "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
+      "owner": "DenisSergeevitch",
+      "name": "ex-ussr-kinship-research",
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 3990,
+      "forks": 414,
+      "starsToday": 589,
+      "rank": 11
     },
     {
       "fullName": "mlflow/mlflow",
@@ -142,10 +155,10 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 30923,
-      "forks": 6880,
+      "totalStars": 30926,
+      "forks": 6882,
       "starsToday": 902,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "OpenBMB/VoxCPM",
@@ -155,10 +168,10 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 47138,
-      "forks": 5322,
+      "totalStars": 47155,
+      "forks": 5325,
       "starsToday": 2554,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "hacksider/Deep-Live-Cam",
@@ -168,10 +181,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 103677,
-      "forks": 14999,
+      "totalStars": 103679,
+      "forks": 15000,
       "starsToday": 2134,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "NVIDIA/warp",
@@ -181,10 +194,10 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9011,
+      "totalStars": 9018,
       "forks": 890,
       "starsToday": 1529,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -194,10 +207,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 45086,
-      "forks": 7016,
+      "totalStars": 45100,
+      "forks": 7018,
       "starsToday": 1809,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "google/GNM",
@@ -207,10 +220,10 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 11784,
-      "forks": 1087,
+      "totalStars": 11815,
+      "forks": 1088,
       "starsToday": 2480,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "goldmansachs/gs-quant",
@@ -220,10 +233,10 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15543,
-      "forks": 2210,
+      "totalStars": 15555,
+      "forks": 2211,
       "starsToday": 670,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "HuskerMinion/techo5-dot",
@@ -233,10 +246,10 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 805,
+      "totalStars": 809,
       "forks": 81,
       "starsToday": 194,
-      "rank": 18
+      "rank": 19
     },
     {
       "fullName": "future-agi/future-agi",
@@ -246,10 +259,10 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8491,
-      "forks": 844,
+      "totalStars": 8500,
+      "forks": 845,
       "starsToday": 4219,
-      "rank": 19
+      "rank": 20
     }
   ]
 }

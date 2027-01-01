@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "monthly",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4944,
+      "totalStars": 4982,
       "forks": 447,
       "starsToday": 2060,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 60369,
+      "totalStars": 60381,
       "forks": 4185,
       "starsToday": 5234,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 363594,
-      "forks": 30739,
+      "totalStars": 363801,
+      "forks": 30764,
       "starsToday": 28415,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27631,
+      "totalStars": 27633,
       "forks": 3174,
       "starsToday": 839,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6286,
+      "totalStars": 6290,
       "forks": 405,
       "starsToday": 238,
       "rank": 5
@@ -90,7 +90,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3831,
+      "totalStars": 3832,
       "forks": 411,
       "starsToday": 303,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 346572,
-      "forks": 30706,
+      "totalStars": 346642,
+      "forks": 30711,
       "starsToday": 18255,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17721,
+      "totalStars": 17723,
       "forks": 4686,
       "starsToday": 272,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 22202,
+      "totalStars": 22201,
       "forks": 1166,
       "starsToday": 478,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27142,
+      "totalStars": 27143,
       "forks": 2805,
       "starsToday": 428,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 426,
+      "totalStars": 429,
       "forks": 108,
       "starsToday": 138,
       "rank": 12
@@ -181,8 +181,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63205,
-      "forks": 3447,
+      "totalStars": 63209,
+      "forks": 3448,
       "starsToday": 1017,
       "rank": 14
     },
@@ -207,7 +207,7 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 114295,
+      "totalStars": 114296,
       "forks": 22634,
       "starsToday": 380,
       "rank": 16

@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2026-12-31T06:19:50.310Z",
+  "fetchedAt": "2027-01-01T06:20:13.879Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -17,7 +17,7 @@
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2026-12-30T19:30:54Z",
+  "pushedAt": "2027-01-01T05:18:36Z",
   "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-31 ⚡ A simpler Agent loop with fewer repeated searches and tool calls. We shortened the system prompt and the tool and skill lists. The Agent now loads task-specific instructions with the relevant skill. - Fewer redundant checks. The Agent recognizes repeated search results and can finish a comparison once it has the requested figures. It checks other sources when you ask or when sources disagree on the same metric. - Complete financial statement pages. We removed the 200-column cutoff. The Agent and MCP can show selected metrics while keeping the full page locally for follow-up questions. - Better handling of long conversations and uploads.…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"

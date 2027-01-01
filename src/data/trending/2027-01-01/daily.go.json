@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8756,
-      "forks": 597,
+      "totalStars": 8835,
+      "forks": 603,
       "starsToday": 35,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61012,
-      "forks": 22016,
+      "totalStars": 61167,
+      "forks": 22071,
       "starsToday": 1420,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7069,
-      "forks": 4959,
+      "totalStars": 7072,
+      "forks": 4963,
       "starsToday": 34,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12826,
-      "forks": 4747,
+      "totalStars": 12831,
+      "forks": 4749,
       "starsToday": 30,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3953,
-      "forks": 302,
+      "totalStars": 3955,
+      "forks": 303,
       "starsToday": 25,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6308,
-      "forks": 468,
+      "totalStars": 6344,
+      "forks": 470,
       "starsToday": 228,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 97468,
-      "forks": 11954,
+      "totalStars": 97487,
+      "forks": 11958,
       "starsToday": 421,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12335,
+      "totalStars": 12346,
       "forks": 965,
       "starsToday": 358,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6497,
-      "forks": 600,
+      "totalStars": 6522,
+      "forks": 602,
       "starsToday": 271,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40908,
+      "totalStars": 40910,
       "forks": 6376,
       "starsToday": 3,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36564,
-      "forks": 1870,
+      "totalStars": 36609,
+      "forks": 1871,
       "starsToday": 42,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 4696,
-      "forks": 2704,
+      "totalStars": 4703,
+      "forks": 2709,
       "starsToday": 76,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 1671,
-      "forks": 167,
+      "totalStars": 1677,
+      "forks": 168,
       "starsToday": 15,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 62617,
+      "totalStars": 62624,
       "forks": 8213,
       "starsToday": 165,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "Ultimate camera streaming application and universal low-latency media gateway",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 15084,
+      "totalStars": 15085,
       "forks": 1652,
       "starsToday": 19,
       "rank": 15
@@ -207,7 +207,7 @@
       "description": "Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3102,
+      "totalStars": 3104,
       "forks": 847,
       "starsToday": 1,
       "rank": 16
@@ -220,7 +220,7 @@
       "description": "The painless way to host your own Git service",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 48102,
+      "totalStars": 48104,
       "forks": 5083,
       "starsToday": 7,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs and RBAC, and runs on an existing cluster or standalone on bare metal. CNCF Certified Kubernetes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11504,
+      "totalStars": 11507,
       "forks": 661,
       "starsToday": 9,
       "rank": 18
@@ -246,8 +246,8 @@
       "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 28615,
-      "forks": 1303,
+      "totalStars": 28627,
+      "forks": 1306,
       "starsToday": 50,
       "rank": 19
     },
@@ -259,7 +259,7 @@
       "description": "GO Simple Tunnel - a simple tunnel written in golang",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8146,
+      "totalStars": 8148,
       "forks": 883,
       "starsToday": 9,
       "rank": 20

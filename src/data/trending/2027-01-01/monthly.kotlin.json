@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "monthly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5641,
-      "forks": 547,
+      "totalStars": 5647,
+      "forks": 548,
       "starsToday": 5437,
       "rank": 1
-    },
-    {
-      "fullName": "realidkroo/Mochy-Music",
-      "owner": "realidkroo",
-      "name": "Mochy-Music",
-      "url": "https://github.com/realidkroo/Mochy-Music",
-      "description": "A modern, cool, sleek music player. made with <3",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 12723,
-      "forks": 436,
-      "starsToday": 9657,
-      "rank": 2
     },
     {
       "fullName": "RikkaApps/Shizuku",
@@ -38,10 +25,10 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 38471,
+      "totalStars": 38501,
       "forks": 4249,
       "starsToday": 3486,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "Mahmud0808/TeleDrive",
@@ -51,10 +38,10 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1474,
-      "forks": 171,
+      "totalStars": 1479,
+      "forks": 172,
       "starsToday": 882,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "justshivv/Opentune",
@@ -64,10 +51,10 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1795,
+      "totalStars": 1798,
       "forks": 161,
       "starsToday": 1260,
-      "rank": 5
+      "rank": 4
     },
     {
       "fullName": "SimonSchubert/omalauncher",
@@ -77,10 +64,10 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1883,
+      "totalStars": 1886,
       "forks": 304,
       "starsToday": 1138,
-      "rank": 6
+      "rank": 5
     },
     {
       "fullName": "rushiranpise/Shizuku-Next",
@@ -90,10 +77,10 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4626,
-      "forks": 176,
+      "totalStars": 4637,
+      "forks": 177,
       "starsToday": 1999,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "ktorio/ktor",
@@ -106,7 +93,7 @@
       "totalStars": 14631,
       "forks": 1358,
       "starsToday": 82,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "deniscerri/ytdlnis",
@@ -116,10 +103,10 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11980,
+      "totalStars": 11985,
       "forks": 605,
       "starsToday": 659,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "breezy-weather/breezy-weather",
@@ -129,10 +116,10 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12646,
+      "totalStars": 12650,
       "forks": 480,
       "starsToday": 513,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "RookieEnough/Orion-Store",
@@ -142,10 +129,10 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5169,
+      "totalStars": 5170,
       "forks": 198,
       "starsToday": 698,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "maxrave-dev/SimpMusic",
@@ -155,10 +142,10 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 15405,
+      "totalStars": 15412,
       "forks": 931,
       "starsToday": 1429,
-      "rank": 12
+      "rank": 11
     },
     {
       "fullName": "thejaustin/ShizukuPlus",
@@ -168,10 +155,10 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2364,
+      "totalStars": 2369,
       "forks": 134,
       "starsToday": 439,
-      "rank": 13
+      "rank": 12
     },
     {
       "fullName": "pppscn/SmsForwarder",
@@ -181,10 +168,10 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 29929,
+      "totalStars": 29934,
       "forks": 3653,
       "starsToday": 858,
-      "rank": 14
+      "rank": 13
     },
     {
       "fullName": "tiann/KernelSU",
@@ -194,10 +181,10 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 22914,
-      "forks": 5887,
+      "totalStars": 22927,
+      "forks": 5891,
       "starsToday": 1756,
-      "rank": 15
+      "rank": 14
     },
     {
       "fullName": "JunkFood02/Seal",
@@ -207,10 +194,10 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 32189,
+      "totalStars": 32198,
       "forks": 1703,
       "starsToday": 1155,
-      "rank": 16
+      "rank": 15
     },
     {
       "fullName": "fw867/hypercar",
@@ -220,10 +207,10 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 677,
-      "forks": 110,
+      "totalStars": 687,
+      "forks": 113,
       "starsToday": 514,
-      "rank": 17
+      "rank": 16
     },
     {
       "fullName": "MorpheApp/morphe-manager",
@@ -233,10 +220,10 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12302,
-      "forks": 361,
+      "totalStars": 12308,
+      "forks": 362,
       "starsToday": 1327,
-      "rank": 18
+      "rank": 17
     },
     {
       "fullName": "recloudstream/cloudstream",
@@ -249,7 +236,7 @@
       "totalStars": 11844,
       "forks": 1358,
       "starsToday": 420,
-      "rank": 19
+      "rank": 18
     }
   ]
 }

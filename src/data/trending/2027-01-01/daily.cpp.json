@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 6569,
-      "forks": 620,
+      "totalStars": 6572,
+      "forks": 622,
       "starsToday": 12,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Open Source Computer Vision Library",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 92400,
+      "totalStars": 92417,
       "forks": 57259,
       "starsToday": 67,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17484,
-      "forks": 4631,
+      "totalStars": 17485,
+      "forks": 4633,
       "starsToday": 2,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 16890,
-      "forks": 2622,
+      "totalStars": 16893,
+      "forks": 2623,
       "starsToday": 9,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17167,
-      "forks": 3827,
+      "totalStars": 17171,
+      "forks": 3831,
       "starsToday": 13,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "JSON for Modern C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51213,
-      "forks": 7646,
+      "totalStars": 51214,
+      "forks": 7647,
       "starsToday": 8,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 35519,
-      "forks": 8761,
+      "totalStars": 35528,
+      "forks": 8763,
       "starsToday": 86,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. For CTFs, labs and authorized testing.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3175,
+      "totalStars": 3177,
       "forks": 293,
       "starsToday": 17,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored language models.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 3049,
-      "forks": 578,
+      "totalStars": 3051,
+      "forks": 579,
       "starsToday": 10,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13656,
-      "forks": 1669,
+      "totalStars": 13660,
+      "forks": 1671,
       "starsToday": 23,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11439,
-      "forks": 2008,
+      "totalStars": 11484,
+      "forks": 2020,
       "starsToday": 234,
       "rank": 12
     }

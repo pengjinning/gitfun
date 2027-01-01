@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "monthly",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 138948,
-      "forks": 22948,
+      "totalStars": 138991,
+      "forks": 22955,
       "starsToday": 7124,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15619,
-      "forks": 749,
+      "totalStars": 15647,
+      "forks": 754,
       "starsToday": 6736,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6430,
-      "forks": 833,
+      "totalStars": 6438,
+      "forks": 834,
       "starsToday": 3111,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 111002,
-      "forks": 14273,
+      "totalStars": 111014,
+      "forks": 14275,
       "starsToday": 5746,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 19770,
-      "forks": 1577,
+      "totalStars": 19865,
+      "forks": 1588,
       "starsToday": 6808,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 6161,
+      "totalStars": 6191,
       "forks": 541,
       "starsToday": 2479,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 24320,
+      "totalStars": 24328,
       "forks": 2854,
       "starsToday": 2292,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 42243,
+      "totalStars": 42247,
       "forks": 2800,
       "starsToday": 2882,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 46528,
-      "forks": 1477,
+      "totalStars": 46780,
+      "forks": 1489,
       "starsToday": 43254,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 26407,
-      "forks": 2269,
+      "totalStars": 26420,
+      "forks": 2271,
       "starsToday": 17221,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 51056,
+      "totalStars": 51065,
       "forks": 5294,
       "starsToday": 1037,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 169393,
-      "forks": 12057,
+      "totalStars": 169461,
+      "forks": 12063,
       "starsToday": 8312,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 15494,
-      "forks": 1124,
+      "totalStars": 15508,
+      "forks": 1126,
       "starsToday": 5549,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 10548,
+      "totalStars": 10551,
       "forks": 638,
       "starsToday": 1365,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 9439,
-      "forks": 687,
+      "totalStars": 9459,
+      "forks": 693,
       "starsToday": 6686,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8730,
-      "forks": 361,
+      "totalStars": 8812,
+      "forks": 366,
       "starsToday": 5685,
       "rank": 16
     }

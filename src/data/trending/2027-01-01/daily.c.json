@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -38,7 +38,7 @@
       "description": "3D Graphics Creation Tools",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5671,
+      "totalStars": 5674,
       "forks": 700,
       "starsToday": 12,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 82071,
-      "forks": 11788,
+      "totalStars": 82084,
+      "forks": 11790,
       "starsToday": 82,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7845,
-      "forks": 6663,
+      "totalStars": 7853,
+      "forks": 6667,
       "starsToday": 33,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "The FRRouting Protocol Suite",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4446,
-      "forks": 1754,
+      "totalStars": 4447,
+      "forks": 1755,
       "starsToday": 2,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 51154,
-      "forks": 3143,
+      "totalStars": 51163,
+      "forks": 3142,
       "starsToday": 28,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 78243,
-      "forks": 25012,
+      "totalStars": 78247,
+      "forks": 25013,
       "starsToday": 31,
       "rank": 8
     },
@@ -129,8 +129,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159829,
-      "forks": 14618,
+      "totalStars": 159849,
+      "forks": 14621,
       "starsToday": 142,
       "rank": 10
     }

@@ -1,6 +1,6 @@
 {
   "fullName": "telegramdesktop/tdesktop",
-  "fetchedAt": "2026-12-31T06:20:06.406Z",
+  "fetchedAt": "2027-01-01T06:20:28.194Z",
   "topics": [
     "messenger",
     "multi-platform",
@@ -8,11 +8,11 @@
     "telegram-desktop",
     "telegram-solution"
   ],
-  "openIssues": 934,
+  "openIssues": 926,
   "homepage": "https://desktop.telegram.org/",
   "license": "GPL-3.0",
   "createdAt": "2014-05-02T12:36:31Z",
-  "pushedAt": "2026-12-31T03:06:38Z",
+  "pushedAt": "2027-01-01T05:11:46Z",
   "readmeExcerpt": "This is the complete source code and the build instructions for the official [Telegram][telegram] messenger desktop client, based on the [Telegram API][telegramapi] and the [MTProto][telegramproto] secure protocol.\n\n[![Preview of Telegram Desktop][previewimage]][previewimageurl]",
   "avatarUrl": "https://avatars.githubusercontent.com/u/6113871?v=4",
   "descriptionZh": "Telegram Desktop 即时通讯应用"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1453,
-      "forks": 227,
+      "totalStars": 1459,
+      "forks": 229,
       "starsToday": 351,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11980,
+      "totalStars": 11985,
       "forks": 605,
       "starsToday": 206,
       "rank": 2
@@ -51,8 +51,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4118,
-      "forks": 437,
+      "totalStars": 4121,
+      "forks": 438,
       "starsToday": 179,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2444,
-      "forks": 554,
+      "totalStars": 2446,
+      "forks": 556,
       "starsToday": 120,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 677,
-      "forks": 110,
+      "totalStars": 687,
+      "forks": 113,
       "starsToday": 147,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 983,
+      "totalStars": 993,
       "forks": 91,
       "starsToday": 284,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1033,
+      "totalStars": 1034,
       "forks": 111,
       "starsToday": 141,
       "rank": 8
@@ -116,23 +116,10 @@
       "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 5038,
+      "totalStars": 5039,
       "forks": 1958,
       "starsToday": 30,
       "rank": 9
-    },
-    {
-      "fullName": "realidkroo/Mochy-Music",
-      "owner": "realidkroo",
-      "name": "Mochy-Music",
-      "url": "https://github.com/realidkroo/Mochy-Music",
-      "description": "A modern, cool, sleek music player. made with <3",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 12723,
-      "forks": 436,
-      "starsToday": 2174,
-      "rank": 10
     },
     {
       "fullName": "Varun7009/Obsidian-Music",
@@ -142,10 +129,10 @@
       "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 672,
+      "totalStars": 673,
       "forks": 40,
       "starsToday": 73,
-      "rank": 11
+      "rank": 10
     },
     {
       "fullName": "Fate-Grand-Automata/FGA",
@@ -155,10 +142,10 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2553,
+      "totalStars": 2556,
       "forks": 406,
       "starsToday": 25,
-      "rank": 12
+      "rank": 11
     }
   ]
 }

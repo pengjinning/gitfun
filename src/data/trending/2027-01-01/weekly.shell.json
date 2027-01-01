@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4944,
+      "totalStars": 4982,
       "forks": 447,
       "starsToday": 1096,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45326,
-      "forks": 6070,
+      "totalStars": 45339,
+      "forks": 6071,
       "starsToday": 1060,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 363594,
-      "forks": 30739,
+      "totalStars": 363800,
+      "forks": 30764,
       "starsToday": 6994,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96862,
-      "forks": 10724,
+      "totalStars": 96875,
+      "forks": 10723,
       "starsToday": 260,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2302,
+      "totalStars": 2306,
       "forks": 271,
       "starsToday": 59,
       "rank": 5
@@ -77,7 +77,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1431,
+      "totalStars": 1433,
       "forks": 190,
       "starsToday": 81,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63205,
-      "forks": 3447,
+      "totalStars": 63209,
+      "forks": 3448,
       "starsToday": 211,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Redpill Recovery (arpl-i18n)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 8903,
-      "forks": 1410,
+      "totalStars": 8904,
+      "forks": 1411,
       "starsToday": 13,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Main package repository for production Wolfi images",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 1331,
+      "totalStars": 1332,
       "forks": 465,
       "starsToday": 3,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 872,
+      "totalStars": 874,
       "forks": 31,
       "starsToday": 70,
       "rank": 10
@@ -156,7 +156,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 5638,
-      "forks": 3357,
+      "forks": 3356,
       "starsToday": 25,
       "rank": 12
     }

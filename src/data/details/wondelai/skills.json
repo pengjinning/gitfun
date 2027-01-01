@@ -1,6 +1,6 @@
 {
   "fullName": "wondelai/skills",
-  "fetchedAt": "2026-12-31T06:19:40.166Z",
+  "fetchedAt": "2027-01-01T06:20:20.028Z",
   "topics": [
     "agent-plugins",
     "agent-skills",
@@ -26,8 +26,8 @@
   "homepage": "https://skills.wondel.ai",
   "license": "MIT",
   "createdAt": "2026-01-29T13:54:15Z",
-  "pushedAt": "2026-12-30T19:44:59Z",
+  "pushedAt": "2026-12-31T17:20:22Z",
   "readmeExcerpt": "67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents — also packaged as spec-conformant Agent Plugins: 52 expert frameworks from bestselling books and industry style guides, plus 15 metaskills that run them for you. Fourteen are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, or optimize an existing codebase. Each journey asks you the decision questions phase by phase and keeps its state in your project's docs/ folder, so it survives…\n\nVi…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/138923546?v=4",
-  "descriptionZh": "用知名书籍的方法解决业务、设计和代码问题。 67 个代理技能，其中 14 个指导项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。"
+  "descriptionZh": "使用知名书籍中的方法解决业务、设计和代码问题。67 项代理技能，其中 14 项为引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 和其他 AI 代理。"
 }

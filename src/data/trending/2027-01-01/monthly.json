@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "fetchedAt": "2027-01-01T06:18:55.500Z",
   "period": "monthly",
   "language": null,
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 33168,
-      "forks": 5854,
+      "totalStars": 33351,
+      "forks": 5897,
       "starsToday": 26025,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11439,
-      "forks": 2008,
+      "totalStars": 11484,
+      "forks": 2020,
       "starsToday": 8937,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 16946,
-      "forks": 1095,
+      "totalStars": 17041,
+      "forks": 1103,
       "starsToday": 15206,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15933,
-      "forks": 1290,
+      "totalStars": 16156,
+      "forks": 1311,
       "starsToday": 9413,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 28295,
-      "forks": 2652,
+      "totalStars": 28333,
+      "forks": 2656,
       "starsToday": 9119,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12278,
+      "totalStars": 12313,
       "forks": 760,
       "starsToday": 8854,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61011,
-      "forks": 22016,
+      "totalStars": 61167,
+      "forks": 22071,
       "starsToday": 34539,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 228273,
-      "forks": 14933,
+      "totalStars": 228646,
+      "forks": 14966,
       "starsToday": 82420,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 24972,
-      "forks": 3201,
+      "totalStars": 25043,
+      "forks": 3205,
       "starsToday": 9553,
       "rank": 9
     },
@@ -129,10 +129,23 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13744,
-      "forks": 1589,
+      "totalStars": 13769,
+      "forks": 1591,
       "starsToday": 5392,
       "rank": 10
+    },
+    {
+      "fullName": "artemnovitckii/claude-animation-skills",
+      "owner": "artemnovitckii",
+      "name": "claude-animation-skills",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "totalStars": 4813,
+      "forks": 761,
+      "starsToday": 3224,
+      "rank": 11
     },
     {
       "fullName": "kalil0321/reverse-api-engineer",
@@ -142,10 +155,10 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 17301,
-      "forks": 1595,
+      "totalStars": 17519,
+      "forks": 1620,
       "starsToday": 12054,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "google-gemini/gemini-skills",
@@ -155,10 +168,10 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 8883,
-      "forks": 863,
+      "totalStars": 8906,
+      "forks": 862,
       "starsToday": 3932,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "VoltAgent/awesome-design-md",
@@ -168,10 +181,10 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
       "languageColor": null,
-      "totalStars": 149901,
-      "forks": 15835,
+      "totalStars": 149988,
+      "forks": 15846,
       "starsToday": 20367,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "ccch1mneyyy/dsh-Go",
@@ -181,10 +194,10 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "totalStars": 87341,
-      "forks": 3596,
+      "totalStars": 87675,
+      "forks": 3612,
       "starsToday": 54433,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "mksglu/context-mode",
@@ -194,10 +207,10 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45466,
+      "totalStars": 45481,
       "forks": 2990,
       "starsToday": 11107,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "cursor/plugins",
@@ -207,10 +220,10 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 33912,
-      "forks": 3612,
+      "totalStars": 34027,
+      "forks": 3629,
       "starsToday": 13327,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "wondelai/skills",
@@ -220,10 +233,10 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 4944,
+      "totalStars": 4982,
       "forks": 447,
       "starsToday": 2060,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "MengTo/Skills",
@@ -233,10 +246,10 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 14849,
-      "forks": 1502,
+      "totalStars": 14874,
+      "forks": 1503,
       "starsToday": 6148,
-      "rank": 18
+      "rank": 19
     },
     {
       "fullName": "thesysdev/openui",
@@ -246,10 +259,10 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 29167,
-      "forks": 1878,
+      "totalStars": 29238,
+      "forks": 1883,
       "starsToday": 13544,
-      "rank": 19
+      "rank": 20
     },
     {
       "fullName": "shanraisshan/claude-code-best-practice",
@@ -259,10 +272,10 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "totalStars": 77393,
-      "forks": 7427,
+      "totalStars": 77422,
+      "forks": 7428,
       "starsToday": 8042,
-      "rank": 20
+      "rank": 21
     },
     {
       "fullName": "unslothai/unsloth",
@@ -272,10 +285,10 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 86257,
-      "forks": 8102,
+      "totalStars": 86291,
+      "forks": 8107,
       "starsToday": 5869,
-      "rank": 21
+      "rank": 22
     },
     {
       "fullName": "Wan-Video/Wan2.2",
@@ -285,10 +298,10 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 21803,
-      "forks": 3117,
+      "totalStars": 21833,
+      "forks": 3120,
       "starsToday": 2760,
-      "rank": 22
+      "rank": 23
     },
     {
       "fullName": "sickn33/agentic-awesome-skills",
@@ -298,10 +311,10 @@
       "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 56161,
-      "forks": 8060,
+      "totalStars": 56188,
+      "forks": 8063,
       "starsToday": 5710,
-      "rank": 23
+      "rank": 24
     }
   ]
 }
