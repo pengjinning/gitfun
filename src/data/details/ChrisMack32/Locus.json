@@ -1,6 +1,6 @@
 {
   "fullName": "ChrisMack32/Locus",
-  "fetchedAt": "2026-12-31T12:16:49.383Z",
+  "fetchedAt": "2027-01-01T12:17:05.278Z",
   "topics": [],
   "openIssues": 26,
   "homepage": null,
@@ -9,5 +9,5 @@
   "pushedAt": "2026-11-22T04:17:20Z",
   "readmeExcerpt": "Free and open-source iPhone location teleport. Tap the map, search a place, or drive a route — Locus injects coordinates through Apple’s developer location service into locationd, so Maps and other apps see the spoofed GPS (not just a Wi‑Fi lookup that outdoor GPS will overwrite).\n\nLive joystick — walk / run / cycle / drive with light speed variation Draw a path or import / export GPX Background keep-alive + live status bar + drop alerts Favorites & recents First-run setup walkthrough Fully on-device — no analytics, nothing uploaded",
   "avatarUrl": "https://avatars.githubusercontent.com/u/87084058?v=4",
-  "descriptionZh": "免费开源的iPhone位置传送（MIT）"
+  "descriptionZh": "免费开源 iPhone 位置传送 (MIT)"
 }

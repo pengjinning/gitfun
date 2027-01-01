@@ -1,6 +1,6 @@
 {
   "fullName": "Infisical/infisical",
-  "fetchedAt": "2026-12-26T12:16:03.896Z",
+  "fetchedAt": "2027-01-01T12:17:48.636Z",
   "topics": [
     "acme",
     "agents",
@@ -23,11 +23,11 @@
     "security-tools",
     "vault"
   ],
-  "openIssues": 971,
+  "openIssues": 931,
   "homepage": "https://infisical.com",
   "license": null,
   "createdAt": "2022-08-05T13:50:00Z",
-  "pushedAt": "2026-12-25T21:57:39Z",
+  "pushedAt": "2027-01-01T11:14:11Z",
   "readmeExcerpt": "Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/107880645?v=4",
   "descriptionZh": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。"

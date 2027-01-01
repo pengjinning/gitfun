@@ -1,12 +1,12 @@
 {
   "fullName": "IPADS-SAI/Mobiinfer-Android",
-  "fetchedAt": "2026-12-31T12:17:07.808Z",
+  "fetchedAt": "2027-01-01T12:17:30.178Z",
   "topics": [
     "hexagon-npu",
     "local-llm",
     "snapdragon"
   ],
-  "openIssues": 80,
+  "openIssues": 100,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2026-10-15T04:30:02Z",

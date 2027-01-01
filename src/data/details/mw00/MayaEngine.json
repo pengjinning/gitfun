@@ -1,0 +1,32 @@
+{
+  "fullName": "mw00/MayaEngine",
+  "fetchedAt": "2027-01-01T12:16:47.764Z",
+  "topics": [
+    "anthropic-api",
+    "cuda",
+    "deepseek",
+    "gguf",
+    "glm",
+    "gorgon-halo",
+    "hy4-flash",
+    "inkling",
+    "intel-arc",
+    "llm-inference",
+    "local-llm",
+    "mistral",
+    "mixture-of-experts",
+    "openai-api",
+    "quantization",
+    "qwen",
+    "rocm",
+    "windows"
+  ],
+  "openIssues": 530,
+  "homepage": "https://mayaengine.dev",
+  "license": "MIT",
+  "createdAt": "2026-10-06T22:55:13Z",
+  "pushedAt": "2027-01-01T08:25:54Z",
+  "readmeExcerpt": "Models this size usually need a datacenter. Maya runs six of them on the hardware you already have: GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214 and -1017, Hy4.1-Flash / Hy4-Flash, Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview), Qwen4-35B-A3B, and Inkling 2 Mini. Powered by the unified maya-core engine, it keeps the experts your conversation uses most on the GPU, the next ones in RAM and the rest on your NVMe SSD, and moves them as you chat. It measures your GPUs, CPU, RAM and SSD and tunes itself to them. Nothing leaves your machine.\n\nFast: up to 149 tokens/s on two RTX 5090s and an RTX 4090, 124 on two H100s, 118 on four RTX 4090s, 81 on one RTX PRO 6000, 30+ on a single RTX 5090. Real numbers…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14845178?v=4",
+  "descriptionZh": "一种推理引擎，可在您已有的 NVIDIA、AMD 和 Intel 硬件上本地运行大型语言模型。"
+}

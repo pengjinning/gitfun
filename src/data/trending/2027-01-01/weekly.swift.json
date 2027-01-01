@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:18:55.500Z",
+  "fetchedAt": "2027-01-01T12:15:04.812Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16304,
+      "totalStars": 16309,
       "forks": 1575,
       "starsToday": 445,
       "rank": 1
-    },
-    {
-      "fullName": "wuwangzhang1216/congcong-school",
-      "owner": "wuwangzhang1216",
-      "name": "congcong-school",
-      "url": "https://github.com/wuwangzhang1216/congcong-school",
-      "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 2065,
-      "forks": 530,
-      "starsToday": 299,
-      "rank": 2
     },
     {
       "fullName": "altstoreio/AltStore",
@@ -38,36 +25,23 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15470,
-      "forks": 2077,
+      "totalStars": 15473,
+      "forks": 2080,
       "starsToday": 138,
+      "rank": 2
+    },
+    {
+      "fullName": "wuwangzhang1216/congcong-school",
+      "owner": "wuwangzhang1216",
+      "name": "congcong-school",
+      "url": "https://github.com/wuwangzhang1216/congcong-school",
+      "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 2066,
+      "forks": 530,
+      "starsToday": 299,
       "rank": 3
-    },
-    {
-      "fullName": "TelegramMessenger/Telegram-iOS",
-      "owner": "TelegramMessenger",
-      "name": "Telegram-iOS",
-      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
-      "description": "Telegram-iOS",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 9790,
-      "forks": 3713,
-      "starsToday": 72,
-      "rank": 4
-    },
-    {
-      "fullName": "momenbasel/PureMac",
-      "owner": "momenbasel",
-      "name": "PureMac",
-      "url": "https://github.com/momenbasel/PureMac",
-      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 9093,
-      "forks": 521,
-      "starsToday": 314,
-      "rank": 5
     },
     {
       "fullName": "exelban/stats",
@@ -77,10 +51,10 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 44381,
-      "forks": 1748,
+      "totalStars": 44388,
+      "forks": 1750,
       "starsToday": 188,
-      "rank": 6
+      "rank": 4
     },
     {
       "fullName": "ProjectClash/Clash-Client",
@@ -90,23 +64,23 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 819,
+      "totalStars": 820,
       "forks": 86,
       "starsToday": 115,
-      "rank": 7
+      "rank": 5
     },
     {
-      "fullName": "qeude/Defi",
-      "owner": "qeude",
-      "name": "Defi",
-      "url": "https://github.com/qeude/Defi",
-      "description": "Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.",
+      "fullName": "momenbasel/PureMac",
+      "owner": "momenbasel",
+      "name": "PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 506,
-      "forks": 42,
-      "starsToday": 114,
-      "rank": 8
+      "totalStars": 9098,
+      "forks": 521,
+      "starsToday": 314,
+      "rank": 6
     },
     {
       "fullName": "ChrisMack32/Locus",
@@ -116,49 +90,10 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 874,
+      "totalStars": 875,
       "forks": 159,
       "starsToday": 84,
-      "rank": 9
-    },
-    {
-      "fullName": "altic-dev/FluidVoice",
-      "owner": "altic-dev",
-      "name": "FluidVoice",
-      "url": "https://github.com/altic-dev/FluidVoice",
-      "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 13945,
-      "forks": 1083,
-      "starsToday": 180,
-      "rank": 10
-    },
-    {
-      "fullName": "sw33tLie/macshot",
-      "owner": "sw33tLie",
-      "name": "macshot",
-      "url": "https://github.com/sw33tLie/macshot",
-      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 4834,
-      "forks": 356,
-      "starsToday": 177,
-      "rank": 11
-    },
-    {
-      "fullName": "TelegramMessenger/telegram-macos",
-      "owner": "TelegramMessenger",
-      "name": "telegram-macos",
-      "url": "https://github.com/TelegramMessenger/telegram-macos",
-      "description": null,
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 314,
-      "forks": 423,
-      "starsToday": 37,
-      "rank": 12
+      "rank": 7
     },
     {
       "fullName": "palmier-io/palmier-pro",
@@ -168,23 +103,75 @@
       "description": "macOS video editor built for AI",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 14968,
+      "totalStars": 14970,
       "forks": 1177,
       "starsToday": 83,
-      "rank": 13
+      "rank": 8
     },
     {
-      "fullName": "rooootdev/lara",
-      "owner": "rooootdev",
-      "name": "lara",
-      "url": "https://github.com/rooootdev/lara",
-      "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
+      "fullName": "sw33tLie/macshot",
+      "owner": "sw33tLie",
+      "name": "macshot",
+      "url": "https://github.com/sw33tLie/macshot",
+      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1765,
-      "forks": 269,
-      "starsToday": 62,
-      "rank": 14
+      "totalStars": 4839,
+      "forks": 356,
+      "starsToday": 177,
+      "rank": 9
+    },
+    {
+      "fullName": "jellyfin/Swiftfin",
+      "owner": "jellyfin",
+      "name": "Swiftfin",
+      "url": "https://github.com/jellyfin/Swiftfin",
+      "description": "Native Jellyfin Client for iOS and tvOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 4365,
+      "forks": 723,
+      "starsToday": 13,
+      "rank": 10
+    },
+    {
+      "fullName": "ZingerLittleBee/Heeler",
+      "owner": "ZingerLittleBee",
+      "name": "Heeler",
+      "url": "https://github.com/ZingerLittleBee/Heeler",
+      "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1108,
+      "forks": 136,
+      "starsToday": 61,
+      "rank": 11
+    },
+    {
+      "fullName": "fxgl/steamac",
+      "owner": "fxgl",
+      "name": "steamac",
+      "url": "https://github.com/fxgl/steamac",
+      "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3993,
+      "forks": 179,
+      "starsToday": 209,
+      "rank": 12
+    },
+    {
+      "fullName": "FluidInference/FluidAudio",
+      "owner": "FluidInference",
+      "name": "FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3505,
+      "forks": 600,
+      "starsToday": 44,
+      "rank": 13
     }
   ]
 }

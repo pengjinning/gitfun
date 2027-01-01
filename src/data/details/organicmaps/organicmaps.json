@@ -1,6 +1,6 @@
 {
   "fullName": "organicmaps/organicmaps",
-  "fetchedAt": "2026-12-31T12:17:10.366Z",
+  "fetchedAt": "2027-01-01T12:17:31.255Z",
   "topics": [
     "android",
     "app",
@@ -23,12 +23,12 @@
     "tourists",
     "travelers"
   ],
-  "openIssues": 3938,
+  "openIssues": 3943,
   "homepage": "https://organicmaps.app",
   "license": null,
   "createdAt": "2020-12-27T19:02:26Z",
-  "pushedAt": "2026-12-31T12:14:17Z",
+  "pushedAt": "2027-01-01T11:08:23Z",
   "readmeExcerpt": "Organic Maps is a privacy-first offline maps & GPS app for hiking, cycling, biking, and driving. Absolutely free. No ads. No tracking. Created and maintained by MapsWithMe (MAPS.ME) founders, developed with love by the open-source community. Powered by OpenStreetMap data. Installed by over 6 million users worldwide.\n\nOrganic Maps is the ultimate companion app for travellers, tourists, hikers, and cyclists:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/76659619?v=4",
-  "descriptionZh": "🍃 Organic Maps是一款免费的Android和iOS离线地图应用程序，有超过1200万的旅行者、游客、徒步旅行者和骑行者使用。它使用众包的 OpenStreetMap 数据，并由社区满怀热爱地开发。无广告、无跟踪、无数据收集、无垃圾软件。请捐款以支持开发！"
+  "descriptionZh": "🍃 Organic Maps是一款免费的Android和iOS离线地图应用，有超过1200万名旅行者、游客、徒步旅行者和骑行者使用。它使用众包的OpenStreetMap数据，并由社区满怀热爱地开发。无广告、无跟踪、无数据收集、无垃圾软件。请捐款以支持开发！"
 }

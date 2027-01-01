@@ -1,6 +1,6 @@
 {
   "fullName": "bin456789/reinstall",
-  "fetchedAt": "2026-12-31T12:16:45.962Z",
+  "fetchedAt": "2027-01-01T12:16:55.859Z",
   "topics": [
     "alpine",
     "alpine-linux",
@@ -19,7 +19,7 @@
     "vps",
     "windows"
   ],
-  "openIssues": 48,
+  "openIssues": 47,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2022-09-25T13:56:51Z",

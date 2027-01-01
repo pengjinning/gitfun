@@ -1,0 +1,20 @@
+{
+  "fullName": "shadow1ng/fscan",
+  "fetchedAt": "2027-01-01T12:16:37.350Z",
+  "topics": [
+    "fscan",
+    "scanner",
+    "scanning",
+    "sec",
+    "security",
+    "security-tools"
+  ],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2020-11-13T16:35:20Z",
+  "pushedAt": "2026-12-18T01:18:33Z",
+  "readmeExcerpt": "扫描能力 主机发现 - ICMP/Ping存活探测，支持大网段B/C段存活统计 服务识别 - 智能协议识别，支持20+种服务指纹匹配\n\n爆破能力 SSH密钥登录 - 支持私钥认证方式 智能字典 - 内置100+常见弱密码，支持{user}变量替换",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39651966?v=4",
+  "descriptionZh": null
+}

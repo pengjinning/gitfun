@@ -1,13 +1,13 @@
 {
   "fullName": "OpenBMB/MiniCPM-o",
-  "fetchedAt": "2026-12-31T12:16:02.831Z",
+  "fetchedAt": "2027-01-01T12:16:12.595Z",
   "topics": [
     "minicpm",
     "minicpm-o",
     "minicpm-v",
     "multi-modal"
   ],
-  "openIssues": 80,
+  "openIssues": 87,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2024-01-29T05:30:33Z",

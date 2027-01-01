@@ -1,0 +1,31 @@
+{
+  "fullName": "zhayujie/CowAgent",
+  "fetchedAt": "2027-01-01T12:16:26.085Z",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "chatgpt-on-wechat",
+    "claude",
+    "claude-code",
+    "codex",
+    "cowagent",
+    "deepseek",
+    "harness",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "openai",
+    "openclaw",
+    "personal-agent",
+    "skills"
+  ],
+  "openIssues": 89,
+  "homepage": "https://cowagent.ai",
+  "license": "MIT",
+  "createdAt": "2022-08-07T08:33:41Z",
+  "pushedAt": "2027-01-01T04:01:25Z",
+  "readmeExcerpt": "CowAgent is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.\n\nCowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?v=4",
+  "descriptionZh": "开源个人人工智能助理和代理线束。计划任务，运行工具和技能，利用记忆和知识进行自我进化。多代理、多模式、多渠道。轻量级、可扩展、单行安装。"
+}

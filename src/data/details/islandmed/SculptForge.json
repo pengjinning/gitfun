@@ -1,6 +1,6 @@
 {
   "fullName": "islandmed/SculptForge",
-  "fetchedAt": "2026-12-25T18:14:00.415Z",
+  "fetchedAt": "2027-01-01T12:16:46.111Z",
   "topics": [
     "3d",
     "3d-sculpting",
@@ -21,12 +21,12 @@
     "text-to-3d",
     "unreal-engine"
   ],
-  "openIssues": 25,
-  "homepage": "https://islandmed.github.io/SculptForge/",
+  "openIssues": 21,
+  "homepage": "https://sculptforge.app",
   "license": "GPL-3.0",
   "createdAt": "2026-10-21T03:18:08Z",
-  "pushedAt": "2026-12-25T18:05:37Z",
-  "readmeExcerpt": "Sculpt with the brushes, symmetry and navigation you already know. Free, open source, no subscription, no account on Windows, macOS and Linux.\n\nFast and native: starts instantly, works offline, on Linux, macOS and Windows, free for everyone, and SculptForge for Android is being prepared for Google Play. Free AI, built in: describe a brush and Brush Lab builds it, or turn a sketch or a description into a sculptable model. Made for pipelines: LOD chains, blend shapes, Send to Unreal, Blender, OpenUSD, FBX and glTF.",
+  "pushedAt": "2027-01-01T11:43:42Z",
+  "readmeExcerpt": "Sculpt with the brushes, symmetry and navigation you already know. Free, open source, no subscription, no account on Windows, macOS and Linux.\n\nFast and native: starts instantly, works offline, on Linux, macOS and Windows, free for everyone. Now on Android: try the whole app for 7 days, then a one-time unlock. iPad is coming. Free AI, built in: describe a brush and Brush Lab builds it, or turn a sketch or a description into a sculptable model. Made for pipelines: LOD chains, blend shapes, Send to Unreal, Blender, OpenUSD, FBX and glTF.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/232726012?v=4",
-  "descriptionZh": "适用于 Windows、macOS 和 Linux 的免费开源 3D 雕刻：密集网格、重新网格化、绘画、内置 AI（图像/文本到 3D）、发送到 Unreal、游戏就绪 LOD、高斯图和 OpenUSD。 Google Play 和 App Store 的移动应用程序即将推出。"
+  "descriptionZh": "开放式 3D 雕刻工作室。数百万个具有图层和微细节的多边形、布尔值、四重网格、布料模拟、姿势、PBR 绘画、UV 和地图烘焙、高斯图、Python 脚本和宏，直接到 Blender 和 Unreal。没有订阅，没有帐户。在 Windows、macOS 和 Linux 上免费。现已在 Google Play 上架。即将登陆 iPad。"
 }

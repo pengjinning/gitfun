@@ -1,6 +1,6 @@
 {
   "fullName": "jellyfin/Swiftfin",
-  "fetchedAt": "2026-12-30T12:16:37.899Z",
+  "fetchedAt": "2027-01-01T12:17:39.408Z",
   "topics": [
     "ios",
     "jellyfin",
@@ -8,12 +8,12 @@
     "swiftui",
     "tvos"
   ],
-  "openIssues": 85,
+  "openIssues": 87,
   "homepage": null,
   "license": "MPL-2.0",
   "createdAt": "2021-05-14T21:12:38Z",
-  "pushedAt": "2026-12-29T21:08:41Z",
+  "pushedAt": "2026-12-31T06:29:12Z",
   "readmeExcerpt": "Use the TestFlight version to test new features and bug fixes before being published to the App Store. We are grateful for your time and resources for reporting new bugs.\n\nSwiftfin provides detailed documentation to help you understand key aspects of the app and its development approach:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/45698031?v=4",
-  "descriptionZh": "适用于 iOS 和 tvOS 的本机 Jellyfin 客户端"
+  "descriptionZh": "适用于 iOS 和 tvOS 的原生 Jellyfin 客户端"
 }

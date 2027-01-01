@@ -1,0 +1,13 @@
+{
+  "fullName": "morerokk/MHGURecomp",
+  "fetchedAt": "2027-01-01T12:16:52.519Z",
+  "topics": [],
+  "openIssues": 65,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-22T13:43:06Z",
+  "pushedAt": "2026-12-31T16:12:00Z",
+  "readmeExcerpt": "A native PC port of Monster Hunter Generations Ultimate (Nintendo Switch, version 1.4.0), made by statically recompiling the game's 32-bit ARM code to C and running it on a host runtime. Switch system services and the NVN graphics API are reimplemented on Windows, Linux and Android, with Vulkan for rendering.\n\nNo game files are included. You need your own copy of the game, dumped from your own Switch. This project does not explain how to dump it and does not provide game files, keys or links to them.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5961617?v=4",
+  "descriptionZh": "《怪物猎人：世代终极版》的原生 PC 移植版。需要游戏文件才能玩或构建。"
+}

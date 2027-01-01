@@ -1,0 +1,23 @@
+{
+  "fullName": "nikitabobko/AeroSpace",
+  "fetchedAt": "2027-01-01T12:17:03.612Z",
+  "topics": [
+    "apple",
+    "i3",
+    "i3wm",
+    "mac",
+    "macos",
+    "swift",
+    "tiling",
+    "tiling-window-manager",
+    "window-manager"
+  ],
+  "openIssues": 288,
+  "homepage": "https://nikitabobko.github.io/AeroSpace/guide",
+  "license": "MIT",
+  "createdAt": "2023-05-21T20:20:17Z",
+  "pushedAt": "2026-12-28T18:42:27Z",
+  "readmeExcerpt": "AeroSpace is an i3-like tiling window manager for macOS\n\nIn multi-monitor setup please make sure that monitors are properly arranged.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/20517828?v=4",
+  "descriptionZh": "AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器"
+}

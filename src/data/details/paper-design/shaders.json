@@ -1,0 +1,17 @@
+{
+  "fullName": "paper-design/shaders",
+  "fetchedAt": "2027-01-01T12:16:16.636Z",
+  "topics": [
+    "react",
+    "shaders",
+    "webgl"
+  ],
+  "openIssues": 15,
+  "homepage": "https://shaders.paper.design",
+  "license": "Apache-2.0",
+  "createdAt": "2024-10-09T18:57:05Z",
+  "pushedAt": "2026-12-18T18:02:19Z",
+  "readmeExcerpt": "npm i @paper-design/shaders\n\n// Please pin your dependency – we will ship breaking changes under 0.0.x versioning",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/178361271?v=4",
+  "descriptionZh": "零依赖画布着色器，可以从 npm 安装或在 Paper 中设计"
+}

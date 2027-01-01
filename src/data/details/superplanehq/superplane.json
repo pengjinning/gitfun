@@ -1,6 +1,6 @@
 {
   "fullName": "superplanehq/superplane",
-  "fetchedAt": "2026-12-30T12:16:13.468Z",
+  "fetchedAt": "2027-01-01T12:16:33.983Z",
   "topics": [
     "agent-orchestration",
     "agentic-workflows",
@@ -14,11 +14,11 @@
     "software-factory",
     "workflow-automation"
   ],
-  "openIssues": 511,
+  "openIssues": 478,
   "homepage": "https://superplane.com",
   "license": null,
   "createdAt": "2025-05-07T17:48:39Z",
-  "pushedAt": "2026-12-30T12:06:37Z",
+  "pushedAt": "2027-01-01T08:30:58Z",
   "readmeExcerpt": "Build your software factory\n\nSuperPlane is an open source automation engine with built-in runners for coding agents. Define how agents plan, build and verify changes and build your own software factory.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/210748804?v=4",
   "descriptionZh": "用于构建软件工厂的开源工作流引擎。"

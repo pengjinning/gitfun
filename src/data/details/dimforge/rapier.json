@@ -1,0 +1,13 @@
+{
+  "fullName": "dimforge/rapier",
+  "fetchedAt": "2027-01-01T12:17:22.569Z",
+  "topics": [],
+  "openIssues": 141,
+  "homepage": "https://rapier.rs",
+  "license": "Apache-2.0",
+  "createdAt": "2020-08-25T20:05:14Z",
+  "pushedAt": "2026-11-01T21:48:29Z",
+  "readmeExcerpt": "Rapier is a set of 2D and 3D physics engines for games, animation, and robotics. These crates are rapier2d, rapier3d, rapier2d-f64, and rapier3d-f64. They are written with the Rust programming language, by the Dimforge organization. It is forever free and open-source!\n\nThe easiest way to get started with Rapier is to:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/43279238?v=4",
+  "descriptionZh": "注重性能的 2D 和 3D 物理引擎。"
+}

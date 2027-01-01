@@ -1,6 +1,6 @@
 {
   "fullName": "decolua/9router",
-  "fetchedAt": "2026-12-31T12:16:10.062Z",
+  "fetchedAt": "2027-01-01T12:16:21.556Z",
   "topics": [
     "ai-agents",
     "ai-gateway",
@@ -23,7 +23,7 @@
     "qwen",
     "token-saver"
   ],
-  "openIssues": 3192,
+  "openIssues": 3200,
   "homepage": "https://9router.com",
   "license": "MIT",
   "createdAt": "2026-01-05T02:59:30Z",

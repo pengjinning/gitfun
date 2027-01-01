@@ -1,17 +1,17 @@
 {
   "fullName": "syncthing/syncthing",
-  "fetchedAt": "2026-12-31T12:17:35.438Z",
+  "fetchedAt": "2027-01-01T12:18:02.759Z",
   "topics": [
     "go",
     "p2p",
     "peer-to-peer",
     "synchronization"
   ],
-  "openIssues": 407,
+  "openIssues": 405,
   "homepage": "https://syncthing.net/",
   "license": "MPL-2.0",
   "createdAt": "2013-11-26T09:48:21Z",
-  "pushedAt": "2026-12-29T13:01:20Z",
+  "pushedAt": "2027-01-01T09:09:43Z",
   "readmeExcerpt": "Syncthing is a continuous file synchronization program. It synchronizes files between two or more computers. We strive to fulfill the goals below. The goals are listed in order of importance, the most important ones first. This is the summary version of the goal list - for more commentary, see the full [Goals document][13].\n\nSyncthing should be:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/7628018?v=4",
   "descriptionZh": "开源持续文件同步"

@@ -1,12 +1,12 @@
 {
   "fullName": "openai/codex",
-  "fetchedAt": "2026-12-21T06:26:37.772Z",
+  "fetchedAt": "2027-01-01T12:16:32.462Z",
   "topics": [],
-  "openIssues": 30308,
+  "openIssues": 31950,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2025-04-13T05:37:54Z",
-  "pushedAt": "2026-12-21T06:19:26Z",
+  "pushedAt": "2026-12-28T18:09:12Z",
   "readmeExcerpt": "If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE. If you want the desktop app experience, run codex app or visit the Codex App page . If you are looking for the cloud-based agent from OpenAI, Codex Web , go to chatgpt.com/codex .\n\nInstalling and running Codex CLI",
   "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "descriptionZh": "在您的终端中运行的编码代理"

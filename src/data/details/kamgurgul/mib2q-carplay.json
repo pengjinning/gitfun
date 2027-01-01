@@ -1,0 +1,13 @@
+{
+  "fullName": "kamgurgul/mib2q-carplay",
+  "fetchedAt": "2027-01-01T12:16:53.621Z",
+  "topics": [],
+  "openIssues": 7,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-01T20:42:07Z",
+  "pushedAt": "2026-12-31T11:36:49Z",
+  "readmeExcerpt": "CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q head units: turn-by-turn guidance on the cluster and HUD, cover art, and the phone's own map video on the cluster (CarPlay AltScreen and the Android Auto cluster display).\n\nThis modifies firmware processes and system configuration on your head unit. Use it only on a unit you own, back up every file you change, and accept that you do it at your own risk.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6876371?v=4",
+  "descriptionZh": "MHI2Q 奥迪虚拟驾驶舱上的 CarPlay 和 Android Auto"
+}

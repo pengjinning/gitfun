@@ -1,6 +1,6 @@
 {
   "fullName": "motiondivision/motion",
-  "fetchedAt": "2026-12-31T12:16:03.880Z",
+  "fetchedAt": "2027-01-01T12:16:18.773Z",
   "topics": [
     "animation",
     "animation-js",
@@ -9,7 +9,7 @@
     "reactanimations",
     "spring"
   ],
-  "openIssues": 24,
+  "openIssues": 25,
   "homepage": "https://motion.dev",
   "license": "MIT",
   "createdAt": "2018-11-16T09:48:38Z",

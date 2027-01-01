@@ -1,0 +1,13 @@
+{
+  "fullName": "OHF-Voice/piper1-gpl",
+  "fetchedAt": "2027-01-01T12:16:48.355Z",
+  "topics": [],
+  "openIssues": 71,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2025-03-28T21:47:10Z",
+  "pushedAt": "2026-12-31T03:01:47Z",
+  "readmeExcerpt": "A fast and local neural text-to-speech engine that embeds [espeak-ng][] for phonemization.\n\n🎧 [Samples][samples] 💡 [Demo][demo] 🗣️ [Voices][voices] ⚖️ [Voice licensing][licensing] 💼 [Commercial use][commercial-use] 🖥️ [Command-line interface][cli] 🌐 [Web server][api-http] 🐍 [Python API][api-python] 🔧 [C/C++ API][libpiper] 🏋️ [Training new voices][training] 🛠️ [Building manually][building]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/168038120?v=4",
+  "descriptionZh": "快速且本地的神经文本转语音引擎"
+}

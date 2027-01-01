@@ -1,13 +1,13 @@
 {
   "fullName": "THU-MAIC/OpenMAIC",
-  "fetchedAt": "2026-12-31T12:17:24.894Z",
+  "fetchedAt": "2027-01-01T12:17:49.721Z",
   "topics": [],
-  "openIssues": 66,
+  "openIssues": 64,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-03-11T10:13:16Z",
-  "pushedAt": "2026-12-31T12:15:34Z",
-  "readmeExcerpt": "2026-12-30 — v1.8.0: Standalone Runtime, openmaic CLI & zero-setup bundled PostgreSQL — course generation, workbench conversations, incremental course editing, quizzes, cross-device progress, project studies (programming, guided projects, and role-plays), Native classroom chat, unified materials, and server-side import/export now run through one dedicated Runtime process behind a public OpenAPI contract and TypeScript SDK, alongside the new openmaic CLI and bundled PostgreSQL 16 for source checkouts on macOS, Linux (glibc), and Windows (x64). Also adds Olive Token Plan sign-in and in-page subscription/credit purchases, PowerPoint import as editable courses, an editor course-issues panel…\n\nFull…",
+  "pushedAt": "2027-01-01T09:33:33Z",
+  "readmeExcerpt": "2027-01-01 — v1.8.1: Default direct page authoring & 3-tab Settings — direct page authoring on by default, streamlined 3-tab Settings, and classroom, caption, and export upgrades. 2026-12-30 — v1.8.0: Standalone Runtime, openmaic CLI & bundled PostgreSQL — dedicated /api/v1 Runtime, new CLI, zero-setup PostgreSQL 16, PowerPoint import, and Node 24 Docker images. 2026-12-22 — v1.7.1: Provider transport security patch — enforces decompressed response size limits across provider calls; recommended for all deployments. 2026-12-18 — v1.7.0: Four-stage PBL & generated coding projects — redesigned four-stage PBL classroom with three AI partners, sandbox-verified coding projects, and local PPTX…\n\nFull…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/163809488?v=4",
   "descriptionZh": "开启多智能体互动课堂——只需轻轻一点，即可获得沉浸式多智能体学习体验"
 }

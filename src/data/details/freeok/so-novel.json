@@ -1,0 +1,21 @@
+{
+  "fullName": "freeok/so-novel",
+  "fetchedAt": "2027-01-01T12:16:41.738Z",
+  "topics": [
+    "cli",
+    "content-export",
+    "document-parser",
+    "ebook",
+    "novel",
+    "offline-reader",
+    "tui"
+  ],
+  "openIssues": 32,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2022-05-23T15:49:36Z",
+  "pushedAt": "2026-11-24T18:54:40Z",
+  "readmeExcerpt": "So Novel 是一款通用的网页内容处理与导出工具，它致力于帮助用户高效地从网页中提取结构化信息，并将其灵活导出为 EPUB、TXT、PDF 等多种标准电子文档格式。适用于学习采集、格式转换、电子书制作等场景。\n\nbrew tap ownia/homebrew-ownia https://docs.brew.sh/Tap-Trust#why-tap-trust-exists brew trust --formula ownia/homebrew-ownia/so-novel brew install so-novel",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/51998152?v=4",
+  "descriptionZh": null
+}

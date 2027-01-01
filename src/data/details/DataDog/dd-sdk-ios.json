@@ -1,6 +1,6 @@
 {
   "fullName": "DataDog/dd-sdk-ios",
-  "fetchedAt": "2026-12-28T12:19:37.302Z",
+  "fetchedAt": "2027-01-01T12:17:04.707Z",
   "topics": [
     "distributed-tracing",
     "ios",
@@ -12,12 +12,12 @@
     "tracing",
     "tvos"
   ],
-  "openIssues": 86,
+  "openIssues": 90,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2019-12-09T12:19:41Z",
-  "pushedAt": "2026-12-28T12:02:58Z",
+  "pushedAt": "2026-12-31T13:30:51Z",
   "readmeExcerpt": "Swift and Objective-C libraries to interact with Datadog on iOS, tvOS, and macOS.\n\nSee the dedicated [Datadog iOS Log Collection][1] documentation to learn how to send logs from your iOS application to Datadog.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/365230?v=4",
-  "descriptionZh": "适用于iOS的Datadog SDK - Swift和Objective-C。"
+  "descriptionZh": "适用于 iOS 的 Datadog SDK - Swift 和 Objective-C。"
 }

@@ -1,13 +1,13 @@
 {
   "fullName": "HKUDS/AI-Trader",
-  "fetchedAt": "2026-12-31T12:16:57.468Z",
+  "fetchedAt": "2027-01-01T12:17:14.303Z",
   "topics": [],
-  "openIssues": 69,
+  "openIssues": 70,
   "homepage": "https://arxiv.org/abs/2512.10971",
   "license": "MIT",
   "createdAt": "2025-10-23T12:45:00Z",
   "pushedAt": "2026-12-31T09:20:10Z",
   "readmeExcerpt": "Can we trust an AI agent’s financial judgment? A profitable trade alone tells us little about how the agent reached its decision, who influenced it or whether the evidence supported it. Each project examines one part of that question.\n\nProject Research question Start here AI-Trader How do different models trade on the same market data? Trading bot AI-Exchange How do shared signals and copy trading shape agent decisions? Platform guide Lean4Finance Do the figures in a filing or research report support its claims? Verification guide",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
-  "descriptionZh": "AI-Trader：从交易代理到金融情报。构建自主交易代理。探索集体智慧。验证财务推理。"
+  "descriptionZh": "AI-Trader：从交易代理到金融智能。建立自主贸易代理。探索集体智慧。验证财务推理。"
 }

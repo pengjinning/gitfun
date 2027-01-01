@@ -1,6 +1,6 @@
 {
   "fullName": "MervinPraison/PraisonAI",
-  "fetchedAt": "2026-12-31T12:17:32.123Z",
+  "fetchedAt": "2027-01-01T12:17:57.363Z",
   "topics": [
     "agents",
     "ai",
@@ -22,11 +22,11 @@
     "regulated-industries",
     "self-hosted"
   ],
-  "openIssues": 127,
+  "openIssues": 94,
   "homepage": "https://praison.ai",
   "license": "MIT",
   "createdAt": "2024-03-19T16:45:25Z",
-  "pushedAt": "2026-12-31T12:17:16Z",
+  "pushedAt": "2027-01-01T12:07:35Z",
   "readmeExcerpt": "AI agents that run on your own computers, even fully offline.\n\n2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT",
   "avatarUrl": "https://avatars.githubusercontent.com/u/454862?v=4",
   "descriptionZh": "适用于 AI 代理团队的开源 Python 框架。您可以在 Telegram、Discord、Slack 或 WhatsApp 中按计划运行它们，并设置支出上限，也可以在自己的计算机上完全离线运行。"

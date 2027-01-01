@@ -1,0 +1,33 @@
+{
+  "fullName": "eythaann/Seelen-UI",
+  "fetchedAt": "2027-01-01T12:17:22.044Z",
+  "topics": [
+    "app-launcher",
+    "desktop-application",
+    "dock",
+    "finder",
+    "multilanguage",
+    "seelen",
+    "seelen-ui",
+    "taskbar",
+    "tauri",
+    "tauri-app",
+    "tiling-window-manager",
+    "toolbar",
+    "tools",
+    "topbar",
+    "wallpaper",
+    "web",
+    "web-technologies",
+    "windows",
+    "windows-11"
+  ],
+  "openIssues": 120,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2024-02-16T18:03:35Z",
+  "pushedAt": "2026-12-30T23:52:34Z",
+  "readmeExcerpt": "Fully Customizable Desktop Environment for Windows\n\nAvailable in 70+ Languages",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76607907?v=4",
+  "descriptionZh": "适用于 Windows 10/11 的完全可定制桌面环境。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "jub0t/Concat",
-  "fetchedAt": "2026-12-31T12:16:17.938Z",
+  "fetchedAt": "2027-01-01T12:16:31.925Z",
   "topics": [
     "ffmpeg",
     "free-video-editor",
@@ -18,11 +18,11 @@
     "youtube-automation",
     "youtube-shorts"
   ],
-  "openIssues": 465,
+  "openIssues": 474,
   "homepage": "https://concatapp.com",
   "license": "AGPL-3.0",
   "createdAt": "2026-08-25T18:34:47Z",
-  "pushedAt": "2026-12-31T01:39:58Z",
+  "pushedAt": "2026-12-31T21:59:48Z",
   "readmeExcerpt": "The free, open-source video editor for Windows, Mac, Linux and Android.\n\nGet Concat from concatapp.com or GitHub Releases, its two official homes. It is always free there, with no ads.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/57962439?v=4",
   "descriptionZh": "开源 CapCut 替代方案（使用 MCP）。"

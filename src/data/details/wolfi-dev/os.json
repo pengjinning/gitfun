@@ -1,14 +1,14 @@
 {
   "fullName": "wolfi-dev/os",
-  "fetchedAt": "2026-12-31T12:17:12.811Z",
+  "fetchedAt": "2027-01-01T12:17:36.752Z",
   "topics": [
     "wolfi"
   ],
-  "openIssues": 124,
+  "openIssues": 125,
   "homepage": null,
   "license": null,
   "createdAt": "2022-09-07T19:46:09Z",
-  "pushedAt": "2026-12-30T14:12:32Z",
+  "pushedAt": "2026-12-31T14:27:38Z",
   "readmeExcerpt": "This is the main package repository for the Wolfi project.\n\nNamed after the [smallest octopus][wiki-ow], [Wolfi][wolfi] is a lightweight GNU software distribution which is designed around minimalism, making it well-suited for containerized environments built with [apko][apko].",
   "avatarUrl": "https://avatars.githubusercontent.com/u/112963370?v=4",
   "descriptionZh": "用于生产Wolfi镜像的主要软件包仓库"

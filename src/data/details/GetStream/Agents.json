@@ -1,0 +1,26 @@
+{
+  "fullName": "GetStream/Agents",
+  "fetchedAt": "2027-01-01T12:16:34.654Z",
+  "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "realtime",
+    "sovereign-ai",
+    "stt",
+    "tts",
+    "video-agents",
+    "video-ai",
+    "vision-ai",
+    "voice-ai"
+  ],
+  "openIssues": 119,
+  "homepage": "https://getstream.io/agents/",
+  "license": "Apache-2.0",
+  "createdAt": "2025-08-11T18:02:04Z",
+  "pushedAt": "2026-12-31T21:00:59Z",
+  "readmeExcerpt": "Stream Agents is a Go backend for building text, voice and video agents, with server SDKs for Python, Node, Go, Ruby, PHP, .NET and Rust.\n\nYou can build AI/agentic apps like Muse, Decagon and Harvey in a day.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8597527?v=4",
+  "descriptionZh": "快速构建文本、语音和视频代理。快速、基于 Go 的代理后端，具有适用于每种语言的 SDK。搜索、知识、技能、电话、沙箱、记忆和持久性的合理默认设置。主权人工智能。控制你的人工智能。"
+}

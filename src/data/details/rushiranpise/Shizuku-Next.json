@@ -1,6 +1,6 @@
 {
   "fullName": "rushiranpise/Shizuku-Next",
-  "fetchedAt": "2026-12-31T12:16:52.731Z",
+  "fetchedAt": "2027-01-01T12:17:07.988Z",
   "topics": [
     "noroot",
     "root",
@@ -10,12 +10,12 @@
     "shizuku-api",
     "shizuku-app"
   ],
-  "openIssues": 24,
+  "openIssues": 27,
   "homepage": "https://rushiranpise.github.io/shizuku-modules/",
   "license": "Apache-2.0",
   "createdAt": "2026-09-26T23:24:36Z",
-  "pushedAt": "2026-12-31T03:26:43Z",
+  "pushedAt": "2027-01-01T03:28:20Z",
   "readmeExcerpt": "Shizuku-Next continues development of thedjchi's Shizuku fork, based on the original RikkaApps/Shizuku.\n\nIt keeps Shizuku's package name and API, so compatible apps continue to work.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/37355997?v=4",
-  "descriptionZh": "一款功能丰富的 Shizuku 分支，具有改进的设置、可靠性、用户界面和额外的启动方法。"
+  "descriptionZh": "功能丰富的 Shizuku 前叉，具有改进的设置、可靠性、UI 和附加启动方法。"
 }

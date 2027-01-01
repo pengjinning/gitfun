@@ -1,6 +1,6 @@
 {
   "fullName": "JabRef/jabref",
-  "fetchedAt": "2026-12-28T12:18:02.021Z",
+  "fetchedAt": "2027-01-01T12:17:27.500Z",
   "topics": [
     "academia",
     "academic-publications",
@@ -23,11 +23,11 @@
     "research",
     "research-tool"
   ],
-  "openIssues": 449,
+  "openIssues": 452,
   "homepage": "https://www.jabref.org",
   "license": "MIT",
   "createdAt": "2014-03-11T14:48:42Z",
-  "pushedAt": "2026-12-28T10:33:10Z",
+  "pushedAt": "2027-01-01T00:54:51Z",
   "readmeExcerpt": "JabRef is an open-source, cross-platform citation and reference management tool.\n\nStay on top of your literature: JabRef helps you to collect and organize sources, find the paper you need and discover the latest research.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3914421?v=4",
   "descriptionZh": "用于管理 BibTeX 和 BibLaTeX (.bib) 库的桌面应用程序"

@@ -1,6 +1,6 @@
 {
   "fullName": "DavidHDev/react-bits",
-  "fetchedAt": "2026-12-30T12:16:04.038Z",
+  "fetchedAt": "2027-01-01T12:16:15.518Z",
   "topics": [
     "3d",
     "animations",
@@ -19,11 +19,11 @@
     "ui-library",
     "web"
   ],
-  "openIssues": 8,
+  "openIssues": 10,
   "homepage": "https://reactbits.dev",
   "license": null,
   "createdAt": "2024-08-06T06:54:54Z",
-  "pushedAt": "2026-12-29T13:15:50Z",
+  "pushedAt": "2027-01-01T07:48:31Z",
   "readmeExcerpt": "Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind.\n\nCategory Count What you'll find Text Animations 33 Split text, typewriters, rotating words and scroll reveals Animations 39 Cursor effects, hover interactions, borders and image effects Components 48 Cards, navigation, carousels and galleries Micro 34 Buttons, toggles, indicators and other small interface details Backgrounds 67 Gradients, particles, grids and shader effects for whole sections",
   "avatarUrl": "https://avatars.githubusercontent.com/u/48634587?v=4",
   "descriptionZh": "最大的动画、交互式和可定制 React & Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和人工智能代理而构建。"

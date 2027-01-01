@@ -1,6 +1,6 @@
 {
   "fullName": "czlonkowski/n8n-skills",
-  "fetchedAt": "2026-12-31T12:16:44.499Z",
+  "fetchedAt": "2027-01-01T12:16:57.063Z",
   "topics": [
     "ai-agents",
     "n8n",
@@ -13,5 +13,5 @@
   "pushedAt": "2026-12-08T23:02:32Z",
   "readmeExcerpt": "Expert Claude Code skills for building flawless n8n workflows using the n8n-mcp MCP server\n\nWatch the Introduction Video",
   "avatarUrl": "https://avatars.githubusercontent.com/u/56956555?v=4",
-  "descriptionZh": "适用于 Claude Code 的 n8n 技能集，用于构建完美无瑕的 n8n 工作流程"
+  "descriptionZh": "Claude Code 的 n8n 技能组可构建完美的 n8n 工作流程"
 }

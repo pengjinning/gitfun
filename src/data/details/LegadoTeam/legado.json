@@ -1,12 +1,12 @@
 {
   "fullName": "LegadoTeam/legado",
-  "fetchedAt": "2026-12-31T12:17:17.699Z",
+  "fetchedAt": "2027-01-01T12:17:40.494Z",
   "topics": [],
-  "openIssues": 19,
+  "openIssues": 23,
   "homepage": null,
   "license": "GPL-3.0",
   "createdAt": "2025-10-31T05:33:14Z",
-  "pushedAt": "2026-12-31T06:12:23Z",
+  "pushedAt": "2026-12-31T13:03:25Z",
   "readmeExcerpt": "欢迎使用 AI 辅助开发和写作。采用 AI 提出的具体方案或生成的内容时，请在 PR 或 Issue 正文中简要说明用途。没有关联 PR 的直接提交，请在提交信息中说明。\n\n请在发布前亲自检查每项改动，如实说明验证结果，并用自己的话参与讨论。禁止让 AI 自行发布贡献或代写评审回复。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/223791923?v=4",
   "descriptionZh": "Legado 3.0 阅读器，具备强大的控制功能"

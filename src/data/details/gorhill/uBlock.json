@@ -1,0 +1,21 @@
+{
+  "fullName": "gorhill/uBlock",
+  "fetchedAt": "2027-01-01T12:16:25.532Z",
+  "topics": [
+    "blocker",
+    "browser-extension",
+    "chromium",
+    "firefox",
+    "javascript",
+    "ublock",
+    "ublock-origin"
+  ],
+  "openIssues": 18,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2015-04-01T17:51:11Z",
+  "pushedAt": "2026-12-30T17:53:13Z",
+  "readmeExcerpt": "[![Badge Commits]][Commit Rate] [![Badge Issues]][Issues] [![Badge Localization]][Crowdin] [![Badge License]][License] [![Badge NPM]][NPM] [![Badge Mozilla]][Mozilla] ![Badge Chrome] [![Badge Edge]][Edge]\n\nBrowser Install from ... Status Firefox Add-ons uBO works best on Firefox Edge Add-ons \"Moving the Microsoft Edge extensions ecosystem forward with Manifest Version 3\" : \"Beginning in August 2026, Microsoft Edge will start the consumer transition away from Manifest Version 2 (MV2) extensions and toward MV3. Our goal is to complete the consumer transition by the end of 2026, with enterprise deprecation following in early 2027.\" Opera Add-ons Removed \"Manifest V2 support timeline\" : \"Aug 31st…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/585534?v=4",
+  "descriptionZh": "uBlock Origin - Chromium 和 Firefox 的高效拦截器。又快又瘦。"
+}

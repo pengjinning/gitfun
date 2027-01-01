@@ -1,6 +1,6 @@
 {
   "fullName": "AbrahamPaulJ/nightmare-mobile",
-  "fetchedAt": "2026-12-30T06:19:35.630Z",
+  "fetchedAt": "2027-01-01T12:17:11.418Z",
   "topics": [
     "ai-image-generator",
     "android",
@@ -23,12 +23,12 @@
     "text-to-image",
     "text-to-video"
   ],
-  "openIssues": 5,
+  "openIssues": 8,
   "homepage": "https://abrahampaulj.github.io/nightmare-mobile/",
   "license": null,
   "createdAt": "2026-09-07T10:08:28Z",
-  "pushedAt": "2026-12-30T05:59:43Z",
-  "readmeExcerpt": "A free Android app for on-device AI image generation, video and music, fully offline. Run Stable Diffusion 1.5, SDXL, FLUX.2, Z-Image, Qwen Image, Ideogram 4 and Wan 2.2 video on the Snapdragon NPU: over 110 ready models, plus your own from CivitAI, with ComfyUI-style nodes made for touch. Download a model once: after that, no server, no account, no cloud.\n\nDownload the APK · Demo video · Telegram group · All releases · User guide · Report a problem",
+  "pushedAt": "2027-01-01T11:35:51Z",
+  "readmeExcerpt": "A free Android app for on-device AI image generation, video and music, fully offline. Run Stable Diffusion 1.5, SDXL, Anima, MOSS-Image, FLUX.2, Z-Image, Qwen Image, Ideogram 4.6, Wan 2.2 video and MiniMax H3 video with sound on the Snapdragon NPU: over 110 ready models, plus your own from CivitAI, with ComfyUI-style nodes made for touch. Download a model once: after that, no server, no account, no cloud.\n\nNo Snapdragon? Stable Diffusion 1.5 also runs on the CPU or GPU of Dimensity, Exynos and Tensor phones. More GPU and NPU support for these phones is planned.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/108326901?v=4",
   "descriptionZh": "适用于 Android 的本地 AI 图像生成应用程序：在 Snapdragon NPU 上在设备上和离线运行 Stable Diffusion、SDXL、FLUX.2、Krea 2、MOSS Image、Anima、Z-image 和 Qwen Image。文本到图像、图像编辑、修复、LoRA、ControlNet、ComfyUI 风格的节点，以及 Wan 2.2 和 MiniMax H3 视频和 AI 音乐。免费，无需帐户。公共来源。"
 }

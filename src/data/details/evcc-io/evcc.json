@@ -1,0 +1,28 @@
+{
+  "fullName": "evcc-io/evcc",
+  "fetchedAt": "2027-01-01T12:16:36.838Z",
+  "topics": [
+    "battery",
+    "charger",
+    "eebus",
+    "emobility",
+    "golang",
+    "home-automation",
+    "modbus",
+    "mqtt",
+    "ocpp",
+    "pv",
+    "semp",
+    "solar",
+    "sunspec",
+    "wallbox"
+  ],
+  "openIssues": 220,
+  "homepage": "https://evcc.io",
+  "license": "MIT",
+  "createdAt": "2019-12-06T16:27:04Z",
+  "pushedAt": "2027-01-01T12:06:40Z",
+  "readmeExcerpt": "evcc is an extensible EV Charge Controller and home energy management system.\n\nOur goal is to provide local energy management, without relying on cloud services. Featured in PV Magazine and c’t Magazin.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/81383504?v=4",
+  "descriptionZh": "智能充电☀️🚘"
+}

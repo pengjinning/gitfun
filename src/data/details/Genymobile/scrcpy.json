@@ -1,6 +1,6 @@
 {
   "fullName": "Genymobile/scrcpy",
-  "fetchedAt": "2026-12-31T12:16:43.531Z",
+  "fetchedAt": "2027-01-01T12:16:51.014Z",
   "topics": [
     "android",
     "c",
@@ -13,11 +13,11 @@
     "sdl3",
     "virtualdisplay"
   ],
-  "openIssues": 3017,
+  "openIssues": 3023,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2017-11-21T18:00:27Z",
-  "pushedAt": "2026-12-31T11:48:14Z",
+  "pushedAt": "2026-12-31T14:24:50Z",
   "readmeExcerpt": "This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy.\n\npronounced \"screen copy\"",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3427627?v=4",
   "descriptionZh": "显示和控制您的 Android 设备"

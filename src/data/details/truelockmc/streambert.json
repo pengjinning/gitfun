@@ -1,0 +1,29 @@
+{
+  "fullName": "truelockmc/streambert",
+  "fetchedAt": "2027-01-01T12:16:23.169Z",
+  "topics": [
+    "anime",
+    "anime-downloader",
+    "anime-scraper",
+    "downloader",
+    "electron",
+    "modern-ui",
+    "movies",
+    "movies-streaming",
+    "opinionated",
+    "piracy",
+    "series",
+    "streaming",
+    "streaming-video",
+    "tmdb-api",
+    "tv"
+  ],
+  "openIssues": 48,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-02-17T17:40:47Z",
+  "pushedAt": "2026-12-30T00:32:40Z",
+  "readmeExcerpt": "Why Streambert? 🎦 Streaming: Stream any Movie, Anime or TV Series from around the World. 📥 Downloading: Download anything you want to watch. 📃 Subtitles: Download and manage Subtitles. ⚙️ Customizability: Customize the Interface and Features to your unique needs. 📚 Library: Track what you watched, save stuff you want to watch and manage your Downloads. ✨ Trending: Discover new things to Watch every Day. 🛡️ Privacy: Completely Ads and Tracker free, forever. ⚡ Speed: Stream faster than any Browser can, download with multithreading.\n\nIt fetches Information for Images, Info Texts, Search and Homepage from tmdb.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/168660625?v=4",
+  "descriptionZh": "跨平台 Electron 桌面应用程序，用于流式传输和下载世界上的任何电影、电视剧或动漫。零广告和跟踪"
+}

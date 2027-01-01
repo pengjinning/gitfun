@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:18:55.500Z",
+  "fetchedAt": "2027-01-01T12:15:04.812Z",
   "period": "monthly",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12313,
-      "forks": 760,
+      "totalStars": 12369,
+      "forks": 761,
       "starsToday": 8854,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13769,
+      "totalStars": 13787,
       "forks": 1591,
       "starsToday": 5392,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 45481,
-      "forks": 2990,
+      "totalStars": 45510,
+      "forks": 2995,
       "starsToday": 11107,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123726,
-      "forks": 37688,
+      "totalStars": 123764,
+      "forks": 37695,
       "starsToday": 3997,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 34006,
-      "forks": 3332,
+      "totalStars": 34008,
+      "forks": 3333,
       "starsToday": 2616,
       "rank": 5
     },
@@ -77,36 +77,10 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 116384,
-      "forks": 7995,
+      "totalStars": 116513,
+      "forks": 8002,
       "starsToday": 14972,
       "rank": 6
-    },
-    {
-      "fullName": "coreyhaines31/marketingskills",
-      "owner": "coreyhaines31",
-      "name": "marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 70428,
-      "forks": 10544,
-      "starsToday": 7003,
-      "rank": 7
-    },
-    {
-      "fullName": "heydamir/unslop",
-      "owner": "heydamir",
-      "name": "unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 36048,
-      "forks": 2435,
-      "starsToday": 11971,
-      "rank": 8
     },
     {
       "fullName": "iart-ai/motion-skills",
@@ -116,23 +90,23 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 4003,
-      "forks": 497,
+      "totalStars": 4017,
+      "forks": 499,
       "starsToday": 1561,
-      "rank": 9
+      "rank": 7
     },
     {
-      "fullName": "affaan-m/ECC",
-      "owner": "affaan-m",
-      "name": "ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "fullName": "coreyhaines31/marketingskills",
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 332794,
-      "forks": 48409,
-      "starsToday": 20391,
-      "rank": 10
+      "totalStars": 70478,
+      "forks": 10552,
+      "starsToday": 7003,
+      "rank": 8
     },
     {
       "fullName": "DietrichGebert/ponytail",
@@ -142,36 +116,36 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 223341,
-      "forks": 13346,
+      "totalStars": 223491,
+      "forks": 13360,
       "starsToday": 21882,
+      "rank": 9
+    },
+    {
+      "fullName": "heydamir/unslop",
+      "owner": "heydamir",
+      "name": "unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 36173,
+      "forks": 2439,
+      "starsToday": 11971,
+      "rank": 10
+    },
+    {
+      "fullName": "affaan-m/ECC",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 332887,
+      "forks": 48423,
+      "starsToday": 20391,
       "rank": 11
-    },
-    {
-      "fullName": "prettier/prettier",
-      "owner": "prettier",
-      "name": "prettier",
-      "url": "https://github.com/prettier/prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 52877,
-      "forks": 5129,
-      "starsToday": 512,
-      "rank": 12
-    },
-    {
-      "fullName": "citrolabs/ego-lite",
-      "owner": "citrolabs",
-      "name": "ego-lite",
-      "url": "https://github.com/citrolabs/ego-lite",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 30823,
-      "forks": 1737,
-      "starsToday": 5784,
-      "rank": 13
     },
     {
       "fullName": "HeyPuter/everything",
@@ -181,10 +155,49 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 19359,
-      "forks": 1837,
+      "totalStars": 19453,
+      "forks": 1848,
       "starsToday": 9268,
+      "rank": 12
+    },
+    {
+      "fullName": "prettier/prettier",
+      "owner": "prettier",
+      "name": "prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 52876,
+      "forks": 5132,
+      "starsToday": 512,
+      "rank": 13
+    },
+    {
+      "fullName": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 56134,
+      "forks": 2932,
+      "starsToday": 3083,
       "rank": 14
+    },
+    {
+      "fullName": "citrolabs/ego-lite",
+      "owner": "citrolabs",
+      "name": "ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 30858,
+      "forks": 1737,
+      "starsToday": 5784,
+      "rank": 15
     },
     {
       "fullName": "greensock/GSAP",
@@ -194,10 +207,10 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33518,
-      "forks": 2728,
+      "totalStars": 33528,
+      "forks": 2729,
       "starsToday": 2044,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "serhii-londar/open-source-mac-os-apps",
@@ -207,10 +220,10 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 52736,
-      "forks": 4095,
+      "totalStars": 52738,
+      "forks": 4102,
       "starsToday": 1199,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "projectdiscovery/nuclei-templates",
@@ -220,10 +233,10 @@
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 13646,
-      "forks": 3914,
+      "totalStars": 13650,
+      "forks": 3915,
       "starsToday": 226,
-      "rank": 17
+      "rank": 18
     }
   ]
 }

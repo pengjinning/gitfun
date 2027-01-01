@@ -1,0 +1,19 @@
+{
+  "fullName": "valentderah/totk-pc-recomp",
+  "fetchedAt": "2027-01-01T12:16:51.557Z",
+  "topics": [
+    "game",
+    "linux",
+    "port",
+    "recompilation",
+    "windows"
+  ],
+  "openIssues": 352,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2026-10-29T12:32:46Z",
+  "pushedAt": "2026-12-31T10:20:40Z",
+  "readmeExcerpt": "TotK Recomp is a static recompilation of The Legend of Zelda: Tears of the Kingdom (Nintendo Switch, 2023) into a native x86-64 application for Windows and Linux (docs/architecture.md).\n\nNo game files are included. You need your own legally obtained copy of Tears of the Kingdom, dumped from your own console: the base game and the 1.1.0, 1.1.1, 1.2.1 or 1.4.3 update. Instructions for obtaining those files will not be provided. The game is built from your files on your machine, so the result contains the game. It is for your own use. Do not share it.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/41872026?v=4",
+  "descriptionZh": "使用 Vulkan 渲染器将《塞尔达传说：王国之泪》静态重新编译到本机 Windows 和 Linux x86-64。不包括游戏文件。"
+}

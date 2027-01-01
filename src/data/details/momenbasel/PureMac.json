@@ -1,6 +1,6 @@
 {
   "fullName": "momenbasel/PureMac",
-  "fetchedAt": "2026-12-31T12:17:15.258Z",
+  "fetchedAt": "2027-01-01T12:17:38.337Z",
   "topics": [
     "cache-cleaner",
     "cleanmymac",
@@ -26,7 +26,7 @@
   "homepage": "https://www.moamenbasel.com/PureMac/",
   "license": "MIT",
   "createdAt": "2026-04-08T12:59:29Z",
-  "pushedAt": "2026-12-31T04:46:09Z",
+  "pushedAt": "2027-01-01T04:46:17Z",
   "readmeExcerpt": "Or download the signed, notarized .dmg from Releases and drag PureMac into /Applications. No Gatekeeper warnings, no quarantine workaround.\n\nbrew install xcodegen git clone https://github.com/momenbasel/PureMac.git xcodegen generate xcodebuild -project PureMac.xcodeproj -scheme PureMac -configuration Release \\ -derivedDataPath build build open build/Build/Products/Release/PureMac.app",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8724766?v=4",
   "descriptionZh": "免费的开源 macOS 清理工具。CleanMyMac 的替代品，零遥测。原生 SwiftUI，定时自动清理，Xcode/Homebrew/系统缓存清理。采用 MIT 许可证。"

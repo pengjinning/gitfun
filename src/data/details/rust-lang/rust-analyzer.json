@@ -1,0 +1,17 @@
+{
+  "fullName": "rust-lang/rust-analyzer",
+  "fetchedAt": "2027-01-01T12:17:59.516Z",
+  "topics": [
+    "hacktoberfest",
+    "lsp-server",
+    "rust"
+  ],
+  "openIssues": 1891,
+  "homepage": "https://rust-analyzer.github.io/",
+  "license": "Apache-2.0",
+  "createdAt": "2017-12-21T19:24:42Z",
+  "pushedAt": "2026-12-30T00:44:58Z",
+  "readmeExcerpt": "rust-analyzer is a language server that provides IDE functionality for writing Rust programs. You can use it with any editor that supports the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/) (VS Code, Vim, Emacs, Zed, etc).\n\nrust-analyzer features include go-to-definition, find-all-references, refactorings and code completion. rust-analyzer also supports integrated formatting (with rustfmt) and integrated diagnostics (with rustc and clippy).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5430905?v=4",
+  "descriptionZh": "适用于 IDE 的 Rust 编译器前端"
+}

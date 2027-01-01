@@ -1,6 +1,6 @@
 {
   "fullName": "hatchet-dev/hatchet",
-  "fetchedAt": "2026-12-31T12:16:02.286Z",
+  "fetchedAt": "2027-01-01T12:16:14.373Z",
   "topics": [
     "concurrency",
     "dag",
@@ -16,11 +16,11 @@
     "typescript",
     "workflow-engine"
   ],
-  "openIssues": 63,
+  "openIssues": 61,
   "homepage": "https://hatchet.run",
   "license": "MIT",
   "createdAt": "2023-12-15T17:50:29Z",
-  "pushedAt": "2026-12-31T12:14:38Z",
+  "pushedAt": "2026-12-31T23:09:59Z",
   "readmeExcerpt": "Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through Hatchet Cloud or self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging.\n\nThe fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a fully-deployed Hatchet platform looks like.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118301880?v=4",
   "descriptionZh": "🪓 用于后台任务、AI 代理和持久工作流程的编排引擎"

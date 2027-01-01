@@ -1,18 +1,18 @@
 {
   "fullName": "utkarshdalal/GameNative",
-  "fetchedAt": "2026-12-28T12:18:36.356Z",
+  "fetchedAt": "2027-01-01T12:17:41.045Z",
   "topics": [
     "gaming",
     "mobile-gaming",
     "pc-gaming",
     "steam"
   ],
-  "openIssues": 138,
+  "openIssues": 140,
   "homepage": "https://gamenative.app",
   "license": "GPL-3.0",
   "createdAt": "2025-04-21T11:25:27Z",
-  "pushedAt": "2026-12-28T11:25:08Z",
+  "pushedAt": "2027-01-01T01:28:37Z",
   "readmeExcerpt": "GameNative lets you run the PC games in your Steam, Epic and GOG libraries directly on Android — no streaming required. Your saves sync to the cloud, so you can stop on your PC and keep going on your phone.\n\nIt's still early. Not every game runs yet, and some need tweaking to play well, but the community is constantly finding and sharing configs that work — and these get applied automatically. You can see if anyone has tried running your game successfully at https://gamenative.app/compatibility.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3746571?v=4",
-  "descriptionZh": "在Android上通过Steam、Epic、GOG和亚马逊集成进行原生PC游戏"
+  "descriptionZh": "在 Android 上通过 Steam、Epic、GOG 和亚马逊集成进行原生 PC 游戏"
 }

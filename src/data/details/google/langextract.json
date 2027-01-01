@@ -1,6 +1,6 @@
 {
   "fullName": "google/langextract",
-  "fetchedAt": "2026-12-29T12:16:33.437Z",
+  "fetchedAt": "2027-01-01T12:17:20.863Z",
   "topics": [
     "gemini",
     "gemini-ai",
@@ -14,12 +14,12 @@
     "python",
     "structured-data"
   ],
-  "openIssues": 210,
+  "openIssues": 216,
   "homepage": "https://pypi.org/project/langextract/",
   "license": "Apache-2.0",
   "createdAt": "2025-07-08T20:46:06Z",
   "pushedAt": "2026-12-23T23:07:39Z",
   "readmeExcerpt": "LangExtract is a Python library that uses LLMs to extract structured information from unstructured text documents based on user-defined instructions. It processes materials such as clinical notes or reports, identifying and organizing key details while ensuring the extracted data corresponds to the source text.\n\nPrecise Source Grounding: Maps every extraction to its exact location in the source text, enabling visual highlighting for easy traceability and verification. Reliable Structured Outputs: Enforces a consistent output schema based on your few-shot examples, leveraging controlled generation in supported models like Gemini to guarantee robust, structured results. Optimized for Long…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-  "descriptionZh": "一个 Python 库，用于使用具有精确源基础和交互式可视化的法学硕士从非结构化文本中提取结构化信息。"
+  "descriptionZh": "一个 Python 库，用于使用 LLM 从非结构化文本中提取结构化信息，并提供精确的来源依据和交互式可视化功能。"
 }

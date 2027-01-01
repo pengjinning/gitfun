@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:18:55.500Z",
+  "fetchedAt": "2027-01-01T12:15:04.812Z",
   "period": "monthly",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 17041,
-      "forks": 1103,
+      "totalStars": 17148,
+      "forks": 1112,
       "starsToday": 15206,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 228646,
-      "forks": 14966,
+      "totalStars": 229081,
+      "forks": 15006,
       "starsToday": 82420,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 34027,
-      "forks": 3629,
+      "totalStars": 34152,
+      "forks": 3637,
       "starsToday": 13327,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 29238,
-      "forks": 1883,
+      "totalStars": 29298,
+      "forks": 1887,
       "starsToday": 13544,
       "rank": 4
     },
@@ -64,10 +64,23 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 117735,
-      "forks": 11531,
+      "totalStars": 117892,
+      "forks": 11563,
       "starsToday": 24932,
       "rank": 5
+    },
+    {
+      "fullName": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 34629,
+      "forks": 2797,
+      "starsToday": 3809,
+      "rank": 6
     },
     {
       "fullName": "koala73/worldmonitor",
@@ -77,10 +90,10 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 96682,
-      "forks": 14819,
+      "totalStars": 96708,
+      "forks": 14824,
       "starsToday": 5622,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "immich-app/immich",
@@ -90,49 +103,10 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 124974,
-      "forks": 8171,
+      "totalStars": 124994,
+      "forks": 8172,
       "starsToday": 4784,
-      "rank": 7
-    },
-    {
-      "fullName": "honojs/hono",
-      "owner": "honojs",
-      "name": "hono",
-      "url": "https://github.com/honojs/hono",
-      "description": "Web framework built on Web Standards",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 33775,
-      "forks": 1673,
-      "starsToday": 886,
       "rank": 8
-    },
-    {
-      "fullName": "motiondivision/motion",
-      "owner": "motiondivision",
-      "name": "motion",
-      "url": "https://github.com/motiondivision/motion",
-      "description": "A modern animation library for React and JavaScript",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 38024,
-      "forks": 1878,
-      "starsToday": 2233,
-      "rank": 9
-    },
-    {
-      "fullName": "pingdotgg/t3code",
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 119724,
-      "forks": 19435,
-      "starsToday": 35426,
-      "rank": 10
     },
     {
       "fullName": "KeygraphHQ/shannon",
@@ -142,10 +116,49 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 56090,
-      "forks": 6623,
+      "totalStars": 56199,
+      "forks": 6628,
       "starsToday": 3533,
+      "rank": 9
+    },
+    {
+      "fullName": "bookorbit/bookorbit",
+      "owner": "bookorbit",
+      "name": "bookorbit",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "description": "BookOrbit: Your Reading Space",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 9295,
+      "forks": 724,
+      "starsToday": 2417,
+      "rank": 10
+    },
+    {
+      "fullName": "motiondivision/motion",
+      "owner": "motiondivision",
+      "name": "motion",
+      "url": "https://github.com/motiondivision/motion",
+      "description": "A modern animation library for React and JavaScript",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 38041,
+      "forks": 1878,
+      "starsToday": 2233,
       "rank": 11
+    },
+    {
+      "fullName": "honojs/hono",
+      "owner": "honojs",
+      "name": "hono",
+      "url": "https://github.com/honojs/hono",
+      "description": "Web framework built on Web Standards",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 33777,
+      "forks": 1674,
+      "starsToday": 886,
+      "rank": 12
     },
     {
       "fullName": "THU-MAIC/OpenMAIC",
@@ -155,10 +168,10 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 49863,
-      "forks": 7640,
+      "totalStars": 49880,
+      "forks": 7642,
       "starsToday": 4829,
-      "rank": 12
+      "rank": 13
     },
     {
       "fullName": "pascalorg/editor",
@@ -168,10 +181,23 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27150,
-      "forks": 3407,
+      "totalStars": 27153,
+      "forks": 3408,
       "starsToday": 1326,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 119928,
+      "forks": 19465,
+      "starsToday": 35426,
+      "rank": 15
     },
     {
       "fullName": "trpc/trpc",
@@ -181,10 +207,10 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 41175,
+      "totalStars": 41179,
       "forks": 1831,
       "starsToday": 569,
-      "rank": 14
+      "rank": 16
     },
     {
       "fullName": "CherryHQ/cherry-studio",
@@ -194,10 +220,10 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 55028,
-      "forks": 5516,
+      "totalStars": 55040,
+      "forks": 5523,
       "starsToday": 1263,
-      "rank": 15
+      "rank": 17
     },
     {
       "fullName": "CodebuffAI/freebuff",
@@ -207,10 +233,10 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 15300,
-      "forks": 1686,
+      "totalStars": 15309,
+      "forks": 1687,
       "starsToday": 986,
-      "rank": 16
+      "rank": 18
     },
     {
       "fullName": "ant-design/ant-design",
@@ -223,59 +249,20 @@
       "totalStars": 100862,
       "forks": 54664,
       "starsToday": 552,
-      "rank": 17
-    },
-    {
-      "fullName": "vercel-labs/skills",
-      "owner": "vercel-labs",
-      "name": "skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "description": "The open agent skills tool - npx skills",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 45986,
-      "forks": 4246,
-      "starsToday": 4629,
-      "rank": 18
-    },
-    {
-      "fullName": "awslabs/aidlc-workflows",
-      "owner": "awslabs",
-      "name": "aidlc-workflows",
-      "url": "https://github.com/awslabs/aidlc-workflows",
-      "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 7680,
-      "forks": 1329,
-      "starsToday": 1370,
       "rank": 19
     },
     {
-      "fullName": "anthropics/claude-code-action",
-      "owner": "anthropics",
-      "name": "claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": null,
+      "fullName": "TanStack/query",
+      "owner": "TanStack",
+      "name": "query",
+      "url": "https://github.com/TanStack/query",
+      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 11332,
-      "forks": 2455,
-      "starsToday": 1229,
+      "totalStars": 50950,
+      "forks": 4239,
+      "starsToday": 587,
       "rank": 20
-    },
-    {
-      "fullName": "google-labs-code/design.md",
-      "owner": "google-labs-code",
-      "name": "design.md",
-      "url": "https://github.com/google-labs-code/design.md",
-      "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 30439,
-      "forks": 2382,
-      "starsToday": 1307,
-      "rank": 21
     }
   ]
 }

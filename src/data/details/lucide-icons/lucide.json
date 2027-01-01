@@ -1,0 +1,24 @@
+{
+  "fullName": "lucide-icons/lucide",
+  "fetchedAt": "2027-01-01T12:16:17.740Z",
+  "topics": [
+    "feather-icons",
+    "figma",
+    "icons",
+    "react",
+    "svg",
+    "svg-icons",
+    "svgs",
+    "ui-components",
+    "ui-design",
+    "vue"
+  ],
+  "openIssues": 245,
+  "homepage": "https://lucide.dev",
+  "license": null,
+  "createdAt": "2020-06-08T15:36:21Z",
+  "pushedAt": "2026-12-31T12:38:04Z",
+  "readmeExcerpt": "Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. The library aims to make it easier for designers and developers to incorporate icons into their projects by providing several official packages to make it easier to use these icons in your project.\n\nLogo Package Version Downloads Links lucide Docs · Source lucide-react Docs · Source @lucide/vue Docs · Source @lucide/svelte Docs · Source lucide-solid Docs · Source lucide-preact Docs · Source lucide-react-native Docs · Source @lucide/angular Docs · Source @lucide/astro Docs · Source @lucide/hono Docs · Source lucide-static Docs · Source",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/66879934?v=4",
+  "descriptionZh": "由社区制作的美观且一致的图标工具包。 Lucide 是一个开源图标库，提供 2000 多个矢量 (svg) 文件，用于在数字和非数字项目中显示图标和符号。"
+}

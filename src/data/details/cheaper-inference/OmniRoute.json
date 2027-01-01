@@ -1,6 +1,6 @@
 {
   "fullName": "cheaper-inference/OmniRoute",
-  "fetchedAt": "2026-12-31T12:16:56.111Z",
+  "fetchedAt": "2027-01-01T12:17:12.068Z",
   "topics": [
     "a2a",
     "ai-agents",
@@ -23,12 +23,12 @@
     "qwen",
     "token-saver"
   ],
-  "openIssues": 361,
+  "openIssues": 430,
   "homepage": "https://omniroute.online",
   "license": "MIT",
   "createdAt": "2026-02-13T12:38:31Z",
-  "pushedAt": "2026-12-31T12:16:47Z",
+  "pushedAt": "2027-01-01T11:51:07Z",
   "readmeExcerpt": "Everything here is free. The live catalog asks for one GitHub star. Other catalogs charge from US$ 19 a year to US$ 49 for lifetime access to live data.\n\nBring your own provider accounts. These are third-party free tiers, not a token grant from OmniRoute. Sign up, get credentials where a provider asks for them, and connect the ones you can use. Each provider sets its own limits, availability and terms. Animated summary of the live /dashboard/free-tiers page. How each figure is counted: docs/reference/FREETIERS.md#how-we-count.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/320819803?v=4",
-  "descriptionZh": "每月约118亿个免费代币。541家提供商，其中78家提供免费访问。311个免费模型。一个与OpenAI兼容的端点。智能路由、配额感知备用方案、缓存、令牌压缩、加密密钥。免费且开源（MIT）。可与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。"
+  "descriptionZh": "每月约 11.8B 免费代币。 541 个提供商，其中 78 个可免费访问。 311 个免费模型。一个 OpenAI 兼容端点。智能路由、配额感知回退、缓存、令牌压缩、加密密钥。免费和开源（麻省理工学院）。与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。"
 }

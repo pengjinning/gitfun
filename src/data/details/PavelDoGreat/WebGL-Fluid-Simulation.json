@@ -1,0 +1,19 @@
+{
+  "fullName": "PavelDoGreat/WebGL-Fluid-Simulation",
+  "fetchedAt": "2027-01-01T12:16:24.414Z",
+  "topics": [
+    "fluid",
+    "gpu",
+    "navier-stokes",
+    "simulation",
+    "webgl"
+  ],
+  "openIssues": 76,
+  "homepage": "https://paveldogreat.github.io/WebGL-Fluid-Simulation/",
+  "license": "MIT",
+  "createdAt": "2017-08-22T21:30:33Z",
+  "pushedAt": "2024-11-12T13:29:23Z",
+  "readmeExcerpt": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu\n\nhttps://github.com/mharrys/fluids-2d",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/24439787?v=4",
+  "descriptionZh": "在浏览器中玩流体（甚至可以在移动设备上使用）"
+}

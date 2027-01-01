@@ -1,17 +1,17 @@
 {
   "fullName": "shiaho777/web-to-app",
-  "fetchedAt": "2026-12-30T12:16:39.580Z",
+  "fetchedAt": "2027-01-01T12:17:43.352Z",
   "topics": [
     "android",
     "app",
     "web"
   ],
-  "openIssues": 11,
+  "openIssues": 10,
   "homepage": "https://shiaho777.github.io/web-to-app/",
   "license": "Unlicense",
   "createdAt": "2025-11-26T04:45:16Z",
-  "pushedAt": "2026-12-30T07:33:03Z",
+  "pushedAt": "2027-01-01T12:09:07Z",
   "readmeExcerpt": "Install WebToApp on Android 7.0 (API 24) or newer. On GitHub, open the latest release and download the file ending in .apk under Assets.\n\nThe GitHub and Google Play editions store projects separately. Back up your projects before switching.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?v=4",
-  "descriptionZh": "Android 上功能最齐全的 Web 到应用程序工具包，完全在您的手机上运行的完整 APK 研讨会"
+  "descriptionZh": "Android 上功能最齐全的 Web-to-App 工具包，一个完全在您的手机上运行的完整 APK 工作坊"
 }

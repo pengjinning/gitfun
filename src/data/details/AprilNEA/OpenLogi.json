@@ -1,6 +1,6 @@
 {
   "fullName": "AprilNEA/OpenLogi",
-  "fetchedAt": "2026-12-29T12:16:38.753Z",
+  "fetchedAt": "2027-01-01T12:16:32.948Z",
   "topics": [
     "dpi",
     "gpui",
@@ -16,11 +16,11 @@
     "rust",
     "smartshift"
   ],
-  "openIssues": 925,
+  "openIssues": 839,
   "homepage": "https://openlogi.org",
   "license": "Apache-2.0",
   "createdAt": "2026-05-24T10:10:36Z",
-  "pushedAt": "2026-12-29T03:30:21Z",
+  "pushedAt": "2027-01-01T12:15:45Z",
   "readmeExcerpt": "OpenLogi is under active development and not yet stable — features and config may still change. Give the repo a Star ⭐ and Watch 👀 it to get notified when a new release lands.\n\nFed up with Options+? Try OpenLogi.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/37977109?v=4",
   "descriptionZh": "⚡️Logitech Options+ 的原生、本地优先替代方案，用 Rust 编写 - 重新映射按钮、DPI 和 HID++ 上的 SmartShift。没有帐户，没有遥测。"

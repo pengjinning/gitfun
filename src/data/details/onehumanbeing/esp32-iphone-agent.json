@@ -1,6 +1,6 @@
 {
   "fullName": "onehumanbeing/esp32-iphone-agent",
-  "fetchedAt": "2026-12-31T12:16:48.832Z",
+  "fetchedAt": "2027-01-01T12:17:01.418Z",
   "topics": [
     "ai-agent",
     "airplay",
@@ -27,8 +27,8 @@
   "homepage": "https://manina.ai/llm?ref=github",
   "license": "MIT",
   "createdAt": "2026-10-11T19:10:25Z",
-  "pushedAt": "2026-12-31T09:00:04Z",
+  "pushedAt": "2027-01-01T05:05:01Z",
   "readmeExcerpt": "Skydive for phones — Run manina skydive on your computer without an ESP32. Type or say “Open Settings” and watch your connected iPhone or Android phone. This independent Manina CLI experiment requires a ChatGPT account with Skydive access.\n\nDevelopers can start without a board. Try Manina-4B with a screenshot or call Locate for tap coordinates and Act for the next action.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/20528382?v=4",
-  "descriptionZh": "让Claude Code、Codex或任何AI代理控制一台真正的iPhone或Android手机。无需Mac，无需越狱；Windows或Mac上的Manina CLI无需开发板，或者使用一块7美元的ESP32开发板（AirPlay充当眼睛，USB/蓝牙HID充当双手）。"
+  "descriptionZh": "让 Claude Code、Codex 或任何 AI 代理控制真正的 iPhone 或 Android 手机。没有Mac，就没有越狱； Windows 或 Mac 上的 Manina CLI 不需要板，或者使用 7 美元的 ESP32 板（AirPlay 眼睛，USB/蓝牙 HID 手）。"
 }

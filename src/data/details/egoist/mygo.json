@@ -1,12 +1,12 @@
 {
   "fullName": "egoist/mygo",
-  "fetchedAt": "2026-12-30T18:14:02.922Z",
+  "fetchedAt": "2027-01-01T12:16:39.601Z",
   "topics": [],
-  "openIssues": 217,
+  "openIssues": 196,
   "homepage": "https://mygo.run",
   "license": "MIT",
   "createdAt": "2026-09-26T15:21:37Z",
-  "pushedAt": "2026-12-30T17:47:09Z",
+  "pushedAt": "2027-01-01T11:14:09Z",
   "readmeExcerpt": "Desktop apps in Go, with native UI or a web frontend.\n\nEach MyGo window shows one of two kinds of interface, and one app, or one window, can mix them:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8784712?v=4",
   "descriptionZh": "使用 Go 中的本机 UI 或 Web 前端开发桌面应用程序"

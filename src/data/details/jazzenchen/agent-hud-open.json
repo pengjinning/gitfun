@@ -1,6 +1,6 @@
 {
   "fullName": "jazzenchen/agent-hud-open",
-  "fetchedAt": "2026-12-27T00:29:47.054Z",
+  "fetchedAt": "2027-01-01T12:16:30.285Z",
   "topics": [
     "ai-agents",
     "antigravity",
@@ -23,12 +23,12 @@
     "vibe-coding",
     "windows"
   ],
-  "openIssues": 26,
+  "openIssues": 41,
   "homepage": "https://agenthud.app",
   "license": "Apache-2.0",
   "createdAt": "2026-10-22T09:27:58Z",
-  "pushedAt": "2026-12-26T17:41:23Z",
-  "readmeExcerpt": "Your agents work on your computer. Agent HUD puts them in one place: see who is working and who is waiting, pick up a conversation, make the next decision. At your desk, and after you leave it.\n\nbrew install --cask jazzenchen/tap/agent-hud # Mac, with Homebrew npx @agenthud/install # Mac, Windows or Linux, with Node.js",
+  "pushedAt": "2026-12-31T18:00:54Z",
+  "readmeExcerpt": "Install Agent HUD on the computer that runs your agents. Pair a mobile device to see sessions and usage from that computer.\n\nPlatform Package Requirements macOS Apple silicon arm64.dmg · Intel x8664.dmg macOS 14 or later Windows windows-x8664-unsigned-setup.exe Windows 10 or 11, x64 Linux preview .deb or .AppImage x8664. AppImage may require FUSE 2. iPhone and Apple Watch App Store Pair the watch with your iPhone Android Beta Signed APK, manual updates Android 8.0 or later",
   "avatarUrl": "https://avatars.githubusercontent.com/u/138549279?v=4",
   "descriptionZh": "适用于 Claude Code、Codex 和其他 25 种编码代理的 HUD。一目了然地了解您的配额、令牌和会话，回答请求并一键跳转回来。在 Mac、Windows 和 Linux、您的手机和手表上。"
 }

@@ -1,0 +1,13 @@
+{
+  "fullName": "dgreenheck/ez-tree",
+  "fetchedAt": "2027-01-01T12:16:23.702Z",
+  "topics": [],
+  "openIssues": 9,
+  "homepage": "https://www.eztree.dev",
+  "license": "MIT",
+  "createdAt": "2024-04-22T22:46:05Z",
+  "pushedAt": "2026-07-16T19:53:01Z",
+  "readmeExcerpt": "EZ-Tree is a procedural tree generator with dozens of tunable parameters. The standalone tree generation code is published as a library and can be imported into your own application for dynamically generating trees on demand. Additionally, there is a standalone web app which allows you to create trees within the browser and export as .PNG or .GLB files.\n\n// Create new instance const tree = new Tree();",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/3814912?v=4",
+  "descriptionZh": "用 JavaScript 和 Three.js 编写的程序树生成器"
+}

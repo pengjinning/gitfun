@@ -1,17 +1,17 @@
 {
   "fullName": "dmtrKovalenko/fframes",
-  "fetchedAt": "2026-12-31T12:16:18.887Z",
+  "fetchedAt": "2027-01-01T12:16:29.754Z",
   "topics": [
     "agentic-ai",
     "motion-graphics",
     "remotion",
     "video"
   ],
-  "openIssues": 166,
+  "openIssues": 70,
   "homepage": "https://fframes.studio/",
   "license": "MIT",
   "createdAt": "2021-11-22T14:40:26Z",
-  "pushedAt": "2026-12-31T08:09:16Z",
+  "pushedAt": "2027-01-01T03:36:16Z",
   "readmeExcerpt": "https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5\n\nfframes is a Rust framework for rendering videos from code. You can work with an AI agent, preview changes in real time and export the finished video on the GPU.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/16926049?v=4",
   "descriptionZh": "实际上速度很快的程序化视频渲染框架"

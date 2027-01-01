@@ -1,6 +1,6 @@
 {
   "fullName": "headroomlabs-ai/headroom",
-  "fetchedAt": "2026-12-31T12:16:14.479Z",
+  "fetchedAt": "2027-01-01T12:16:28.189Z",
   "topics": [
     "agent",
     "ai",
@@ -23,11 +23,11 @@
     "tokens",
     "typescript"
   ],
-  "openIssues": 381,
+  "openIssues": 373,
   "homepage": "https://docs.headroomlabs.ai/docs",
   "license": "Apache-2.0",
   "createdAt": "2026-01-07T19:58:51Z",
-  "pushedAt": "2026-12-31T07:35:29Z",
+  "pushedAt": "2027-01-01T04:51:19Z",
   "readmeExcerpt": "Headroom (headroom-ai on PyPI and npm) compresses everything your AI agent reads — tool outputs, logs, RAG chunks, files, and conversation history — before it reaches the LLM. Same answers, fewer input tokens. Measured: 21–57% fewer input tokens on four agent scenarios, 90%+ on repeated JSON arrays and log lines, little on prose (Proof). Compression runs on your machine; no prompt or file content is sent anywhere to be compressed.\n\nMy app calls an LLM (Python, LangChain, LiteLLM, Agno, Strands):",
   "avatarUrl": "https://avatars.githubusercontent.com/u/294291659?v=4",
   "descriptionZh": "在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。"

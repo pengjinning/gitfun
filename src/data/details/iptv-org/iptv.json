@@ -1,6 +1,6 @@
 {
   "fullName": "iptv-org/iptv",
-  "fetchedAt": "2026-12-28T12:17:30.542Z",
+  "fetchedAt": "2027-01-01T12:16:19.276Z",
   "topics": [
     "iptv",
     "m3u",
@@ -8,12 +8,12 @@
     "streams",
     "tv"
   ],
-  "openIssues": 24,
+  "openIssues": 13,
   "homepage": "https://iptv-org.github.io",
   "license": "Unlicense",
   "createdAt": "2018-11-14T22:00:57Z",
-  "pushedAt": "2026-12-28T12:14:40Z",
-  "readmeExcerpt": "Collection of publicly available IPTV (Internet Protocol television) channels from all over the world.\n\nSimply paste the link to one of the playlists into any video player that supports live streaming and press Open.",
+  "pushedAt": "2027-01-01T12:13:29Z",
+  "readmeExcerpt": "English • Español • Indonesia • 简体中文\n\nCollection of publicly available IPTV (Internet Protocol television) channels from all over the world.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/55937028?v=4",
   "descriptionZh": "来自世界各地的公开 IPTV 频道集合"
 }

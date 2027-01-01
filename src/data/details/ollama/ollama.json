@@ -1,6 +1,6 @@
 {
   "fullName": "ollama/ollama",
-  "fetchedAt": "2026-12-31T12:17:38.072Z",
+  "fetchedAt": "2027-01-01T12:18:04.469Z",
   "topics": [
     "deepseek",
     "gemma",
@@ -17,11 +17,11 @@
     "ollama",
     "qwen"
   ],
-  "openIssues": 5303,
+  "openIssues": 5328,
   "homepage": "https://ollama.com",
   "license": "MIT",
   "createdAt": "2023-06-26T19:39:32Z",
-  "pushedAt": "2026-12-31T04:38:00Z",
+  "pushedAt": "2027-01-01T10:59:39Z",
   "readmeExcerpt": "Start building with open models. Access the latest releases locally or in the cloud with complete privacy.\n\nThe official Ollama Docker image ollama/ollama is available on Docker Hub.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?v=4",
   "descriptionZh": "使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。"

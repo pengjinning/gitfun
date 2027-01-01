@@ -1,0 +1,19 @@
+{
+  "fullName": "colmap/colmap",
+  "fetchedAt": "2027-01-01T12:16:48.887Z",
+  "topics": [
+    "computer-vision",
+    "geometry",
+    "multi-view-stereo",
+    "reconstruction",
+    "structure-from-motion"
+  ],
+  "openIssues": 845,
+  "homepage": "https://colmap.github.io/",
+  "license": null,
+  "createdAt": "2014-08-16T00:55:31Z",
+  "pushedAt": "2027-01-01T12:02:22Z",
+  "readmeExcerpt": "COLMAP is a general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) pipeline with a graphical and command-line interface. It offers a wide range of features for reconstruction of ordered and unordered image collections. The software is licensed under the new BSD license.\n\nThe latest source code is available at https://github.com/colmap/colmap. COLMAP builds on top of existing works and when using specific algorithms within COLMAP, please also cite the original authors, as specified in the source code, and consider citing relevant third-party dependencies (most notably ceres-solver, poselib, sift-gpu, vlfeat).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8461936?v=4",
+  "descriptionZh": "COLMAP - 运动结构和多视图立体"
+}

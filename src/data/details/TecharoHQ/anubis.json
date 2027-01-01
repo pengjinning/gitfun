@@ -1,0 +1,16 @@
+{
+  "fullName": "TecharoHQ/anubis",
+  "fetchedAt": "2027-01-01T12:16:36.275Z",
+  "topics": [
+    "defense",
+    "security"
+  ],
+  "openIssues": 444,
+  "homepage": "https://anubis.techaro.lol/",
+  "license": "MIT",
+  "createdAt": "2025-03-17T17:35:28Z",
+  "pushedAt": "2026-12-29T14:07:27Z",
+  "readmeExcerpt": "Anubis is brought to you by sponsors and donors like:\n\nAnubis is a Web AI Firewall Utility that weighs the soul of your connection using one or more challenges in order to protect upstream resources from scraper bots.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/195942235?v=4",
+  "descriptionZh": "权衡传入 HTTP 请求的灵魂以阻止 AI 爬虫"
+}

@@ -1,16 +1,16 @@
 {
   "fullName": "RxinnotRstar/Rxinns-video-museum",
-  "fetchedAt": "2026-12-27T00:29:42.561Z",
+  "fetchedAt": "2027-01-01T12:17:14.847Z",
   "topics": [
     "bilibili",
     "collection",
     "video"
   ],
-  "openIssues": 20,
+  "openIssues": 19,
   "homepage": null,
   "license": null,
   "createdAt": "2021-05-20T17:31:25Z",
-  "pushedAt": "2026-12-26T00:30:47Z",
+  "pushedAt": "2027-01-01T11:43:30Z",
   "readmeExcerpt": "Rxinns的视频博物馆（建设中） 本仓库创建于2021-5-20。\n\n这是一个仓库，用于收录某些“失传的视频”。原作者的视频还存活的不算失传（例如影流之主），不收录。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/56676566?v=4",
   "descriptionZh": null

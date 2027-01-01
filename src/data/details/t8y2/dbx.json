@@ -1,6 +1,6 @@
 {
   "fullName": "t8y2/dbx",
-  "fetchedAt": "2026-12-30T18:14:01.777Z",
+  "fetchedAt": "2027-01-01T12:16:29.264Z",
   "topics": [
     "ai",
     "cli",
@@ -21,11 +21,11 @@
     "tauri",
     "vue"
   ],
-  "openIssues": 2359,
+  "openIssues": 2185,
   "homepage": "https://dbxio.com",
   "license": "Apache-2.0",
   "createdAt": "2026-04-29T03:00:36Z",
-  "pushedAt": "2026-12-30T17:51:41Z",
+  "pushedAt": "2027-01-01T11:55:25Z",
   "readmeExcerpt": "100+ Databases, One Tool\n\nMySQL, PostgreSQL, SQLite, Cloudflare D1, Redis, Valkey, MongoDB, DuckDB, ClickHouse, SQL Server, Oracle, Elasticsearch, Easysearch, Meilisearch, CouchDB, Qdrant, Milvus, Weaviate, MariaDB, TiDB, OceanBase, openGauss, GaussDB, KWDB, KingbaseES, Vastbase, GoldenDB, Doris, SelectDB, StarRocks, Manticore Search, Redshift, DM, TDengine, XuguDB, CockroachDB, Access, HighGo, UXDB, Dolt, and more. Agent-based profiles extend DBX to H2, Snowflake, Trino, PrestoSQL, Hive, DB2, Informix, Neo4j, Cassandra, BigQuery, Cloud Spanner, Kylin, SunDB, JDBCX, and custom JDBC connections. New native and agent-driven drivers also cover Databricks, SAP HANA, Teradata, Vertica, Firebird,…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
   "descriptionZh": null

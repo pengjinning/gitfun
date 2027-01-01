@@ -1,6 +1,6 @@
 {
   "fullName": "rorygallagher2024/glasshouse",
-  "fetchedAt": "2026-12-31T12:16:57.952Z",
+  "fetchedAt": "2027-01-01T12:17:17.028Z",
   "topics": [
     "adblock",
     "adblocker",
@@ -10,12 +10,12 @@
     "smart-tv",
     "webos"
   ],
-  "openIssues": 171,
+  "openIssues": 189,
   "homepage": "https://rorygallagher2024.github.io/glasshouse/",
   "license": "MIT",
   "createdAt": "2026-09-07T20:36:30Z",
-  "pushedAt": "2026-12-31T12:05:48Z",
+  "pushedAt": "2027-01-01T12:15:15Z",
   "readmeExcerpt": "Own the glass. Local control, customisation, privacy and smart home integration for rooted LG webOS TVs.\n\nKeep the parts of webOS you like. Replace the Home screen, input picker, quick settings or programme guide. Remove adverts, limit tracking and choose what runs in the background.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/167408991?v=4",
-  "descriptionZh": "掌控您的已 Root LG webOS 电视。一款轻量级、注重隐私的工具包，具备自定义启动器和屏幕保护程序、广告和遥测屏蔽、遥控器按键重新映射、IPTV、系统监控以及与 Home Assistant 的深度集成。直接在电视上运行。"
+  "descriptionZh": "控制已 root 的 LG webOS 电视。一个轻量级、注重隐私的工具包，具有自定义启动器和屏幕保护程序、广告和遥测拦截、远程重新映射、IPTV、系统监控和深度家庭助理集成。直接在电视上运行。"
 }

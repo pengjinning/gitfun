@@ -1,0 +1,21 @@
+{
+  "fullName": "antithesishq/bombadil",
+  "fetchedAt": "2027-01-01T12:16:31.418Z",
+  "topics": [
+    "antithesis",
+    "pbt",
+    "playwright",
+    "property-based-testing",
+    "testing",
+    "ui",
+    "web"
+  ],
+  "openIssues": 35,
+  "homepage": "https://antithesishq.github.io/bombadil/",
+  "license": "MIT",
+  "createdAt": "2025-12-17T14:47:29Z",
+  "pushedAt": "2026-12-30T20:49:51Z",
+  "readmeExcerpt": "Property-based testing for web and terminal UIs, autonomously exploring and validating correctness properties, finding harder bugs earlier.\n\nRuns in your local developer environment, in CI, and inside Antithesis.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/128631861?v=4",
+  "descriptionZh": "针对 Web 和终端 UI 的基于属性的测试"
+}

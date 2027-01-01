@@ -1,0 +1,27 @@
+{
+  "fullName": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
+  "fetchedAt": "2027-01-01T12:16:46.720Z",
+  "topics": [
+    "android",
+    "dungeons-of-infinity",
+    "fan-game",
+    "handheld",
+    "hd-2d",
+    "portmaster",
+    "procedural-generation",
+    "recompa",
+    "retro-gaming",
+    "retroid",
+    "roguelike",
+    "steam-deck",
+    "webassembly"
+  ],
+  "openIssues": 8,
+  "homepage": "https://saschb2b.github.io/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/",
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-19T12:14:40Z",
+  "pushedAt": "2027-01-01T07:10:20Z",
+  "readmeExcerpt": "An HD-2D roguelike with a new dungeon every run. You start in a storm outside the castle. Halfway down, there's a village with a pub and an arcade.\n\nPlay in your browser &nbsp;·&nbsp; Download &nbsp;·&nbsp; What is new &nbsp;·&nbsp;",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2778161?v=4",
+  "descriptionZh": "HD-2D 版《无限地下城》，每次运行都会有一个新的地下城。一款适用于多种系统的应用程序，支持多人游戏。"
+}
