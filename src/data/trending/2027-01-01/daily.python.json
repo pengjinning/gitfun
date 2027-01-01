@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 28204,
-      "forks": 2219,
+      "totalStars": 28284,
+      "forks": 2225,
       "starsToday": 365,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 43290,
-      "forks": 3605,
+      "totalStars": 43519,
+      "forks": 3619,
       "starsToday": 683,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 86348,
-      "forks": 8112,
-      "starsToday": 336,
+      "totalStars": 86472,
+      "forks": 8119,
+      "starsToday": 244,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14459,
-      "forks": 1791,
-      "starsToday": 258,
+      "totalStars": 14607,
+      "forks": 1802,
+      "starsToday": 225,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 5422,
-      "forks": 487,
+      "totalStars": 5636,
+      "forks": 500,
       "starsToday": 153,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 48661,
-      "forks": 10554,
-      "starsToday": 27,
+      "totalStars": 48668,
+      "forks": 10555,
+      "starsToday": 35,
       "rank": 6
     },
     {
@@ -90,9 +90,9 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 79268,
-      "forks": 60587,
-      "starsToday": 196,
+      "totalStars": 79289,
+      "forks": 60603,
+      "starsToday": 87,
       "rank": 7
     },
     {
@@ -103,8 +103,8 @@
       "description": "DSPy: The framework for programming—not prompting—language models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 39907,
-      "forks": 3697,
+      "totalStars": 39997,
+      "forks": 3704,
       "starsToday": 34,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 90875,
-      "forks": 7298,
+      "totalStars": 90952,
+      "forks": 7302,
       "starsToday": 691,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 6463,
+      "totalStars": 6466,
       "forks": 1176,
       "starsToday": 17,
       "rank": 10
@@ -142,9 +142,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 47177,
-      "forks": 5329,
-      "starsToday": 683,
+      "totalStars": 47221,
+      "forks": 5331,
+      "starsToday": 113,
       "rank": 11
     },
     {
@@ -152,11 +152,11 @@
       "owner": "0x0funky",
       "name": "agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 16373,
-      "forks": 1331,
+      "totalStars": 16565,
+      "forks": 1345,
       "starsToday": 916,
       "rank": 12
     },
@@ -168,9 +168,9 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 3297,
-      "forks": 502,
-      "starsToday": 503,
+      "totalStars": 3337,
+      "forks": 510,
+      "starsToday": 221,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 82889,
-      "forks": 6605,
-      "starsToday": 54,
+      "totalStars": 82908,
+      "forks": 6608,
+      "starsToday": 55,
       "rank": 14
     },
     {
@@ -194,8 +194,8 @@
       "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 4899,
-      "forks": 567,
+      "totalStars": 4925,
+      "forks": 569,
       "starsToday": 34,
       "rank": 15
     }

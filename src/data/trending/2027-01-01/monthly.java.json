@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -13,7 +13,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 34610,
-      "forks": 15835,
+      "forks": 15836,
       "starsToday": 466,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 38838,
-      "forks": 9472,
+      "totalStars": 38840,
+      "forks": 9473,
       "starsToday": 776,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30911,
-      "forks": 11340,
+      "totalStars": 30916,
+      "forks": 11345,
       "starsToday": 499,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68377,
-      "forks": 8961,
+      "totalStars": 68403,
+      "forks": 8964,
       "starsToday": 2475,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 10212,
-      "forks": 4015,
+      "totalStars": 10211,
+      "forks": 4014,
       "starsToday": 87,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 8512,
-      "forks": 3599,
+      "totalStars": 8515,
+      "forks": 3600,
       "starsToday": 312,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1004,
+      "totalStars": 1010,
       "forks": 68,
       "starsToday": 530,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2626,
-      "forks": 391,
+      "totalStars": 2628,
+      "forks": 389,
       "starsToday": 437,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1287,
+      "totalStars": 1290,
       "forks": 174,
       "starsToday": 550,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16083,
-      "forks": 3531,
+      "totalStars": 16088,
+      "forks": 3533,
       "starsToday": 575,
       "rank": 10
     },
@@ -143,7 +143,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 3049,
-      "forks": 1475,
+      "forks": 1477,
       "starsToday": 199,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6017,
-      "forks": 579,
+      "totalStars": 6024,
+      "forks": 581,
       "starsToday": 768,
       "rank": 12
     },
@@ -168,7 +168,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41752,
+      "totalStars": 41754,
       "forks": 4187,
       "starsToday": 828,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 4511,
+      "totalStars": 4515,
       "forks": 823,
       "starsToday": 927,
       "rank": 14
@@ -194,8 +194,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25709,
-      "forks": 6551,
+      "totalStars": 25710,
+      "forks": 6552,
       "starsToday": 183,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 884,
-      "forks": 154,
+      "totalStars": 908,
+      "forks": 155,
       "starsToday": 472,
       "rank": 16
     },
@@ -220,8 +220,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12923,
-      "forks": 3587,
+      "totalStars": 12924,
+      "forks": 3589,
       "starsToday": 107,
       "rank": 17
     },
@@ -233,8 +233,8 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 955,
-      "forks": 98,
+      "totalStars": 961,
+      "forks": 97,
       "starsToday": 513,
       "rank": 18
     },
@@ -247,7 +247,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 6539,
-      "forks": 340,
+      "forks": 341,
       "starsToday": 415,
       "rank": 19
     }

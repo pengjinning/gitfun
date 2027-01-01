@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16392,
+      "totalStars": 16394,
       "forks": 4091,
       "starsToday": 10,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 37770,
-      "forks": 2488,
+      "totalStars": 37777,
+      "forks": 2489,
       "starsToday": 42,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 104596,
-      "forks": 12052,
-      "starsToday": 144,
+      "totalStars": 104628,
+      "forks": 12058,
+      "starsToday": 113,
       "rank": 3
     },
     {
@@ -51,7 +51,7 @@
       "description": "小说下载｜网文下载 | 网络小说",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9520,
+      "totalStars": 9530,
       "forks": 784,
       "starsToday": 35,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68377,
-      "forks": 8961,
+      "totalStars": 68403,
+      "forks": 8964,
       "starsToday": 76,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41752,
+      "totalStars": 41754,
       "forks": 4187,
       "starsToday": 24,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5501,
-      "forks": 450,
+      "totalStars": 5508,
+      "forks": 451,
       "starsToday": 7,
       "rank": 7
     },
@@ -103,9 +103,9 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30911,
-      "forks": 11340,
-      "starsToday": 26,
+      "totalStars": 30916,
+      "forks": 11345,
+      "starsToday": 14,
       "rank": 8
     },
     {
@@ -116,7 +116,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1287,
+      "totalStars": 1290,
       "forks": 174,
       "starsToday": 15,
       "rank": 9
@@ -130,7 +130,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 3049,
-      "forks": 1475,
+      "forks": 1477,
       "starsToday": 9,
       "rank": 10
     },
@@ -142,9 +142,9 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32780,
-      "forks": 3720,
-      "starsToday": 11,
+      "totalStars": 32786,
+      "forks": 3723,
+      "starsToday": 8,
       "rank": 11
     },
     {
@@ -155,7 +155,7 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 79735,
+      "totalStars": 79741,
       "forks": 26103,
       "starsToday": 45,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Google core libraries for Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 51942,
-      "forks": 11255,
+      "totalStars": 51944,
+      "forks": 11256,
       "starsToday": 2,
       "rank": 13
     },
@@ -181,8 +181,8 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 95030,
-      "forks": 27251,
+      "totalStars": 95031,
+      "forks": 27250,
       "starsToday": 10,
       "rank": 14
     },
@@ -195,8 +195,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 67726,
-      "forks": 21592,
-      "starsToday": 19,
+      "forks": 21593,
+      "starsToday": 8,
       "rank": 15
     },
     {
@@ -207,7 +207,7 @@
       "description": "Netty project - an event-driven asynchronous network application framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 35084,
+      "totalStars": 35083,
       "forks": 16862,
       "starsToday": 5,
       "rank": 16

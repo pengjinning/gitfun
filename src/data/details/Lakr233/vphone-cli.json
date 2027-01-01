@@ -1,13 +1,13 @@
 {
   "fullName": "Lakr233/vphone-cli",
-  "fetchedAt": "2026-12-27T12:17:00.260Z",
+  "fetchedAt": "2027-01-01T18:13:22.268Z",
   "topics": [],
-  "openIssues": 11,
+  "openIssues": 5,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-02-26T11:29:08Z",
-  "pushedAt": "2026-12-27T12:05:50Z",
-  "readmeExcerpt": "Run a virtual iPhone on an Apple Silicon Mac.\n\nThis project has never issued or authorized any cryptocurrency or token, and does not accept cryptocurrency payments or donations. Any cryptocurrency or token issued or promoted in this project's name, or claiming any affiliation with it, is a scam.",
+  "pushedAt": "2027-01-01T02:22:24Z",
+  "readmeExcerpt": "Run a virtual iPhone on an Apple Silicon Mac.\n\nThis project is purely academic research. It has never made any money and does not accept donations of any kind. Please do not sell it. vphone-cli is free to download from this project's GitHub releases. This project has never issued or authorized any cryptocurrency or token. Any that uses this project's name or claims a connection with it is a scam.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/25259084?v=4",
-  "descriptionZh": "在搭载 Apple 芯片的 Mac 上运行虚拟 iPhone。"
+  "descriptionZh": "在 Apple Silicon Mac 上运行虚拟 iPhone。"
 }

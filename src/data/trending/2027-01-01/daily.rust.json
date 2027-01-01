@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "Rust",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8458,
-      "forks": 591,
+      "totalStars": 9114,
+      "forks": 618,
       "starsToday": 1568,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 42279,
-      "forks": 2802,
+      "totalStars": 42371,
+      "forks": 2808,
       "starsToday": 37,
       "rank": 2
     },
@@ -38,9 +38,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 73409,
-      "forks": 3552,
-      "starsToday": 303,
+      "totalStars": 73520,
+      "forks": 3560,
+      "starsToday": 168,
       "rank": 3
     },
     {
@@ -51,10 +51,23 @@
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 35643,
-      "forks": 3196,
+      "totalStars": 35661,
+      "forks": 3200,
       "starsToday": 108,
       "rank": 4
+    },
+    {
+      "fullName": "s1dashu/quiet-md",
+      "owner": "s1dashu",
+      "name": "quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 5410,
+      "forks": 451,
+      "starsToday": 190,
+      "rank": 5
     },
     {
       "fullName": "dmtrKovalenko/fframes",
@@ -64,10 +77,10 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8829,
+      "totalStars": 8869,
       "forks": 366,
-      "starsToday": 220,
-      "rank": 5
+      "starsToday": 210,
+      "rank": 6
     },
     {
       "fullName": "jazzenchen/agent-hud-open",
@@ -77,23 +90,23 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 2616,
-      "forks": 253,
+      "totalStars": 2652,
+      "forks": 256,
       "starsToday": 179,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "FortoGraphy/prism-download-manager",
       "owner": "FortoGraphy",
       "name": "prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager",
-      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 8677,
-      "forks": 457,
+      "totalStars": 8764,
+      "forks": 458,
       "starsToday": 225,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "antithesishq/bombadil",
@@ -103,10 +116,10 @@
       "description": "Property-based testing for web and terminal UIs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 4624,
-      "forks": 163,
+      "totalStars": 4818,
+      "forks": 166,
       "starsToday": 62,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "jub0t/Concat",
@@ -116,10 +129,10 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 31272,
-      "forks": 3809,
-      "starsToday": 427,
-      "rank": 9
+      "totalStars": 31356,
+      "forks": 3815,
+      "starsToday": 264,
+      "rank": 10
     },
     {
       "fullName": "kajisho5/ffmpeg-skill",
@@ -129,10 +142,10 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 19954,
-      "forks": 1605,
+      "totalStars": 20039,
+      "forks": 1620,
       "starsToday": 429,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "alphaXiv/OpenResearch",
@@ -142,10 +155,23 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 9899,
+      "totalStars": 9915,
       "forks": 730,
       "starsToday": 113,
-      "rank": 11
+      "rank": 12
+    },
+    {
+      "fullName": "fabio-rovai/open-ontologies",
+      "owner": "fabio-rovai",
+      "name": "open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 3707,
+      "forks": 422,
+      "starsToday": 44,
+      "rank": 13
     },
     {
       "fullName": "openai/codex",
@@ -155,10 +181,10 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 140928,
-      "forks": 22346,
+      "totalStars": 140975,
+      "forks": 22350,
       "starsToday": 144,
-      "rank": 12
+      "rank": 14
     },
     {
       "fullName": "pbakaus/impeccable",
@@ -168,10 +194,10 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 134871,
-      "forks": 8269,
-      "starsToday": 937,
-      "rank": 13
+      "totalStars": 135020,
+      "forks": 8281,
+      "starsToday": 444,
+      "rank": 15
     },
     {
       "fullName": "AprilNEA/OpenLogi",
@@ -181,10 +207,10 @@
       "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "totalStars": 28232,
-      "forks": 1176,
+      "totalStars": 28259,
+      "forks": 1179,
       "starsToday": 78,
-      "rank": 14
+      "rank": 16
     }
   ]
 }

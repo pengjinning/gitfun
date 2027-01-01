@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9937,
+      "totalStars": 9938,
       "forks": 2546,
       "starsToday": 42,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 884,
-      "forks": 154,
+      "totalStars": 908,
+      "forks": 155,
       "starsToday": 214,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7722,
+      "totalStars": 7723,
       "forks": 1413,
       "starsToday": 138,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41752,
+      "totalStars": 41754,
       "forks": 4187,
       "starsToday": 167,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30911,
-      "forks": 11340,
+      "totalStars": 30916,
+      "forks": 11345,
       "starsToday": 128,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14402,
-      "forks": 2007,
+      "totalStars": 14411,
+      "forks": 2008,
       "starsToday": 111,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "OpenELIS Global — open-source Laboratory Information System (LIS/LIMS) for clinical and public-health labs in 25+ countries. Java/Spring + React (Carbon), FHIR R4 native, Docker.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 338,
-      "forks": 786,
+      "totalStars": 339,
+      "forks": 789,
       "starsToday": 13,
       "rank": 7
     },
@@ -104,7 +104,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2790,
-      "forks": 3220,
+      "forks": 3222,
       "starsToday": 36,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 26889,
-      "forks": 9912,
+      "totalStars": 26888,
+      "forks": 9914,
       "starsToday": 41,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3955,
+      "totalStars": 3960,
       "forks": 312,
       "starsToday": 109,
       "rank": 10
@@ -142,7 +142,7 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25059,
+      "totalStars": 25058,
       "forks": 6643,
       "starsToday": 11,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5419,
+      "totalStars": 5421,
       "forks": 1713,
       "starsToday": 36,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5006,
-      "forks": 3797,
+      "totalStars": 5007,
+      "forks": 3799,
       "starsToday": 23,
       "rank": 13
     },
@@ -182,7 +182,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2070,
-      "forks": 3749,
+      "forks": 3751,
       "starsToday": 6,
       "rank": 14
     },
@@ -194,7 +194,7 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 15432,
+      "totalStars": 15431,
       "forks": 3832,
       "starsToday": 32,
       "rank": 15
@@ -208,7 +208,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 6539,
-      "forks": 340,
+      "forks": 341,
       "starsToday": 142,
       "rank": 16
     },
@@ -221,7 +221,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 3483,
-      "forks": 1496,
+      "forks": 1495,
       "starsToday": 7,
       "rank": 17
     }

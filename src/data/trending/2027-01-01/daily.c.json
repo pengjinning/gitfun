@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "C",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": null,
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 859,
+      "totalStars": 863,
       "forks": 292,
       "starsToday": 21,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 918,
+      "totalStars": 924,
       "forks": 130,
       "starsToday": 43,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "A simple and easy-to-use library to enjoy videogames programming",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 36210,
-      "forks": 3469,
+      "totalStars": 36219,
+      "forks": 3470,
       "starsToday": 21,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 43955,
-      "forks": 7637,
+      "totalStars": 43954,
+      "forks": 7638,
       "starsToday": 11,
       "rank": 4
     },
@@ -64,9 +64,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159882,
-      "forks": 14624,
-      "starsToday": 142,
+      "totalStars": 159914,
+      "forks": 14628,
+      "starsToday": 101,
       "rank": 5
     },
     {
@@ -77,7 +77,7 @@
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 9611,
+      "totalStars": 9622,
       "forks": 759,
       "starsToday": 41,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "stb single-file public domain libraries for C/C++",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 35329,
+      "totalStars": 35330,
       "forks": 8135,
       "starsToday": 4,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1042,
+      "totalStars": 1045,
       "forks": 132,
       "starsToday": 8,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28609,
+      "totalStars": 28611,
       "forks": 2807,
       "starsToday": 5,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 236,
+      "totalStars": 238,
       "forks": 38,
       "starsToday": 3,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13678,
-      "forks": 1250,
+      "totalStars": 13683,
+      "forks": 1251,
       "starsToday": 2,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 19903,
-      "forks": 8726,
+      "totalStars": 19905,
+      "forks": 8727,
       "starsToday": 12,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 5438,
-      "forks": 1427,
+      "totalStars": 5448,
+      "forks": 1428,
       "starsToday": 25,
       "rank": 13
     }

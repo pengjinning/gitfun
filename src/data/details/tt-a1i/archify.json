@@ -1,6 +1,6 @@
 {
   "fullName": "tt-a1i/archify",
-  "fetchedAt": "2026-12-31T12:17:27.503Z",
+  "fetchedAt": "2027-01-01T18:13:18.734Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -10,25 +10,25 @@
     "code-analysis",
     "codex",
     "coding-agents",
+    "cursor",
     "deepseek-harness",
     "developer-tools",
     "diagrams",
     "diagrams-as-code",
-    "dsh-plugin",
+    "excalidraw",
     "flowchart",
-    "llm",
+    "mcp-server",
     "mermaid",
     "opencode",
     "software-architecture",
-    "system-design",
-    "visualization"
+    "system-design"
   ],
-  "openIssues": 418,
+  "openIssues": 360,
   "homepage": "https://archify.si",
   "license": "Apache-2.0",
   "createdAt": "2026-04-15T05:27:37Z",
-  "pushedAt": "2026-12-31T12:17:13Z",
+  "pushedAt": "2027-01-01T13:43:56Z",
   "readmeExcerpt": "Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals with offline Shift+E Direct Edit.\n\nSee Archify in action",
   "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?v=4",
-  "descriptionZh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent Skill。"
+  "descriptionZh": "将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。用于 Claude Code、Codex、Cursor 等的代理技能和 MCP 服务器。"
 }

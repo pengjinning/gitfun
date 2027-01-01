@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4870,
-      "forks": 433,
+      "totalStars": 4902,
+      "forks": 435,
       "starsToday": 3230,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159882,
-      "forks": 14624,
+      "totalStars": 159914,
+      "forks": 14628,
       "starsToday": 3925,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25413,
-      "forks": 2492,
+      "totalStars": 25448,
+      "forks": 2495,
       "starsToday": 991,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17340,
-      "forks": 3288,
+      "totalStars": 17345,
+      "forks": 3290,
       "starsToday": 282,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28213,
-      "forks": 1658,
+      "totalStars": 28216,
+      "forks": 1660,
       "starsToday": 423,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2295,
-      "forks": 356,
+      "totalStars": 2305,
+      "forks": 359,
       "starsToday": 901,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "C",
       "languageColor": "#555555",
       "totalStars": 1787,
-      "forks": 450,
+      "forks": 451,
       "starsToday": 274,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 918,
+      "totalStars": 924,
       "forks": 130,
       "starsToday": 367,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143387,
+      "totalStars": 143406,
       "forks": 8818,
       "starsToday": 2172,
       "rank": 9
@@ -129,8 +129,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 65065,
-      "forks": 28804,
+      "totalStars": 65068,
+      "forks": 28807,
       "starsToday": 701,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 30003,
-      "forks": 13882,
+      "totalStars": 30013,
+      "forks": 13890,
       "starsToday": 635,
       "rank": 11
     },
@@ -168,7 +168,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27426,
+      "totalStars": 27424,
       "forks": 4072,
       "starsToday": 84,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25711,
+      "totalStars": 25719,
       "forks": 1822,
       "starsToday": 562,
       "rank": 14
@@ -194,7 +194,7 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7151,
+      "totalStars": 7155,
       "forks": 356,
       "starsToday": 669,
       "rank": 15

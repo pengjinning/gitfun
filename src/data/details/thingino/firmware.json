@@ -1,0 +1,20 @@
+{
+  "fullName": "thingino/firmware",
+  "fetchedAt": "2027-01-01T18:13:21.403Z",
+  "topics": [
+    "buildroot-external-tree",
+    "firmware",
+    "ingenic",
+    "ip-camera",
+    "ipc",
+    "ipcamera"
+  ],
+  "openIssues": 226,
+  "homepage": "https://thingino.com",
+  "license": "MIT",
+  "createdAt": "2022-06-08T19:33:26Z",
+  "pushedAt": "2027-01-01T11:35:17Z",
+  "readmeExcerpt": "Thingino (/θinˈdʒiːno/, thin-jee-no) is an open-source firmware for Ingenic SoC IP cameras.\n\n![Thingino Web UI][10]",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/179250419?v=4",
+  "descriptionZh": "适用于君正 SoC IP 摄像机的开源固件"
+}

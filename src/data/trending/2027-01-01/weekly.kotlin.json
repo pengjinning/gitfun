@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1474,
-      "forks": 232,
+      "totalStars": 1505,
+      "forks": 236,
       "starsToday": 351,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11845,
-      "forks": 1359,
+      "totalStars": 11850,
+      "forks": 1361,
       "starsToday": 120,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2486,
-      "forks": 168,
+      "totalStars": 2520,
+      "forks": 169,
       "starsToday": 250,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2449,
-      "forks": 556,
+      "totalStars": 2452,
+      "forks": 555,
       "starsToday": 120,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 68972,
-      "forks": 9053,
+      "totalStars": 68993,
+      "forks": 9060,
       "starsToday": 578,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12677,
+      "totalStars": 12683,
       "forks": 592,
       "starsToday": 169,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4125,
-      "forks": 438,
+      "totalStars": 4130,
+      "forks": 439,
       "starsToday": 179,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": null,
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 999,
-      "forks": 91,
+      "totalStars": 1011,
+      "forks": 93,
       "starsToday": 284,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 695,
+      "totalStars": 703,
       "forks": 114,
       "starsToday": 147,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53759,
+      "totalStars": 53758,
       "forks": 6539,
       "starsToday": 92,
       "rank": 10
@@ -142,10 +142,23 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7778,
-      "forks": 1202,
+      "totalStars": 7781,
+      "forks": 1203,
       "starsToday": 112,
       "rank": 11
+    },
+    {
+      "fullName": "misaka10032w/Han1meViewer",
+      "owner": "misaka10032w",
+      "name": "Han1meViewer",
+      "url": "https://github.com/misaka10032w/Han1meViewer",
+      "description": "hanime1的三方客户端，提高了一些播放体验",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 2319,
+      "forks": 110,
+      "starsToday": 188,
+      "rank": 12
     }
   ]
 }

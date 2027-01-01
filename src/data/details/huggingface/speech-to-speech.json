@@ -1,6 +1,6 @@
 {
   "fullName": "huggingface/speech-to-speech",
-  "fetchedAt": "2026-12-31T12:16:14.021Z",
+  "fetchedAt": "2027-01-01T18:13:17.297Z",
   "topics": [
     "ai",
     "assistant",
@@ -12,7 +12,7 @@
     "speech-to-text",
     "speech-translation"
   ],
-  "openIssues": 129,
+  "openIssues": 132,
   "homepage": null,
   "license": "Apache-2.0",
   "createdAt": "2024-08-07T15:32:09Z",

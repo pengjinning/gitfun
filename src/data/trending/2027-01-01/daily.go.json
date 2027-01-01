@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "Go",
   "source": "scrape",
@@ -12,9 +12,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6587,
-      "forks": 603,
-      "starsToday": 271,
+      "totalStars": 6794,
+      "forks": 619,
+      "starsToday": 160,
       "rank": 1
     },
     {
@@ -25,9 +25,9 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 12397,
-      "forks": 968,
-      "starsToday": 358,
+      "totalStars": 12505,
+      "forks": 972,
+      "starsToday": 160,
       "rank": 2
     },
     {
@@ -38,8 +38,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8908,
-      "forks": 606,
+      "totalStars": 9029,
+      "forks": 615,
       "starsToday": 313,
       "rank": 3
     },
@@ -48,12 +48,12 @@
       "owner": "BaaRai",
       "name": "ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 61366,
-      "forks": 22163,
-      "starsToday": 1420,
+      "totalStars": 61649,
+      "forks": 22267,
+      "starsToday": 897,
       "rank": 4
     },
     {
@@ -64,8 +64,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 78708,
-      "forks": 15156,
+      "totalStars": 78716,
+      "forks": 15157,
       "starsToday": 54,
       "rank": 5
     },
@@ -77,9 +77,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 6385,
-      "forks": 474,
-      "starsToday": 228,
+      "totalStars": 6420,
+      "forks": 480,
+      "starsToday": 158,
       "rank": 6
     },
     {
@@ -90,8 +90,8 @@
       "description": "Open source workflow engine for building your software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 11332,
-      "forks": 804,
+      "totalStars": 11367,
+      "forks": 805,
       "starsToday": 112,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 8311,
-      "forks": 720,
+      "totalStars": 8317,
+      "forks": 722,
       "starsToday": 20,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "The universal proxy platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 41538,
-      "forks": 5169,
+      "totalStars": 41550,
+      "forks": 5168,
       "starsToday": 44,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 40632,
-      "forks": 5871,
+      "totalStars": 40689,
+      "forks": 5881,
       "starsToday": 272,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 25432,
+      "totalStars": 25439,
       "forks": 885,
       "starsToday": 40,
       "rank": 11
@@ -155,7 +155,7 @@
       "description": "smart charging ☀️🚘",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7803,
+      "totalStars": 7806,
       "forks": 1711,
       "starsToday": 7,
       "rank": 12
@@ -168,9 +168,9 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 3959,
-      "forks": 304,
-      "starsToday": 25,
+      "totalStars": 3962,
+      "forks": 306,
+      "starsToday": 13,
       "rank": 13
     },
     {
@@ -181,9 +181,9 @@
       "description": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 14991,
+      "totalStars": 14995,
       "forks": 1990,
-      "starsToday": 21,
+      "starsToday": 20,
       "rank": 14
     },
     {
@@ -194,8 +194,8 @@
       "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 43829,
-      "forks": 6353,
+      "totalStars": 43838,
+      "forks": 6354,
       "starsToday": 16,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 68625,
-      "forks": 11257,
+      "totalStars": 68630,
+      "forks": 11259,
       "starsToday": 66,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 17408,
+      "totalStars": 17409,
       "forks": 1885,
       "starsToday": 11,
       "rank": 17
@@ -233,7 +233,7 @@
       "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 7435,
+      "totalStars": 7437,
       "forks": 306,
       "starsToday": 4,
       "rank": 18
@@ -246,8 +246,8 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 9196,
-      "forks": 705,
+      "totalStars": 9200,
+      "forks": 708,
       "starsToday": 23,
       "rank": 19
     },
@@ -259,9 +259,9 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "totalStars": 36661,
-      "forks": 1877,
-      "starsToday": 42,
+      "totalStars": 36741,
+      "forks": 1880,
+      "starsToday": 209,
       "rank": 20
     }
   ]

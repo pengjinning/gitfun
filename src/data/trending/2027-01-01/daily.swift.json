@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6699,
-      "forks": 926,
-      "starsToday": 117,
+      "totalStars": 6714,
+      "forks": 929,
+      "starsToday": 53,
       "rank": 1
+    },
+    {
+      "fullName": "Lakr233/vphone-cli",
+      "owner": "Lakr233",
+      "name": "vphone-cli",
+      "url": "https://github.com/Lakr233/vphone-cli",
+      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 17851,
+      "forks": 2087,
+      "starsToday": 27,
+      "rank": 2
     },
     {
       "fullName": "home-assistant/iOS",
@@ -28,7 +41,7 @@
       "totalStars": 2464,
       "forks": 608,
       "starsToday": 0,
-      "rank": 2
+      "rank": 3
     },
     {
       "fullName": "robbietilton/Compositor",
@@ -38,10 +51,10 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19569,
+      "totalStars": 19577,
       "forks": 1943,
       "starsToday": 28,
-      "rank": 3
+      "rank": 4
     },
     {
       "fullName": "ZingerLittleBee/Heeler",
@@ -51,10 +64,10 @@
       "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1108,
-      "forks": 136,
+      "totalStars": 1111,
+      "forks": 137,
       "starsToday": 14,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "nikitabobko/AeroSpace",
@@ -64,10 +77,10 @@
       "description": "AeroSpace is an i3-like tiling window manager for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 24243,
+      "totalStars": 24245,
       "forks": 904,
       "starsToday": 12,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "whoeevee/EeveeSpotifyReborn",
@@ -78,9 +91,9 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 2478,
-      "forks": 11815,
+      "forks": 11814,
       "starsToday": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "DataDog/dd-sdk-ios",
@@ -93,7 +106,7 @@
       "totalStars": 291,
       "forks": 180,
       "starsToday": 0,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "ChrisMack32/Locus",
@@ -105,8 +118,8 @@
       "languageColor": "#F05138",
       "totalStars": 875,
       "forks": 159,
-      "starsToday": 26,
-      "rank": 8
+      "starsToday": 3,
+      "rank": 9
     }
   ]
 }

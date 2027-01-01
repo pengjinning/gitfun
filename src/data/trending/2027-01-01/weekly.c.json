@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:04.812Z",
+  "fetchedAt": "2027-01-01T18:12:07.005Z",
   "period": "weekly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4870,
-      "forks": 433,
+      "totalStars": 4902,
+      "forks": 435,
       "starsToday": 1532,
       "rank": 1
     },
@@ -38,8 +38,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 7860,
-      "forks": 6669,
+      "totalStars": 7869,
+      "forks": 6672,
       "starsToday": 159,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2295,
-      "forks": 356,
+      "totalStars": 2304,
+      "forks": 359,
       "starsToday": 258,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 1210,
-      "forks": 115,
+      "totalStars": 1214,
+      "forks": 117,
       "starsToday": 99,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": null,
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3067,
-      "forks": 532,
+      "totalStars": 3080,
+      "forks": 534,
       "starsToday": 213,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25711,
+      "totalStars": 25719,
       "forks": 1822,
       "starsToday": 176,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 3614,
-      "forks": 908,
+      "totalStars": 3625,
+      "forks": 913,
       "starsToday": 162,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 27426,
+      "totalStars": 27424,
       "forks": 4072,
       "starsToday": 31,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 918,
+      "totalStars": 924,
       "forks": 130,
       "starsToday": 144,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 13910,
-      "forks": 1581,
+      "totalStars": 13913,
+      "forks": 1582,
       "starsToday": 97,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 966,
+      "totalStars": 973,
       "forks": 45,
       "starsToday": 191,
       "rank": 12

@@ -1,0 +1,13 @@
+{
+  "fullName": "s1dashu/quiet-md",
+  "fetchedAt": "2027-01-01T18:13:19.170Z",
+  "topics": [],
+  "openIssues": 200,
+  "homepage": "https://quiet.md",
+  "license": "MIT",
+  "createdAt": "2026-11-01T14:22:53Z",
+  "pushedAt": "2027-01-01T17:48:48Z",
+  "readmeExcerpt": "Quiet is in beta and changing quickly. If you hit a bug or have an idea, please open an issue. For now we prefer issues over pull requests: our bandwidth for reviewing PRs is limited.\n\n📁 Your notes are just files. No account needed: unless you turn on sync, nothing goes over the network by default, apart from the optional update check, anonymous daily usage counts from the app and the quiet command line tool (only counts such as how often the app was opened, sent with the version, operating system, CPU architecture and a random id; turn them off in Settings › Network & Privacy › Anonymous usage statistics; turning them or the update check off sends one last count without the id), a crash…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/129982137?v=4",
+  "descriptionZh": "安静——美丽、轻量、高性能的本地音符，用 Rust 构建。专为人们和代理一起工作而设计。适用于 macOS、Windows 和 Linux 的原生 Rust + GPUI；您的笔记是您拥有的纯文件，具有可选的自托管同步功能。"
+}
