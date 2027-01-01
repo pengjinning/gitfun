@@ -1,6 +1,6 @@
 {
   "fullName": "google/GNM",
-  "fetchedAt": "2026-12-31T00:27:32.803Z",
+  "fetchedAt": "2027-01-01T00:31:13.884Z",
   "topics": [
     "3dmm",
     "digital-human",
@@ -14,5 +14,5 @@
   "pushedAt": "2026-12-29T16:35:07Z",
   "readmeExcerpt": "GNM: Generative aNthropometric Model and Ecosystem\n\nWelcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-  "descriptionZh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。"
+  "descriptionZh": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。"
 }

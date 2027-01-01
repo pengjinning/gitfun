@@ -1,6 +1,6 @@
 {
   "fullName": "floci-io/floci",
-  "fetchedAt": "2026-12-30T18:14:04.676Z",
+  "fetchedAt": "2027-01-01T00:31:02.939Z",
   "topics": [
     "aws",
     "aws-emulation",
@@ -13,11 +13,11 @@
     "sqs",
     "testcontainers"
   ],
-  "openIssues": 157,
+  "openIssues": 156,
   "homepage": "https://floci.io/floci/",
   "license": "MIT",
   "createdAt": "2026-02-18T02:28:29Z",
-  "pushedAt": "2026-12-30T18:07:02Z",
+  "pushedAt": "2027-01-01T00:15:14Z",
   "readmeExcerpt": "Floci is a free, open-source local AWS emulator for development, testing, and CI.\n\nIt gives you AWS-shaped services on your machine without requiring a cloud account, an auth token, or paid feature gates. Point your AWS SDK, CLI, Terraform, CDK, OpenTofu, or test suite at http://localhost:4566 and keep your existing workflows.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/271436837?v=4",
   "descriptionZh": "轻便、蓬松且始终免费 - AWS 本地模拟器替代方案"

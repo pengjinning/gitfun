@@ -1,6 +1,6 @@
 {
   "fullName": "prettier/prettier",
-  "fetchedAt": "2026-12-31T00:27:49.411Z",
+  "fetchedAt": "2027-01-01T00:31:36.682Z",
   "topics": [
     "angular",
     "ast",
@@ -21,12 +21,12 @@
     "vue",
     "yaml"
   ],
-  "openIssues": 1599,
+  "openIssues": 1604,
   "homepage": "https://prettier.io",
   "license": "MIT",
   "createdAt": "2016-11-29T17:13:37Z",
-  "pushedAt": "2026-12-30T02:36:42Z",
+  "pushedAt": "2026-12-31T03:24:58Z",
   "readmeExcerpt": "Opinionated Code Formatter\n\nPrettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/25822731?v=4",
-  "descriptionZh": "Prettier 是一款具有鲜明风格的formatter。"
+  "descriptionZh": "Prettier 是一款有主见的代码格式化工具。"
 }

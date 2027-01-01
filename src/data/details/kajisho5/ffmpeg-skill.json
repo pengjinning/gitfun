@@ -1,6 +1,6 @@
 {
   "fullName": "kajisho5/ffmpeg-skill",
-  "fetchedAt": "2026-12-30T18:14:21.419Z",
+  "fetchedAt": "2027-01-01T00:31:38.681Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -23,12 +23,12 @@
     "video-editing",
     "whisper"
   ],
-  "openIssues": 51,
+  "openIssues": 17,
   "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
   "license": null,
   "createdAt": "2026-09-03T14:33:38Z",
-  "pushedAt": "2026-12-30T18:12:32Z",
-  "readmeExcerpt": "Video editing for your AI agent\n\nUse Node.js 18 or later for npx. The standalone program needs no Node.js for basic edits. Before opening untrusted media, even with ffprobe, isolate the job. The skill does not start a sandbox. Review the privacy notes before using external workers, renderer projects or a hosted agent.",
+  "pushedAt": "2027-01-01T00:19:44Z",
+  "readmeExcerpt": "Video editing for your AI agent\n\nUse Node.js 18 or later for npx. The standalone program needs no Node.js for basic edits. Before opening untrusted media, even with ffprobe, isolate the job. Your own recordings need no isolation. The skill does not start a sandbox. Review the privacy notes before using external workers, renderer projects or a hosted agent.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/20648875?v=4",
   "descriptionZh": "面向 AI 代理的视频编辑：说出需要更改的内容，一次调用即可在您的计算机上使用 FFmpeg 完成操作并检查文件。字幕、竖屏、去除停顿、音量。适用于 Claude Code、Cursor 和 Codex。无需云，无需 API 密钥。"
 }

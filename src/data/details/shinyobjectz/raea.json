@@ -1,6 +1,6 @@
 {
   "fullName": "shinyobjectz/raea",
-  "fetchedAt": "2026-12-30T18:13:58.969Z",
+  "fetchedAt": "2027-01-01T00:30:55.979Z",
   "topics": [
     "3d",
     "agent-skills",
@@ -22,11 +22,11 @@
     "wgpu",
     "windows"
   ],
-  "openIssues": 16,
+  "openIssues": 20,
   "homepage": "https://renderanything.ai",
   "license": null,
   "createdAt": "2026-10-18T18:08:48Z",
-  "pushedAt": "2026-12-30T17:46:41Z",
+  "pushedAt": "2026-12-31T22:55:41Z",
   "readmeExcerpt": "Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea.\n\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?v=4",
   "descriptionZh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。"

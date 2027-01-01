@@ -1,6 +1,6 @@
 {
   "fullName": "yonaskolb/XcodeGen",
-  "fetchedAt": "2026-12-31T00:28:01.224Z",
+  "fetchedAt": "2027-01-01T00:31:52.597Z",
   "topics": [
     "ci",
     "cli",
@@ -12,7 +12,7 @@
     "xcodeproject",
     "yaml"
   ],
-  "openIssues": 391,
+  "openIssues": 393,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2017-07-19T12:56:04Z",

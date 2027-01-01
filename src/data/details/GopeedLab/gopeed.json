@@ -1,6 +1,6 @@
 {
   "fullName": "GopeedLab/gopeed",
-  "fetchedAt": "2026-12-31T00:27:52.492Z",
+  "fetchedAt": "2027-01-01T00:31:42.566Z",
   "topics": [
     "android",
     "bittorrent",
@@ -23,12 +23,12 @@
     "ubuntu",
     "windows"
   ],
-  "openIssues": 389,
+  "openIssues": 386,
   "homepage": "https://gopeed.com",
   "license": "GPL-3.0",
   "createdAt": "2019-04-21T07:23:32Z",
-  "pushedAt": "2026-12-30T16:42:05Z",
+  "pushedAt": "2027-01-01T00:27:50Z",
   "readmeExcerpt": "Official&nbsp;Website&nbsp;· Extension&nbsp;Store&nbsp;· Download&nbsp; &ensp;English&nbsp;· 中文&nbsp;· 日本語&nbsp;· 正體中文&nbsp;· Tiếng&nbsp;Việt\n\nGopeed is a modern, high-speed download manager for desktop, mobile, and the web. It’s free and open source, with support for HTTP, FTP, HLS, BitTorrent files, magnet links, and ed2k.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/125134399?v=4",
-  "descriptionZh": "一款快速、现代的下载管理器，适用于 HTTP、BitTorrent、Magnet、HLS (m3u8)、FTP 和 ed2k。跨平台，使用 Golang 和 Flutter 构建。"
+  "descriptionZh": "一款快速、现代化的下载管理器，适用于 HTTP、BitTorrent、Magnet、HLS (m3u8)、FTP 和 ed2k。跨平台，使用 Golang 和 Flutter 构建。"
 }

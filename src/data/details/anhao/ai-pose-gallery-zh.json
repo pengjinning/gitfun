@@ -1,6 +1,6 @@
 {
   "fullName": "anhao/ai-pose-gallery-zh",
-  "fetchedAt": "2026-12-31T00:27:20.557Z",
+  "fetchedAt": "2027-01-01T00:31:08.094Z",
   "topics": [
     "ai-art",
     "character-design",
@@ -21,7 +21,7 @@
     "static-site",
     "typescript"
   ],
-  "openIssues": 29,
+  "openIssues": 28,
   "homepage": "https://ai-pose-gallery.anhao.app",
   "license": "MIT",
   "createdAt": "2026-10-27T12:24:37Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "apache/seatunnel",
-  "fetchedAt": "2026-12-31T00:27:37.417Z",
+  "fetchedAt": "2027-01-01T00:31:17.384Z",
   "topics": [
     "apache",
     "batch",
@@ -17,12 +17,12 @@
     "real-time",
     "streaming"
   ],
-  "openIssues": 1488,
+  "openIssues": 1514,
   "homepage": "https://seatunnel.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2017-08-05T09:14:47Z",
-  "pushedAt": "2026-12-30T17:00:14Z",
+  "pushedAt": "2027-01-01T00:20:33Z",
   "readmeExcerpt": "SeaTunnel is a multimodal, high-performance, distributed data integration tool, capable of synchronizing vast amounts of data daily. It's trusted by numerous companies for its efficiency and stability.\n\nWhy Choose SeaTunnel SeaTunnel addresses common data integration challenges: Diverse Data Sources: Seamlessly integrates with hundreds of evolving data sources. Multimodal Data Integration: Supports the integration of video, images, binary files, structured and unstructured text data. Complex Synchronization Scenarios: Supports various synchronization methods, including real-time, CDC, and full database synchronization. Resource Efficiency: Minimizes computing resources and JDBC connections…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
-  "descriptionZh": "SeaTunnel是一个多模态、高性能、分布式、海量数据集成工具。"
+  "descriptionZh": "SeaTunnel 是一款多模式、高性能、分布式的大规模数据集成工具。"
 }

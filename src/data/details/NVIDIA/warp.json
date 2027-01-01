@@ -1,6 +1,6 @@
 {
   "fullName": "NVIDIA/warp",
-  "fetchedAt": "2026-12-31T00:27:33.742Z",
+  "fetchedAt": "2027-01-01T00:31:13.436Z",
   "topics": [
     "cuda",
     "differentiable-programming",
@@ -10,12 +10,12 @@
     "nvidia-warp",
     "python"
   ],
-  "openIssues": 693,
+  "openIssues": 697,
   "homepage": "https://nvidia.github.io/warp/stable/",
   "license": "Apache-2.0",
   "createdAt": "2022-03-18T21:56:23Z",
-  "pushedAt": "2026-12-31T00:08:56Z",
+  "pushedAt": "2027-01-01T00:29:00Z",
   "readmeExcerpt": "Documentation Changelog\n\nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
-  "descriptionZh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。"
+  "descriptionZh": "一个用于 GPU 加速模拟、机器人技术和机器学习的 Python 框架。"
 }

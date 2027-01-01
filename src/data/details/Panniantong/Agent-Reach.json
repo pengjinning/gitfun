@@ -1,6 +1,6 @@
 {
   "fullName": "Panniantong/Agent-Reach",
-  "fetchedAt": "2026-12-31T00:27:22.272Z",
+  "fetchedAt": "2027-01-01T00:31:07.548Z",
   "topics": [
     "agent-infrastructure",
     "ai-agent",
@@ -20,7 +20,7 @@
     "xiaohongshu",
     "youtube-transcript"
   ],
-  "openIssues": 328,
+  "openIssues": 337,
   "homepage": "https://agent-reach.ai",
   "license": "MIT",
   "createdAt": "2026-02-24T02:10:24Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "meshery/meshery",
-  "fetchedAt": "2026-12-30T18:14:13.529Z",
+  "fetchedAt": "2027-01-01T00:31:00.825Z",
   "topics": [
     "cloud-native",
     "cncf",
@@ -23,11 +23,11 @@
     "visualization",
     "webassembly"
   ],
-  "openIssues": 3393,
+  "openIssues": 3442,
   "homepage": "https://meshery.io",
   "license": "Apache-2.0",
   "createdAt": "2018-11-14T13:41:00Z",
-  "pushedAt": "2026-12-30T18:06:08Z",
+  "pushedAt": "2027-01-01T00:14:45Z",
   "readmeExcerpt": "If you like Meshery, please ★ this repository to show your support! 🤩\n\nInfrastructure Lifecycle Management",
   "avatarUrl": "https://avatars.githubusercontent.com/u/52376019?v=4",
   "descriptionZh": "Meshery，云原生管理器"

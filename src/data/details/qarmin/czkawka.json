@@ -1,6 +1,6 @@
 {
   "fullName": "qarmin/czkawka",
-  "fetchedAt": "2026-12-30T18:14:12.854Z",
+  "fetchedAt": "2027-01-01T00:31:14.400Z",
   "topics": [
     "cleaner",
     "duplicates",
@@ -12,12 +12,12 @@
     "similar-music",
     "similar-videos"
   ],
-  "openIssues": 298,
+  "openIssues": 299,
   "homepage": null,
   "license": null,
   "createdAt": "2020-09-01T17:37:29Z",
-  "pushedAt": "2026-12-30T10:16:27Z",
+  "pushedAt": "2026-12-31T14:23:29Z",
   "readmeExcerpt": "Krokiet ((IPA: [ˈkrɔcɛt]), \"croquette\" in Polish) new generation GUI frontend, a free, open source and multiplatform app that helps you take control of your disk space. It offers a set of tools, from finding duplicates, similar media and empty folders to a disk usage map and a fast file search, so you can see what fills your disk and clean it up.\n\nCzkawka (tch•kav•ka (IPA: [ˈʧ̑kafka]), \"hiccup\" in Polish) older gtk4 GUI frontend, superseded by Krokiet. Version 12.0 is the last released version - no new binaries will be provided. New users and existing users are encouraged to switch to Krokiet.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/41945903?v=4",
-  "descriptionZh": "多功能应用程序可查找重复项、空文件夹、相似图像等。"
+  "descriptionZh": "多功能应用程序，用于查找重复项、空文件夹、相似图像等。"
 }

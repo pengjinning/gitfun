@@ -1,6 +1,6 @@
 {
   "fullName": "Bennettxai/FounderOS",
-  "fetchedAt": "2026-12-31T00:27:20.104Z",
+  "fetchedAt": "2027-01-01T00:30:57.488Z",
   "topics": [
     "ai-agents",
     "dashboard",
@@ -13,7 +13,7 @@
     "tailwindcss",
     "typescript"
   ],
-  "openIssues": 18,
+  "openIssues": 20,
   "homepage": "https://founderos.sh",
   "license": "Apache-2.0",
   "createdAt": "2026-07-07T11:58:37Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "heydamir/unslop",
-  "fetchedAt": "2026-12-31T00:27:21.873Z",
+  "fetchedAt": "2027-01-01T00:31:35.394Z",
   "topics": [],
   "openIssues": 15,
   "homepage": null,
@@ -9,5 +9,5 @@
   "pushedAt": "2026-12-26T17:09:55Z",
   "readmeExcerpt": "Created by Damir Sokolovsky (@heydamir), who started the Unslopping series on X. More of his work lives at heydamir.design.\n\nunslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own character. It finds the slop first, the purple gradients, glows, emoji labels, shouty copy and uneven spacing, then sets a direction from your product and fixes the screen pass by pass like a designer doing a redline review. It works in whatever your screen is built with, like Next.js, React, Vue, Svelte, Tailwind or plain HTML and CSS, on dashboards, apps and landing pages, and even on a live site when all you have is a link.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/97800728?v=4",
-  "descriptionZh": "克劳德 (Claude) 的一项技能，可将 Vivicoded、AI 外观的 UI 转变为设计好的界面"
+  "descriptionZh": "一种 Claude 技能，可将采用氛围编码、看起来像 AI 的 UI 转换为经过设计的界面"
 }

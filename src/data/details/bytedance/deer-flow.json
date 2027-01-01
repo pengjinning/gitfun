@@ -1,6 +1,6 @@
 {
   "fullName": "bytedance/deer-flow",
-  "fetchedAt": "2026-12-30T18:14:00.653Z",
+  "fetchedAt": "2027-01-01T00:30:56.417Z",
   "topics": [
     "agent",
     "agentic",
@@ -21,11 +21,11 @@
     "superagent",
     "typescript"
   ],
-  "openIssues": 941,
+  "openIssues": 971,
   "homepage": "https://deerflow.tech",
   "license": "MIT",
   "createdAt": "2025-05-07T02:50:19Z",
-  "pushedAt": "2026-12-30T17:37:25Z",
+  "pushedAt": "2026-12-31T13:56:12Z",
   "readmeExcerpt": "English 中文 日本語 Français Русский Português 한국어\n\nOn February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥",
   "avatarUrl": "https://avatars.githubusercontent.com/u/4158466?v=4",
   "descriptionZh": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。"

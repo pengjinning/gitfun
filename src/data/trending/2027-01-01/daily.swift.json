@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2027-01-01T00:29:51.510Z",
+  "period": "daily",
+  "language": "Swift",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "onehumanbeing/esp32-iphone-agent",
+      "owner": "onehumanbeing",
+      "name": "esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 6681,
+      "forks": 921,
+      "starsToday": 117,
+      "rank": 1
+    },
+    {
+      "fullName": "altstoreio/AltStore",
+      "owner": "altstoreio",
+      "name": "AltStore",
+      "url": "https://github.com/altstoreio/AltStore",
+      "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15464,
+      "forks": 2072,
+      "starsToday": 20,
+      "rank": 2
+    },
+    {
+      "fullName": "ChrisMack32/Locus",
+      "owner": "ChrisMack32",
+      "name": "Locus",
+      "url": "https://github.com/ChrisMack32/Locus",
+      "description": "Free open-source iPhone location teleport (MIT)",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 873,
+      "forks": 159,
+      "starsToday": 26,
+      "rank": 3
+    },
+    {
+      "fullName": "sw33tLie/macshot",
+      "owner": "sw33tLie",
+      "name": "macshot",
+      "url": "https://github.com/sw33tLie/macshot",
+      "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 4826,
+      "forks": 356,
+      "starsToday": 17,
+      "rank": 4
+    },
+    {
+      "fullName": "p0deje/Maccy",
+      "owner": "p0deje",
+      "name": "Maccy",
+      "url": "https://github.com/p0deje/Maccy",
+      "description": "Lightweight clipboard manager for macOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 22844,
+      "forks": 1385,
+      "starsToday": 11,
+      "rank": 5
+    },
+    {
+      "fullName": "tisfeng/Easydict",
+      "owner": "tisfeng",
+      "name": "Easydict",
+      "url": "https://github.com/tisfeng/Easydict",
+      "description": "一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15863,
+      "forks": 865,
+      "starsToday": 24,
+      "rank": 6
+    },
+    {
+      "fullName": "swiftlang/swift",
+      "owner": "swiftlang",
+      "name": "swift",
+      "url": "https://github.com/swiftlang/swift",
+      "description": "The Swift Programming Language",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 70764,
+      "forks": 10964,
+      "starsToday": 4,
+      "rank": 7
+    },
+    {
+      "fullName": "laogou717/dogsc",
+      "owner": "laogou717",
+      "name": "dogsc",
+      "url": "https://github.com/laogou717/dogsc",
+      "description": "DogSC — Smooth screen capture and lightweight editing for macOS.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 1354,
+      "forks": 157,
+      "starsToday": 36,
+      "rank": 8
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "apache/hertzbeat",
-  "fetchedAt": "2026-12-31T00:27:36.923Z",
+  "fetchedAt": "2027-01-01T00:31:17.873Z",
   "topics": [
     "agent",
     "ai",
@@ -23,12 +23,12 @@
     "uptime",
     "zabbix"
   ],
-  "openIssues": 332,
+  "openIssues": 346,
   "homepage": "https://hertzbeat.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2022-02-04T14:48:56Z",
-  "pushedAt": "2026-12-26T13:07:12Z",
+  "pushedAt": "2026-12-31T05:54:03Z",
   "readmeExcerpt": "Home: hertzbeat.apache.org Email: Mail to dev-subscribe@hertzbeat.apache.org to subscribe mailing lists\n\nApache HertzBeat™ is an AI-powered next-generation open source real-time observability system. Unified metrics and logs collection, centralized alerting distribution, intelligent management and analysis. No Agent required, high performance cluster, provides powerful custom monitoring and status page building capabilities.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
-  "descriptionZh": "由人工智能驱动的下一代开源实时观测系统。"
+  "descriptionZh": "一款由人工智能驱动的下一代开源实时可观测性系统。"
 }

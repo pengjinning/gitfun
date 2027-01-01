@@ -1,6 +1,6 @@
 {
   "fullName": "etcd-io/etcd",
-  "fetchedAt": "2026-12-31T00:27:52.973Z",
+  "fetchedAt": "2027-01-01T00:31:42.114Z",
   "topics": [
     "cncf",
     "consensus",
@@ -13,7 +13,7 @@
     "kubernetes",
     "raft"
   ],
-  "openIssues": 703,
+  "openIssues": 712,
   "homepage": "https://etcd.io",
   "license": "Apache-2.0",
   "createdAt": "2013-07-06T21:57:21Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "TeamNewPipe/NewPipe",
-  "fetchedAt": "2026-12-31T00:27:38.273Z",
+  "fetchedAt": "2027-01-01T00:31:19.465Z",
   "topics": [
     "4k",
     "android",
@@ -14,12 +14,12 @@
     "watch",
     "youtube-video"
   ],
-  "openIssues": 1451,
+  "openIssues": 1449,
   "homepage": "https://newpipe.net",
   "license": "GPL-3.0",
   "createdAt": "2015-09-03T23:39:26Z",
-  "pushedAt": "2026-12-31T00:27:00Z",
+  "pushedAt": "2026-12-31T17:33:09Z",
   "readmeExcerpt": "A libre lightweight streaming front-end for Android.\n\nRead this document in other languages: Deutsch, English, Español, Français, हिन्दी, Italiano, 한국어, Português Brasil, Português Portugal, Polski, ਪੰਜਾਬੀ , 日本語, Română, Soomaali, Türkçe, 正體中文, অসমীয়া, Српски, العربية",
   "avatarUrl": "https://avatars.githubusercontent.com/u/22159318?v=4",
-  "descriptionZh": "适用于 Android 的自由轻量级流媒体前端。"
+  "descriptionZh": "一款适用于 Android 的轻量级开源流媒体前端。"
 }

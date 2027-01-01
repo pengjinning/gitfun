@@ -1,9 +1,12 @@
 {
   "fullName": "physicsdolphin/nv-uefi-unlocker",
-  "fetchedAt": "2026-12-30T18:13:58.460Z",
+  "fetchedAt": "2027-01-01T00:30:56.947Z",
   "topics": [
+    "ad10x",
     "ada",
     "ampere",
+    "ga10x",
+    "gpc",
     "gpu-unlock",
     "linux",
     "nv-uefi-unlocker",
@@ -11,16 +14,19 @@
     "rebar",
     "tensor",
     "tpc",
+    "tu10x",
+    "tu11x",
     "turing",
     "uefi",
+    "uefi-boot",
     "windows"
   ],
-  "openIssues": 93,
+  "openIssues": 86,
   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
   "license": "GPL-2.0",
   "createdAt": "2026-10-26T06:22:24Z",
-  "pushedAt": "2026-12-30T10:26:03Z",
-  "readmeExcerpt": "UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）\n\nUPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
+  "pushedAt": "2026-12-31T19:44:29Z",
+  "readmeExcerpt": "UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 1f0a）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（#449） UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）\n\nUPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
   "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?v=4",
-  "descriptionZh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。"
+  "descriptionZh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。在大多数 RTX 20 30 40 和 GTX 16 系列上经过验证。"
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "FrizzleM/SideInstaller",
-  "fetchedAt": "2026-12-30T18:14:27.012Z",
+  "fetchedAt": "2027-01-01T00:31:51.552Z",
   "topics": [
     "exploit",
     "ios",
@@ -8,7 +8,7 @@
     "sideloading",
     "sidestore"
   ],
-  "openIssues": 16,
+  "openIssues": 18,
   "homepage": "https://SideInstaller.net",
   "license": null,
   "createdAt": "2026-06-21T19:54:59Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "AbdurazaaqMohammed/MP-Manager",
-  "fetchedAt": "2026-12-31T00:27:55.306Z",
+  "fetchedAt": "2027-01-01T00:31:45.130Z",
   "topics": [
     "android-filemanager",
     "apk",
@@ -12,7 +12,7 @@
   "homepage": "https://abdurazaaqmohammed.github.io/mpmanager",
   "license": "GPL-3.0",
   "createdAt": "2026-06-23T05:02:07Z",
-  "pushedAt": "2026-12-31T00:23:38Z",
+  "pushedAt": "2026-12-31T20:31:15Z",
   "readmeExcerpt": "MP Manager is a free Material Design file manager for Android. It offers an open source alternative to MT Manager.\n\nMP Manager browses and manages local, root, and network storage in two panes. It also supports APK signing, decompilation, editing, patching, and dumping. Full documentation with screenshots is available on the website.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/56937889?v=4",
   "descriptionZh": "双窗格 Android 文件管理器，专注于 APK"

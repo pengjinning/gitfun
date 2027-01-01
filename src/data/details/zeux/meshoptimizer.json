@@ -1,6 +1,6 @@
 {
   "fullName": "zeux/meshoptimizer",
-  "fetchedAt": "2026-12-30T18:14:24.869Z",
+  "fetchedAt": "2027-01-01T00:31:48.043Z",
   "topics": [
     "compression",
     "gltf",
@@ -9,11 +9,11 @@
     "optimization",
     "simplification"
   ],
-  "openIssues": 8,
+  "openIssues": 7,
   "homepage": "https://meshoptimizer.org/",
   "license": "MIT",
   "createdAt": "2016-09-09T05:24:56Z",
-  "pushedAt": "2026-12-29T15:39:02Z",
+  "pushedAt": "2026-12-30T18:50:43Z",
   "readmeExcerpt": "When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead.\n\nThe library provides a C and C++ interface for all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through meshoptimizer.js.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1106629?v=4",
   "descriptionZh": "网格优化库，可使网格更小、渲染更快"

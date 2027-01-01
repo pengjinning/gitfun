@@ -1,6 +1,6 @@
 {
   "fullName": "BitterSecurity/Decepticon",
-  "fetchedAt": "2026-12-31T00:27:18.776Z",
+  "fetchedAt": "2027-01-01T00:30:59.656Z",
   "topics": [
     "agent",
     "ai",
@@ -16,12 +16,12 @@
     "pentest",
     "pentesting"
   ],
-  "openIssues": 103,
+  "openIssues": 96,
   "homepage": "https://decepticon.red",
   "license": "Apache-2.0",
   "createdAt": "2025-06-06T12:55:02Z",
-  "pushedAt": "2026-12-31T00:26:08Z",
-  "readmeExcerpt": "Required: Docker with Compose v2, running.\n\nonboard sets up your model and API key. Manual install: setup guide.",
+  "pushedAt": "2027-01-01T00:30:57Z",
+  "readmeExcerpt": "Required: Docker with Compose v2 must be running before installation.\n\nmacOS, Linux or WSL2",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
   "descriptionZh": "红队自主黑客代理"
 }
