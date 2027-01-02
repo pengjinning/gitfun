@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "JavaScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 56681,
-      "forks": 2958,
+      "totalStars": 56906,
+      "forks": 2968,
       "starsToday": 397,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 23927,
-      "forks": 6669,
+      "totalStars": 23992,
+      "forks": 6677,
       "starsToday": 246,
       "rank": 2
     },
@@ -38,10 +38,23 @@
       "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 33860,
+      "totalStars": 33865,
       "forks": 6615,
       "starsToday": 38,
       "rank": 3
+    },
+    {
+      "fullName": "michael-denyer/pstack-claude",
+      "owner": "michael-denyer",
+      "name": "pstack-claude",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 5996,
+      "forks": 578,
+      "starsToday": 22,
+      "rank": 4
     },
     {
       "fullName": "github/awesome-copilot",
@@ -51,10 +64,10 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 42616,
-      "forks": 5695,
+      "totalStars": 42623,
+      "forks": 5696,
       "starsToday": 29,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "pmndrs/postprocessing",
@@ -64,10 +77,10 @@
       "description": "A post processing library for three.js.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 3464,
-      "forks": 336,
+      "totalStars": 3467,
+      "forks": 338,
       "starsToday": 118,
-      "rank": 5
+      "rank": 6
     },
     {
       "fullName": "coreyhaines31/marketingskills",
@@ -77,10 +90,10 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 70590,
-      "forks": 10567,
+      "totalStars": 70634,
+      "forks": 10574,
       "starsToday": 197,
-      "rank": 6
+      "rank": 7
     },
     {
       "fullName": "truelockmc/streambert",
@@ -90,10 +103,10 @@
       "description": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 7771,
-      "forks": 780,
+      "totalStars": 7776,
+      "forks": 781,
       "starsToday": 23,
-      "rank": 7
+      "rank": 8
     },
     {
       "fullName": "dgreenheck/ez-tree",
@@ -103,10 +116,10 @@
       "description": "Procedural tree generator written with JavaScript and Three.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 2007,
-      "forks": 267,
+      "totalStars": 2009,
+      "forks": 268,
       "starsToday": 48,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "PavelDoGreat/WebGL-Fluid-Simulation",
@@ -116,10 +129,10 @@
       "description": "Play with fluids in your browser (works even on mobile)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 17177,
-      "forks": 1964,
+      "totalStars": 17181,
+      "forks": 1965,
       "starsToday": 34,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "DuarteSantos8/openGym",
@@ -129,10 +142,10 @@
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 28509,
-      "forks": 3957,
+      "totalStars": 28540,
+      "forks": 3959,
       "starsToday": 116,
-      "rank": 10
+      "rank": 11
     },
     {
       "fullName": "gorhill/uBlock",
@@ -142,10 +155,10 @@
       "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 70738,
-      "forks": 4518,
+      "totalStars": 70741,
+      "forks": 4519,
       "starsToday": 33,
-      "rank": 11
+      "rank": 12
     },
     {
       "fullName": "tt-a1i/archify",
@@ -155,10 +168,10 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 116793,
-      "forks": 8018,
+      "totalStars": 116917,
+      "forks": 8026,
       "starsToday": 469,
-      "rank": 12
+      "rank": 13
     }
   ]
 }

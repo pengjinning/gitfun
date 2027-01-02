@@ -1,6 +1,6 @@
 {
   "fullName": "unitycatalog/unitycatalog",
-  "fetchedAt": "2027-01-01T00:31:44.147Z",
+  "fetchedAt": "2027-01-02T06:18:23.353Z",
   "topics": [
     "apache-iceberg",
     "apache-spark",
@@ -9,7 +9,7 @@
     "iceberg-rest-catalog",
     "unity-catalog"
   ],
-  "openIssues": 672,
+  "openIssues": 678,
   "homepage": "https://unitycatalog.io/",
   "license": "Apache-2.0",
   "createdAt": "2024-06-13T14:39:25Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "OpenBMB/VoxCPM",
-  "fetchedAt": "2027-01-01T00:30:59.143Z",
+  "fetchedAt": "2027-01-02T06:17:41.664Z",
   "topics": [
     "audio",
     "deeplearning",
@@ -17,7 +17,7 @@
     "voice-design",
     "voxcpm"
   ],
-  "openIssues": 211,
+  "openIssues": 214,
   "homepage": "https://voxcpm.com",
   "license": "Apache-2.0",
   "createdAt": "2025-09-16T03:41:49Z",

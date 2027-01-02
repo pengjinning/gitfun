@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "Java",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 16399,
-      "forks": 4093,
+      "totalStars": 16400,
+      "forks": 4094,
       "starsToday": 4,
       "rank": 1
     },
@@ -25,7 +25,7 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 37784,
+      "totalStars": 37794,
       "forks": 2491,
       "starsToday": 32,
       "rank": 2
@@ -38,8 +38,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 104656,
-      "forks": 12061,
+      "totalStars": 104674,
+      "forks": 12062,
       "starsToday": 120,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "小说下载｜网文下载 | 网络小说",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 9531,
+      "totalStars": 9533,
       "forks": 784,
       "starsToday": 30,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68421,
-      "forks": 8968,
+      "totalStars": 68442,
+      "forks": 8975,
       "starsToday": 81,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41759,
+      "totalStars": 41760,
       "forks": 4186,
       "starsToday": 22,
       "rank": 6
@@ -90,7 +90,7 @@
       "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5510,
+      "totalStars": 5511,
       "forks": 453,
       "starsToday": 16,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30922,
-      "forks": 11357,
+      "totalStars": 30928,
+      "forks": 11361,
       "starsToday": 16,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1290,
+      "totalStars": 1294,
       "forks": 174,
       "starsToday": 15,
       "rank": 9
@@ -142,8 +142,8 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 32787,
-      "forks": 3723,
+      "totalStars": 32790,
+      "forks": 3725,
       "starsToday": 10,
       "rank": 11
     },
@@ -156,7 +156,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 79746,
-      "forks": 26106,
+      "forks": 26104,
       "starsToday": 42,
       "rank": 12
     },
@@ -169,7 +169,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 51945,
-      "forks": 11256,
+      "forks": 11257,
       "starsToday": 4,
       "rank": 13
     },
@@ -182,7 +182,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 95032,
-      "forks": 27249,
+      "forks": 27248,
       "starsToday": 4,
       "rank": 14
     },
@@ -194,8 +194,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 67729,
-      "forks": 21591,
+      "totalStars": 67730,
+      "forks": 21590,
       "starsToday": 7,
       "rank": 15
     },

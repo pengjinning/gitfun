@@ -1,6 +1,6 @@
 {
   "fullName": "apache/paimon",
-  "fetchedAt": "2027-01-01T00:31:22.606Z",
+  "fetchedAt": "2027-01-02T06:18:03.631Z",
   "topics": [
     "big-data",
     "data-ingestion",
@@ -11,11 +11,11 @@
     "streaming-datalake",
     "table-store"
   ],
-  "openIssues": 1044,
+  "openIssues": 1077,
   "homepage": "https://paimon.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2022-01-12T03:13:15Z",
-  "pushedAt": "2026-12-31T16:13:14Z",
+  "pushedAt": "2027-01-02T05:19:48Z",
   "readmeExcerpt": "Apache Paimon is a lake format for streaming and batch workloads with Flink and Spark. Append and primary-key tables share versioned snapshots and manifest-based file management. Primary-key tables use an LSM-based layout for streaming updates. Append tables can enable Data Evolution to align column files by row ID and update selected columns while retaining files for untouched columns. Data Evolution uses positional column merging independently of primary-key LSM merging.\n\nBackground and documentation are available at https://paimon.apache.org",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "Apache Paimon是一种湖格式，可使用Flink和Spark构建实时湖仓架构，用于流式处理和批量处理操作。"

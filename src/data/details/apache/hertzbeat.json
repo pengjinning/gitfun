@@ -1,6 +1,6 @@
 {
   "fullName": "apache/hertzbeat",
-  "fetchedAt": "2027-01-01T00:31:17.873Z",
+  "fetchedAt": "2027-01-02T06:18:00.254Z",
   "topics": [
     "agent",
     "ai",
@@ -23,7 +23,7 @@
     "uptime",
     "zabbix"
   ],
-  "openIssues": 346,
+  "openIssues": 354,
   "homepage": "https://hertzbeat.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2022-02-04T14:48:56Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "prettier/prettier",
-  "fetchedAt": "2027-01-01T00:31:36.682Z",
+  "fetchedAt": "2027-01-02T06:18:15.555Z",
   "topics": [
     "angular",
     "ast",
@@ -21,7 +21,7 @@
     "vue",
     "yaml"
   ],
-  "openIssues": 1604,
+  "openIssues": 1614,
   "homepage": "https://prettier.io",
   "license": "MIT",
   "createdAt": "2016-11-29T17:13:37Z",

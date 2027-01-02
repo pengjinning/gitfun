@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 6740,
-      "forks": 932,
+      "totalStars": 6756,
+      "forks": 936,
       "starsToday": 56,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 17859,
-      "forks": 2089,
+      "totalStars": 17864,
+      "forks": 2091,
       "starsToday": 27,
       "rank": 2
     },
@@ -51,7 +51,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 19584,
+      "totalStars": 19587,
       "forks": 1944,
       "starsToday": 25,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1114,
-      "forks": 138,
+      "totalStars": 1119,
+      "forks": 139,
       "starsToday": 13,
       "rank": 5
     },
@@ -78,7 +78,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 24245,
-      "forks": 905,
+      "forks": 906,
       "starsToday": 12,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 2478,
-      "forks": 11816,
+      "forks": 11819,
       "starsToday": 3,
       "rank": 7
     },
@@ -116,7 +116,7 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 875,
+      "totalStars": 877,
       "forks": 159,
       "starsToday": 3,
       "rank": 9

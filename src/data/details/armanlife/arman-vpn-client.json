@@ -1,6 +1,6 @@
 {
   "fullName": "armanlife/arman-vpn-client",
-  "fetchedAt": "2027-01-01T00:31:15.410Z",
+  "fetchedAt": "2027-01-02T06:17:56.389Z",
   "topics": [
     "android-vpn",
     "fastly",
@@ -11,7 +11,7 @@
     "vpn",
     "vpn-client"
   ],
-  "openIssues": 37,
+  "openIssues": 44,
   "homepage": "https://t.me/ArmanVPNClient",
   "license": "GPL-3.0",
   "createdAt": "2026-10-18T11:20:02Z",

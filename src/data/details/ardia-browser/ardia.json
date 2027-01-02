@@ -1,6 +1,6 @@
 {
   "fullName": "ardia-browser/ardia",
-  "fetchedAt": "2027-01-01T00:31:38.195Z",
+  "fetchedAt": "2027-01-02T06:18:17.538Z",
   "topics": [
     "browser",
     "browser-automation",
@@ -14,12 +14,12 @@
     "ublock-origin",
     "windows"
   ],
-  "openIssues": 3799,
+  "openIssues": 3906,
   "homepage": "https://ardia.dev",
   "license": "GPL-3.0",
   "createdAt": "2026-06-19T19:56:08Z",
-  "pushedAt": "2027-01-01T00:31:34Z",
+  "pushedAt": "2027-01-02T06:17:45Z",
   "readmeExcerpt": "Platform Downloads macOS 14+ Download Ardia 0.2.53 (Apple Silicon, 209 MB DMG) · Intel · Nightly Windows x64 and Arm64 installers · Code signing policy Linux Packages and install commands for x86-64 and Arm64 · NixOS · Set the default browser\n\nPin your everyday tabs, keep work and personal profiles separate, and drag a tab onto the page to open up to three panes. Switch tabs during a video and it floats into the corner. Install extensions from the Chrome Web Store.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/355555179?v=4",
-  "descriptionZh": "免费的开源 Chromium 浏览器，配备垂直侧边栏、uBlock Origin 和适用于您自己的代理的 CLI。Mac、Windows、Linux、iOS 和 Android。"
+  "descriptionZh": "免费的开源 Chromium 浏览器，带有垂直侧边栏、uBlock Origin 和适用于您自己的代理的 CLI。Mac、Windows、Linux、iOS 和 Android。"
 }

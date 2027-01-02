@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2546,
+      "totalStars": 2560,
       "forks": 172,
       "starsToday": 40,
       "rank": 1
@@ -25,7 +25,7 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1519,
+      "totalStars": 1524,
       "forks": 238,
       "starsToday": 81,
       "rank": 2
@@ -38,7 +38,7 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8429,
+      "totalStars": 8434,
       "forks": 322,
       "starsToday": 29,
       "rank": 3
@@ -51,8 +51,8 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 16070,
-      "forks": 1378,
+      "totalStars": 16152,
+      "forks": 1382,
       "starsToday": 136,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 69000,
-      "forks": 9063,
+      "totalStars": 69016,
+      "forks": 9065,
       "starsToday": 71,
       "rank": 5
     },
@@ -77,7 +77,7 @@
       "description": "DroidDeck: Valve's native ARM64 Linux Steam client on Android - gamescope + proot + in-app Wayland compositor",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 189,
+      "totalStars": 198,
       "forks": 15,
       "starsToday": 32,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4696,
-      "forks": 180,
+      "totalStars": 4717,
+      "forks": 181,
       "starsToday": 74,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "CarPlay and Android Auto in one app for car head units: auto-detects iPhone or Android phone (based on DiPlay and DiAuto)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 436,
-      "forks": 68,
+      "totalStars": 439,
+      "forks": 69,
       "starsToday": 5,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 8166,
+      "totalStars": 8177,
       "forks": 1536,
       "starsToday": 30,
       "rank": 9
@@ -130,7 +130,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "totalStars": 2567,
-      "forks": 894,
+      "forks": 895,
       "starsToday": 10,
       "rank": 10
     },
@@ -142,7 +142,7 @@
       "description": "YunX（云析）的官方 windows 桌面端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 10944,
+      "totalStars": 10953,
       "forks": 800,
       "starsToday": 60,
       "rank": 11
@@ -155,8 +155,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 65306,
-      "forks": 20089,
+      "totalStars": 65311,
+      "forks": 20093,
       "starsToday": 32,
       "rank": 12
     },
@@ -165,10 +165,10 @@
       "owner": "AbrahamPaulJ",
       "name": "nightmare-mobile",
       "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
-      "description": "Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.",
+      "description": "Local AI image generation app for Android: run Stable Diffusion 1.5, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image, Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, image to 3D, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 641,
+      "totalStars": 644,
       "forks": 64,
       "starsToday": 23,
       "rank": 13

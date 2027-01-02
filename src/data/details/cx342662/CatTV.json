@@ -1,12 +1,12 @@
 {
   "fullName": "cx342662/CatTV",
-  "fetchedAt": "2027-01-01T00:31:32.578Z",
+  "fetchedAt": "2027-01-02T06:18:12.894Z",
   "topics": [],
-  "openIssues": 67,
+  "openIssues": 68,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2026-10-30T22:47:18Z",
-  "pushedAt": "2026-12-31T10:27:16Z",
+  "pushedAt": "2027-01-02T00:18:26Z",
   "readmeExcerpt": "支持本地视频播放及用户自行配置的合法点播、直播来源。 提供播放记录、画中画等功能，具体以设备和版本为准。 适配 Android 手机、平板、电视，并提供 Windows 版本；iOS 正在开发中。\n\n请通过官网或项目 Releases 获取对应设备的安装包，仅导入有权访问的内容来源。第三方配置可能涉及安全、隐私及版权风险。免责声明不排除依法应承担的责任。",
   "avatarUrl": "https://avatars.githubusercontent.com/u/97395177?v=4",
   "descriptionZh": null

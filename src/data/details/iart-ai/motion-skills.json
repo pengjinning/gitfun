@@ -1,6 +1,6 @@
 {
   "fullName": "iart-ai/motion-skills",
-  "fetchedAt": "2027-01-01T00:31:36.103Z",
+  "fetchedAt": "2027-01-02T06:18:14.519Z",
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -30,5 +30,5 @@
   "pushedAt": "2026-12-09T00:18:51Z",
   "readmeExcerpt": "Open-source skills that teach your AI coding agent to make motion graphics, animation and video: explainers, animated charts, TikTok / Reels & YouTube videos, b-roll for talking-head recordings, launch videos, transparent lower thirds, Remotion video and code-drawn canvas animation.\n\nMade with iArt, each from a one-line prompt.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/113883324?v=4",
-  "descriptionZh": "56 项开源技能，教您的 AI 编程代理制作动态图形、动画和视频——动态排版、数据可视化、解释性视频、TikTok/Reels、WebGL、Manim。19 个可安装的包。由 AI 动画代理 iart.ai 提供。"
+  "descriptionZh": "56 项开源技能，教您的 AI 编程代理制作动态图形、动画和视频——动态排版、数据可视化、讲解视频、TikTok/Reels、WebGL、Manim。19 个可安装的包。由 AI 动画代理 iart.ai 提供。"
 }

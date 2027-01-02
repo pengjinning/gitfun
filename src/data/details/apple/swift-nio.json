@@ -1,6 +1,6 @@
 {
   "fullName": "apple/swift-nio",
-  "fetchedAt": "2027-01-01T00:31:52.072Z",
+  "fetchedAt": "2027-01-02T06:18:30.169Z",
   "topics": [
     "asynchronous-io",
     "event-driven",
@@ -13,7 +13,7 @@
     "swift5",
     "swiftnio"
   ],
-  "openIssues": 307,
+  "openIssues": 308,
   "homepage": "https://swiftpackageindex.com/apple/swift-nio/documentation",
   "license": "Apache-2.0",
   "createdAt": "2018-02-06T17:47:31Z",

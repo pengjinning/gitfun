@@ -1,6 +1,6 @@
 {
   "fullName": "BitterSecurity/Decepticon",
-  "fetchedAt": "2027-01-01T00:30:59.656Z",
+  "fetchedAt": "2027-01-02T06:17:50.839Z",
   "topics": [
     "agent",
     "ai",
@@ -16,12 +16,12 @@
     "pentest",
     "pentesting"
   ],
-  "openIssues": 96,
+  "openIssues": 52,
   "homepage": "https://decepticon.red",
   "license": "Apache-2.0",
   "createdAt": "2025-06-06T12:55:02Z",
-  "pushedAt": "2027-01-01T00:30:57Z",
-  "readmeExcerpt": "Required: Docker with Compose v2 must be running before installation.\n\nmacOS, Linux or WSL2",
+  "pushedAt": "2027-01-02T06:17:15Z",
+  "readmeExcerpt": "General support for the legacy OSS web dashboard has ended. The terminal is the supported OSS interface. Security coverage\n\nRequired: Docker with Compose v2 must be running before installation.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
   "descriptionZh": "红队自主黑客代理"
 }

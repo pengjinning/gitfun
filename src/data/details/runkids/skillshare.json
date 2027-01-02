@@ -1,6 +1,6 @@
 {
   "fullName": "runkids/skillshare",
-  "fetchedAt": "2027-01-01T00:31:01.324Z",
+  "fetchedAt": "2027-01-02T06:17:43.534Z",
   "topics": [
     "agent-plugins",
     "ai-agents",
@@ -23,12 +23,12 @@
     "skillshare",
     "team-collaboration"
   ],
-  "openIssues": 253,
+  "openIssues": 224,
   "homepage": "https://skillshare.runkids.cc",
   "license": "MIT",
   "createdAt": "2026-01-14T10:07:46Z",
-  "pushedAt": "2026-12-31T20:55:09Z",
-  "readmeExcerpt": "Latest: v0.38.10 — Sync keeps existing files in place when the source folder is empty. Use skillshare plugin prune --dry-run to preview unused plugin copies, or skillshare extras memory recall \"build\" to find a passage in shared notes. All releases →\n\nSwitching AI tools should not mean rebuilding your setup. skillshare gives your skills and other AI resources a home you control.",
+  "pushedAt": "2027-01-01T19:50:21Z",
+  "readmeExcerpt": "Latest: v0.39.1 — skillshare sync now says when agents are still waiting, and the relation map lists the skills that not every target has. Opening several terminals at once no longer damages copied skills. All releases →\n\nSwitching AI tools should not mean rebuilding your setup. skillshare gives your skills and other AI resources a home you control.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/15520254?v=4",
   "descriptionZh": "📚 通过一个命令将技能、代理、MCP、插件同步到所有 AI CLI 工具并简化团队共享。"
 }

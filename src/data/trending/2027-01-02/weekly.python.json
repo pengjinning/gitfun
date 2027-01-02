@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "weekly",
   "language": "Python",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 16693,
-      "forks": 1350,
+      "totalStars": 16824,
+      "forks": 1359,
       "starsToday": 9273,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 25276,
-      "forks": 3243,
+      "totalStars": 25340,
+      "forks": 3244,
       "starsToday": 7767,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 91010,
-      "forks": 7308,
+      "totalStars": 91077,
+      "forks": 7313,
       "starsToday": 5320,
       "rank": 3
     },
@@ -51,8 +51,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 18361,
-      "forks": 1686,
+      "totalStars": 18565,
+      "forks": 1703,
       "starsToday": 7012,
       "rank": 4
     },
@@ -64,8 +64,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 34227,
-      "forks": 6056,
+      "totalStars": 34465,
+      "forks": 6099,
       "starsToday": 9949,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 132200,
-      "forks": 11869,
+      "totalStars": 132321,
+      "forks": 11882,
       "starsToday": 8655,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 177971,
-      "forks": 18373,
+      "totalStars": 178106,
+      "forks": 18384,
       "starsToday": 6816,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9960,
-      "forks": 1247,
+      "totalStars": 9999,
+      "forks": 1249,
       "starsToday": 3072,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 47264,
-      "forks": 5336,
+      "totalStars": 47314,
+      "forks": 5339,
       "starsToday": 2621,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 88614,
-      "forks": 12702,
+      "totalStars": 88667,
+      "forks": 12710,
       "starsToday": 1784,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 9087,
-      "forks": 902,
+      "totalStars": 9107,
+      "forks": 903,
       "starsToday": 1550,
       "rank": 11
     },
@@ -155,10 +155,23 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 15613,
-      "forks": 2218,
+      "totalStars": 15625,
+      "forks": 2221,
       "starsToday": 693,
       "rank": 12
+    },
+    {
+      "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
+      "owner": "DenisSergeevitch",
+      "name": "ex-ussr-kinship-research",
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "totalStars": 4010,
+      "forks": 419,
+      "starsToday": 537,
+      "rank": 13
     },
     {
       "fullName": "hacksider/Deep-Live-Cam",
@@ -168,10 +181,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 103699,
-      "forks": 15005,
+      "totalStars": 103701,
+      "forks": 15006,
       "starsToday": 1491,
-      "rank": 13
+      "rank": 14
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
@@ -181,10 +194,10 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 45157,
-      "forks": 7030,
+      "totalStars": 45181,
+      "forks": 7035,
       "starsToday": 1500,
-      "rank": 14
+      "rank": 15
     },
     {
       "fullName": "HuskerMinion/techo5-dot",
@@ -194,10 +207,10 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 837,
-      "forks": 82,
+      "totalStars": 842,
+      "forks": 83,
       "starsToday": 190,
-      "rank": 15
+      "rank": 16
     },
     {
       "fullName": "openai/whisper",
@@ -207,10 +220,10 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 117274,
-      "forks": 14290,
+      "totalStars": 117312,
+      "forks": 14297,
       "starsToday": 1738,
-      "rank": 16
+      "rank": 17
     },
     {
       "fullName": "Jakeschincariol/youtube-agent-skill",
@@ -220,10 +233,10 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 12960,
-      "forks": 3313,
+      "totalStars": 12995,
+      "forks": 3323,
       "starsToday": 1350,
-      "rank": 17
+      "rank": 18
     },
     {
       "fullName": "huggingface/speech-to-speech",
@@ -233,10 +246,10 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 14750,
-      "forks": 1812,
+      "totalStars": 14872,
+      "forks": 1820,
       "starsToday": 562,
-      "rank": 18
+      "rank": 19
     },
     {
       "fullName": "google/langextract",
@@ -246,10 +259,10 @@
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "totalStars": 40194,
-      "forks": 2866,
+      "totalStars": 40202,
+      "forks": 2867,
       "starsToday": 422,
-      "rank": 19
+      "rank": 20
     }
   ]
 }

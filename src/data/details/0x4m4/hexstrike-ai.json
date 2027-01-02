@@ -1,6 +1,6 @@
 {
   "fullName": "0x4m4/hexstrike-ai",
-  "fetchedAt": "2027-01-01T00:31:37.656Z",
+  "fetchedAt": "2027-01-02T06:18:16.557Z",
   "topics": [
     "0x4m4",
     "ai",
@@ -23,7 +23,7 @@
     "pentesting",
     "pentesting-tools"
   ],
-  "openIssues": 145,
+  "openIssues": 146,
   "homepage": "https://www.hexstrike.com/",
   "license": "MIT",
   "createdAt": "2025-07-10T17:53:18Z",

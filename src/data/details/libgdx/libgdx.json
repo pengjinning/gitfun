@@ -1,6 +1,6 @@
 {
   "fullName": "libgdx/libgdx",
-  "fetchedAt": "2027-01-01T00:31:44.625Z",
+  "fetchedAt": "2027-01-02T06:18:23.844Z",
   "topics": [
     "2d",
     "3d",
@@ -19,7 +19,7 @@
     "macosx",
     "windows"
   ],
-  "openIssues": 350,
+  "openIssues": 351,
   "homepage": "http://www.libgdx.com/",
   "license": "Apache-2.0",
   "createdAt": "2012-08-10T19:34:38Z",

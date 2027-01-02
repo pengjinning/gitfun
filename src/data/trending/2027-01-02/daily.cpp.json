@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "C++",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian splats, Python scripting and macros, straight to Blender and Unreal. No subscription, no account. Free on Windows, macOS and Linux. Now on Google Play. Coming to iPad.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 1003,
+      "totalStars": 1004,
       "forks": 136,
       "starsToday": 35,
       "rank": 1
@@ -25,8 +25,8 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9838,
-      "forks": 852,
+      "totalStars": 9842,
+      "forks": 854,
       "starsToday": 24,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 72875,
-      "forks": 8210,
+      "totalStars": 73001,
+      "forks": 8224,
       "starsToday": 394,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 202,
+      "totalStars": 229,
       "forks": 19,
       "starsToday": 49,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 35577,
-      "forks": 8781,
+      "totalStars": 35589,
+      "forks": 8784,
       "starsToday": 56,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17091,
-      "forks": 2125,
+      "totalStars": 17096,
+      "forks": 2128,
       "starsToday": 27,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 4640,
+      "totalStars": 4642,
       "forks": 724,
       "starsToday": 14,
       "rank": 7
@@ -103,8 +103,8 @@
       "description": "Fast and local neural text-to-speech engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 6875,
-      "forks": 764,
+      "totalStars": 6880,
+      "forks": 765,
       "starsToday": 18,
       "rank": 8
     },
@@ -116,7 +116,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51872,
+      "totalStars": 51878,
       "forks": 9576,
       "starsToday": 22,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "COLMAP - Structure-from-Motion and Multi-View Stereo",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 13602,
+      "totalStars": 13605,
       "forks": 2294,
       "starsToday": 6,
       "rank": 10

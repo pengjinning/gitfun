@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "daily",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 364811,
-      "forks": 30851,
+      "totalStars": 365161,
+      "forks": 30866,
       "starsToday": 1051,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 346994,
-      "forks": 30755,
+      "totalStars": 347083,
+      "forks": 30760,
       "starsToday": 416,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2316,
+      "totalStars": 2317,
       "forks": 272,
       "starsToday": 9,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "一键DD/重装脚本 (One-click reinstall OS on VPS)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 14705,
+      "totalStars": 14706,
       "forks": 2317,
       "starsToday": 10,
       "rank": 4
@@ -77,8 +77,8 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 13934,
-      "forks": 3243,
+      "totalStars": 13935,
+      "forks": 3244,
       "starsToday": 6,
       "rank": 6
     },
@@ -90,7 +90,7 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 6901,
+      "totalStars": 6902,
       "forks": 1124,
       "starsToday": 11,
       "rank": 7
@@ -103,7 +103,7 @@
       "description": "Bypass MDM Setup for MacOS, up to MacOS Golden Gate.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2853,
+      "totalStars": 2856,
       "forks": 646,
       "starsToday": 22,
       "rank": 8
@@ -116,7 +116,7 @@
       "description": "Open-source firmware for Ingenic SoC IP cameras",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2493,
+      "totalStars": 2494,
       "forks": 438,
       "starsToday": 4,
       "rank": 9
@@ -129,7 +129,7 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 27151,
+      "totalStars": 27154,
       "forks": 2805,
       "starsToday": 10,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 17732,
-      "forks": 4687,
+      "totalStars": 17738,
+      "forks": 4689,
       "starsToday": 8,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 9890,
+      "totalStars": 9892,
       "forks": 2936,
       "starsToday": 14,
       "rank": 12
@@ -168,8 +168,8 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3120,
-      "forks": 412,
+      "totalStars": 3132,
+      "forks": 415,
       "starsToday": 30,
       "rank": 13
     },
@@ -181,7 +181,7 @@
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 3598,
+      "totalStars": 3600,
       "forks": 237,
       "starsToday": 15,
       "rank": 14

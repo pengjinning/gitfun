@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122249,
-      "forks": 12227,
+      "totalStars": 122264,
+      "forks": 12238,
       "starsToday": 2530,
       "rank": 1
     },
@@ -26,7 +26,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 315,
-      "forks": 425,
+      "forks": 427,
       "starsToday": 186,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9796,
-      "forks": 3721,
+      "totalStars": 9797,
+      "forks": 3722,
       "starsToday": 310,
       "rank": 3
     },
@@ -52,7 +52,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 70764,
-      "forks": 10966,
+      "forks": 10965,
       "starsToday": 251,
       "rank": 4
     },
@@ -64,7 +64,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9106,
+      "totalStars": 9108,
       "forks": 521,
       "starsToday": 1107,
       "rank": 5
@@ -77,8 +77,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16327,
-      "forks": 1576,
+      "totalStars": 16332,
+      "forks": 1577,
       "starsToday": 1479,
       "rank": 6
     },
@@ -90,8 +90,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15471,
-      "forks": 814,
+      "totalStars": 15496,
+      "forks": 817,
       "starsToday": 1168,
       "rank": 7
     },
@@ -103,8 +103,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15479,
-      "forks": 2092,
+      "totalStars": 15483,
+      "forks": 2094,
       "starsToday": 398,
       "rank": 8
     },
@@ -116,8 +116,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 20335,
-      "forks": 1489,
+      "totalStars": 20345,
+      "forks": 1490,
       "starsToday": 4129,
       "rank": 9
     },
@@ -129,8 +129,8 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3454,
-      "forks": 271,
+      "totalStars": 3458,
+      "forks": 272,
       "starsToday": 1016,
       "rank": 10
     },
@@ -142,8 +142,8 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 824,
-      "forks": 86,
+      "totalStars": 830,
+      "forks": 88,
       "starsToday": 303,
       "rank": 11
     },
@@ -155,7 +155,7 @@
       "description": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1772,
+      "totalStars": 1774,
       "forks": 270,
       "starsToday": 113,
       "rank": 12
@@ -168,7 +168,7 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 875,
+      "totalStars": 877,
       "forks": 159,
       "starsToday": 181,
       "rank": 13
@@ -181,7 +181,7 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2072,
+      "totalStars": 2076,
       "forks": 530,
       "starsToday": 631,
       "rank": 14
@@ -220,7 +220,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 30605,
+      "totalStars": 30609,
       "forks": 1090,
       "starsToday": 273,
       "rank": 17

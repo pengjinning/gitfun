@@ -1,6 +1,6 @@
 {
   "fullName": "ant-design/ant-design",
-  "fetchedAt": "2027-01-01T00:31:34.367Z",
+  "fetchedAt": "2027-01-02T06:18:13.956Z",
   "topics": [
     "ant-design",
     "antd",
@@ -10,11 +10,11 @@
     "ui-kit",
     "ui-library"
   ],
-  "openIssues": 1308,
+  "openIssues": 1312,
   "homepage": "https://ant.design",
   "license": "MIT",
   "createdAt": "2015-04-24T15:37:24Z",
-  "pushedAt": "2026-12-31T07:03:20Z",
+  "pushedAt": "2027-01-02T02:12:05Z",
   "readmeExcerpt": "🌈 Enterprise-class UI designed for web applications. 📦 A set of high-quality React components out of the box. 🛡 Written in TypeScript with predictable static types. ⚙️ Whole package of design resources and development tools. 🌍 Internationalization support for dozens of languages. 🎨 Powerful theme customization based on CSS-in-JS.\n\n🖥 Environment Support",
   "avatarUrl": "https://avatars.githubusercontent.com/u/12101536?v=4",
   "descriptionZh": "企业级 UI 设计语言和 React UI 库"

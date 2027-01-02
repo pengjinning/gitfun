@@ -1,6 +1,6 @@
 {
   "fullName": "apache/fineract",
-  "fetchedAt": "2027-01-01T00:31:03.446Z",
+  "fetchedAt": "2027-01-02T06:18:01.313Z",
   "topics": [
     "apache",
     "banking",
@@ -16,12 +16,12 @@
     "social-impact",
     "tech4good"
   ],
-  "openIssues": 193,
+  "openIssues": 212,
   "homepage": "https://fineract.apache.org",
   "license": "Apache-2.0",
   "createdAt": "2015-12-22T08:00:06Z",
-  "pushedAt": "2026-12-31T21:48:37Z",
+  "pushedAt": "2027-01-01T10:25:49Z",
   "readmeExcerpt": "Apache Fineract is an open-source core banking platform providing a flexible, extensible foundation for a wide range of financial services. By making robust banking technology openly available, it lowers barriers for institutions and innovators to reach underserved and unbanked populations.\n\nHave a look at the documentation, the wiki or at the FAQ, if this README does not answer what you are looking for.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
-  "descriptionZh": "阿帕奇Fineract"
+  "descriptionZh": null
 }

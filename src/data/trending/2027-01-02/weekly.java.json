@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "weekly",
   "language": "Java",
   "source": "scrape",
@@ -25,8 +25,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 919,
-      "forks": 155,
+      "totalStars": 930,
+      "forks": 156,
       "starsToday": 230,
       "rank": 2
     },
@@ -38,7 +38,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 7725,
+      "totalStars": 7724,
       "forks": 1413,
       "starsToday": 139,
       "rank": 3
@@ -51,7 +51,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 41759,
+      "totalStars": 41760,
       "forks": 4186,
       "starsToday": 170,
       "rank": 4
@@ -64,8 +64,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 30922,
-      "forks": 11357,
+      "totalStars": 30928,
+      "forks": 11361,
       "starsToday": 133,
       "rank": 5
     },
@@ -77,8 +77,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 14416,
-      "forks": 2009,
+      "totalStars": 14420,
+      "forks": 2010,
       "starsToday": 108,
       "rank": 6
     },
@@ -91,7 +91,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 339,
-      "forks": 788,
+      "forks": 789,
       "starsToday": 14,
       "rank": 7
     },
@@ -104,7 +104,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 2790,
-      "forks": 3222,
+      "forks": 3224,
       "starsToday": 36,
       "rank": 8
     },
@@ -117,7 +117,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 26887,
-      "forks": 9915,
+      "forks": 9916,
       "starsToday": 40,
       "rank": 9
     },
@@ -129,7 +129,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3961,
+      "totalStars": 3964,
       "forks": 313,
       "starsToday": 113,
       "rank": 10
@@ -142,8 +142,8 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25058,
-      "forks": 6643,
+      "totalStars": 25060,
+      "forks": 6645,
       "starsToday": 10,
       "rank": 11
     },
@@ -155,8 +155,8 @@
       "description": "A Simple android remote administration tool using sockets. It uses java on the client side and python on the server side",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5422,
-      "forks": 1714,
+      "totalStars": 5421,
+      "forks": 1715,
       "starsToday": 41,
       "rank": 12
     },
@@ -168,8 +168,8 @@
       "description": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 5008,
-      "forks": 3800,
+      "totalStars": 5009,
+      "forks": 3802,
       "starsToday": 23,
       "rank": 13
     },
@@ -195,7 +195,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 15431,
-      "forks": 3833,
+      "forks": 3831,
       "starsToday": 31,
       "rank": 15
     },
@@ -207,8 +207,8 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6539,
-      "forks": 342,
+      "totalStars": 6544,
+      "forks": 343,
       "starsToday": 140,
       "rank": 16
     },
@@ -220,7 +220,7 @@
       "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3484,
+      "totalStars": 3485,
       "forks": 1496,
       "starsToday": 6,
       "rank": 17

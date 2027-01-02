@@ -1,23 +1,33 @@
 {
   "fullName": "0x0funky/agent-sprite-forge",
-  "fetchedAt": "2027-01-01T00:30:54.939Z",
+  "fetchedAt": "2027-01-02T06:17:42.143Z",
   "topics": [
+    "2d-game",
     "agent-skills",
     "antigravity",
     "claude-code",
+    "claude-skills",
     "codex",
+    "game-assets",
+    "game-development",
+    "gamedev",
     "gemini",
+    "godot",
     "grok",
     "grok-build",
     "pixel-art",
-    "sprite-generator"
+    "sprite-animation",
+    "sprite-generator",
+    "spritesheet",
+    "tilemap",
+    "unity"
   ],
   "openIssues": 7,
-  "homepage": null,
+  "homepage": "https://asf.suixu.ai",
   "license": "MIT",
   "createdAt": "2026-04-23T20:52:52Z",
-  "pushedAt": "2026-12-31T19:33:36Z",
+  "pushedAt": "2027-01-02T03:51:04Z",
   "readmeExcerpt": "Languages: English 繁體中文 简体中文 日本語 한국어 Français Tiếng Việt Türkçe\n\nhttps://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4",
   "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?v=4",
-  "descriptionZh": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。"
+  "descriptionZh": "制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。"
 }

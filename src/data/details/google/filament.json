@@ -1,6 +1,6 @@
 {
   "fullName": "google/filament",
-  "fetchedAt": "2027-01-01T00:31:23.738Z",
+  "fetchedAt": "2027-01-02T06:18:04.639Z",
   "topics": [
     "3d-graphics",
     "android",
@@ -16,11 +16,11 @@
     "wasm",
     "webgl"
   ],
-  "openIssues": 272,
+  "openIssues": 285,
   "homepage": "https://google.github.io/filament/",
   "license": "Apache-2.0",
   "createdAt": "2018-08-03T17:26:00Z",
-  "pushedAt": "2026-12-31T17:58:16Z",
+  "pushedAt": "2027-01-01T06:50:35Z",
   "readmeExcerpt": "Filament is a real-time physically based rendering engine for Android, iOS, Linux, macOS, Windows, and WASM. It is designed to be as small as possible and as efficient as possible on Android.\n\nDownload Filament releases to access stable builds. Filament release archives contains host-side tools that are required to generate assets.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
   "descriptionZh": "Filament 是一款基于物理的实时渲染引擎，适用于 Android、iOS、Windows、Linux、macOS、WebGPU 和 WebGL2"

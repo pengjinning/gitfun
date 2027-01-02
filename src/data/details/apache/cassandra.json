@@ -1,12 +1,12 @@
 {
   "fullName": "apache/cassandra",
-  "fetchedAt": "2027-01-01T00:31:43.606Z",
+  "fetchedAt": "2027-01-02T06:18:22.251Z",
   "topics": [
     "cassandra",
     "database",
     "java"
   ],
-  "openIssues": 466,
+  "openIssues": 467,
   "homepage": "https://cassandra.apache.org/",
   "license": "Apache-2.0",
   "createdAt": "2009-05-21T02:10:09Z",

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "fetchedAt": "2027-01-02T06:16:31.805Z",
   "period": "weekly",
   "language": "Shell",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 5094,
-      "forks": 454,
+      "totalStars": 5132,
+      "forks": 455,
       "starsToday": 1111,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 45449,
-      "forks": 6092,
+      "totalStars": 45485,
+      "forks": 6093,
       "starsToday": 1064,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 364811,
-      "forks": 30852,
+      "totalStars": 365161,
+      "forks": 30866,
       "starsToday": 7615,
       "rank": 3
     },
@@ -51,7 +51,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 96906,
+      "totalStars": 96914,
       "forks": 10725,
       "starsToday": 262,
       "rank": 4
@@ -64,7 +64,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 2316,
+      "totalStars": 2317,
       "forks": 272,
       "starsToday": 66,
       "rank": 5
@@ -91,7 +91,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "totalStars": 5638,
-      "forks": 3356,
+      "forks": 3357,
       "starsToday": 23,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": null,
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 877,
+      "totalStars": 878,
       "forks": 31,
       "starsToday": 51,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 63225,
-      "forks": 3451,
+      "totalStars": 63235,
+      "forks": 3452,
       "starsToday": 214,
       "rank": 9
     },
@@ -142,8 +142,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "totalStars": 346994,
-      "forks": 30755,
+      "totalStars": 347083,
+      "forks": 30760,
       "starsToday": 3563,
       "rank": 11
     }
