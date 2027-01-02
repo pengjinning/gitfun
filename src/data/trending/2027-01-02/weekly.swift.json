@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "weekly",
   "language": "Swift",
   "source": "scrape",
@@ -12,7 +12,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16332,
+      "totalStars": 16341,
       "forks": 1577,
       "starsToday": 451,
       "rank": 1
@@ -25,36 +25,23 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15483,
-      "forks": 2094,
+      "totalStars": 15486,
+      "forks": 2098,
       "starsToday": 149,
       "rank": 2
     },
     {
-      "fullName": "wuwangzhang1216/congcong-school",
-      "owner": "wuwangzhang1216",
-      "name": "congcong-school",
-      "url": "https://github.com/wuwangzhang1216/congcong-school",
-      "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
+      "fullName": "onehumanbeing/esp32-iphone-agent",
+      "owner": "onehumanbeing",
+      "name": "esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2076,
-      "forks": 530,
-      "starsToday": 126,
+      "totalStars": 6780,
+      "forks": 938,
+      "starsToday": 333,
       "rank": 3
-    },
-    {
-      "fullName": "exelban/stats",
-      "owner": "exelban",
-      "name": "stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 44409,
-      "forks": 1750,
-      "starsToday": 190,
-      "rank": 4
     },
     {
       "fullName": "ProjectClash/Clash-Client",
@@ -64,49 +51,10 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 830,
-      "forks": 88,
+      "totalStars": 833,
+      "forks": 87,
       "starsToday": 123,
-      "rank": 5
-    },
-    {
-      "fullName": "momenbasel/PureMac",
-      "owner": "momenbasel",
-      "name": "PureMac",
-      "url": "https://github.com/momenbasel/PureMac",
-      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 9108,
-      "forks": 521,
-      "starsToday": 210,
-      "rank": 6
-    },
-    {
-      "fullName": "ChrisMack32/Locus",
-      "owner": "ChrisMack32",
-      "name": "Locus",
-      "url": "https://github.com/ChrisMack32/Locus",
-      "description": "Free open-source iPhone location teleport (MIT)",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 877,
-      "forks": 159,
-      "starsToday": 87,
-      "rank": 7
-    },
-    {
-      "fullName": "palmier-io/palmier-pro",
-      "owner": "palmier-io",
-      "name": "palmier-pro",
-      "url": "https://github.com/palmier-io/palmier-pro",
-      "description": "macOS video editor built for AI",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 14981,
-      "forks": 1177,
-      "starsToday": 91,
-      "rank": 8
+      "rank": 4
     },
     {
       "fullName": "sw33tLie/macshot",
@@ -116,10 +64,10 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4849,
+      "totalStars": 4856,
       "forks": 356,
       "starsToday": 188,
-      "rank": 9
+      "rank": 5
     },
     {
       "fullName": "jellyfin/Swiftfin",
@@ -130,22 +78,22 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "totalStars": 4364,
-      "forks": 723,
+      "forks": 725,
       "starsToday": 13,
-      "rank": 10
+      "rank": 6
     },
     {
-      "fullName": "ZingerLittleBee/Heeler",
-      "owner": "ZingerLittleBee",
-      "name": "Heeler",
-      "url": "https://github.com/ZingerLittleBee/Heeler",
-      "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
+      "fullName": "ChrisMack32/Locus",
+      "owner": "ChrisMack32",
+      "name": "Locus",
+      "url": "https://github.com/ChrisMack32/Locus",
+      "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 1119,
-      "forks": 139,
-      "starsToday": 62,
-      "rank": 11
+      "totalStars": 878,
+      "forks": 159,
+      "starsToday": 87,
+      "rank": 7
     },
     {
       "fullName": "fxgl/steamac",
@@ -155,23 +103,36 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 4003,
+      "totalStars": 4006,
       "forks": 181,
       "starsToday": 212,
-      "rank": 12
+      "rank": 8
     },
     {
-      "fullName": "FluidInference/FluidAudio",
-      "owner": "FluidInference",
-      "name": "FluidAudio",
-      "url": "https://github.com/FluidInference/FluidAudio",
-      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "fullName": "ZingerLittleBee/Heeler",
+      "owner": "ZingerLittleBee",
+      "name": "Heeler",
+      "url": "https://github.com/ZingerLittleBee/Heeler",
+      "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3508,
-      "forks": 601,
-      "starsToday": 45,
-      "rank": 13
+      "totalStars": 1121,
+      "forks": 139,
+      "starsToday": 62,
+      "rank": 9
+    },
+    {
+      "fullName": "exelban/stats",
+      "owner": "exelban",
+      "name": "stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 44417,
+      "forks": 1750,
+      "starsToday": 190,
+      "rank": 10
     }
   ]
 }

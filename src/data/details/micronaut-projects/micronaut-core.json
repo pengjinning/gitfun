@@ -1,0 +1,22 @@
+{
+  "fullName": "micronaut-projects/micronaut-core",
+  "fetchedAt": "2027-01-02T12:14:35.253Z",
+  "topics": [
+    "cloudnative",
+    "groovy",
+    "java",
+    "kotlin",
+    "microservices",
+    "python",
+    "python3",
+    "serverless"
+  ],
+  "openIssues": 696,
+  "homepage": "http://micronaut.io",
+  "license": "Apache-2.0",
+  "createdAt": "2018-03-07T12:05:08Z",
+  "pushedAt": "2027-01-02T00:19:45Z",
+  "readmeExcerpt": "Micronaut is a modern, JVM-based, full stack framework designed for building modular, easily testable JVM applications with support for Java, Kotlin, Python and the Groovy language.\n\nMicronaut aims to provide all the tools necessary to build JVM applications including:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/36880643?v=4",
+  "descriptionZh": "Micronaut 应用框架"
+}

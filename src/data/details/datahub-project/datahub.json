@@ -1,0 +1,22 @@
+{
+  "fullName": "datahub-project/datahub",
+  "fetchedAt": "2027-01-02T12:14:23.515Z",
+  "topics": [
+    "agent-platform",
+    "context-management",
+    "data-catalog",
+    "data-discovery",
+    "data-governance",
+    "data-observability",
+    "datahub",
+    "metadata"
+  ],
+  "openIssues": 1619,
+  "homepage": "https://datahub.com",
+  "license": "Apache-2.0",
+  "createdAt": "2015-11-18T05:47:40Z",
+  "pushedAt": "2027-01-02T07:40:13Z",
+  "readmeExcerpt": "Give your AI agent the context your data stack is missing\n\nYour agent can read your repo. It can't see the dashboard reading that column, the definition finance agreed on, or the job that broke upstream last night. DataHub gathers that context from 150+ integrations and serves it to any agent over MCP.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/78121374?v=4",
+  "descriptionZh": "适用于您的数据和 AI 堆栈的上下文平台"
+}

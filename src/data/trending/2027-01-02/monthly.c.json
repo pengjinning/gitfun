@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "monthly",
   "language": "C",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 4968,
-      "forks": 441,
+      "totalStars": 4991,
+      "forks": 443,
       "starsToday": 3311,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 159971,
-      "forks": 14635,
+      "totalStars": 160002,
+      "forks": 14637,
       "starsToday": 3926,
       "rank": 2
     },
@@ -38,22 +38,22 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25482,
+      "totalStars": 25496,
       "forks": 2497,
       "starsToday": 1020,
       "rank": 3
     },
     {
-      "fullName": "libsdl-org/SDL",
-      "owner": "libsdl-org",
-      "name": "SDL",
-      "url": "https://github.com/libsdl-org/SDL",
-      "description": "Simple DirectMedia Layer",
+      "fullName": "ESPARGOS/esp-sdr",
+      "owner": "ESPARGOS",
+      "name": "esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 17350,
-      "forks": 3291,
-      "starsToday": 288,
+      "totalStars": 2329,
+      "forks": 362,
+      "starsToday": 912,
       "rank": 4
     },
     {
@@ -64,23 +64,10 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 28217,
-      "forks": 1662,
+      "totalStars": 28218,
+      "forks": 1664,
       "starsToday": 419,
       "rank": 5
-    },
-    {
-      "fullName": "ESPARGOS/esp-sdr",
-      "owner": "ESPARGOS",
-      "name": "esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 2318,
-      "forks": 361,
-      "starsToday": 912,
-      "rank": 6
     },
     {
       "fullName": "VirtualBox/virtualbox",
@@ -93,7 +80,7 @@
       "totalStars": 1790,
       "forks": 451,
       "starsToday": 274,
-      "rank": 7
+      "rank": 6
     },
     {
       "fullName": "luka-dev/mib2q-carplay-rgi",
@@ -106,6 +93,19 @@
       "totalStars": 931,
       "forks": 131,
       "starsToday": 382,
+      "rank": 7
+    },
+    {
+      "fullName": "openwrt/openwrt",
+      "owner": "openwrt",
+      "name": "openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 30022,
+      "forks": 13900,
+      "starsToday": 645,
       "rank": 8
     },
     {
@@ -116,7 +116,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 143431,
+      "totalStars": 143443,
       "forks": 8820,
       "starsToday": 2167,
       "rank": 9
@@ -129,23 +129,10 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 65078,
+      "totalStars": 65083,
       "forks": 28808,
       "starsToday": 700,
       "rank": 10
-    },
-    {
-      "fullName": "openwrt/openwrt",
-      "owner": "openwrt",
-      "name": "openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 30017,
-      "forks": 13895,
-      "starsToday": 645,
-      "rank": 11
     },
     {
       "fullName": "tr4m0ryp/tr4mpass",
@@ -155,23 +142,10 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 2152,
+      "totalStars": 2154,
       "forks": 533,
       "starsToday": 550,
-      "rank": 12
-    },
-    {
-      "fullName": "libuv/libuv",
-      "owner": "libuv",
-      "name": "libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "totalStars": 27426,
-      "forks": 4073,
-      "starsToday": 87,
-      "rank": 13
+      "rank": 11
     },
     {
       "fullName": "HandBrake/HandBrake",
@@ -181,9 +155,35 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "totalStars": 25732,
+      "totalStars": 25735,
       "forks": 1822,
       "starsToday": 571,
+      "rank": 12
+    },
+    {
+      "fullName": "openssh/openssh-portable",
+      "owner": "openssh",
+      "name": "openssh-portable",
+      "url": "https://github.com/openssh/openssh-portable",
+      "description": "Portable OpenSSH",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 4285,
+      "forks": 2293,
+      "starsToday": 169,
+      "rank": 13
+    },
+    {
+      "fullName": "meta/muse-gadget-sdk",
+      "owner": "meta",
+      "name": "muse-gadget-sdk",
+      "url": "https://github.com/meta/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "totalStars": 3643,
+      "forks": 918,
+      "starsToday": 699,
       "rank": 14
     }
   ]

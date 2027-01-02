@@ -1,0 +1,24 @@
+{
+  "fullName": "yairm210/Unciv",
+  "fetchedAt": "2027-01-02T12:15:16.287Z",
+  "topics": [
+    "4x",
+    "4x-strategy-game",
+    "android",
+    "civ",
+    "civilization",
+    "civilization-v",
+    "game",
+    "itch",
+    "libgdx",
+    "strategy-game"
+  ],
+  "openIssues": 167,
+  "homepage": null,
+  "license": "MPL-2.0",
+  "createdAt": "2017-11-21T21:58:12Z",
+  "pushedAt": "2027-01-01T10:33:27Z",
+  "readmeExcerpt": "An open source, moddability-focused Android and Desktop remake of Civ V, made with LibGDX.\n\nDepends what you're looking for. If you're in the market for high-res graphics, amazing soundtracks, animations etc, I highly recommend Firaxis's Civ-V-like game, \"Civilization V\".",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/8366208?v=4",
+  "descriptionZh": "《文明 V》的开源 Android/桌面版重制版"
+}

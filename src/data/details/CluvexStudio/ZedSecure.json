@@ -1,0 +1,28 @@
+{
+  "fullName": "CluvexStudio/ZedSecure",
+  "fetchedAt": "2027-01-02T12:14:57.830Z",
+  "topics": [
+    "android",
+    "material-design-3",
+    "material-expressive",
+    "proxy",
+    "shadowsocks",
+    "sing-box",
+    "socks5",
+    "v2ray",
+    "vless",
+    "vmess",
+    "vpn",
+    "xray",
+    "xray-core",
+    "xtls"
+  ],
+  "openIssues": 52,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2026-09-29T20:36:24Z",
+  "pushedAt": "2026-12-31T17:27:03Z",
+  "readmeExcerpt": "ZedSecure is a VPN and proxy client for Android, Linux, Windows and macOS that ships with more than one engine. When one route is blocked, the next one is already installed: Xray and sing-box for the usual protocols, Psiphon and Tor for when nothing else connects, DNS tunnels for networks that let little more than DNS through, and WireGuard, AmneziaWG, OpenConnect and IKEv2 for servers you already run. Engines can be chained through each other, and one tap tests every server and moves the connection to the fastest one.\n\nEngine Carries Xray VLESS with Reality, Vision and XHTTP, VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, AmneziaWG sing-box TUIC, Naive, AnyTLS, ShadowTLS, OpenVPN .ovpn…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/125141320?v=4",
+  "descriptionZh": "适用于 Android 和桌面设备的多核心 VPN 客户端：Xray、sing-box、Psiphon、Tor、DNS 隧道、WireGuard/AmneziaWG、OpenConnect、IKEv2"
+}

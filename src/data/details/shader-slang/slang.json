@@ -1,0 +1,20 @@
+{
+  "fullName": "shader-slang/slang",
+  "fetchedAt": "2027-01-02T12:14:41.627Z",
+  "topics": [
+    "cuda",
+    "d3d12",
+    "glsl",
+    "hlsl",
+    "shaders",
+    "vulkan"
+  ],
+  "openIssues": 2418,
+  "homepage": "http://shader-slang.com",
+  "license": null,
+  "createdAt": "2017-06-09T17:42:49Z",
+  "pushedAt": "2027-01-02T06:01:00Z",
+  "readmeExcerpt": "Slang is a shading language that makes it easier to build and maintain large shader codebases in a modular and extensible fashion, while also maintaining the highest possible performance on modern GPUs and graphics APIs. Slang is based on years of collaboration between researchers at NVIDIA, Carnegie Mellon University, Stanford, MIT, UCSD and the University of Washington.\n\nThe Slang shading language is designed to enable real-time graphics developers to work with large-scale, high-performance shader code.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/29205606?v=4",
+  "descriptionZh": "使着色器的使用变得更容易"
+}

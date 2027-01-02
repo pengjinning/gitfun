@@ -1,0 +1,27 @@
+{
+  "fullName": "AminMGMT/BackPack",
+  "fetchedAt": "2027-01-02T12:14:30.298Z",
+  "topics": [
+    "backpack",
+    "ip-spoof",
+    "ip-spoofing",
+    "ip-spoofing-tunnel",
+    "kcp",
+    "reverse-tunnel",
+    "spoof",
+    "tcp",
+    "tunnel",
+    "tunneling",
+    "udp",
+    "vpn",
+    "websocket"
+  ],
+  "openIssues": 6,
+  "homepage": "https://blackprotocols.space/projects/",
+  "license": "AGPL-3.0",
+  "createdAt": "2026-07-11T23:44:40Z",
+  "pushedAt": "2026-12-29T17:24:15Z",
+  "readmeExcerpt": "One binary, a terminal menu and a web panel. It tunnels in two directions: reverse (the kharej dials Iran) and direct (Iran dials the kharej and builds a private IP tunnel).\n\nFamily Transports Guide TCP TCP · TCP Mux · TCP + Stealth · TCP + PCK TCP · Mux · Stealth · PCK UDP UDP · UDP + KCP + FEC · UDP + QUIC UDP · KCP · QUIC WebSocket WS · WS Mux · WSS · WSS Mux WS · WSS HTTPS Native · XHTTP · Vision HTTPS · Vision Direct xDi · PCK · IP Spoofing · SNI Spoofing · GRE Direct tunnel · Direct PCK · Spoofing Direct, kernel FOU-GRE · GUE-IPIP · IPIP · SIT · xGRE (not encrypted) Kernel tunnels",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/212332204?v=4",
+  "descriptionZh": "BackPack是一个高性能隧道引擎，用于连接伊朗⇄国外（kharej）服务器"
+}

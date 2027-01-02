@@ -1,0 +1,27 @@
+{
+  "fullName": "superdesigndev/superdesign-skill",
+  "fetchedAt": "2027-01-02T12:14:22.655Z",
+  "topics": [
+    "agent-skills",
+    "ai-design",
+    "claude-code",
+    "claude-skill",
+    "claude-skills",
+    "coding-agent",
+    "cursor",
+    "design-agent",
+    "dsh-plugin",
+    "frontend",
+    "superdesign",
+    "ui-design",
+    "ux-design"
+  ],
+  "openIssues": 9,
+  "homepage": "https://superdesign.dev",
+  "license": "MIT",
+  "createdAt": "2026-01-21T20:26:04Z",
+  "pushedAt": "2026-08-21T05:23:23Z",
+  "readmeExcerpt": "Stop shipping AI-slop UI. Coding agents write great code and mediocre interfaces: generic layouts, default shadcn everything, no taste. Superdesign is the skill that gives your agent design judgment, so the UI it ships actually looks considered.\n\nInstall it once and your agent (Claude Code, Cursor, Codex, and 70+ others) can find real design direction and generate + iterate high-quality UI, presentations, and graphics on an infinite canvas, all without leaving your terminal.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/217153862?v=4",
+  "descriptionZh": "Claude Code、Cursor 和任何编码代理的设计技能。停止交付 AI-slop UI：将其变成可交付的、有品味的前端。安装：npx Skills 添加 superdesigndev/superdesign-skill。由 superdesign.dev 提供支持"
+}

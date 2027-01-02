@@ -1,0 +1,17 @@
+{
+  "fullName": "MaaAssistantArknights/MaaAssistantArknights",
+  "fetchedAt": "2027-01-02T12:14:42.466Z",
+  "topics": [
+    "arknights",
+    "computer-vision",
+    "maa"
+  ],
+  "openIssues": 772,
+  "homepage": "https://maa.plus",
+  "license": "AGPL-3.0",
+  "createdAt": "2021-07-09T18:26:38Z",
+  "pushedAt": "2027-01-02T07:15:03Z",
+  "readmeExcerpt": "MAA 的意思是 MAA Assistant Arknights\n\n基于图像识别技术，一键完成全部日常任务！",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97677443?v=4",
+  "descriptionZh": null
+}

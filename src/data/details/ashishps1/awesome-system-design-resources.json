@@ -1,6 +1,6 @@
 {
   "fullName": "ashishps1/awesome-system-design-resources",
-  "fetchedAt": "2026-12-31T12:16:26.864Z",
+  "fetchedAt": "2027-01-02T12:15:09.257Z",
   "topics": [
     "awesome",
     "backend",
@@ -13,7 +13,7 @@
     "scalability",
     "system-design"
   ],
-  "openIssues": 29,
+  "openIssues": 30,
   "homepage": "https://algomaster.io/learn/system-design",
   "license": "GPL-3.0",
   "createdAt": "2023-10-25T01:50:42Z",

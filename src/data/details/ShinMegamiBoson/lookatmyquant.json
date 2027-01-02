@@ -1,0 +1,29 @@
+{
+  "fullName": "ShinMegamiBoson/lookatmyquant",
+  "fetchedAt": "2027-01-02T12:14:25.338Z",
+  "topics": [
+    "ai-safety",
+    "apple-silicon",
+    "cuda",
+    "inference",
+    "inkling",
+    "ios",
+    "kv-cache",
+    "llm",
+    "mlx",
+    "moe",
+    "quantization",
+    "qwen",
+    "speculative-decoding",
+    "swift",
+    "trellis-quantization"
+  ],
+  "openIssues": 24,
+  "homepage": "https://lookatmyquant.com",
+  "license": "MIT",
+  "createdAt": "2026-10-31T17:40:04Z",
+  "pushedAt": "2026-12-24T13:10:31Z",
+  "readmeExcerpt": "Choose a Qwen4 build for Apple Silicon or NVIDIA. Compare measured peak memory, disk space and speed across ten builds. The 11.8 GB build takes 19.77 GB on disk.\n\nLookAtMyQuant is a quantization compiler and multi-platform runtime for Apple Silicon (MLX), NVIDIA GPUs (CUDA), and iOS/macOS (Swift). The compiler measures how much compressing each stored piece of a model hurts its output — measured by Kullback–Leibler (KL) divergence from the full-precision model — then picks a code for each piece so the whole model fits a size budget with the least damage. For low-bit reasoning models where minimizing raw-text KL alone degrades downstream answers, accuracyquant.py adds focused-contest…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/191285399?v=4",
+  "descriptionZh": "量化编译器和 Apple Silicon (MLX/Swift) + NVIDIA CUDA 运行时，用于网格量化 LLM、闪存分割移动模型、Turbo4 推测解码和本地 Sentinel 监视器"
+}

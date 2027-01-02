@@ -1,0 +1,16 @@
+{
+  "fullName": "modelcontextprotocol/registry",
+  "fetchedAt": "2027-01-02T12:14:32.146Z",
+  "topics": [
+    "mcp",
+    "mcp-servers"
+  ],
+  "openIssues": 114,
+  "homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+  "license": null,
+  "createdAt": "2025-02-05T17:58:01Z",
+  "pushedAt": "2027-01-02T09:27:32Z",
+  "readmeExcerpt": "The MCP registry provides MCP clients with a list of MCP servers, like an app store for MCP servers.\n\n📤 Publish my MCP server ⚡️ Live API docs 👀 Ecosystem vision 📖 Full documentation",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?v=4",
+  "descriptionZh": "模型上下文协议 (MCP) 服务器的社区驱动的注册表服务。"
+}

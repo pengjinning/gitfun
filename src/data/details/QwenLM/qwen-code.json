@@ -1,0 +1,26 @@
+{
+  "fullName": "QwenLM/qwen-code",
+  "fetchedAt": "2027-01-02T12:14:20.481Z",
+  "topics": [
+    "agentic",
+    "ai",
+    "ai-agent",
+    "ai-coding",
+    "cli",
+    "coding-agent",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "qwen",
+    "terminal",
+    "typescript"
+  ],
+  "openIssues": 2679,
+  "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
+  "license": "Apache-2.0",
+  "createdAt": "2025-06-26T01:37:46Z",
+  "pushedAt": "2027-01-02T12:12:24Z",
+  "readmeExcerpt": "Qwen Code 1.0 Preview Qwen Code 1.0 Preview brings together the agent harness capabilities of Qoder and Qwen Code in an open-source release.\n\nTry Qwen Code 1.0 Preview · Documentation · 中文文档.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
+  "descriptionZh": "适用于终端、IDE、桌面、浏览器和聊天的开源 AI 编码代理 — MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）和 SDK。"
+}

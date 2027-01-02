@@ -1,0 +1,25 @@
+{
+  "fullName": "OpenDCAI/GameFactory-3A",
+  "fetchedAt": "2027-01-02T12:14:25.801Z",
+  "topics": [
+    "3a-game",
+    "3a-game-generation",
+    "3d-generation",
+    "audio-generation",
+    "blender",
+    "cg-video-generation",
+    "image-generation",
+    "motion-generation",
+    "three-js",
+    "unity3d",
+    "unreal-engine"
+  ],
+  "openIssues": 15,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-07-06T08:21:41Z",
+  "pushedAt": "2027-01-01T05:04:57Z",
+  "readmeExcerpt": "📚 New report: 3AGameFactory-VFX — recovering executable effect trees from text and video, compiled into native real-time VFX in Unreal Engine, Unity, and Godot. 📚 New report: 3AGameFactory-GameBench — evaluating LLMs' real-world game development capabilities across whitebox construction, asset generation, and integration and refinement. 📚 New report: 3AGameFactory-Motion — agentic rigging and reliable complex motion generation for diverse 3D assets. More reports are coming soon. 📚 Related survey: Coding2Anything discusses 3AGameFactory-GameBench in its review of how coding agents build and evaluate playable games. Companion repository.\n\n3AGameFactory turns a game requirement into…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/177615276?v=4",
+  "descriptionZh": "全面的开源 3A 游戏生成技能和资产框架。"
+}

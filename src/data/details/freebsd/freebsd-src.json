@@ -1,0 +1,13 @@
+{
+  "fullName": "freebsd/freebsd-src",
+  "fetchedAt": "2027-01-02T12:14:45.686Z",
+  "topics": [],
+  "openIssues": 325,
+  "homepage": "https://www.FreeBSD.org",
+  "license": null,
+  "createdAt": "2011-09-05T12:55:55Z",
+  "pushedAt": "2027-01-02T11:05:11Z",
+  "readmeExcerpt": "FreeBSD Source: This is the top level of the FreeBSD source directory.\n\nFreeBSD is an operating system used to power modern servers, desktops, and embedded platforms. A large community has continually developed it for more than thirty years. Its advanced networking, security, and storage features have made FreeBSD the platform of choice for many of the busiest web sites and most pervasive embedded networking and storage devices.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/811839?v=4",
+  "descriptionZh": "FreeBSD src 树仅发布存储库。尝试“简单”的拉取请求......"
+}

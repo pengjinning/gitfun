@@ -1,0 +1,13 @@
+{
+  "fullName": "storytold/craft-launcher",
+  "fetchedAt": "2027-01-02T12:14:27.057Z",
+  "topics": [],
+  "openIssues": 1103,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-09T23:21:59Z",
+  "pushedAt": "2027-01-02T11:26:12Z",
+  "readmeExcerpt": "ArtCraft is a community of artists from all walks of life. Painters, photographers, filmmakers, illustrators, designers, animators, hobbyists, and people who picked up a pencil last week. If you make things, you're one of us. Come say hi on Discord.\n\nThe Craft apps each ship their own builds for every platform. ArtCraft Launcher saves you from hunting through a dozen release pages: it lists every app in the suite, shows which ones you have and which version, installs the right build for your operating system and processor, and tells you when an update is out. It is a small native app that can sit in your menu bar or system tray.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "Craft 应用程序启动器"
+}

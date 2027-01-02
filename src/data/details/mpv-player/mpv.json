@@ -1,0 +1,21 @@
+{
+  "fullName": "mpv-player/mpv",
+  "fetchedAt": "2027-01-02T12:14:45.254Z",
+  "topics": [
+    "audio",
+    "c",
+    "ffmpeg",
+    "mplayer",
+    "mpv",
+    "multimedia",
+    "video"
+  ],
+  "openIssues": 1282,
+  "homepage": "https://mpv.io",
+  "license": null,
+  "createdAt": "2012-10-13T08:08:44Z",
+  "pushedAt": "2027-01-01T12:18:33Z",
+  "readmeExcerpt": "mpv is a free (as in freedom) media player for the command line. It supports a wide variety of media file formats, audio and video codecs, and subtitle types.\n\nThere is a [FAQ][FAQ].",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2550273?v=4",
+  "descriptionZh": "🎥 命令行媒体播放器"
+}

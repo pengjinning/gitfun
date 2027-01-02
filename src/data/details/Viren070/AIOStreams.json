@@ -1,0 +1,21 @@
+{
+  "fullName": "Viren070/AIOStreams",
+  "fetchedAt": "2027-01-02T12:14:20.945Z",
+  "topics": [
+    "debrid",
+    "jellyfin",
+    "self-hosted",
+    "streaming",
+    "stremio",
+    "stremio-addons",
+    "usenet"
+  ],
+  "openIssues": 556,
+  "homepage": "https://aiostreams.org/",
+  "license": "AGPL-3.0",
+  "createdAt": "2024-12-22T21:55:55Z",
+  "pushedAt": "2027-01-02T09:52:54Z",
+  "readmeExcerpt": "Instead of juggling a dozen addons, each with its own settings and its own way of listing results, you configure AIOStreams once. It asks every source you've added, removes the duplicates, filters, sorts and names what comes back by your rules, and hands you one clean list, wherever you watch.\n\nsubgraph Sources A[\"Stremio addons",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/71220264?v=4",
+  "descriptionZh": "AIOStreams 将您的 Stremio 插件、整理服务和 Usenet 整合到一个列表中，按照您的方式进行过滤、排序和格式化，并在 Stremio 或每个屏幕的自己的应用程序中播放。"
+}

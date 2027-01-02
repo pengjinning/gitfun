@@ -1,0 +1,22 @@
+{
+  "fullName": "XITRIX/iTorrent",
+  "fetchedAt": "2027-01-02T12:14:55.671Z",
+  "topics": [
+    "client",
+    "download",
+    "ios",
+    "libtorrent",
+    "magnet",
+    "manager",
+    "torrent",
+    "torrent-client"
+  ],
+  "openIssues": 38,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2018-05-16T15:30:05Z",
+  "pushedAt": "2027-01-02T03:20:18Z",
+  "readmeExcerpt": "[AltStore Classic Button]: https://img.shields.io/badge/Download-AltStoreClassic-green?style=flat [AltStore Classic Link]: https://intradeus.github.io/http-protocol-redirector?r=altstore-classic://source?url=https://xitrix.github.io/iTorrent/AltStore.json 'Download with AltStore Classic.'\n\n[AltStore PAL Button]: https://img.shields.io/badge/Download-AltStorePAL-green?style=flat [AltStore PAL Link]: https://intradeus.github.io/http-protocol-redirector?r=altstore-pal://source?url=https://xitrix.github.io/iTorrent/AltStoreEU.json 'Download with AltStore.'",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9553519?v=4",
+  "descriptionZh": "适用于 iOS 16+ 的种子客户端"
+}

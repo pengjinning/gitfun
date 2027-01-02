@@ -1,6 +1,6 @@
 {
   "fullName": "incoai/splash",
-  "fetchedAt": "2027-01-01T06:20:26.646Z",
+  "fetchedAt": "2027-01-02T12:15:28.979Z",
   "topics": [
     "apple-silicon",
     "coding-agents",
@@ -9,7 +9,7 @@
     "metal",
     "speculative-decoding"
   ],
-  "openIssues": 489,
+  "openIssues": 515,
   "homepage": "https://inco.ai/blog/splash/",
   "license": "Apache-2.0",
   "createdAt": "2026-09-18T20:01:48Z",

@@ -1,6 +1,6 @@
 {
   "fullName": "meshtastic/firmware",
-  "fetchedAt": "2026-12-28T12:18:14.184Z",
+  "fetchedAt": "2027-01-02T12:14:40.737Z",
   "topics": [
     "esp32",
     "gps",
@@ -18,11 +18,11 @@
     "ttgo",
     "ttgo-tbeam"
   ],
-  "openIssues": 458,
+  "openIssues": 446,
   "homepage": "https://meshtastic.org",
   "license": "GPL-3.0",
   "createdAt": "2020-02-01T17:00:35Z",
-  "pushedAt": "2026-12-28T08:56:28Z",
+  "pushedAt": "2027-01-02T11:42:50Z",
   "readmeExcerpt": "This repository contains the official device firmware for Meshtastic, an open-source LoRa mesh networking project designed for long-range, low-power communication without relying on internet or cellular infrastructure. The firmware supports various hardware platforms, including ESP32, nRF52, RP2040/RP2350, and Linux-based devices.\n\nMeshtastic enables text messaging, location sharing, and telemetry over a decentralized mesh network, making it ideal for outdoor adventures, emergency preparedness, and remote operations.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/61627050?v=4",
   "descriptionZh": "Meshtastic 的官方固件，这是一个开源、离网网状通信系统。"

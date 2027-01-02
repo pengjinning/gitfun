@@ -1,0 +1,13 @@
+{
+  "fullName": "scottbez1/smartknob",
+  "fetchedAt": "2027-01-02T12:14:42.042Z",
+  "topics": [],
+  "openIssues": 73,
+  "homepage": "https://www.youtube.com/watch?v=ip641WmY4pA",
+  "license": null,
+  "createdAt": "2021-10-24T03:48:44Z",
+  "pushedAt": "2024-02-19T10:08:59Z",
+  "readmeExcerpt": "A brushless gimbal motor is paired with a magnetic encoder to provide closed-loop torque feedback control, making it possible to dynamically create and adjust the feel of detents and endstops.\n\nJoin the Discord community to discuss the project with others, show off your build, or help answer each others' questions!",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/414890?v=4",
+  "descriptionZh": "带有软件定义的终点挡块和虚拟制动器的触觉输入旋钮"
+}

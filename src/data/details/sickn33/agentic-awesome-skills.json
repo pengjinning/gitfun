@@ -1,6 +1,6 @@
 {
   "fullName": "sickn33/agentic-awesome-skills",
-  "fetchedAt": "2027-01-01T06:20:21.591Z",
+  "fetchedAt": "2027-01-02T12:15:22.825Z",
   "topics": [
     "agent-skills",
     "agentic-skills",
@@ -23,12 +23,12 @@
     "mcp",
     "skill-library"
   ],
-  "openIssues": 13,
+  "openIssues": 22,
   "homepage": "https://aaskills.tech/",
   "license": "MIT",
   "createdAt": "2026-01-14T17:48:09Z",
-  "pushedAt": "2027-01-01T04:38:46Z",
-  "readmeExcerpt": "Agentic Awesome Skills is a library of 4,077+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nBrowse the catalog by topic or explore the full index on GitHub. Install individual skills with GitHub CLI and pin them to a release. Choose skills for a project or compare writing and marketing workflows. Connect a remote MCP client in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog. Run AAS Core locally with Codex or Claude Code.",
+  "pushedAt": "2027-01-02T09:43:18Z",
+  "readmeExcerpt": "Agentic Awesome Skills is a library of 4,098+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nBrowse the catalog by topic or explore the full index on GitHub. Install individual skills with GitHub CLI and pin them to a release. Choose skills for a project or compare writing and marketing workflows. Connect a remote MCP client in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog. Run AAS Core locally with Codex or Claude Code.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
-  "descriptionZh": "超过4,077项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。"
+  "descriptionZh": "4,098+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。"
 }

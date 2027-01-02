@@ -1,0 +1,13 @@
+{
+  "fullName": "willfaust/Madeira",
+  "fetchedAt": "2027-01-02T12:15:12.919Z",
+  "topics": [],
+  "openIssues": 114,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-03-07T17:25:50Z",
+  "pushedAt": "2027-01-02T10:09:00Z",
+  "readmeExcerpt": "Madeira runs Windows PC games on your iPhone or iPad. No jailbreak, free and open source.\n\nTap a guide. The clips show where to tap.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39139570?v=4",
+  "descriptionZh": "通过 FEX-Emu + Wine + DXMT 在越狱的 iOS 上运行 x86-64 Windows PC 游戏"
+}

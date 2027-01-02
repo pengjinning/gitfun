@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "monthly",
   "language": "C++",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 11701,
-      "forks": 2082,
+      "totalStars": 11760,
+      "forks": 2093,
       "starsToday": 9088,
       "rank": 1
-    },
-    {
-      "fullName": "bitcoin/bitcoin",
-      "owner": "bitcoin",
-      "name": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 92607,
-      "forks": 39621,
-      "starsToday": 2046,
-      "rank": 2
     },
     {
       "fullName": "jrouwe/JoltPhysics",
@@ -38,10 +25,10 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 14077,
-      "forks": 1295,
+      "totalStars": 14095,
+      "forks": 1296,
       "starsToday": 1477,
-      "rank": 3
+      "rank": 2
     },
     {
       "fullName": "Niko1221/Strata",
@@ -51,10 +38,10 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 73001,
-      "forks": 8224,
+      "totalStars": 73125,
+      "forks": 8239,
       "starsToday": 23463,
-      "rank": 4
+      "rank": 3
     },
     {
       "fullName": "incoai/splash",
@@ -64,9 +51,22 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5642,
-      "forks": 628,
+      "totalStars": 5663,
+      "forks": 631,
       "starsToday": 2520,
+      "rank": 4
+    },
+    {
+      "fullName": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 92613,
+      "forks": 39622,
+      "starsToday": 2046,
       "rank": 5
     },
     {
@@ -77,7 +77,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17095,
+      "totalStars": 17103,
       "forks": 2826,
       "starsToday": 2640,
       "rank": 6
@@ -90,8 +90,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 51878,
-      "forks": 9576,
+      "totalStars": 51884,
+      "forks": 9578,
       "starsToday": 807,
       "rank": 7
     },
@@ -103,7 +103,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 18152,
+      "totalStars": 18155,
       "forks": 3339,
       "starsToday": 606,
       "rank": 8
@@ -116,8 +116,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 56677,
-      "forks": 6493,
+      "totalStars": 56685,
+      "forks": 6496,
       "starsToday": 1133,
       "rank": 9
     },
@@ -129,22 +129,22 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 5291,
-      "forks": 729,
+      "totalStars": 5296,
+      "forks": 730,
       "starsToday": 746,
       "rank": 10
     },
     {
-      "fullName": "ggml-org/llama.cpp",
-      "owner": "ggml-org",
-      "name": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
+      "fullName": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 141606,
-      "forks": 28295,
-      "starsToday": 5285,
+      "totalStars": 13127,
+      "forks": 1388,
+      "starsToday": 2626,
       "rank": 11
     },
     {
@@ -155,10 +155,62 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 45793,
-      "forks": 2668,
+      "totalStars": 45805,
+      "forks": 2669,
       "starsToday": 1750,
       "rank": 12
+    },
+    {
+      "fullName": "ggml-org/llama.cpp",
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 141628,
+      "forks": 28313,
+      "starsToday": 5285,
+      "rank": 13
+    },
+    {
+      "fullName": "PX4/PX4-Autopilot",
+      "owner": "PX4",
+      "name": "PX4-Autopilot",
+      "url": "https://github.com/PX4/PX4-Autopilot",
+      "description": "PX4 Autopilot Software",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 13388,
+      "forks": 16472,
+      "starsToday": 285,
+      "rank": 14
+    },
+    {
+      "fullName": "recastnavigation/recastnavigation",
+      "owner": "recastnavigation",
+      "name": "recastnavigation",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "description": "Industry-standard navigation-mesh toolset for games",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 9138,
+      "forks": 2028,
+      "starsToday": 803,
+      "rank": 15
+    },
+    {
+      "fullName": "leejet/stable-diffusion.cpp",
+      "owner": "leejet",
+      "name": "stable-diffusion.cpp",
+      "url": "https://github.com/leejet/stable-diffusion.cpp",
+      "description": "Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 8607,
+      "forks": 1127,
+      "starsToday": 460,
+      "rank": 16
     },
     {
       "fullName": "zeux/meshoptimizer",
@@ -168,10 +220,10 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 9842,
-      "forks": 854,
+      "totalStars": 9852,
+      "forks": 856,
       "starsToday": 839,
-      "rank": 13
+      "rank": 17
     },
     {
       "fullName": "godotengine/godot",
@@ -181,23 +233,10 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 123437,
-      "forks": 28271,
+      "totalStars": 123456,
+      "forks": 28275,
       "starsToday": 2573,
-      "rank": 14
-    },
-    {
-      "fullName": "telegramdesktop/tdesktop",
-      "owner": "telegramdesktop",
-      "name": "tdesktop",
-      "url": "https://github.com/telegramdesktop/tdesktop",
-      "description": "Telegram Desktop messaging app",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 34113,
-      "forks": 8064,
-      "starsToday": 467,
-      "rank": 15
+      "rank": 18
     },
     {
       "fullName": "k2-fsa/sherpa-onnx",
@@ -207,49 +246,23 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "totalStars": 17096,
+      "totalStars": 17100,
       "forks": 2128,
       "starsToday": 755,
-      "rank": 16
-    },
-    {
-      "fullName": "hrydgard/ppsspp",
-      "owner": "hrydgard",
-      "name": "ppsspp",
-      "url": "https://github.com/hrydgard/ppsspp",
-      "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 15458,
-      "forks": 2927,
-      "starsToday": 460,
-      "rank": 17
-    },
-    {
-      "fullName": "qbittorrent/qBittorrent",
-      "owner": "qbittorrent",
-      "name": "qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 43395,
-      "forks": 5161,
-      "starsToday": 1347,
-      "rank": 18
-    },
-    {
-      "fullName": "TokisanGames/Terrain3D",
-      "owner": "TokisanGames",
-      "name": "Terrain3D",
-      "url": "https://github.com/TokisanGames/Terrain3D",
-      "description": "A high performance, editable terrain system for Godot 4.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 5894,
-      "forks": 581,
-      "starsToday": 922,
       "rank": 19
+    },
+    {
+      "fullName": "telegramdesktop/tdesktop",
+      "owner": "telegramdesktop",
+      "name": "tdesktop",
+      "url": "https://github.com/telegramdesktop/tdesktop",
+      "description": "Telegram Desktop messaging app",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 34117,
+      "forks": 8070,
+      "starsToday": 467,
+      "rank": 20
     }
   ]
 }

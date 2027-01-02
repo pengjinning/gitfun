@@ -1,6 +1,6 @@
 {
   "fullName": "recastnavigation/recastnavigation",
-  "fetchedAt": "2026-12-29T12:16:53.049Z",
+  "fetchedAt": "2027-01-02T12:15:30.849Z",
   "topics": [
     "ai",
     "crowd-simulation",
@@ -16,7 +16,7 @@
     "pathfinding",
     "pathfinding-library"
   ],
-  "openIssues": 145,
+  "openIssues": 151,
   "homepage": "http://recastnav.com/",
   "license": "Zlib",
   "createdAt": "2013-09-15T18:12:45Z",

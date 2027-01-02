@@ -1,6 +1,6 @@
 {
   "fullName": "immich-app/immich",
-  "fetchedAt": "2027-01-01T06:20:22.070Z",
+  "fetchedAt": "2027-01-02T12:15:21.047Z",
   "topics": [
     "backup-tool",
     "flutter",
@@ -19,11 +19,11 @@
     "typescript",
     "videos"
   ],
-  "openIssues": 725,
+  "openIssues": 737,
   "homepage": "https://immich.app",
   "license": "AGPL-3.0",
   "createdAt": "2022-02-03T15:56:27Z",
-  "pushedAt": "2027-01-01T04:44:23Z",
+  "pushedAt": "2027-01-02T11:48:36Z",
   "readmeExcerpt": "High performance self-hosted photo and video management solution\n\nYou can find the main documentation, including installation guides, at https://immich.app/.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/109746326?v=4",
   "descriptionZh": "高性能的自托管照片和视频管理解决方案。"

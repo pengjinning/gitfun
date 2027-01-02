@@ -1,0 +1,26 @@
+{
+  "fullName": "harness/harness",
+  "fetchedAt": "2027-01-02T12:14:31.654Z",
+  "topics": [
+    "build-automation",
+    "build-pipelines",
+    "ci",
+    "ci-cd",
+    "code-repository",
+    "continuous-delivery",
+    "continuous-integration",
+    "docker",
+    "git",
+    "go",
+    "hacktoberfest",
+    "scm"
+  ],
+  "openIssues": 141,
+  "homepage": "https://www.harness.io/open-source",
+  "license": "Apache-2.0",
+  "createdAt": "2014-02-07T07:54:44Z",
+  "pushedAt": "2026-12-31T10:29:45Z",
+  "readmeExcerpt": "Harness Open source is an open source development platform packed with the power of code hosting, automated DevOps pipelines, Gitspaces, and artifact registries.\n\nRunning Harness locally The latest publicly released docker image can be found on harness/harness.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/34780278?v=4",
+  "descriptionZh": "Harness Open Source 是一个端到端开发人员平台，具有源代码控制管理、CI/CD 管道、托管开发人员环境和 Artifact 注册表。"
+}

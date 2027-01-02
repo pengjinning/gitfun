@@ -1,0 +1,26 @@
+{
+  "fullName": "ProdigyV21/ARVIO",
+  "fetchedAt": "2027-01-02T12:14:56.957Z",
+  "topics": [
+    "android-tv",
+    "emby",
+    "fire-tv",
+    "google-tv",
+    "jellyfin",
+    "jetpack-compose",
+    "kotlin",
+    "media-center",
+    "plex",
+    "samsung-tv",
+    "tizen",
+    "trakt"
+  ],
+  "openIssues": 89,
+  "homepage": "https://arvio.tv/",
+  "license": "Apache-2.0",
+  "createdAt": "2026-02-07T16:41:08Z",
+  "pushedAt": "2027-01-02T11:07:59Z",
+  "readmeExcerpt": "ARVIO includes no movies, series, live channels or third-party subscriptions. Connect your own authorized services and sources. Catalog artwork and listings are for discovery, not a grant of access to the content.\n\nGet ARVIO &middot; Features &middot; Get started &middot; Collections &middot; Self-host &middot; Build &middot; Contribute",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/30080750?v=4",
+  "descriptionZh": "适用于安卓电视、三星电视、手机、平板电脑和网页的开源媒体中心。将 Plex、Jellyfin、Emby、直播电视、音乐和附加组件整合到一个应用程序中。"
+}

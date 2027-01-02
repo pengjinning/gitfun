@@ -1,14 +1,14 @@
 {
   "fullName": "apache/commons-lang",
-  "fetchedAt": "2026-12-31T12:16:28.808Z",
+  "fetchedAt": "2027-01-02T12:14:33.491Z",
   "topics": [
     "commons"
   ],
-  "openIssues": 63,
+  "openIssues": 62,
   "homepage": "https://commons.apache.org/lang/",
   "license": "Apache-2.0",
   "createdAt": "2009-05-21T01:24:46Z",
-  "pushedAt": "2026-12-31T03:50:03Z",
+  "pushedAt": "2027-01-01T18:24:44Z",
   "readmeExcerpt": "Apache Commons Lang is a package of Java utility classes for the Java lang packages, classes that could be considered standard to justify their existence in java.lang.\n\nThe code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17, 21, and 25. See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml",
   "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
   "descriptionZh": "阿帕奇通用语言"

@@ -1,0 +1,18 @@
+{
+  "fullName": "OSGeo/gdal",
+  "fetchedAt": "2027-01-02T12:15:10.106Z",
+  "topics": [
+    "geospatial-data",
+    "raster",
+    "remote-sensing",
+    "vector"
+  ],
+  "openIssues": 580,
+  "homepage": "https://gdal.org",
+  "license": null,
+  "createdAt": "2012-10-09T21:39:58Z",
+  "pushedAt": "2027-01-02T00:11:17Z",
+  "readmeExcerpt": "GDAL - Geospatial Data Abstraction Library\n\nGDAL is an open source MIT licensed translator library for raster and vector geospatial data formats.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1058467?v=4",
+  "descriptionZh": "GDAL 是一个采用 MIT 许可证的开源转换器库，用于处理栅格和矢量地理空间数据格式。"
+}

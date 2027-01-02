@@ -1,34 +1,21 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "weekly",
   "language": "JavaScript",
   "source": "scrape",
   "repos": [
     {
-      "fullName": "google-gemini/demolab",
-      "owner": "google-gemini",
-      "name": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "fullName": "coreyhaines31/marketingskills",
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 12525,
-      "forks": 767,
-      "starsToday": 2525,
+      "totalStars": 70682,
+      "forks": 10587,
+      "starsToday": 2148,
       "rank": 1
-    },
-    {
-      "fullName": "HKUDS/AI-Trader",
-      "owner": "HKUDS",
-      "name": "AI-Trader",
-      "url": "https://github.com/HKUDS/AI-Trader",
-      "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 23909,
-      "forks": 3582,
-      "starsToday": 165,
-      "rank": 2
     },
     {
       "fullName": "HeyPuter/everything",
@@ -38,10 +25,36 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 19681,
-      "forks": 1867,
+      "totalStars": 19746,
+      "forks": 1876,
       "starsToday": 8177,
+      "rank": 2
+    },
+    {
+      "fullName": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 57089,
+      "forks": 2975,
+      "starsToday": 1285,
       "rank": 3
+    },
+    {
+      "fullName": "HKUDS/AI-Trader",
+      "owner": "HKUDS",
+      "name": "AI-Trader",
+      "url": "https://github.com/HKUDS/AI-Trader",
+      "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 23914,
+      "forks": 3583,
+      "starsToday": 165,
+      "rank": 4
     },
     {
       "fullName": "RxinnotRstar/Rxinns-video-museum",
@@ -51,22 +64,9 @@
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 8208,
-      "forks": 468,
+      "totalStars": 8258,
+      "forks": 470,
       "starsToday": 2975,
-      "rank": 4
-    },
-    {
-      "fullName": "coreyhaines31/marketingskills",
-      "owner": "coreyhaines31",
-      "name": "marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 70635,
-      "forks": 10574,
-      "starsToday": 2148,
       "rank": 5
     },
     {
@@ -77,49 +77,10 @@
       "description": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 1946,
-      "forks": 343,
+      "totalStars": 1949,
+      "forks": 344,
       "starsToday": 272,
       "rank": 6
-    },
-    {
-      "fullName": "DavidHDev/react-bits",
-      "owner": "DavidHDev",
-      "name": "react-bits",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 56906,
-      "forks": 2968,
-      "starsToday": 1285,
-      "rank": 7
-    },
-    {
-      "fullName": "open-gsd/gsd-core",
-      "owner": "open-gsd",
-      "name": "gsd-core",
-      "url": "https://github.com/open-gsd/gsd-core",
-      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 12797,
-      "forks": 962,
-      "starsToday": 209,
-      "rank": 8
-    },
-    {
-      "fullName": "ulsklyc/yuvomi",
-      "owner": "ulsklyc",
-      "name": "yuvomi",
-      "url": "https://github.com/ulsklyc/yuvomi",
-      "description": "One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "totalStars": 2804,
-      "forks": 307,
-      "starsToday": 89,
-      "rank": 9
     },
     {
       "fullName": "mrdoob/three.js",
@@ -129,36 +90,23 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 123889,
-      "forks": 37725,
+      "totalStars": 123937,
+      "forks": 37742,
       "starsToday": 1220,
-      "rank": 10
+      "rank": 7
     },
     {
-      "fullName": "InukaAsith/TwinDesk",
-      "owner": "InukaAsith",
-      "name": "TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "totalStars": 8784,
-      "forks": 746,
-      "starsToday": 947,
-      "rank": 11
-    },
-    {
-      "fullName": "affaan-m/ECC",
-      "owner": "affaan-m",
-      "name": "ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "fullName": "ulsklyc/yuvomi",
+      "owner": "ulsklyc",
+      "name": "yuvomi",
+      "url": "https://github.com/ulsklyc/yuvomi",
+      "description": "One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 333263,
-      "forks": 48491,
-      "starsToday": 4717,
-      "rank": 12
+      "totalStars": 2809,
+      "forks": 307,
+      "starsToday": 89,
+      "rank": 8
     },
     {
       "fullName": "rorygallagher2024/glasshouse",
@@ -168,10 +116,36 @@
       "description": "Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 3192,
-      "forks": 267,
+      "totalStars": 3196,
+      "forks": 268,
       "starsToday": 324,
-      "rank": 13
+      "rank": 9
+    },
+    {
+      "fullName": "InukaAsith/TwinDesk",
+      "owner": "InukaAsith",
+      "name": "TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "totalStars": 8807,
+      "forks": 747,
+      "starsToday": 947,
+      "rank": 10
+    },
+    {
+      "fullName": "poteto/hiring-without-whiteboards",
+      "owner": "poteto",
+      "name": "hiring-without-whiteboards",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "description": "⭐️ Companies that don't have a broken hiring process",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "totalStars": 55179,
+      "forks": 4062,
+      "starsToday": 589,
+      "rank": 11
     },
     {
       "fullName": "hexgrad/kokoro",
@@ -181,10 +155,10 @@
       "description": "https://hf.co/hexgrad/Kokoro-82M",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "totalStars": 11319,
-      "forks": 1338,
+      "totalStars": 11326,
+      "forks": 1343,
       "starsToday": 283,
-      "rank": 14
+      "rank": 12
     }
   ]
 }

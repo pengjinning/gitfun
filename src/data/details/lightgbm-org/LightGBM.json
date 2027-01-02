@@ -1,0 +1,27 @@
+{
+  "fullName": "lightgbm-org/LightGBM",
+  "fetchedAt": "2027-01-02T12:14:39.434Z",
+  "topics": [
+    "data-mining",
+    "decision-trees",
+    "distributed",
+    "gbdt",
+    "gbm",
+    "gbrt",
+    "gradient-boosting",
+    "kaggle",
+    "lightgbm",
+    "machine-learning",
+    "parallel",
+    "python",
+    "r"
+  ],
+  "openIssues": 562,
+  "homepage": "https://lightgbm.readthedocs.io/en/latest/",
+  "license": "MIT",
+  "createdAt": "2016-08-05T05:45:50Z",
+  "pushedAt": "2027-01-02T12:06:50Z",
+  "readmeExcerpt": "This project moved from Microsoft/LightGBM to lightgbm-org/LightGBM in March 2026. This repository is still the official LightGBM source code, managed by the same maintainers (including the creator of LightGBM). For details, see https://github.com/lightgbm-org/LightGBM/issues/7187\n\nLight Gradient Boosting Machine",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/266222920?v=4",
+  "descriptionZh": "基于决策树算法的快速、分布式、高性能梯度提升（GBT、GBDT、GBRT、GBM 或 MART）框架，用于排序、分类和许多其他机器学习任务。"
+}

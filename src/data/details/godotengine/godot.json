@@ -1,6 +1,6 @@
 {
   "fullName": "godotengine/godot",
-  "fetchedAt": "2027-01-01T06:20:18.340Z",
+  "fetchedAt": "2027-01-02T12:15:31.730Z",
   "topics": [
     "game-development",
     "game-engine",
@@ -10,7 +10,7 @@
     "multi-platform",
     "open-source"
   ],
-  "openIssues": 19482,
+  "openIssues": 19509,
   "homepage": "https://godotengine.org",
   "license": "MIT",
   "createdAt": "2014-01-04T16:05:36Z",

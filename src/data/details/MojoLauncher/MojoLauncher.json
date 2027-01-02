@@ -1,13 +1,13 @@
 {
   "fullName": "MojoLauncher/MojoLauncher",
-  "fetchedAt": "2026-12-31T12:16:31.305Z",
+  "fetchedAt": "2027-01-02T12:14:36.185Z",
   "topics": [],
-  "openIssues": 223,
+  "openIssues": 225,
   "homepage": null,
   "license": "LGPL-3.0",
   "createdAt": "2025-03-19T14:50:52Z",
-  "pushedAt": "2026-12-31T11:28:54Z",
+  "pushedAt": "2027-01-01T15:17:30Z",
   "readmeExcerpt": "MojoLauncher is a launcher, based on PojavLauncher, that allows you to play Minecraft: Java Edition on your Android device!\n\nIt can run almost every version of Minecraft, allowing you to use .jar only installers to install modloaders such as Forge and Fabric and mods like OptiFine.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/203993914?v=4",
-  "descriptionZh": "基于PojavLauncher的《我的世界：Java版》启动器"
+  "descriptionZh": "Minecraft: Java 版启动器，基于 PojavLauncher"
 }

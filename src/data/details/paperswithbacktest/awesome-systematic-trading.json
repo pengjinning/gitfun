@@ -1,0 +1,33 @@
+{
+  "fullName": "paperswithbacktest/awesome-systematic-trading",
+  "fetchedAt": "2027-01-02T12:14:26.214Z",
+  "topics": [
+    "algorithmic-trading",
+    "algotrading",
+    "alpha",
+    "arbitrage-bot",
+    "awesome",
+    "awesome-list",
+    "book",
+    "finance",
+    "futures",
+    "futures-historical-data",
+    "futures-market",
+    "futuresmarkets",
+    "paper",
+    "quant",
+    "quantitative-finance",
+    "quantitative-trading",
+    "trading-algorithms",
+    "trading-bot",
+    "trading-strategies"
+  ],
+  "openIssues": 20,
+  "homepage": "https://paperswithbacktest.com",
+  "license": null,
+  "createdAt": "2022-02-05T20:48:52Z",
+  "pushedAt": "2026-12-31T07:58:49Z",
+  "readmeExcerpt": "We are collecting a list of resources papers, softwares, books, articles for finding, developing, and running systematic trading (quantitative trading) strategies.\n\nRun your first paper with Papers With Backtest",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/154981318?v=4",
+  "descriptionZh": "一系列很棒的库、软件包、策略、书籍、博客、系统交易教程。"
+}

@@ -1,0 +1,13 @@
+{
+  "fullName": "apple/coreai-models",
+  "fetchedAt": "2027-01-02T12:14:54.232Z",
+  "topics": [],
+  "openIssues": 145,
+  "homepage": null,
+  "license": "BSD-3-Clause",
+  "createdAt": "2026-06-08T04:32:27Z",
+  "pushedAt": "2026-12-31T23:16:26Z",
+  "readmeExcerpt": "Model export recipes, Python primitives, and Swift runtime utilities for building on-device AI with Core AI.\n\nThe main components include:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10639145?v=4",
+  "descriptionZh": "用于端上 AI 的模型导出方案、Python 原语和 Swift 运行时实用工具"
+}

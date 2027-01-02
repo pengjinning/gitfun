@@ -1,0 +1,13 @@
+{
+  "fullName": "YouROK/TorrServer",
+  "fetchedAt": "2027-01-02T12:14:32.597Z",
+  "topics": [],
+  "openIssues": 49,
+  "homepage": "https://yourok.ru",
+  "license": "GPL-3.0",
+  "createdAt": "2018-08-29T09:21:00Z",
+  "pushedAt": "2026-12-30T08:15:16Z",
+  "readmeExcerpt": "TorrServer is a program that allows users to view torrents online without the need for preliminary file downloading. The core functionality of TorrServer includes caching torrents and subsequent data transfer via the HTTP protocol, allowing the cache size to be adjusted according to the system parameters and the user's internet connection speed.\n\nLocal and Remote Server Viewing torrents on various devices Integration with other apps through API Cross-browser modern web interface Optional DLNA server External subtitles (SRT/ASS/SSA/VTT to WebVTT) for web players and external players",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4067300?v=4",
+  "descriptionZh": "种子流服务器"
+}

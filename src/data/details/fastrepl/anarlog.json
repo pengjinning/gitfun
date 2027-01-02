@@ -1,6 +1,6 @@
 {
   "fullName": "fastrepl/anarlog",
-  "fetchedAt": "2027-01-01T06:20:14.366Z",
+  "fetchedAt": "2027-01-02T12:15:19.269Z",
   "topics": [
     "ai-notetaker",
     "byok",
@@ -20,7 +20,7 @@
   "homepage": "https://anarlog.so",
   "license": "MIT",
   "createdAt": "2024-12-09T02:51:21Z",
-  "pushedAt": "2027-01-01T05:35:28Z",
+  "pushedAt": "2027-01-02T10:19:33Z",
   "readmeExcerpt": "On macOS 15 or later:\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:",
   "avatarUrl": "https://avatars.githubusercontent.com/u/142983232?v=4",
   "descriptionZh": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。"

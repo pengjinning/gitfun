@@ -1,0 +1,23 @@
+{
+  "fullName": "wolfpld/tracy",
+  "fetchedAt": "2027-01-02T12:14:40.317Z",
+  "topics": [
+    "gamedev",
+    "gamedev-library",
+    "gamedevelopment",
+    "library",
+    "performance",
+    "performance-analysis",
+    "profiler",
+    "profiling",
+    "profiling-library"
+  ],
+  "openIssues": 177,
+  "homepage": "https://tracy.nereid.pl/",
+  "license": null,
+  "createdAt": "2020-03-17T19:43:04Z",
+  "pushedAt": "2027-01-01T12:01:09Z",
+  "readmeExcerpt": "A real time, nanosecond resolution, remote telemetry, hybrid frame and sampling profiler for games and other applications.\n\nTracy supports profiling CPU (Direct support is provided for C, C++, Lua, Python and Fortran integration. At the same time, third-party bindings to many other languages exist on the internet, such as Rust, Zig, C#, OCaml, Odin, etc.), GPU (All major graphics/compute APIs: OpenGL, Vulkan, Direct3D 11/12, Metal, OpenCL, CUDA, WebGPU.), memory allocations, locks, context switches, automatically attribute screenshots to captured frames, and much more.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/600573?v=4",
+  "descriptionZh": "框架轮廓仪"
+}

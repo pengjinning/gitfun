@@ -1,6 +1,6 @@
 {
   "fullName": "alibaba/open-code-review",
-  "fetchedAt": "2027-01-01T06:20:15.906Z",
+  "fetchedAt": "2027-01-02T12:15:06.430Z",
   "topics": [
     "agent",
     "agent-skills",
@@ -9,12 +9,12 @@
     "harness",
     "repository-level-context"
   ],
-  "openIssues": 353,
+  "openIssues": 357,
   "homepage": "https://open-codereview.ai",
   "license": "Apache-2.0",
   "createdAt": "2026-05-18T02:16:36Z",
-  "pushedAt": "2026-12-31T14:10:29Z",
+  "pushedAt": "2027-01-01T20:41:36Z",
   "readmeExcerpt": "What is Open Code Review?\n\nOpen Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1961952?v=4",
-  "descriptionZh": "安全、快速、高效，在阿里巴巴的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理，精确的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
+  "descriptionZh": "安全、快速、高效，在阿里巴巴的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理、精确的行级注释、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。"
 }

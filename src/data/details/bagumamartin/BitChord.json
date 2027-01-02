@@ -1,0 +1,13 @@
+{
+  "fullName": "bagumamartin/BitChord",
+  "fetchedAt": "2027-01-02T12:14:52.483Z",
+  "topics": [],
+  "openIssues": 6,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2026-09-18T17:59:11Z",
+  "pushedAt": "2026-12-30T18:21:38Z",
+  "readmeExcerpt": "This is an unofficial Apple-platform port of BitChord by Kushagra Singh. It is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.\n\nThe installers are on the latest release, alongside SHA256.txt and release.json with their checksums. Release builds are not signed by a developer or notarized; Install shows how to open them. On a Mac, download the DMG ending in mac-arm64 for Apple Silicon or mac-intel for Intel; About This Mac in the Apple menu shows which you have.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/92020053?v=4",
+  "descriptionZh": "一款现代化的 YouTube 音乐客户端，其简洁美观的设计灵感源自 Apple Music。"
+}

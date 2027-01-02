@@ -1,6 +1,6 @@
 {
   "fullName": "VoltAgent/awesome-claude-code-subagents",
-  "fetchedAt": "2027-01-01T06:20:29.299Z",
+  "fetchedAt": "2027-01-02T12:15:33.283Z",
   "topics": [
     "ai-agent-framework",
     "ai-agent-tools",
@@ -13,7 +13,7 @@
     "claude-subagents",
     "subagents"
   ],
-  "openIssues": 6,
+  "openIssues": 8,
   "homepage": "https://getdesign.md/",
   "license": "MIT",
   "createdAt": "2025-07-30T12:31:51Z",

@@ -1,0 +1,13 @@
+{
+  "fullName": "etaHEN/etaHEN",
+  "fetchedAt": "2027-01-02T12:14:46.567Z",
+  "topics": [],
+  "openIssues": 28,
+  "homepage": null,
+  "license": "GPL-3.0",
+  "createdAt": "2023-10-25T06:08:24Z",
+  "pushedAt": "2026-12-31T20:57:19Z",
+  "readmeExcerpt": "Current version: 3.0 Beta\n\n⚠️ 3.0 is a beta. Back up your save data first, and do not use Rest Mode. On firmware 14.42 the console can crash and restart when waking up, and similar reports on 14.xx mention storage repairs and data loss. Turn off automatic Rest Mode and use a full shutdown instead.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/196408783?v=4",
+  "descriptionZh": "AIO HEN 有效负载"
+}

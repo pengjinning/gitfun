@@ -1,0 +1,15 @@
+{
+  "fullName": "google/benchmark",
+  "fetchedAt": "2027-01-02T12:14:39.833Z",
+  "topics": [
+    "benchmark"
+  ],
+  "openIssues": 180,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2013-12-12T00:10:48Z",
+  "pushedAt": "2027-01-02T03:58:33Z",
+  "readmeExcerpt": "A library to benchmark code snippets, similar to unit tests. Example:\n\nstatic void BMSomeFunction(benchmark::State& state) { // Perform setup here for (auto : state) { // This code gets timed // Register the function as a benchmark BENCHMARK(BMSomeFunction); // Run the benchmark",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+  "descriptionZh": "微基准支持库"
+}

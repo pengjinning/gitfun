@@ -1,0 +1,21 @@
+{
+  "fullName": "Card-Forge/forge",
+  "fetchedAt": "2027-01-02T12:14:33.923Z",
+  "topics": [
+    "adventure",
+    "ai",
+    "android",
+    "java",
+    "magic-the-gathering",
+    "quest",
+    "rules-engine"
+  ],
+  "openIssues": 859,
+  "homepage": "https://card-forge.github.io/forge/",
+  "license": "GPL-3.0",
+  "createdAt": "2022-04-10T02:09:17Z",
+  "pushedAt": "2027-01-02T06:07:03Z",
+  "readmeExcerpt": "Join the Forge community on Discord!\n\nForge is a dynamic and open-source Rules Engine tailored for Magic: The Gathering enthusiasts. Developed by a community of passionate programmers, Forge allows players to explore the rich universe of MTG through a flexible, engaging platform.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/97579677?v=4",
+  "descriptionZh": "世界上最伟大的纸牌游戏的非官方规则引擎。"
+}

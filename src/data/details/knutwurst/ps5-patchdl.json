@@ -1,0 +1,32 @@
+{
+  "fullName": "knutwurst/ps5-patchdl",
+  "fetchedAt": "2027-01-02T12:14:46.089Z",
+  "topics": [
+    "c",
+    "download-manager",
+    "game-patches",
+    "game-updates",
+    "homebrew",
+    "libcurl",
+    "libmicrohttpd",
+    "parallel-downloads",
+    "playstation",
+    "playstation-4",
+    "playstation-5",
+    "ps4",
+    "ps5",
+    "ps5-homebrew",
+    "ps5-payload",
+    "ps5-tools",
+    "update-manager",
+    "web-ui"
+  ],
+  "openIssues": 5,
+  "homepage": "https://github.com/knutwurst/ps5-patchdl/releases/latest",
+  "license": "GPL-3.0",
+  "createdAt": "2026-06-23T05:52:26Z",
+  "pushedAt": "2027-01-02T11:34:24Z",
+  "readmeExcerpt": "PatchDL runs as a payload on the PS5 and serves a small web page. Open that page on your phone, your laptop or in the console's browser and you get a list of your installed games with their version and the latest update Sony has for them. Click Update, and PatchDL downloads the patch from Sony's servers and hands it to the console's own installer.\n\nA few things it does on top of that:",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/36196269?v=4",
+  "descriptionZh": "可通过任何浏览器为您的 PS5 和 PS4 游戏提供官方更新。 PatchDL 在 PS5 上运行，查找每个已安装游戏的最新更新，通过并行连接和恢复下载它，并将其安装在控制台上。适用于手机、笔记本电脑和电视的 Web UI，以及主屏幕图块。在固件 1.00 至 13.60 上运行。"
+}

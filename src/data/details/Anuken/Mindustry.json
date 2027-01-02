@@ -1,6 +1,6 @@
 {
   "fullName": "Anuken/Mindustry",
-  "fetchedAt": "2026-12-28T12:18:05.721Z",
+  "fetchedAt": "2027-01-02T12:14:36.586Z",
   "topics": [
     "android",
     "desktop",
@@ -13,7 +13,7 @@
     "sandbox-game",
     "tower-defense"
   ],
-  "openIssues": 87,
+  "openIssues": 93,
   "homepage": "https://mindustrygame.github.io",
   "license": "GPL-3.0",
   "createdAt": "2017-04-30T01:24:29Z",

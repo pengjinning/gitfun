@@ -1,0 +1,21 @@
+{
+  "fullName": "visgl/deck.gl",
+  "fetchedAt": "2027-01-02T12:14:21.426Z",
+  "topics": [
+    "data-visualization",
+    "geospatial-analysis",
+    "javascript",
+    "maps",
+    "python",
+    "visualization",
+    "webgl"
+  ],
+  "openIssues": 575,
+  "homepage": "https://deck.gl",
+  "license": "MIT",
+  "createdAt": "2015-12-15T08:38:29Z",
+  "pushedAt": "2027-01-01T03:56:02Z",
+  "readmeExcerpt": "GPU-powered, highly performant large-scale data visualization\n\ndeck.gl is designed to simplify high-performance, WebGL2/WebGPU based visualization of large data sets. Users can quickly get impressive visual results with minimal effort by composing existing layers, or leverage deck.gl's extensible architecture to address custom needs.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/46735142?v=4",
+  "descriptionZh": "WebGL2 支持的可视化框架"
+}

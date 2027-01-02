@@ -1,0 +1,33 @@
+{
+  "fullName": "simstudioai/sim",
+  "fetchedAt": "2027-01-02T12:14:14.518Z",
+  "topics": [
+    "agent-workflow",
+    "agentic-workflow",
+    "agents",
+    "ai",
+    "aiagents",
+    "anthropic",
+    "artificial-intelligence",
+    "automation",
+    "background-agents",
+    "deepseek",
+    "gemini",
+    "mcp",
+    "nextjs",
+    "observability",
+    "openai",
+    "rag",
+    "react",
+    "typescript",
+    "workflow-automation"
+  ],
+  "openIssues": 380,
+  "homepage": "https://www.sim.ai",
+  "license": "Apache-2.0",
+  "createdAt": "2025-01-05T22:47:49Z",
+  "pushedAt": "2027-01-02T12:10:46Z",
+  "readmeExcerpt": "Sim connects your systems and teams into a knowledge graph of every process, kept current for your agents.\n\nSim gives each team a workspace for its agents, tables and files, with a live dashboard of their work.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/199344406?v=4",
+  "descriptionZh": "将公司工作流程转化为后台代理。 280 多个集成、持久执行和可观察性。"
+}

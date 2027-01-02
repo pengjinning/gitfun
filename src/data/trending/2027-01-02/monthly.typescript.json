@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "monthly",
   "language": "TypeScript",
   "source": "scrape",
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 17425,
-      "forks": 1129,
+      "totalStars": 17517,
+      "forks": 1134,
       "starsToday": 15627,
       "rank": 1
     },
@@ -25,8 +25,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 230315,
-      "forks": 15093,
+      "totalStars": 230846,
+      "forks": 15148,
       "starsToday": 81861,
       "rank": 2
     },
@@ -38,8 +38,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 34548,
-      "forks": 3680,
+      "totalStars": 34686,
+      "forks": 3696,
       "starsToday": 13642,
       "rank": 3
     },
@@ -51,10 +51,23 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 29486,
-      "forks": 1904,
+      "totalStars": 29538,
+      "forks": 1905,
       "starsToday": 13793,
       "rank": 4
+    },
+    {
+      "fullName": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 5353,
+      "forks": 8508,
+      "starsToday": 2507,
+      "rank": 5
     },
     {
       "fullName": "heygen-com/hyperframes",
@@ -64,22 +77,9 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 118376,
-      "forks": 11658,
+      "totalStars": 118562,
+      "forks": 11701,
       "starsToday": 24688,
-      "rank": 5
-    },
-    {
-      "fullName": "Infisical/infisical",
-      "owner": "Infisical",
-      "name": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 34644,
-      "forks": 2802,
-      "starsToday": 3806,
       "rank": 6
     },
     {
@@ -90,10 +90,23 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 96763,
-      "forks": 14830,
+      "totalStars": 96798,
+      "forks": 14835,
       "starsToday": 5687,
       "rank": 7
+    },
+    {
+      "fullName": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 34653,
+      "forks": 2802,
+      "starsToday": 3806,
+      "rank": 8
     },
     {
       "fullName": "arjun988/blender-skills",
@@ -103,10 +116,10 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 10688,
-      "forks": 883,
+      "totalStars": 10720,
+      "forks": 885,
       "starsToday": 5114,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "immich-app/immich",
@@ -116,10 +129,10 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 125066,
-      "forks": 8182,
+      "totalStars": 125077,
+      "forks": 8187,
       "starsToday": 4775,
-      "rank": 9
+      "rank": 10
     },
     {
       "fullName": "KeygraphHQ/shannon",
@@ -129,22 +142,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 56559,
-      "forks": 6660,
+      "totalStars": 56631,
+      "forks": 6667,
       "starsToday": 3975,
-      "rank": 10
-    },
-    {
-      "fullName": "bookorbit/bookorbit",
-      "owner": "bookorbit",
-      "name": "bookorbit",
-      "url": "https://github.com/bookorbit/bookorbit",
-      "description": "BookOrbit: Your Reading Space",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 9342,
-      "forks": 727,
-      "starsToday": 2437,
       "rank": 11
     },
     {
@@ -155,10 +155,23 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 38084,
+      "totalStars": 38096,
       "forks": 1884,
       "starsToday": 2224,
       "rank": 12
+    },
+    {
+      "fullName": "bookorbit/bookorbit",
+      "owner": "bookorbit",
+      "name": "bookorbit",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "description": "BookOrbit: Your Reading Space",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 9362,
+      "forks": 729,
+      "starsToday": 2437,
+      "rank": 13
     },
     {
       "fullName": "honojs/hono",
@@ -168,10 +181,23 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 33785,
-      "forks": 1678,
+      "totalStars": 33788,
+      "forks": 1677,
       "starsToday": 876,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "fullName": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 10536,
+      "forks": 747,
+      "starsToday": 4944,
+      "rank": 15
     },
     {
       "fullName": "THU-MAIC/OpenMAIC",
@@ -181,10 +207,10 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 49940,
-      "forks": 7651,
+      "totalStars": 49973,
+      "forks": 7655,
       "starsToday": 4730,
-      "rank": 14
+      "rank": 16
     },
     {
       "fullName": "pascalorg/editor",
@@ -194,10 +220,10 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 27178,
-      "forks": 3411,
+      "totalStars": 27182,
+      "forks": 3410,
       "starsToday": 1326,
-      "rank": 15
+      "rank": 17
     },
     {
       "fullName": "pingdotgg/t3code",
@@ -207,35 +233,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 120735,
-      "forks": 19561,
+      "totalStars": 120985,
+      "forks": 19591,
       "starsToday": 35178,
-      "rank": 16
-    },
-    {
-      "fullName": "trpc/trpc",
-      "owner": "trpc",
-      "name": "trpc",
-      "url": "https://github.com/trpc/trpc",
-      "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 41184,
-      "forks": 1833,
-      "starsToday": 565,
-      "rank": 17
-    },
-    {
-      "fullName": "CherryHQ/cherry-studio",
-      "owner": "CherryHQ",
-      "name": "cherry-studio",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "totalStars": 55067,
-      "forks": 5532,
-      "starsToday": 1268,
       "rank": 18
     },
     {
@@ -246,10 +246,36 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 15330,
-      "forks": 1693,
+      "totalStars": 15338,
+      "forks": 1695,
       "starsToday": 993,
       "rank": 19
+    },
+    {
+      "fullName": "trpc/trpc",
+      "owner": "trpc",
+      "name": "trpc",
+      "url": "https://github.com/trpc/trpc",
+      "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 41189,
+      "forks": 1834,
+      "starsToday": 565,
+      "rank": 20
+    },
+    {
+      "fullName": "CherryHQ/cherry-studio",
+      "owner": "CherryHQ",
+      "name": "cherry-studio",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "totalStars": 55075,
+      "forks": 5539,
+      "starsToday": 1268,
+      "rank": 21
     },
     {
       "fullName": "ant-design/ant-design",
@@ -259,23 +285,23 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 100870,
-      "forks": 54667,
+      "totalStars": 100878,
+      "forks": 54668,
       "starsToday": 554,
-      "rank": 20
+      "rank": 22
     },
     {
-      "fullName": "TanStack/query",
-      "owner": "TanStack",
-      "name": "query",
-      "url": "https://github.com/TanStack/query",
-      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "fullName": "sansan0/TrendRadar",
+      "owner": "sansan0",
+      "name": "TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "totalStars": 50960,
-      "forks": 4238,
-      "starsToday": 580,
-      "rank": 21
+      "totalStars": 65372,
+      "forks": 25091,
+      "starsToday": 1514,
+      "rank": 23
     }
   ]
 }

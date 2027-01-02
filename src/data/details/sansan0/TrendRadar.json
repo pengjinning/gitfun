@@ -1,6 +1,6 @@
 {
   "fullName": "sansan0/TrendRadar",
-  "fetchedAt": "2026-12-23T12:16:36.265Z",
+  "fetchedAt": "2027-01-02T12:14:16.415Z",
   "topics": [
     "ai",
     "bark",
@@ -23,12 +23,12 @@
     "web-search",
     "wechat"
   ],
-  "openIssues": 37,
-  "homepage": "https://sansan0.github.io/TrendRadar/",
+  "openIssues": 32,
+  "homepage": "https://trendradar.sandev.cc/",
   "license": "GPL-3.0",
   "createdAt": "2025-04-28T11:42:16Z",
-  "pushedAt": "2026-12-18T14:04:57Z",
-  "readmeExcerpt": "💡 点击下方链接可快速跳转到对应章节。部署推荐从「快速开始」入手，需要详细自定义请看「配置详解」\n\n感谢为项目点 star 的观众们，fork 你所欲也，star 我所欲也，两者得兼😍是对开源精神最好的支持",
+  "pushedAt": "2026-12-26T12:41:40Z",
+  "readmeExcerpt": "首次部署请看快速开始，自定义新闻来源、筛选规则和推送时间请看配置详解。\n\n感谢为项目点 star 的观众们，fork 你所欲也，star 我所欲也，两者得兼😍是对开源精神最好的支持",
   "avatarUrl": "https://avatars.githubusercontent.com/u/77180927?v=4",
   "descriptionZh": null
 }

@@ -1,6 +1,6 @@
 {
   "fullName": "Thysrael/Horizon",
-  "fetchedAt": "2027-01-01T06:20:07.675Z",
+  "fetchedAt": "2027-01-02T12:14:59.631Z",
   "topics": [
     "aggregator",
     "feishu-bot",
@@ -12,12 +12,12 @@
     "python",
     "webhook"
   ],
-  "openIssues": 18,
+  "openIssues": 9,
   "homepage": "https://www.horizon1123.top",
   "license": "MIT",
   "createdAt": "2026-02-20T08:22:45Z",
-  "pushedAt": "2027-01-01T05:58:21Z",
-  "readmeExcerpt": "v2.1.0: Bluesky, GitHub Trending & WeCom Delivery v2.0.0: Custom Profiles\n\nAll releases → · Changelog",
+  "pushedAt": "2027-01-02T10:12:31Z",
+  "readmeExcerpt": "v2.2.0: Zhihu, Reddit, Mastodon & Smarter Content Filtering v2.1.0: Bluesky, GitHub Trending & WeCom Delivery v2.0.0: Custom Profiles\n\nAll releases → · Changelog",
   "avatarUrl": "https://avatars.githubusercontent.com/u/72613958?v=4",
   "descriptionZh": null
 }

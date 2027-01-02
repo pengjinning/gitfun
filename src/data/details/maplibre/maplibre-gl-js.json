@@ -1,0 +1,21 @@
+{
+  "fullName": "maplibre/maplibre-gl-js",
+  "fetchedAt": "2027-01-02T12:14:16.902Z",
+  "topics": [
+    "hacktoberfest",
+    "maplibre",
+    "maplibre-gl",
+    "maplibre-gl-js",
+    "typescript",
+    "webgl2",
+    "webgpu"
+  ],
+  "openIssues": 338,
+  "homepage": "https://maplibre.org/maplibre-gl-js/docs/",
+  "license": null,
+  "createdAt": "2020-12-08T22:42:56Z",
+  "pushedAt": "2027-01-02T05:59:06Z",
+  "readmeExcerpt": "MapLibre GL JS is an open-source library for publishing maps on your websites or webview based apps. Fast displaying of maps is possible thanks to GPU-accelerated vector tile rendering.\n\nIt originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020. The library's initial versions (1.x) were intended to be a drop-in replacement for the Mapbox’s OSS version (1.x) with additional functionality, but have evolved a lot since then.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/75709127?v=4",
+  "descriptionZh": "MapLibre GL JS - 浏览器中的交互式矢量平铺地图"
+}

@@ -1,0 +1,21 @@
+{
+  "fullName": "streamyfin/streamyfin",
+  "fetchedAt": "2027-01-02T12:14:19.641Z",
+  "topics": [
+    "android",
+    "androidtv",
+    "appletv",
+    "ios",
+    "jellyfin",
+    "jellyfin-client",
+    "streaming-client"
+  ],
+  "openIssues": 268,
+  "homepage": "https://streamyfin.app/",
+  "license": "MPL-2.0",
+  "createdAt": "2024-07-31T21:20:53Z",
+  "pushedAt": "2027-01-02T12:13:14Z",
+  "readmeExcerpt": "A free and open source Jellyfin client\n\nServer admins can install the Streamyfin plugin to set Streamyfin's settings once for every user: Seerr sign-in, the default audio and subtitle languages, the download method, the search provider and the layout of the Home tab. A Jellyfin server whose administrator restricted the allowed origins (CORS) must add https://streamyfin.github.io, where Streamyfin's Cast receiver is served. By default Jellyfin accepts every origin.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/193271640?v=4",
+  "descriptionZh": "使用 Expo 构建的现代 Jellyfin 客户端"
+}

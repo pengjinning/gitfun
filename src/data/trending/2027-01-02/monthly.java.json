@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "monthly",
   "language": "Java",
   "source": "scrape",
@@ -13,9 +13,22 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 34610,
-      "forks": 15839,
+      "forks": 15840,
       "starsToday": 496,
       "rank": 1
+    },
+    {
+      "fullName": "TelegramMessenger/Telegram-Android",
+      "owner": "TelegramMessenger",
+      "name": "Telegram-Android",
+      "url": "https://github.com/TelegramMessenger/Telegram-Android",
+      "description": "Telegram for Android source",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 30935,
+      "forks": 11366,
+      "starsToday": 497,
+      "rank": 2
     },
     {
       "fullName": "keycloak/keycloak",
@@ -26,21 +39,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "totalStars": 38841,
-      "forks": 9477,
+      "forks": 9483,
       "starsToday": 761,
-      "rank": 2
-    },
-    {
-      "fullName": "TelegramMessenger/Telegram-Android",
-      "owner": "TelegramMessenger",
-      "name": "Telegram-Android",
-      "url": "https://github.com/TelegramMessenger/Telegram-Android",
-      "description": "Telegram for Android source",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 30928,
-      "forks": 11361,
-      "starsToday": 497,
       "rank": 3
     },
     {
@@ -51,10 +51,36 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 68442,
-      "forks": 8975,
+      "totalStars": 68471,
+      "forks": 8979,
       "starsToday": 2476,
       "rank": 4
+    },
+    {
+      "fullName": "traccar/traccar",
+      "owner": "traccar",
+      "name": "traccar",
+      "url": "https://github.com/traccar/traccar",
+      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 8521,
+      "forks": 3600,
+      "starsToday": 310,
+      "rank": 5
+    },
+    {
+      "fullName": "hxreborn/morphe-patches",
+      "owner": "hxreborn",
+      "name": "morphe-patches",
+      "url": "https://github.com/hxreborn/morphe-patches",
+      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 1020,
+      "forks": 69,
+      "starsToday": 536,
+      "rank": 6
     },
     {
       "fullName": "apache/cassandra",
@@ -67,33 +93,20 @@
       "totalStars": 10211,
       "forks": 4014,
       "starsToday": 90,
-      "rank": 5
-    },
-    {
-      "fullName": "traccar/traccar",
-      "owner": "traccar",
-      "name": "traccar",
-      "url": "https://github.com/traccar/traccar",
-      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 8520,
-      "forks": 3600,
-      "starsToday": 310,
-      "rank": 6
-    },
-    {
-      "fullName": "hxreborn/morphe-patches",
-      "owner": "hxreborn",
-      "name": "morphe-patches",
-      "url": "https://github.com/hxreborn/morphe-patches",
-      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 1018,
-      "forks": 69,
-      "starsToday": 536,
       "rank": 7
+    },
+    {
+      "fullName": "MorpheApp/morphe-patches",
+      "owner": "MorpheApp",
+      "name": "morphe-patches",
+      "url": "https://github.com/MorpheApp/morphe-patches",
+      "description": "Morphe Patches",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 6040,
+      "forks": 581,
+      "starsToday": 769,
+      "rank": 8
     },
     {
       "fullName": "zalexdev/strykerapp",
@@ -103,10 +116,10 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 2629,
-      "forks": 390,
+      "totalStars": 2630,
+      "forks": 391,
       "starsToday": 443,
-      "rank": 8
+      "rank": 9
     },
     {
       "fullName": "AbdurazaaqMohammed/MP-Manager",
@@ -116,22 +129,9 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 1294,
+      "totalStars": 1299,
       "forks": 174,
       "starsToday": 555,
-      "rank": 9
-    },
-    {
-      "fullName": "microg/GmsCore",
-      "owner": "microg",
-      "name": "GmsCore",
-      "url": "https://github.com/microg/GmsCore",
-      "description": "Free implementation of Play Services",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 16100,
-      "forks": 3537,
-      "starsToday": 577,
       "rank": 10
     },
     {
@@ -142,36 +142,23 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 3050,
-      "forks": 1477,
+      "totalStars": 3052,
+      "forks": 1481,
       "starsToday": 199,
       "rank": 11
     },
     {
-      "fullName": "MorpheApp/morphe-patches",
-      "owner": "MorpheApp",
-      "name": "morphe-patches",
-      "url": "https://github.com/MorpheApp/morphe-patches",
-      "description": "Morphe Patches",
+      "fullName": "microg/GmsCore",
+      "owner": "microg",
+      "name": "GmsCore",
+      "url": "https://github.com/microg/GmsCore",
+      "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6030,
-      "forks": 581,
-      "starsToday": 769,
+      "totalStars": 16102,
+      "forks": 3538,
+      "starsToday": 577,
       "rank": 12
-    },
-    {
-      "fullName": "TeamNewPipe/NewPipe",
-      "owner": "TeamNewPipe",
-      "name": "NewPipe",
-      "url": "https://github.com/TeamNewPipe/NewPipe",
-      "description": "A libre lightweight streaming front-end for Android.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 41760,
-      "forks": 4186,
-      "starsToday": 822,
-      "rank": 13
     },
     {
       "fullName": "unitycatalog/unitycatalog",
@@ -184,33 +171,33 @@
       "totalStars": 4517,
       "forks": 823,
       "starsToday": 933,
+      "rank": 13
+    },
+    {
+      "fullName": "halo-dev/halo",
+      "owner": "halo-dev",
+      "name": "halo",
+      "url": "https://github.com/halo-dev/halo",
+      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "totalStars": 40928,
+      "forks": 10294,
+      "starsToday": 555,
       "rank": 14
     },
     {
-      "fullName": "libgdx/libgdx",
-      "owner": "libgdx",
-      "name": "libgdx",
-      "url": "https://github.com/libgdx/libgdx",
-      "description": "Desktop/Android/HTML5/iOS Java game development framework",
+      "fullName": "TeamNewPipe/NewPipe",
+      "owner": "TeamNewPipe",
+      "name": "NewPipe",
+      "url": "https://github.com/TeamNewPipe/NewPipe",
+      "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 25713,
-      "forks": 6551,
-      "starsToday": 188,
+      "totalStars": 41766,
+      "forks": 4186,
+      "starsToday": 822,
       "rank": 15
-    },
-    {
-      "fullName": "ghorbelhamdi/buddy-android",
-      "owner": "ghorbelhamdi",
-      "name": "buddy-android",
-      "url": "https://github.com/ghorbelhamdi/buddy-android",
-      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "totalStars": 930,
-      "forks": 156,
-      "starsToday": 554,
-      "rank": 16
     },
     {
       "fullName": "PaperMC/Paper",
@@ -220,23 +207,23 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 12929,
+      "totalStars": 12930,
       "forks": 3590,
       "starsToday": 106,
-      "rank": 17
+      "rank": 16
     },
     {
-      "fullName": "yashoncode/meetube",
-      "owner": "yashoncode",
-      "name": "meetube",
-      "url": "https://github.com/yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
+      "fullName": "ghorbelhamdi/buddy-android",
+      "owner": "ghorbelhamdi",
+      "name": "buddy-android",
+      "url": "https://github.com/ghorbelhamdi/buddy-android",
+      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 968,
-      "forks": 98,
-      "starsToday": 507,
-      "rank": 18
+      "totalStars": 943,
+      "forks": 160,
+      "starsToday": 554,
+      "rank": 17
     },
     {
       "fullName": "crimera/piko",
@@ -246,10 +233,10 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "totalStars": 6544,
-      "forks": 343,
+      "totalStars": 6549,
+      "forks": 345,
       "starsToday": 414,
-      "rank": 19
+      "rank": 18
     }
   ]
 }

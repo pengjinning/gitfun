@@ -1,6 +1,6 @@
 {
   "fullName": "krakenfx/kraken-cli",
-  "fetchedAt": "2026-12-31T12:17:01.850Z",
+  "fetchedAt": "2027-01-02T12:14:28.314Z",
   "topics": [
     "ai-agents",
     "algorithmic-trading",
@@ -23,12 +23,12 @@
     "trading",
     "trading-bot"
   ],
-  "openIssues": 14,
+  "openIssues": 13,
   "homepage": "https://kraken.com/kraken-cli",
   "license": "MIT",
   "createdAt": "2026-03-06T22:18:12Z",
   "pushedAt": "2026-12-10T18:19:47Z",
   "readmeExcerpt": "Trade Kraken from your terminal or connect it to Grok Bot, Claude, Cursor, and Codex. One install covers crypto, xStocks\\, forex, and futures with built-in MCP, structured JSON output, and live-price paper trading that needs no account.\n\nAI agents: read llms.txt, then CONTEXT.md (under 20 KB), then the rules and sign-in steps. Ask your human before you install and before every live order: the CLI does not ask. Never start kraken auth login yourself or ask for API keys in chat.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/3487933?v=4",
-  "descriptionZh": "通过您的终端或AI代理在Kraken上交易加密货币、代币化股票、外汇和期货。内置适用于Claude、Codex和Cursor的MCP服务器，提供JSON输出，以及基于实时价格的模拟交易。"
+  "descriptionZh": "从您的终端或人工智能代理在 Kraken 上交易加密货币、代币化股票、外汇和期货。内置 MCP 服务器，用于 Claude、Codex 和 Cursor、JSON 输出以及实时价格纸质交易。"
 }

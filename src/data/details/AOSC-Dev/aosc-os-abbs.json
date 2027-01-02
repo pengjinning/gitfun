@@ -1,0 +1,18 @@
+{
+  "fullName": "AOSC-Dev/aosc-os-abbs",
+  "fetchedAt": "2027-01-02T12:15:14.825Z",
+  "topics": [
+    "abbs",
+    "acbs",
+    "aosc-os",
+    "autobuild"
+  ],
+  "openIssues": 296,
+  "homepage": "https://packages.aosc.io",
+  "license": "GPL-2.0",
+  "createdAt": "2015-04-17T05:28:49Z",
+  "pushedAt": "2027-01-02T12:00:05Z",
+  "readmeExcerpt": "The AOSC OS ABBS Tree contains build configurations and scripts for all packages made available in the official AOSC OS repository, organised in a tree-like fashion. The \"Tree\" is split into three main classes and various sub-categories:\n\ncore- contains components of the AOSC OS Core. app- contains applications. desktop- contains desktop environments and their supporting libraries. lang- contains programming language support stacks. meta- contains meta packages (-base). runtime- contains runtime libraries and data.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6059785?v=4",
+  "descriptionZh": "用于 AOSC OS 软件包元数据、构建配置、脚本和补丁的 ABBS/ACBS 树"
+}

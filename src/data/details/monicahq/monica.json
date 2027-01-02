@@ -1,0 +1,21 @@
+{
+  "fullName": "monicahq/monica",
+  "fetchedAt": "2027-01-02T12:14:13.998Z",
+  "topics": [
+    "crm",
+    "family",
+    "friends",
+    "laravel",
+    "php",
+    "prm",
+    "social"
+  ],
+  "openIssues": 430,
+  "homepage": "https://www.monicahq.com",
+  "license": "AGPL-3.0",
+  "createdAt": "2017-02-17T00:02:58Z",
+  "pushedAt": "2027-01-02T12:03:59Z",
+  "readmeExcerpt": "Monica is an open-source personal database for documenting your life. It helps you remember the people you care about, the things you own, the experiences you live, and the knowledge you accumulate, while keeping you in control of your information.\n\nMonica started as a personal CRM. Remembering the people you care about is still at its heart. Write down a dinner with a friend once and you can find it on your vault's timeline and on their page. Keep the recipe in a note, too, so you can make it again next year.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25832602?v=4",
+  "descriptionZh": "为您的座席提供个人 CRM 和后端。记住有关您的朋友、家人和业务关系的一切。"
+}

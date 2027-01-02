@@ -1,0 +1,23 @@
+{
+  "fullName": "unicode-org/icu",
+  "fetchedAt": "2027-01-02T12:14:42.961Z",
+  "topics": [
+    "c-plus-plus",
+    "cpp",
+    "i18n",
+    "icu",
+    "icu4c",
+    "icu4j",
+    "java",
+    "unicode",
+    "unicode-consortium"
+  ],
+  "openIssues": 220,
+  "homepage": "https://icu.unicode.org/",
+  "license": null,
+  "createdAt": "2016-01-08T02:42:32Z",
+  "pushedAt": "2027-01-01T13:27:46Z",
+  "readmeExcerpt": "This is the repository for the International Components for Unicode. The ICU project is under the stewardship of The Unicode Consortium.\n\nSource: https://github.com/unicode-org/icu Bugs: https://unicode-org.atlassian.net/projects/ICU API Docs: https://unicode-org.github.io/icu-docs/ User Guide: https://unicode-org.github.io/icu/",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13873561?v=4",
+  "descriptionZh": "ICU项目源代码之家。"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "poteto/hiring-without-whiteboards",
-  "fetchedAt": "2026-12-31T12:16:09.013Z",
+  "fetchedAt": "2027-01-02T12:14:21.862Z",
   "topics": [
     "airtable",
     "hiring",
@@ -10,11 +10,11 @@
     "tech",
     "whiteboard"
   ],
-  "openIssues": 11,
+  "openIssues": 10,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2017-03-15T05:09:01Z",
-  "pushedAt": "2026-12-26T22:10:18Z",
+  "pushedAt": "2026-12-31T17:25:16Z",
   "readmeExcerpt": "A list of companies (or teams) that don't do \"whiteboard\" interviews. \"Whiteboards\" are used as a metaphor, and are a symbol for the kinds of CS trivia questions that are associated with bad interview practices. Whiteboards are not bad – CS trivia questions are. Using sites like HackerRank/LeetCode probably fall into a similar category.\n\nThe companies and teams listed here use interview techniques and questions that resemble day-to-day work. For example, pairing on a real world problem or a paid/unpaid take home exercise. Read (and contribute to) our recommendations for ways to conduct better interviews.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/1390709?v=4",
   "descriptionZh": "⭐️ 招聘流程没有问题的公司"

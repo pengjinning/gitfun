@@ -1,6 +1,6 @@
 {
   "fullName": "HKUDS/Vibe-Trading",
-  "fetchedAt": "2027-01-01T06:20:13.879Z",
+  "fetchedAt": "2027-01-02T12:15:04.096Z",
   "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -13,12 +13,12 @@
     "quantitative-finance",
     "trading"
   ],
-  "openIssues": 140,
+  "openIssues": 117,
   "homepage": "https://vibetrading.wiki/",
   "license": "MIT",
   "createdAt": "2026-04-01T09:52:20Z",
-  "pushedAt": "2027-01-01T05:18:36Z",
-  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2026-12-31 ⚡ A simpler Agent loop with fewer repeated searches and tool calls. We shortened the system prompt and the tool and skill lists. The Agent now loads task-specific instructions with the relevant skill. - Fewer redundant checks. The Agent recognizes repeated search results and can finish a comparison once it has the requested figures. It checks other sources when you ask or when sources disagree on the same metric. - Complete financial statement pages. We removed the 200-column cutoff. The Agent and MCP can show selected metrics while keeping the full page locally for follow-up questions. - Better handling of long conversations and uploads.…",
+  "pushedAt": "2027-01-02T04:35:43Z",
+  "readmeExcerpt": "Vibe-Trading: Your Personal Trading Agent\n\n2027-01-02 📌 Pin the conversations you use most and archive completed research. Pin or archive chats directly from the sidebar. Desktop and Web share these changes when connected to the same server. Archived conversations remain searchable and can be restored from Settings → Archived chats. Scheduled research continues to run. 6ac73b10 · 0f095f6e - Backtest with complete data. Strict perpetual backtests reject frozen snapshots with missing candles that could skip funding settlements. Short positions require finite borrowing rates. Monthly and quarterly rebalancing now works when a backtest starts near a calendar boundary. #2679 633e3ed6 · #2604…",
   "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
   "descriptionZh": "“Vibe-Trading：您的个人交易代理”"
 }

@@ -1,0 +1,13 @@
+{
+  "fullName": "openai/openai-live-esp32",
+  "fetchedAt": "2027-01-02T12:15:12.527Z",
+  "topics": [],
+  "openIssues": 27,
+  "homepage": null,
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-05T23:37:16Z",
+  "pushedAt": "2026-12-31T07:07:21Z",
+  "readmeExcerpt": "Experimental project. Not officially supported by OpenAI. This is a proof of concept, with no stability guarantees or support commitment.\n\non supported ESP32 boards. The project has two parts.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "descriptionZh": "适用于 ESP32-S3 的实验性 Live API SDK，带 Waveshare 语音应用。未获得 OpenAI 的官方支持。"
+}

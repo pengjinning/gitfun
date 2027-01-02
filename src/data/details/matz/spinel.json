@@ -1,12 +1,12 @@
 {
   "fullName": "matz/spinel",
-  "fetchedAt": "2026-12-30T12:16:32.107Z",
+  "fetchedAt": "2027-01-02T12:15:13.337Z",
   "topics": [],
-  "openIssues": 544,
+  "openIssues": 221,
   "homepage": null,
   "license": "MIT",
   "createdAt": "2026-03-25T07:29:02Z",
-  "pushedAt": "2026-12-30T12:04:59Z",
+  "pushedAt": "2027-01-02T12:09:03Z",
   "readmeExcerpt": "Spinel compiles Ruby source code into standalone native executables. It performs whole-program type inference and generates optimized C code, achieving significant speedups over CRuby.\n\nThe compiler is a single self-contained C binary: it parses Ruby (via libprism), infers types across the whole program, emits C, and invokes the system cc to produce a native executable -- no Ruby runtime and no chained helper binaries at compile time. (Spinel was previously written in a self-hosting Ruby subset; that backend is preserved on the self-host branch -- see History.)",
   "avatarUrl": "https://avatars.githubusercontent.com/u/30733?v=4",
   "descriptionZh": "Ruby AOT 编译器"

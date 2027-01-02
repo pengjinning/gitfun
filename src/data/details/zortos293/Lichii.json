@@ -1,0 +1,16 @@
+{
+  "fullName": "zortos293/Lichii",
+  "fetchedAt": "2027-01-02T12:14:38.059Z",
+  "topics": [
+    "switch",
+    "switch2"
+  ],
+  "openIssues": 550,
+  "homepage": "https://lichii.zortos.me",
+  "license": "GPL-3.0",
+  "createdAt": "2026-10-31T14:17:26Z",
+  "pushedAt": "2027-01-02T12:14:32Z",
+  "readmeExcerpt": "⚠️ Lichii has no official website ⚠️\n\nLichii has no official website. The only site run by this project is the game compatibility website, lichii.zortos.me, for compatibility reports only. Download Lichii only from this repository's releases page. Any other \"Lichii\" website or download (such as lichii.org) is not ours and may contain malware (#545).",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/65777760?v=4",
+  "descriptionZh": "任天堂 Switch 1/2 模拟器"
+}

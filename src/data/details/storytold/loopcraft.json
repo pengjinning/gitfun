@@ -1,0 +1,13 @@
+{
+  "fullName": "storytold/loopcraft",
+  "fetchedAt": "2027-01-02T12:14:27.915Z",
+  "topics": [],
+  "openIssues": 142,
+  "homepage": "https://getartcraft.com/apps/loopcraft",
+  "license": "Apache-2.0",
+  "createdAt": "2026-10-15T02:38:44Z",
+  "pushedAt": "2027-01-02T08:05:28Z",
+  "readmeExcerpt": "ArtCraft is a community of artists from all walks of life. Digital, generative, music, games &mdash; if you make things, you're one of us. Come say hi on Discord.\n\nFour demo songs come with the app, each an original composition written for it and played only by LoopCraft's own instruments and effects. Open them from File ▸ Demo songs, or render one without a window: loopcraft-cli render --demo -o song.wav.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/76897702?v=4",
+  "descriptionZh": "LoopCraft：一个开源音乐制作工作室和节拍制作者，用纯 Rust 从头开始​​编写"
+}

@@ -1,6 +1,6 @@
 {
   "fullName": "BaaRai/ARTEX",
-  "fetchedAt": "2027-01-01T06:20:06.026Z",
+  "fetchedAt": "2027-01-02T12:15:06.897Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -13,6 +13,7 @@
     "llm",
     "mcp",
     "nextjs",
+    "offensive-security",
     "penetration-testing",
     "pentest",
     "postgresql",
@@ -20,15 +21,14 @@
     "red-team",
     "security",
     "security-automation",
-    "sqlite",
     "typescript"
   ],
-  "openIssues": 324,
+  "openIssues": 332,
   "homepage": null,
   "license": "AGPL-3.0",
   "createdAt": "2026-10-08T21:14:39Z",
-  "pushedAt": "2026-12-31T17:31:58Z",
-  "readmeExcerpt": "ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets.\n\nIt explores, it doesn't chat. Goal decomposition, intent dispatch, worker execution and write-back form a closed loop that keeps advancing until the goal is proven. Two graphs, one audit trail. The shared asset graph says…",
+  "pushedAt": "2027-01-02T07:25:00Z",
+  "readmeExcerpt": "Led and developed by BaaRai and 275+ contributors (3,400+ commits since v0.3.15). Thanks to Autumn-27 for the early v0.3.15 foundation (457 commits, repository no longer public); modern ARTEX has since been largely rebuilt and expanded here with isolated Docker/Kubernetes sandboxes, Linux Landlock, deterministic Go verifiers, replayable proof bundles, live browser sessions, Stateful Twin, and offline AD, cloud, source, binary, and Android analysis.\n\nARTEX is not a chat wrapper around a scanner. It runs a closed exploration loop over two linked graphs (assets and reasoning), backed by real protocol verifiers and strict execution boundaries.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4",
-  "descriptionZh": "ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。"
+  "descriptionZh": "自托管的自主渗透测试平台，具备可重放的证据包、确定性Go验证器和隔离的沙盒。"
 }

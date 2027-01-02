@@ -1,6 +1,6 @@
 {
   "fullName": "pingdotgg/t3code",
-  "fetchedAt": "2027-01-01T06:20:09.555Z",
+  "fetchedAt": "2027-01-02T12:15:01.809Z",
   "topics": [
     "agent-orchestration",
     "agents",
@@ -11,12 +11,12 @@
     "code",
     "vibe-coding"
   ],
-  "openIssues": 3702,
+  "openIssues": 3788,
   "homepage": "https://t3.codes",
   "license": "MIT",
   "createdAt": "2026-02-08T23:46:22Z",
-  "pushedAt": "2027-01-01T06:20:02Z",
+  "pushedAt": "2027-01-02T12:12:23Z",
   "readmeExcerpt": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nUse your existing agent subscription or API key. T3 Code is free and open source.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/89191727?v=4",
-  "descriptionZh": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式"
+  "descriptionZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式"
 }

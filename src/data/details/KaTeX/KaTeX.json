@@ -1,0 +1,19 @@
+{
+  "fullName": "KaTeX/KaTeX",
+  "fetchedAt": "2027-01-02T12:14:17.344Z",
+  "topics": [
+    "javascript",
+    "katex",
+    "latex",
+    "math",
+    "math-typesetting"
+  ],
+  "openIssues": 427,
+  "homepage": "https://katex.org",
+  "license": "MIT",
+  "createdAt": "2013-07-05T09:01:54Z",
+  "pushedAt": "2027-01-02T08:17:30Z",
+  "readmeExcerpt": "KaTeX is a fast, easy-to-use JavaScript library for TeX math rendering on the web.\n\nFast: KaTeX renders its math synchronously and doesn't need to reflow the page. See how it compares to a competitor in this speed test. Print quality: KaTeX's layout is based on Donald Knuth's TeX, the gold standard for math typesetting. Self contained: KaTeX has no dependencies and can easily be bundled with your website resources. Server side rendering: KaTeX produces the same output regardless of browser or environment, so you can pre-render expressions using Node.js and send them as plain HTML.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/31191489?v=4",
+  "descriptionZh": "网络快速数学排版。"
+}

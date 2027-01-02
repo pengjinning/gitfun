@@ -1,6 +1,6 @@
 {
   "fullName": "openai/tart",
-  "fetchedAt": "2026-12-30T12:17:05.864Z",
+  "fetchedAt": "2027-01-02T12:15:35.102Z",
   "topics": [
     "apple-silicon",
     "automation",
@@ -11,7 +11,7 @@
     "virtualization",
     "virtualization-framework"
   ],
-  "openIssues": 150,
+  "openIssues": 156,
   "homepage": "https://tart.run",
   "license": null,
   "createdAt": "2022-02-01T11:22:40Z",

@@ -1,13 +1,13 @@
 {
   "fullName": "zalify/offdesk",
-  "fetchedAt": "2026-12-29T12:16:37.740Z",
+  "fetchedAt": "2027-01-02T12:15:05.992Z",
   "topics": [],
   "openIssues": 9,
   "homepage": "https://offdesk.so",
   "license": "MIT",
   "createdAt": "2026-03-15T01:29:38Z",
-  "pushedAt": "2026-12-29T12:10:39Z",
+  "pushedAt": "2027-01-02T12:14:16Z",
   "readmeExcerpt": "Hire a whole AI team.\n\nLeave the work to them.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/110989096?v=4",
-  "descriptionZh": "在您自己的计算机上运行人工智能代理团队。自托管，包含 Claude Code、Codex 和 Antigravity。"
+  "descriptionZh": "在您自己的计算机上运行一个由 AI 代理组成的团队。自托管，配备 Claude Code、Codex 和 Antigravity。"
 }

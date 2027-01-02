@@ -1,0 +1,17 @@
+{
+  "fullName": "any-listen/any-listen",
+  "fetchedAt": "2027-01-02T12:14:17.802Z",
+  "topics": [
+    "any-listen",
+    "music-player",
+    "nas"
+  ],
+  "openIssues": 135,
+  "homepage": null,
+  "license": null,
+  "createdAt": "2025-01-26T07:49:28Z",
+  "pushedAt": "2027-01-02T08:03:12Z",
+  "readmeExcerpt": "This project is under active development and currently provides a desktop version, a mobile version (Android), and a web service version.\n\nDesktop & Mobile Version",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/196456887?v=4",
+  "descriptionZh": "跨平台私人音乐播放服务"
+}

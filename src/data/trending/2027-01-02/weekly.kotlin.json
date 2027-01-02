@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "weekly",
   "language": "Kotlin",
   "source": "scrape",
@@ -12,10 +12,23 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 1524,
-      "forks": 238,
+      "totalStars": 1536,
+      "forks": 240,
       "starsToday": 444,
       "rank": 1
+    },
+    {
+      "fullName": "SukiSU-Nova/SukiSU-Nova",
+      "owner": "SukiSU-Nova",
+      "name": "SukiSU-Nova",
+      "url": "https://github.com/SukiSU-Nova/SukiSU-Nova",
+      "description": "Kernel-based Android Root Solution & KPM",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 8191,
+      "forks": 1535,
+      "starsToday": 184,
+      "rank": 2
     },
     {
       "fullName": "recloudstream/cloudstream",
@@ -25,10 +38,23 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 11861,
-      "forks": 1364,
+      "totalStars": 11867,
+      "forks": 1366,
       "starsToday": 122,
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "fullName": "benbishop028-arch/Horizon-Maps",
+      "owner": "benbishop028-arch",
+      "name": "Horizon-Maps",
+      "url": "https://github.com/benbishop028-arch/Horizon-Maps",
+      "description": null,
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 450,
+      "forks": 47,
+      "starsToday": 82,
+      "rank": 4
     },
     {
       "fullName": "Akshayykadam/PixelBoard",
@@ -38,23 +64,10 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2560,
-      "forks": 172,
+      "totalStars": 2578,
+      "forks": 173,
       "starsToday": 299,
-      "rank": 3
-    },
-    {
-      "fullName": "LegadoTeam/legado",
-      "owner": "LegadoTeam",
-      "name": "legado",
-      "url": "https://github.com/LegadoTeam/legado",
-      "description": "Legado 3.0 Book Reader with powerful controls",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 2457,
-      "forks": 556,
-      "starsToday": 111,
-      "rank": 4
+      "rank": 5
     },
     {
       "fullName": "2dust/v2rayNG",
@@ -64,23 +77,23 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 69016,
-      "forks": 9065,
+      "totalStars": 69037,
+      "forks": 9069,
       "starsToday": 576,
-      "rank": 5
+      "rank": 6
     },
     {
-      "fullName": "utkarshdalal/GameNative",
-      "owner": "utkarshdalal",
-      "name": "GameNative",
-      "url": "https://github.com/utkarshdalal/GameNative",
-      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
+      "fullName": "yairm210/Unciv",
+      "owner": "yairm210",
+      "name": "Unciv",
+      "url": "https://github.com/yairm210/Unciv",
+      "description": "Open-source Android/Desktop remake of Civ V",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 12689,
-      "forks": 593,
-      "starsToday": 174,
-      "rank": 6
+      "totalStars": 11805,
+      "forks": 2100,
+      "starsToday": 40,
+      "rank": 7
     },
     {
       "fullName": "andreknieriem/open-headunit",
@@ -90,36 +103,10 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 4138,
-      "forks": 440,
+      "totalStars": 4144,
+      "forks": 443,
       "starsToday": 152,
-      "rank": 7
-    },
-    {
-      "fullName": "cx342662/CatTV",
-      "owner": "cx342662",
-      "name": "CatTV",
-      "url": "https://github.com/cx342662/CatTV",
-      "description": null,
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 1025,
-      "forks": 95,
-      "starsToday": 287,
       "rank": 8
-    },
-    {
-      "fullName": "fw867/hypercar",
-      "owner": "fw867",
-      "name": "hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "totalStars": 713,
-      "forks": 115,
-      "starsToday": 160,
-      "rank": 9
     },
     {
       "fullName": "JetBrains/kotlin",
@@ -129,10 +116,49 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 53758,
+      "totalStars": 53759,
       "forks": 6539,
       "starsToday": 89,
+      "rank": 9
+    },
+    {
+      "fullName": "xororz/local-dream",
+      "owner": "xororz",
+      "name": "local-dream",
+      "url": "https://github.com/xororz/local-dream",
+      "description": "Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 4591,
+      "forks": 351,
+      "starsToday": 118,
       "rank": 10
+    },
+    {
+      "fullName": "kuafuai/andee",
+      "owner": "kuafuai",
+      "name": "andee",
+      "url": "https://github.com/kuafuai/andee",
+      "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 3781,
+      "forks": 320,
+      "starsToday": 89,
+      "rank": 11
+    },
+    {
+      "fullName": "keiyoushi/extensions-source",
+      "owner": "keiyoushi",
+      "name": "extensions-source",
+      "url": "https://github.com/keiyoushi/extensions-source",
+      "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 5044,
+      "forks": 1966,
+      "starsToday": 32,
+      "rank": 12
     },
     {
       "fullName": "shiaho777/web-to-app",
@@ -142,23 +168,49 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 7789,
-      "forks": 1203,
+      "totalStars": 7791,
+      "forks": 1204,
       "starsToday": 113,
-      "rank": 11
+      "rank": 13
     },
     {
-      "fullName": "misaka10032w/Han1meViewer",
-      "owner": "misaka10032w",
-      "name": "Han1meViewer",
-      "url": "https://github.com/misaka10032w/Han1meViewer",
-      "description": "hanime1的三方客户端，提高了一些播放体验",
+      "fullName": "utkarshdalal/GameNative",
+      "owner": "utkarshdalal",
+      "name": "GameNative",
+      "url": "https://github.com/utkarshdalal/GameNative",
+      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "totalStars": 2328,
-      "forks": 111,
-      "starsToday": 190,
-      "rank": 12
+      "totalStars": 12693,
+      "forks": 593,
+      "starsToday": 174,
+      "rank": 14
+    },
+    {
+      "fullName": "fw867/hypercar",
+      "owner": "fw867",
+      "name": "hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 721,
+      "forks": 116,
+      "starsToday": 160,
+      "rank": 15
+    },
+    {
+      "fullName": "RikkaApps/Shizuku",
+      "owner": "RikkaApps",
+      "name": "Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku",
+      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "totalStars": 38667,
+      "forks": 4266,
+      "starsToday": 844,
+      "rank": 16
     }
   ]
 }

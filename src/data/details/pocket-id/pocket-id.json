@@ -1,6 +1,6 @@
 {
   "fullName": "pocket-id/pocket-id",
-  "fetchedAt": "2026-12-31T12:17:38.573Z",
+  "fetchedAt": "2027-01-02T12:15:26.308Z",
   "topics": [
     "authentication",
     "authorization",
@@ -15,7 +15,7 @@
   "homepage": "https://pocket-id.org",
   "license": "BSD-2-Clause",
   "createdAt": "2024-08-11T18:57:32Z",
-  "pushedAt": "2026-12-30T22:32:38Z",
+  "pushedAt": "2027-01-01T20:39:07Z",
   "readmeExcerpt": "Pocket ID is an easy-to-use OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.\n\nThe goal of Pocket ID is to be a simple and easy-to-use. There are other self-hosted OIDC and OAuth 2.0 providers like Keycloak or ORY Hydra but they are often too complex for simple use cases.",
   "avatarUrl": "https://avatars.githubusercontent.com/u/197418917?v=4",
   "descriptionZh": "最易于使用的 OpenID Connect Certified™ 和 OAuth 2.0 提供商，让用户能够使用通行密钥登录您的应用程序。"

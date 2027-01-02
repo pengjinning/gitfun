@@ -1,0 +1,21 @@
+{
+  "fullName": "openclaw/openclaw",
+  "fetchedAt": "2027-01-02T12:14:18.287Z",
+  "topics": [
+    "ai",
+    "assistant",
+    "crustacean",
+    "molty",
+    "openclaw",
+    "own-your-data",
+    "personal"
+  ],
+  "openIssues": 9608,
+  "homepage": "https://openclaw.ai",
+  "license": "MIT",
+  "createdAt": "2025-11-24T10:16:47Z",
+  "pushedAt": "2027-01-02T12:13:59Z",
+  "readmeExcerpt": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference.\n\nYours, with no catch. State, memory, and credentials live on your hardware. Models and agent harnesses (Claude, Codex, local models) are plugins you can swap without changing anything else. Your prompts go to the model provider and chat platforms you configure, plus any diagnostics export you enable yourself. OpenClaw is…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4",
+  "descriptionZh": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞"
+}

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:16:31.805Z",
+  "fetchedAt": "2027-01-02T12:13:07.123Z",
   "period": "monthly",
   "language": "Swift",
   "source": "scrape",
@@ -12,23 +12,10 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 122264,
-      "forks": 12238,
+      "totalStars": 122283,
+      "forks": 12259,
       "starsToday": 2530,
       "rank": 1
-    },
-    {
-      "fullName": "TelegramMessenger/telegram-macos",
-      "owner": "TelegramMessenger",
-      "name": "telegram-macos",
-      "url": "https://github.com/TelegramMessenger/telegram-macos",
-      "description": null,
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 315,
-      "forks": 427,
-      "starsToday": 186,
-      "rank": 2
     },
     {
       "fullName": "TelegramMessenger/Telegram-iOS",
@@ -38,23 +25,23 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9797,
-      "forks": 3722,
+      "totalStars": 9801,
+      "forks": 3724,
       "starsToday": 310,
-      "rank": 3
+      "rank": 2
     },
     {
-      "fullName": "swiftlang/swift",
-      "owner": "swiftlang",
-      "name": "swift",
-      "url": "https://github.com/swiftlang/swift",
-      "description": "The Swift Programming Language",
+      "fullName": "TelegramMessenger/telegram-macos",
+      "owner": "TelegramMessenger",
+      "name": "telegram-macos",
+      "url": "https://github.com/TelegramMessenger/telegram-macos",
+      "description": null,
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 70764,
-      "forks": 10965,
-      "starsToday": 251,
-      "rank": 4
+      "totalStars": 317,
+      "forks": 427,
+      "starsToday": 186,
+      "rank": 3
     },
     {
       "fullName": "momenbasel/PureMac",
@@ -64,9 +51,22 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 9108,
-      "forks": 521,
+      "totalStars": 9114,
+      "forks": 522,
       "starsToday": 1107,
+      "rank": 4
+    },
+    {
+      "fullName": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "name": "openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 15519,
+      "forks": 818,
+      "starsToday": 1168,
       "rank": 5
     },
     {
@@ -77,23 +77,10 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 16332,
+      "totalStars": 16341,
       "forks": 1577,
       "starsToday": 1479,
       "rank": 6
-    },
-    {
-      "fullName": "seemoo-lab/openhaystack",
-      "owner": "seemoo-lab",
-      "name": "openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 15496,
-      "forks": 817,
-      "starsToday": 1168,
-      "rank": 7
     },
     {
       "fullName": "altstoreio/AltStore",
@@ -103,10 +90,10 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 15483,
-      "forks": 2094,
+      "totalStars": 15486,
+      "forks": 2098,
       "starsToday": 398,
-      "rank": 8
+      "rank": 7
     },
     {
       "fullName": "xtool-org/xtool",
@@ -116,10 +103,10 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 20345,
+      "totalStars": 20364,
       "forks": 1490,
       "starsToday": 4129,
-      "rank": 9
+      "rank": 8
     },
     {
       "fullName": "FrizzleM/SideInstaller",
@@ -129,10 +116,10 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 3458,
+      "totalStars": 3465,
       "forks": 272,
       "starsToday": 1016,
-      "rank": 10
+      "rank": 9
     },
     {
       "fullName": "ProjectClash/Clash-Client",
@@ -142,9 +129,22 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 830,
-      "forks": 88,
+      "totalStars": 833,
+      "forks": 87,
       "starsToday": 303,
+      "rank": 10
+    },
+    {
+      "fullName": "FluidInference/FluidAudio",
+      "owner": "FluidInference",
+      "name": "FluidAudio",
+      "url": "https://github.com/FluidInference/FluidAudio",
+      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 3511,
+      "forks": 601,
+      "starsToday": 167,
       "rank": 11
     },
     {
@@ -161,17 +161,30 @@
       "rank": 12
     },
     {
-      "fullName": "ChrisMack32/Locus",
-      "owner": "ChrisMack32",
-      "name": "Locus",
-      "url": "https://github.com/ChrisMack32/Locus",
-      "description": "Free open-source iPhone location teleport (MIT)",
+      "fullName": "openai/tart",
+      "owner": "openai",
+      "name": "tart",
+      "url": "https://github.com/openai/tart",
+      "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 877,
-      "forks": 159,
-      "starsToday": 181,
+      "totalStars": 8567,
+      "forks": 491,
+      "starsToday": 460,
       "rank": 13
+    },
+    {
+      "fullName": "apple/container",
+      "owner": "apple",
+      "name": "container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "totalStars": 52878,
+      "forks": 1838,
+      "starsToday": 810,
+      "rank": 14
     },
     {
       "fullName": "wuwangzhang1216/congcong-school",
@@ -181,49 +194,23 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 2076,
-      "forks": 530,
+      "totalStars": 2082,
+      "forks": 531,
       "starsToday": 631,
-      "rank": 14
-    },
-    {
-      "fullName": "FluidInference/FluidAudio",
-      "owner": "FluidInference",
-      "name": "FluidAudio",
-      "url": "https://github.com/FluidInference/FluidAudio",
-      "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 3508,
-      "forks": 601,
-      "starsToday": 167,
       "rank": 15
     },
     {
-      "fullName": "apple/swift-nio",
-      "owner": "apple",
-      "name": "swift-nio",
-      "url": "https://github.com/apple/swift-nio",
-      "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
+      "fullName": "exelban/stats",
+      "owner": "exelban",
+      "name": "stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "totalStars": 8582,
-      "forks": 871,
-      "starsToday": 27,
+      "totalStars": 44417,
+      "forks": 1750,
+      "starsToday": 717,
       "rank": 16
-    },
-    {
-      "fullName": "rxhanson/Rectangle",
-      "owner": "rxhanson",
-      "name": "Rectangle",
-      "url": "https://github.com/rxhanson/Rectangle",
-      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "totalStars": 30609,
-      "forks": 1090,
-      "starsToday": 273,
-      "rank": 17
     }
   ]
 }

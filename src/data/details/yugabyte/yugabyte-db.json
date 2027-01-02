@@ -1,0 +1,26 @@
+{
+  "fullName": "yugabyte/yugabyte-db",
+  "fetchedAt": "2027-01-02T12:14:44.332Z",
+  "topics": [
+    "cloud-native",
+    "cpp",
+    "database",
+    "distributed-database",
+    "distributed-sql",
+    "distributed-sql-database",
+    "high-performance",
+    "kubernetes",
+    "multi-cloud",
+    "multi-region",
+    "scale-out",
+    "sql"
+  ],
+  "openIssues": 10609,
+  "homepage": "https://www.yugabyte.com",
+  "license": null,
+  "createdAt": "2017-10-05T21:56:00Z",
+  "pushedAt": "2027-01-02T09:49:13Z",
+  "readmeExcerpt": "YugabyteDB is a PostgreSQL-compatible, high-performance, cloud-native, distributed SQL database. It combines the benefits of traditional relational databases with the scalability of NoSQL systems, making it suitable for applications that require both transactional consistency and the ability to handle large amounts of data. It is best suited for cloud-native OLTP (that is, real-time, business-critical) applications that need absolute data correctness and require at least one of the following: scalability, high tolerance to failures, or globally-distributed deployments.\n\nPowerful RDBMS capabilities Yugabyte SQL (YSQL for short) reuses the PostgreSQL query layer (similar to Amazon Aurora…",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/17074854?v=4",
+  "descriptionZh": "YugabyteDB - 用于关键任务应用程序的云原生分布式 SQL 数据库。"
+}

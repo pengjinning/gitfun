@@ -1,0 +1,13 @@
+{
+  "fullName": "rileytestut/Delta",
+  "fetchedAt": "2027-01-02T12:14:55.166Z",
+  "topics": [],
+  "openIssues": 388,
+  "homepage": null,
+  "license": "AGPL-3.0",
+  "createdAt": "2015-03-09T06:43:00Z",
+  "pushedAt": "2026-12-10T23:42:28Z",
+  "readmeExcerpt": "Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.\n\nDelta is an iOS application that allows you to emulate and play video games for several classic video game systems, including Game Boy Advance, Nintendo 64, and Nintendo DS. Delta is the spiritual successor to GBA4iOS — a Game Boy Advance emulator for iOS devices Paul Thorsen and I made while in high school together — rebuilt from the ground up with modern iOS features and support for more systems.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/705880?v=4",
+  "descriptionZh": "Delta是一款多合一的经典视频游戏模拟器，适用于未越狱的iOS设备。"
+}

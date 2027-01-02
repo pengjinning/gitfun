@@ -1,0 +1,25 @@
+{
+  "fullName": "NVIDIA/NVFlare",
+  "fetchedAt": "2027-01-02T12:14:24.367Z",
+  "topics": [
+    "decentralized",
+    "federated-analytics",
+    "federated-computing",
+    "federated-learning",
+    "federated-learning-framework",
+    "pet",
+    "privacy-protection",
+    "python",
+    "pytorch",
+    "tensorflow",
+    "xgboost"
+  ],
+  "openIssues": 101,
+  "homepage": "https://nvidia.github.io/NVFlare/",
+  "license": "Apache-2.0",
+  "createdAt": "2021-07-23T17:26:12Z",
+  "pushedAt": "2027-01-01T05:07:50Z",
+  "readmeExcerpt": "Build federated computing applications that collaborate across organizational and geographic boundaries while each site keeps control of its data and local execution.\n\nWhat is NVIDIA FLARE?",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1728152?v=4",
+  "descriptionZh": "NVIDIA 联合学习应用程序运行时环境"
+}

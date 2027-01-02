@@ -1,0 +1,13 @@
+{
+  "fullName": "microsoft/TRELLIS.2",
+  "fetchedAt": "2027-01-02T12:15:04.520Z",
+  "topics": [],
+  "openIssues": 170,
+  "homepage": null,
+  "license": "MIT",
+  "createdAt": "2025-11-26T10:04:35Z",
+  "pushedAt": "2026-07-10T12:34:32Z",
+  "readmeExcerpt": "https://github.com/user-attachments/assets/63b43a7e-acc7-4c81-a900-6da450527d8f\n\nTRELLIS.2 is a state-of-the-art large 3D generative model (4B parameters) designed for high-fidelity image-to-3D generation. It leverages a novel \"field-free\" sparse voxel structure termed O-Voxel to reconstruct and generate arbitrary 3D assets with complex topologies, sharp features, and full PBR materials.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+  "descriptionZh": "用于 3D 生成的原生和紧凑结构化潜在向量"
+}
