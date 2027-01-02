@@ -1,0 +1,112 @@
+{
+  "fetchedAt": "2027-01-02T00:24:55.252Z",
+  "period": "weekly",
+  "language": "Rust",
+  "source": "scrape",
+  "repos": [
+    {
+      "fullName": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "name": "Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 47527,
+      "forks": 1514,
+      "starsToday": 10417,
+      "rank": 1
+    },
+    {
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 9564,
+      "forks": 648,
+      "starsToday": 5297,
+      "rank": 2
+    },
+    {
+      "fullName": "servo/servo",
+      "owner": "servo",
+      "name": "servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 39344,
+      "forks": 4034,
+      "starsToday": 186,
+      "rank": 3
+    },
+    {
+      "fullName": "qarmin/czkawka",
+      "owner": "qarmin",
+      "name": "czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 36991,
+      "forks": 1351,
+      "starsToday": 423,
+      "rank": 4
+    },
+    {
+      "fullName": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 135110,
+      "forks": 8292,
+      "starsToday": 4281,
+      "rank": 5
+    },
+    {
+      "fullName": "alphaXiv/OpenResearch",
+      "owner": "alphaXiv",
+      "name": "OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 9936,
+      "forks": 730,
+      "starsToday": 798,
+      "rank": 6
+    },
+    {
+      "fullName": "eythaann/Seelen-UI",
+      "owner": "eythaann",
+      "name": "Seelen-UI",
+      "url": "https://github.com/eythaann/Seelen-UI",
+      "description": "The Fully Customizable Desktop Environment for Windows 10/11.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 19429,
+      "forks": 752,
+      "starsToday": 259,
+      "rank": 7
+    },
+    {
+      "fullName": "dimforge/rapier",
+      "owner": "dimforge",
+      "name": "rapier",
+      "url": "https://github.com/dimforge/rapier",
+      "description": "2D and 3D physics engines focused on performance.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "totalStars": 6731,
+      "forks": 537,
+      "starsToday": 206,
+      "rank": 8
+    }
+  ]
+}
